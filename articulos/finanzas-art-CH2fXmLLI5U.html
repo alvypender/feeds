@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Filtros de InvestingPro para seleccionar 10 acciones del S&amp;P 500: valor razonable, PER y ROIC con precios de venta calculados — Frame &amp; Prompt</title>
+  <meta name="description" content="Una estrategia cuantitativa con cuatro filtros de InvestingPro permite identificar diez acciones del S&amp;P 500 con potencial de revalorización: pertenencia al índice, incremento del valor razonable entre 30% y 100%, PER entre 0 y 20 y ROIC positivo. El método calcula un precio de venta objetivo dividi">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Filtros de InvestingPro para seleccionar 10 acciones del S&amp;P 500: valor razonable, PER y ROIC con precios de venta calculados">
+  <meta property="og:description" content="Una estrategia cuantitativa con cuatro filtros de InvestingPro permite identificar diez acciones del S&amp;P 500 con potencial de revalorización: pertenencia al índice, incremento del valor razonable entre 30% y 100%, PER entre 0 y 20 y ROIC positivo. El método calcula un precio de venta objetivo dividi">
+  <meta property="og:image" content="https://i.ytimg.com/vi/CH2fXmLLI5U/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/finanzas-art-CH2fXmLLI5U.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Filtros de InvestingPro para seleccionar 10 acciones del S&amp;P 500: valor razonable, PER y ROIC con precios de venta calculados">
+  <meta name="twitter:description" content="Una estrategia cuantitativa con cuatro filtros de InvestingPro permite identificar diez acciones del S&amp;P 500 con potencial de revalorización: pertenencia al índice, incremento del valor razonable entre 30% y 100%, PER entre 0 y 20 y ROIC positivo. El método calcula un precio de venta objetivo dividi">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/CH2fXmLLI5U/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/finanzas-art-CH2fXmLLI5U.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/finanzas.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · FC</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/finanzas.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Filtros de InvestingPro para seleccionar 10 acciones del S&amp;P 500: valor razonable, PER y ROIC con precios de venta calculados</h1>
+        <div class="metadata">
+          <span>Por <strong>FinanzasPlus</strong></span>
+          <time datetime='2026-11-28T17:06:48.078936-05:00'>2026-11-28</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/CH2fXmLLI5U" title="Filtros de InvestingPro para seleccionar 10 acciones del S&amp;P 500: valor razonable, PER y ROIC con precios de venta calculados" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=CH2fXmLLI5U" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Una estrategia cuantitativa con cuatro filtros de InvestingPro permite identificar diez acciones del S&amp;P 500 con potencial de revalorización: pertenencia al índice, incremento del valor razonable entre 30% y 100%, PER entre 0 y 20 y ROIC positivo. El método calcula un precio de venta objetivo dividiendo el valor razonable entre 1,3 y se revisa mensualmente. Nvidia, Micron, Netflix y Reddit destacan entre las seleccionadas, aunque cada una conlleva riesgos específicos que deben evaluarse.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>FinanzasPlus</strong>: <a href="https://www.youtube.com/watch?v=CH2fXmLLI5U" target="_blank" rel="noopener">10 Inversiones Que Multiplicarán Tu Dinero</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La mecánica de los cuatro filtros: cómo se construye la lista de diez</h3>
+<p>La selección de acciones para una cartera de inversión suele enfrentar al inversor a un universo abrumador de posibilidades. Para simplificar esa tarea, el creador de contenido financiero FinanzasPlus propone un método sistemático que utiliza la plataforma InvestingPro para aplicar cuatro filtros sucesivos sobre el índice S&amp;P 500, que agrupa a las aproximadamente 480 empresas más grandes de Estados Unidos. El objetivo es identificar compañías con un margen de seguridad atractivo, valoraciones razonables y rentabilidad operativa demostrada.</p>
+<p>El primer filtro consiste en restringir la búsqueda a las empresas que pertenecen al S&amp;P 500. Esto garantiza que se trata de compañías consolidadas y con alta liquidez. El segundo filtro busca aquellas acciones cuyo valor razonable calculado por InvestingPro —que emplea hasta 15 modelos distintos— se encuentre entre un 30% y un 100% por encima del precio actual. Este rango procura capturar un margen de seguridad significativo sin caer en valores atípicos que podrían indicar errores en los datos o situaciones extraordinarias. El tercer filtro exige un PER (relación precio-beneficio) entre 0 y 20, lo que descarta empresas con pérdidas (PER negativo) y aquellas cuyo precio sea excesivamente alto en relación con sus ganancias. Un PER de 10, por ejemplo, implica que se tardarían diez años en recuperar la inversión con las ganancias actuales. El cuarto filtro requiere un ROIC (rendimiento del capital invertido) mayor que cero, lo que asegura que la empresa genera valor por encima del costo de su capital. Un ROIC del 40% significa que por cada 100 unidades monetarias invertidas, la empresa obtiene 40 de ganancia.</p>
+<p>Una vez aplicados los filtros, el autor ordena los resultados por ROIC de mayor a menor y selecciona las diez primeras acciones. Es importante desmarcar la casilla que limita la búsqueda a la Bolsa de Nueva York, para incluir empresas del Nasdaq como Nvidia o Netflix. La estrategia se completa con una revisión mensual: se venden las acciones que hayan dejado de cumplir los criterios y se compran las nuevas que ingresen a la lista. Para cada acción se calcula un precio de venta objetivo dividiendo su valor razonable entre 1,3, lo que equivale a fijar una meta de revalorización del 30% sobre el valor razonable estimado. Este precio de venta actúa como señal para tomar ganancias parciales o totales.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Las diez elegidas: valor razonable, múltiplos y riesgos de cada compañía</h3>
+<p>La aplicación de los filtros arrojó diez compañías: Sandisk, Nvidia, Micron, Western Digital, Adobe, Deckers, Valero, Netflix, Reddit y Expedia. A continuación se detallan sus características principales y los riesgos que el inversor debe considerar.</p>
+<p>Sandisk presenta un valor razonable de 112 dólares, un 53% por encima de su precio actual de 73 dólares, un PER de 4,3 y un ROIC del 125%. Su precio de venta objetivo se sitúa en 87 dólares, un 18% arriba. Sin embargo, el autor advierte un riesgo alto debido a la discrepancia entre modelos de valoración y al ciclo de la industria de memorias. La acción pasó de 23 a 294 dólares en un año y luego cayó a 73, lo que ilustra su volatilidad.</p>
+<p>Nvidia tiene un valor razonable de 242 dólares, un 62% por encima del precio actual, un PER de 15,9 y un ROIC del 98%. Su precio de venta objetivo es 187 dólares, un 25% arriba. Treinta y cuatro analistas han elevado sus estimaciones de ganancias, lo que refleja optimismo. No obstante, enfrenta riesgos como la competencia de sus propios clientes (que podrían desarrollar chips propios) y la sostenibilidad del gasto en inteligencia artificial. La acción ha caído un 39% desde su máximo reciente, y se menciona el caso de una persona que ganó un 32% en un fin de semana, lo que subraya su alta volatilidad.</p>
+<p>Micron muestra un valor razonable de 930 dólares, un 55% por encima del precio actual, un PER de 8 y un ROIC del 77%. El precio de venta objetivo es 716 dólares, un 19% arriba. El riesgo principal es el ciclo de memorias: BNP Paribas recortó su precio objetivo en un 54% el 25 de noviembre, anticipando una posible escasez de memoria en 2027. La acción ha caído un 52% desde su máximo.</p>
+<p>Western Digital tiene un valor razonable un 42% por encima del precio actual, un PER de 10 y un ROIC del 46%. Su precio de venta objetivo es 297 dólares, un 9% arriba. Veinte analistas han subido sus estimaciones, pero persiste el riesgo del ciclo de memorias. La acción está un 66% por debajo de su máximo.</p>
+<p>Adobe presenta un valor razonable un 62% por encima del precio actual, un PER de 12 y un ROIC del 41%. El precio de venta objetivo es 290 dólares, un 24% arriba. El riesgo es que la inteligencia artificial haga menos necesarios sus programas, aunque la compañía ha logrado adaptarse hasta ahora.</p>
+<p>Deckers tiene un valor razonable de 118 dólares frente a un precio de 85, un ROIC del 36% y un riesgo bajo. Su precio de venta objetivo es 91 dólares, un 6% arriba. Once analistas han bajado sus estimaciones, lo que sugiere cierta cautela. La empresa tiene más efectivo que deuda, lo que le otorga solidez financiera.</p>
+<p>Valero se destaca por un PER de 7 y una puntuación Piotroski de 9 sobre 9, lo que indica una salud financiera excepcional. Su valor razonable está un 31% por encima del precio actual, justo en el límite inferior del filtro. El precio de venta objetivo no se especifica, pero se sitúa cerca de ese límite. Los riesgos incluyen el ciclo de refinación y la geopolítica. Lleva cuatro años subiendo su valor.</p>
+<p>Netflix tiene un valor razonable un 38% por encima del precio actual, un ROIC del 30% y ha recomprado acciones agresivamente. Su precio de venta objetivo es 63 dólares, un 6% arriba. Veintinueve analistas han bajado sus estimaciones, y enfrenta el riesgo de competencia en contenido, especialmente con la irrupción de la inteligencia artificial en la producción audiovisual.</p>
+<p>Reddit muestra un valor razonable un 43% por encima del precio actual, sin deudas y entró al S&amp;P 500 en agosto. Su precio de venta objetivo es 101 dólares, un 10% arriba. Oppenheimer bajó su recomendación, y la alta volatilidad es un riesgo latente. La acción está un 65% por debajo de su máximo.</p>
+<p>Expedia tiene un PER de 13,6, una puntuación Piotroski de 9 sobre 9 y un valor razonable solo un 2% por encima del precio actual. Su precio de venta objetivo es 247 dólares, un 2% arriba. Dieciocho analistas han bajado sus estimaciones. La compañía planea adquirir Kiwi.com para crecer en Europa, lo que podría impulsar su valor a largo plazo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Revisión mensual y disciplina de venta: el motor de la estrategia</h3>
+<p>La estrategia no es de comprar y mantener indefinidamente. El autor insiste en la necesidad de revisar la cartera cada mes. Si una acción deja de cumplir alguno de los cuatro filtros, se vende. Esto puede ocurrir porque su valor razonable haya caído por debajo del 30% de incremento, porque su PER se haya elevado por encima de 20, porque su ROIC se haya vuelto negativo o porque haya salido del S&amp;P 500. Al mismo tiempo, se incorporan las nuevas acciones que cumplan los criterios y que por su ROIC estén entre las diez primeras. Este proceso sistemático elimina las decisiones emocionales y obliga a tomar ganancias cuando el precio alcanza el objetivo de venta calculado.</p>
+<p>El cálculo del precio de venta objetivo es sencillo: se divide el valor razonable entre 1,3. Por ejemplo, si una acción tiene un valor razonable de 130 dólares, el precio de venta será 100 dólares. Esto implica que se venderá cuando la acción alcance ese nivel, que representa un 30% de revalorización sobre el valor razonable. Es importante notar que el valor razonable puede cambiar con el tiempo, por lo que el precio de venta debe recalcularse en cada revisión mensual. Esta disciplina permite capturar ganancias de forma metódica y evitar la tentación de aferrarse a una posición perdedora.</p>
+<p>El autor aclara que la estrategia no constituye asesoría financiera y que cada inversor debe evaluar su tolerancia al riesgo. Asimismo, recomienda revisar las noticias y los fundamentales de cada empresa en InvestingPro antes de invertir, ya que los filtros son solo un punto de partida. La plataforma ofrece análisis detallados, estimaciones de analistas y datos financieros que permiten un examen más profundo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Cómo ejecutar las compras: brokers y costos asociados</h3>
+<p>Para los inversores colombianos, el autor sugiere dos vías principales para adquirir acciones estadounidenses. La primera es Trii, una plataforma que permite comprar acciones en pesos colombianos a través del Mercado Global Colombiano (MGC). Esta opción simplifica el proceso al evitar la conversión de divisas y las declaraciones de renta asociadas a cuentas en el exterior, aunque puede tener costos de transacción más altos y una oferta limitada de activos. La segunda es Interactive Brokers, un broker internacional que permite operar directamente en dólares y acceder a una gama más amplia de productos, pero requiere asumir el riesgo cambiario y cumplir con obligaciones fiscales en Colombia.</p>
+<p>En cuanto a los costos de la herramienta, el plan Pro de InvestingPro tiene un precio aproximado de 15.900 pesos colombianos al mes en la modalidad de dos años. El autor menciona una promoción de Black Friday con hasta un 60% de descuento más un 15% adicional utilizando el código &#x27;finanzasplus&#x27;. Si bien el costo es relevante, la plataforma ofrece funcionalidades avanzadas como el cálculo del valor razonable con múltiples modelos, filtros personalizados y análisis fundamental detallado, que pueden justificar la inversión para un inversor sistemático.</p>
+<p>El autor también promociona otros recursos: una comunidad de inversión con lista de espera, un curso de finanzas personales para colombianos y asesorías personalizadas. Estos servicios buscan complementar la estrategia con formación y acompañamiento, aunque no son indispensables para aplicarla. La recomendación final es que cada inversor realice su propio análisis y considere su situación financiera antes de tomar decisiones.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Rendimiento y contexto: un año de referencia</h3>
+<p>El autor menciona que su rendimiento en el S&amp;P 500 durante el año fue &#x27;más o menos un 6%&#x27;, lo que interpreta como un buen resultado en un contexto de mercado volátil. Este dato sirve como referencia para evaluar la estrategia, aunque no se detalla el período exacto ni la comparación con el índice. Es importante recordar que los rendimientos pasados no garantizan resultados futuros y que la estrategia puede tener años de bajo desempeño.</p>
+<p>La selección de acciones con filtros cuantitativos es una técnica popular entre inversores que buscan superar al mercado sin incurrir en análisis discrecionales. Sin embargo, presenta limitaciones: los modelos de valoración pueden fallar, especialmente en empresas cíclicas o en sectores con disrupciones tecnológicas. El caso de Sandisk, con una discrepancia entre modelos, es un ejemplo de ello. Además, el filtro de PER entre 0 y 20 puede excluir empresas de alto crecimiento con múltiplos elevados pero con perspectivas excepcionales, como algunas tecnológicas.</p>
+<p>En definitiva, la estrategia de los cuatro filtros ofrece un marco disciplinado y transparente para construir una cartera de acciones del S&amp;P 500. Al combinar valor razonable, PER y ROIC, busca equilibrar el potencial de revalorización con la calidad del negocio y un precio razonable. La revisión mensual y el precio de venta objetivo añaden un componente de gestión activa que puede mejorar los resultados a largo plazo, siempre que se respete la disciplina y se diversifique adecuadamente.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Fórmula del precio de venta objetivo: valor razonable ÷ 1,3 (equivale a vender con un 30% de revalorización sobre el valor razonable).</li>
+<li>Los cuatro filtros: pertenencia al S&amp;P 500, incremento del valor razonable entre 30% y 100%, PER entre 0 y 20 y ROIC &gt; 0.</li>
+<li>Revisión mensual: vender las acciones que dejen de cumplir los filtros y comprar las nuevas que ingresen, ordenando por ROIC de mayor a menor.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://www.investing-referral.com/finanzasplus/" target="_blank" rel="noopener"><strong>InvestingPro</strong></a> — Plataforma para filtrar acciones, calcular valor razonable con hasta 15 modelos y obtener análisis fundamental.</li>
+<li><a href="https://ibkr.com/referral/sergio274" target="_blank" rel="noopener"><strong>Interactive Brokers</strong></a> — Broker para comprar acciones en dólares de EE.UU.</li>
+<li><a href="https://invierte.trii.co/se_69zn" target="_blank" rel="noopener"><strong>Trii</strong></a> — Plataforma para comprar acciones en pesos colombianos a través del Mercado Global Colombiano (MGC).</li>
+<li><a href="https://finanzasplus.co/membresia" target="_blank" rel="noopener"><strong>Comunidad FinanzasPlus</strong></a> — Lista de espera para acceder a estrategias de inversión, retos y pruebas de portafolios.</li>
+<li><a href="https://finanzasplus.co/curso-finanzas" target="_blank" rel="noopener"><strong>Curso de Finanzas para Colombianos</strong></a> — Curso para mejorar finanzas personales.</li>
+<li><a href="https://finanzasplus.co/asesorias/" target="_blank" rel="noopener"><strong>Asesorías financieras</strong></a> — Servicio de asesoría personalizada con el autor.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/finanzas-art-CH2fXmLLI5U.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
