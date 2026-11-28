@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude + Higgsfield MCP: cómo crear una web interactiva, un reel y un documental en 24 horas por 93 dólares — Frame &amp; Prompt</title>
+  <meta name="description" content="Xavier Mitjana demuestra que una sola persona puede producir una web inmersiva, un reel y un documental de casi cuatro minutos en menos de 24 horas usando Claude conectado a Higgsfield vía MCP. La clave está en pedir presupuestos antes de generar, elegir el modelo óptimo para cada tarea y mantener l">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Claude + Higgsfield MCP: cómo crear una web interactiva, un reel y un documental en 24 horas por 93 dólares">
+  <meta property="og:description" content="Xavier Mitjana demuestra que una sola persona puede producir una web inmersiva, un reel y un documental de casi cuatro minutos en menos de 24 horas usando Claude conectado a Higgsfield vía MCP. La clave está en pedir presupuestos antes de generar, elegir el modelo óptimo para cada tarea y mantener l">
+  <meta property="og:image" content="https://i.ytimg.com/vi/RZK0PXuBsiA/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-RZK0PXuBsiA.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude + Higgsfield MCP: cómo crear una web interactiva, un reel y un documental en 24 horas por 93 dólares">
+  <meta name="twitter:description" content="Xavier Mitjana demuestra que una sola persona puede producir una web inmersiva, un reel y un documental de casi cuatro minutos en menos de 24 horas usando Claude conectado a Higgsfield vía MCP. La clave está en pedir presupuestos antes de generar, elegir el modelo óptimo para cada tarea y mantener l">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/RZK0PXuBsiA/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-RZK0PXuBsiA.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Claude + Higgsfield MCP: cómo crear una web interactiva, un reel y un documental en 24 horas por 93 dólares</h1>
+        <div class="metadata">
+          <span>Por <strong>Xavier Mitjana</strong></span>
+          <time datetime='2026-11-28T17:04:09.235478-05:00'>2026-11-28</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/RZK0PXuBsiA" title="Claude + Higgsfield MCP: cómo crear una web interactiva, un reel y un documental en 24 horas por 93 dólares" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=RZK0PXuBsiA" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Xavier Mitjana demuestra que una sola persona puede producir una web inmersiva, un reel y un documental de casi cuatro minutos en menos de 24 horas usando Claude conectado a Higgsfield vía MCP. La clave está en pedir presupuestos antes de generar, elegir el modelo óptimo para cada tarea y mantener la coherencia visual con maquetas 3D generadas por código. El coste total: 2.154 créditos, unos 93 dólares con el plan Ultra, demostrando que el trabajo de cinco profesionales puede automatizarse sin perder calidad.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Xavier Mitjana</strong>: <a href="https://www.youtube.com/watch?v=RZK0PXuBsiA" target="_blank" rel="noopener">Cómo hacer el trabajo de 5 profesionales (en minutos)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El método: presupuestos antes de generar y contexto bien definido</h3>
+<p>La primera regla del flujo de trabajo es no generar nada sin un presupuesto previo. Xavier configura el conector MCP de Higgsfield en Claude (en la web de Higgsfield, sección MCP, pestaña Claude, clic en &#x27;Añade Higgsfield a Claude&#x27;, continuar, añadir y conceder permisos) y establece una instrucción permanente: antes de producir cualquier imagen o vídeo, Claude debe presentar un desglose de modelos y coste en créditos, y esperar el visto bueno. Esta sencilla práctica evita sustos y permite comparar alternativas antes de comprometer saldo.</p>
+<p>El contexto es otro pilar. Prepara una carpeta de proyecto con la web y el reel a mejorar, la locución del documental, una carpeta de contexto con guía de estilo y datos históricos, y un archivo de reglas generales. Con ese material, Claude puede leer, entender y proponer sin perder el hilo. Además, el trabajo se divide en tandas: se avanza hasta que hay que verificar algo visual o auditivo, y entonces se detiene para revisar. Así se mantiene el control creativo sin renunciar a la velocidad.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Web interactiva: maquetas 3D y transiciones con el modelo adecuado</h3>
+<p>El punto de partida era una web generada solo con código por Claude, sin imágenes. Para convertirla en una experiencia inmersiva, se añadieron vídeos generados que simulan un recorrido por un caravasar con nueve capítulos y seis paradas. La coherencia visual se logró generando una maqueta 3D con código (sin coste de créditos) y usando capturas de cada parada como base para que NanoBanana Pro creara imágenes realistas, indicando respetar geometría y cámara. Para las transiciones entre planos, se generaron fotogramas clave (keyframes) que marcan inicio y fin, y luego se generó el vídeo intermedio.</p>
+<p>La transición más difícil se probó con tres modelos: Kling (8,75 créditos), Minimax (10 créditos) y Seedance (22,5 créditos). Se eligió Seedance por su calidad, a pesar del mayor coste. Para los bucles de atmósfera (tormenta, ventisca) se optó por Minimax, más económico y suficiente. El presupuesto inicial de la web era de 370 créditos y el coste real fue de 367 (unos 16 dólares). El resultado incluye scroll interactivo, vídeo vertical para móvil y carga rápida mediante lazy loading.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Reel: comparativa de costes y animación por código para ahorrar</h3>
+<p>Para el reel, se partió de una versión previa hecha solo con código. Se conservaron locución, mapas y grafismos, y se reemplazaron las escenas esquemáticas con vídeo e imágenes generadas. Antes de producir, se compararon costes para seis planos: Minimax (83 créditos), Magi 2 (97), Seedance 720p (153), Seedance 1080p (363) y la última versión de Seedance (475). Se eligió Magi 2 por su relación calidad-precio: solo 60 céntimos más que Minimax y con planos de hasta 30 segundos a 1080p, disponibles en exclusiva en Higgsfield.</p>
+<p>Se generaron nueve imágenes y seis vídeos, todos a la primera. Un plano de oasis se resolvió con una imagen fija animada por código en Claude, con un coste de solo 4 créditos. El presupuesto previsto era de 97 créditos y el coste real de 94 (aproximadamente 4 dólares). Además, se reutilizaron recursos de la web (vídeos de tormenta y ventisca) para ahorrar créditos, demostrando que el aprovechamiento cruzado es una estrategia clave.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Documental: locución sincronizada y el 80% del coste en personajes</h3>
+<p>El documental, de casi cuatro minutos (3 minutos y 46 segundos de locución), requirió 41 planos. Se preparó la locución con texto, voz generada por ElevenLabs y transcripción con tiempos exactos para que Claude sincronizara las escenas. Se alternaron cuatro tipos de plano: personajes históricos mirando a cámara, planos cinematográficos de atmósfera, mapas reutilizados de la web e imágenes generadas animadas por capas con código. Para los planos de personajes que hablan a cámara, primero se generó la voz (más barato) y luego el vídeo, usando borradores a baja resolución con Seedance 2.5 (36 créditos) antes de pagar el plano final a 1080p (192 créditos).</p>
+<p>El plano de Marco Polo fue el más costoso: 340 créditos (unos 15 dólares) debido a las pruebas con varias voces y modelos hasta dar con la receta; una vez establecida, se podría generar por 236 créditos (unos 10 dólares). Los seis planos de personajes consumieron 1.318 de los 1.692 créditos totales del documental, casi el 80%. El resto se presupuestó en 1.396 créditos. El montaje completo lo hizo Claude sin programa de edición. El coste final del documental fue de 1.692 créditos (unos 73 dólares).</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Coste total y comparativa de planes: 93 dólares frente a 129</h3>
+<p>El proyecto completo consumió 2.154 créditos, lo que equivale a 93 dólares con el precio habitual del plan Ultra de Higgsfield (3.000 créditos al mes por 129 dólares/mes). Con la oferta de Black Friday, el coste se reduce a 54 dólares (75 dólares/mes) o 32 dólares (45 dólares/mes si se paga un año entero). El saldo inicial era de 3.009 créditos y el final de 855, lo que confirma que el presupuesto se ajustó con precisión.</p>
+<p>El desglose por piezas: web 367 créditos (~16 dólares), reel 94 créditos (~4 dólares) y documental 1.692 créditos (~73 dólares). La comparativa de costes por modelo es reveladora: para seis planos del reel, Minimax costaba 83 créditos, Magi 2 97, Seedance 720p 153, Seedance 1080p 363 y la última versión de Seedance 475. Estas cifras permiten elegir con criterio según la calidad requerida y el presupuesto disponible.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Los 15 tips prácticos que marcan la diferencia</h3>
+<p>El creador condensa su experiencia en quince consejos operativos. Además de configurar el MCP y pedir presupuestos, destaca la importancia de tener una carpeta de contexto completa, generar maquetas 3D por código para coherencia, usar keyframes para transiciones perfectas, probar la transición más difícil con varios modelos, revisar cada imagen con una lista de requisitos (por ejemplo, lámparas de aceite, camellos con dos jorobas, sin texto), generar primero la voz con ElevenLabs y luego el vídeo, usar borradores a baja resolución antes del plano final, reutilizar recursos entre piezas, animar imágenes fijas con código para animaciones simples, elegir el modelo según la tarea (Seedance para interiores, Minimax para atmósfera, Magi 2 para planos largos), dividir el trabajo en tandas, preparar la locución con transcripción para sincronizar, alternar cuatro tipos de plano en el documental y dejar que Claude haga el montaje final.</p>
+<p>Estos tips no son meras recomendaciones: cada uno responde a un problema concreto encontrado durante la producción. Por ejemplo, revisar las imágenes con una lista evita generar de nuevo; usar borradores ahorra créditos en pruebas; y reutilizar recursos entre piezas reduce el gasto total. En conjunto, dibujan un método replicable para cualquiera que quiera producir contenido audiovisual de calidad con IA sin disparar el presupuesto.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El papel del director: lo que la IA no debe hacer por ti</h3>
+<p>La conclusión más valiosa del experimento es que la IA no sustituye al director. Las decisiones clave siguen siendo humanas: decidir qué se anima con código y qué se genera con vídeo, aprobar los presupuestos, elegir el modelo óptimo para cada tarea y revisar los resultados visuales y auditivos. Claude actúa como un equipo de producción incansable, pero el criterio estético y estratégico reside en la persona. Esa combinación es la que permite pasar de la idea al producto final en menos de 24 horas.</p>
+<p>El flujo de trabajo también revela que el coste no es el único factor: la calidad y la coherencia visual son cruciales. Invertir en un modelo más caro para una transición clave puede ser rentable si evita repetir generaciones. Del mismo modo, confiar en la animación por código para elementos simples libera presupuesto para los planos que realmente requieren IA generativa. En definitiva, una lección de producción audiovisual para la era de los agentes inteligentes.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Plan Ultra de Higgsfield: 3.000 créditos/mes por 129 $/mes (75 $/mes en Black Friday, 45 $/mes anual).</li>
+<li>Coste por modelo: NanoBanana Pro 2 créditos/imagen; Kling 8,75; Minimax 10; Seedance 22,5; Magi 2 2,5 créditos/segundo; Seedance 2.5 borrador 36, final 1080p 192.</li>
+<li>Presupuesto y real: web 370/367 créditos; reel 97/94; documental 1.396/1.692; total 2.154 créditos = 93 $.</li>
+<li>Regla de oro: pide presupuesto a Claude antes de generar y espera el visto bueno.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Claude</strong> — Asistente de IA que orquesta el proyecto y se conecta a Higgsfield vía MCP.</li>
+<li><a href="https://higgsfield.ai/s/lMiAvF" target="_blank" rel="noopener"><strong>Higgsfield</strong></a> — Plataforma de modelos de imagen, vídeo y audio con conector MCP.</li>
+<li><strong>NanoBanana Pro</strong> — Generación de imágenes realistas a partir de capturas de maqueta 3D.</li>
+<li><strong>Seedance</strong> — Modelo de vídeo para transiciones y planos finales; versión 2.5 para borradores.</li>
+<li><strong>Minimax</strong> — Modelo económico para bucles de atmósfera y planos de relleno.</li>
+<li><strong>ElevenLabs</strong> — Generación de voces para locución y personajes.</li>
+<li><strong>Magi 2</strong> — Modelo de vídeo de hasta 30 segundos a 1080p, exclusivo en Higgsfield.</li>
+<li><strong>Kling</strong> — Modelo de vídeo probado para transiciones, finalmente no usado.</li>
+<li><strong>ChatGPT</strong> — Alternativa para usar el conector MCP de Higgsfield.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-RZK0PXuBsiA.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

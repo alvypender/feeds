@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChatGPT Codex al límite: 50 subagentes en paralelo, edición de video con computer use y web con formulario a Google Sheets en 20 minutos — Frame &amp; Prompt</title>
+  <meta name="description" content="ChatGPT Codex deja de ser un simple generador de código para convertirse en un agente de propósito general capaz de paralelizar hasta 50 subagentes, controlar el ratón y el teclado para editar video en Filmora y desplegar una web funcional con formulario conectado a Google Sheets y Vercel. La demost">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="ChatGPT Codex al límite: 50 subagentes en paralelo, edición de video con computer use y web con formulario a Google Sheets en 20 minutos">
+  <meta property="og:description" content="ChatGPT Codex deja de ser un simple generador de código para convertirse en un agente de propósito general capaz de paralelizar hasta 50 subagentes, controlar el ratón y el teclado para editar video en Filmora y desplegar una web funcional con formulario conectado a Google Sheets y Vercel. La demost">
+  <meta property="og:image" content="https://i.ytimg.com/vi/IVat0KXRap0/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-IVat0KXRap0.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ChatGPT Codex al límite: 50 subagentes en paralelo, edición de video con computer use y web con formulario a Google Sheets en 20 minutos">
+  <meta name="twitter:description" content="ChatGPT Codex deja de ser un simple generador de código para convertirse en un agente de propósito general capaz de paralelizar hasta 50 subagentes, controlar el ratón y el teclado para editar video en Filmora y desplegar una web funcional con formulario conectado a Google Sheets y Vercel. La demost">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/IVat0KXRap0/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-IVat0KXRap0.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">ChatGPT Codex al límite: 50 subagentes en paralelo, edición de video con computer use y web con formulario a Google Sheets en 20 minutos</h1>
+        <div class="metadata">
+          <span>Por <strong>Aztec Lab</strong></span>
+          <time datetime='2026-11-28T17:03:49.235478-05:00'>2026-11-28</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/IVat0KXRap0" title="ChatGPT Codex al límite: 50 subagentes en paralelo, edición de video con computer use y web con formulario a Google Sheets en 20 minutos" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=IVat0KXRap0" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">ChatGPT Codex deja de ser un simple generador de código para convertirse en un agente de propósito general capaz de paralelizar hasta 50 subagentes, controlar el ratón y el teclado para editar video en Filmora y desplegar una web funcional con formulario conectado a Google Sheets y Vercel. La demostración de Aztec Lab confirma que la herramienta más poderosa de ChatGPT no es el chat, sino la ejecución autónoma de tareas complejas: analizar 50 videos en un minuto, eliminar silencios automáticamente y publicar una página en menos de 20 minutos.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Aztec Lab</strong>: <a href="https://www.youtube.com/watch?v=IVat0KXRap0" target="_blank" rel="noopener">Domina el 80% de ChatGPT Codex en 20 minutos.</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Qué es Codex y por qué es el verdadero motor de ChatGPT</h3>
+<p>ChatGPT Codex no es una versión menor del chatbot ni un simple asistente de programación. Es un <strong>agente de propósito general</strong> que escribe código, ejecuta comandos, despliega subagentes, controla el computador y crea aplicaciones completas. Mientras la conversación tradicional se limita a responder, Codex actúa: abre aplicaciones, manipula archivos, navega la web y publica resultados. Esa diferencia es la que convierte a Codex en la herramienta más poderosa de todo el ecosistema de ChatGPT, según la demostración práctica de Aztec Lab.</p>
+<p>El tutorial se organiza en tres casos de uso que van de menor a mayor complejidad: la <strong>paralelización masiva con subagentes</strong>, el <strong>control del computador para editar video</strong> y la <strong>creación de una página web funcional con integraciones externas</strong>. Cada uno revela una capa distinta de la herramienta: la capacidad de dividir el trabajo, la de operar el entorno gráfico y la de conectar servicios de terceros. El hilo conductor es siempre el mismo: dejar de pedir respuestas y empezar a delegar procesos completos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Subagentes: de 3 a 50 tareas en paralelo para analizar 50 videos</h3>
+<p>El primer experimento consistió en analizar 50 videos de YouTube en paralelo. Por defecto, Codex solo permite desplegar <strong>tres subagentes</strong>, un límite que se queda corto para cualquier flujo de trabajo ambicioso. Para ampliarlo, el autor abrió una nueva sesión y pidió literalmente: <em>«Necesito que configures Codex o que cambies la configuración de Codex para que me deje desplegar hasta 50 subagentes»</em>. Con el límite elevado, lanzó un prompt que asignaba un subagente a cada video: <em>«Despliega un subagente distinto para cada video. Cada subagente debe revisar el contenido de su video y clasificar a qué audiencia va dirigido, principiante, intermedio o avanzado. Luego reúne eso en un Google Sheets»</em>.</p>
+<p>El resultado fue contundente: cada subagente analizó su video en un tiempo promedio de <strong>20 a 48 segundos</strong>, y en un momento dado llegaron a ejecutarse <strong>14 subagentes simultáneamente</strong>. La tarea completa se resolvió en aproximadamente un minuto, frente a los 50 minutos que habría exigido el procesamiento secuencial. La conclusión es que la paralelización no solo ahorra tiempo: cambia la escala de lo que un usuario puede abordar en una sola sesión.</p>
+<p>Los subagentes no son solo una máquina de paralelizar. También permiten asignar <strong>roles especializados</strong> —un subagente para el tema económico, otro para el operativo, otro para el financiero— y construir <strong>agentes adversariales</strong> que discuten entre sí para mejorar un documento o una idea. Ese uso cualitativo, menos espectacular que los 50 videos, es quizá el más valioso para equipos que necesitan contrastar perspectivas antes de tomar una decisión.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Computer use: Codex abre Filmora y elimina los silencios del video</h3>
+<p>El segundo caso de uso lleva a Codex fuera del navegador y lo sienta frente al escritorio. Para habilitarlo hay que ir a <strong>Configuración &gt; Uso de la computadora</strong> y activar que Codex pueda usar todas las aplicaciones. El autor añade un truco clave: instalar la <strong>extensión de ChatGPT en Google Chrome</strong> e iniciar sesión, de modo que Codex pueda abrir el navegador y manipularlo con las cuentas ya logueadas. Esa combinación convierte al agente en un operador real del entorno gráfico.</p>
+<p>El experimento consistió en pedirle a Codex que abriera <strong>Filmora</strong>, la aplicación de edición de video, y eliminara todos los fragmentos con silencio: <em>«Necesito que abras Filmora, que es la aplicación donde estoy editando un video, y todos los fragmentos que tengan silencio bórralos de forma que la edición final del video no debe tener silencios muy largos»</em>. Codex guardó el proyecto y cortó los silencios automáticamente. La conclusión es que el control del computador no se limita a tareas de oficina: alcanza aplicaciones de edición y automatiza operaciones que normalmente exigen atención manual.</p>
+<p>Este caso de uso tiene una implicación práctica inmediata para creadores de contenido: la edición repetitiva —cortar silencios, unir clips, exportar— puede delegarse a un agente que trabaja sobre la interfaz real de la aplicación, sin necesidad de plugins ni APIs. El límite no es la herramienta, sino la capacidad de describir con precisión qué debe hacer el agente y en qué aplicación.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">De cero a web publicada: formulario, Google Sheets y Vercel</h3>
+<p>El tercer experimento es el más completo porque integra creación, conexión y despliegue. El autor pidió a Codex una página web educativa sobre Codex: <em>«Necesito que me ayudes a crear una página web que sirva para que mis estudiantes entiendan bien qué es Codex. Incluye todas las características y funcionalidades de Codex, todo con un UI y UX muy sencillos... Una vez creada en la carpeta donde estamos trabajando, abre el navegador y pon a correr esa página web en local para ver cómo está quedando»</em>. La página se generó en local y Codex la abrió en el navegador para verificar el resultado.</p>
+<p>Después llegó la integración con servicios externos mediante <strong>Composio</strong>, la capa de conectores que permite a Codex hablar con Google Sheets y Vercel. El prompt fue: <em>«Necesito que hagas un cambio y es que dejes un lugar donde la gente pueda dejar sus datos, principalmente su nombre, correo y teléfono. Cuando alguien deje los datos deben quedar en un Google Sheets usando Composio. Crea una nueva hoja de cálculo de Google Sheets donde queden almacenados esos datos»</em>. El formulario quedó operativo y los datos se almacenaron correctamente en la hoja de cálculo.</p>
+<p>El paso final fue el despliegue público: <em>«Por favor, usando Vercel a través de Composio, despliega esta página web para que quede pública y cualquier persona pueda entrar»</em>. La página quedó disponible en <strong>https://codex-desde-cero.vercel.app</strong>, con el formulario funcionando y los datos llegando a Google Sheets. Vercel ofrece una categoría gratuita, suficiente para este tipo de proyectos. El experimento demuestra que Codex puede crear y desplegar aplicaciones web completas con integraciones externas sin salir de la misma sesión.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Configuración, límites y los doce trucos que marcan la diferencia</h3>
+<p>La demostración deja un conjunto de recomendaciones prácticas que conviene tener a mano. Para crear aplicaciones conviene trabajar en <strong>«este computador»</strong> (local), porque así se conservan los archivos; para flujos agénticos que deban estar siempre activos, en cambio, es mejor usar <strong>«en la nube»</strong>, ya que OpenAI presta un computador siempre encendido. Si se tiene el plan de <strong>20 dólares</strong>, el autor recomienda usar el modelo <strong>Terra</strong> en lugar de 6.2 SOL para que los límites duren más. Y hay que tener presente que más subagentes consumen más tokens y pueden agotar la cuota de la suscripción más rápido.</p>
+<p>El resto de los trucos se reparten entre los tres experimentos: usar el prompt de configuración para elevar el límite de subagentes de 3 a 50; asignar roles específicos a cada subagente; construir agentes adversariales que discutan entre sí; habilitar el uso de la computadora en Configuración; instalar la extensión de Chrome para operar con sesiones ya iniciadas; pedir a Codex que abra Filmora y elimine silencios; solicitar la página web con UI y UX sencillos y ejecución local; añadir el formulario con Composio y Google Sheets; desplegar con Vercel a través de Composio; elegir local o nube según el tipo de tarea; usar Terra en el plan de 20 dólares; y vigilar el consumo de tokens. Doce decisiones pequeñas que, en conjunto, separan un uso trivial de un flujo de trabajo profesional.</p>
+<p>El video dura aproximadamente <strong>17 minutos</strong>, aunque el autor se había propuesto hacerlo en 20. Esa compresión es en sí misma un argumento: la curva de aprendizaje de Codex no es empinada si se empieza por los tres casos de uso correctos. La página creada, <strong>codex-desde-cero.vercel.app</strong>, queda como ejemplo público y verificable de lo que se puede lograr en una sola sesión.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Para elevar el límite de subagentes de 3 a 50: abrir nueva sesión y pedir «configura Codex para que me deje desplegar hasta 50 subagentes».</li>
+<li>Computer use se activa en Configuración &gt; Uso de la computadora; instalar la extensión de ChatGPT en Chrome para operar con cuentas ya logueadas.</li>
+<li>Plan de 20 USD: usar el modelo Terra en lugar de 6.2 SOL para que los límites duren más.</li>
+<li>Más subagentes = más tokens consumidos; vigilar la cuota de la suscripción.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>ChatGPT Codex</strong> — Agente de propósito general para escribir código, ejecutar tareas, desplegar subagentes y controlar el computador.</li>
+<li><strong>Composio</strong> — Conectores que permiten a Codex integrarse con Google Sheets y Vercel.</li>
+<li><strong>Vercel</strong> — Plataforma de despliegue web con categoría gratuita.</li>
+<li><strong>Google Sheets</strong> — Hoja de cálculo para almacenar los datos del formulario.</li>
+<li><strong>Filmora</strong> — Aplicación de edición de video controlada por Codex para eliminar silencios.</li>
+<li><strong>Extensión de ChatGPT para Chrome</strong> — Permite que Codex abra y manipule Chrome con las cuentas ya logueadas.</li>
+<li><a href="https://codex-desde-cero.vercel.app" target="_blank" rel="noopener"><strong>Página web de ejemplo</strong></a> — Resultado del tercer experimento, pública y funcional.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-IVat0KXRap0.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
