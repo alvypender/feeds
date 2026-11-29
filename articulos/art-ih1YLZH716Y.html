@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude ya no es un chatbot: 30 conceptos para convertirlo en un agente autónomo que investiga, crea documentos, diseña carteles y trabaja mientras duermes — Frame &amp; Prompt</title>
+  <meta name="description" content="Claude ha dejado de ser un simple chatbot para convertirse en un equipo de trabajo autónomo. Xavier Mitjana desglosa en 30 conceptos los cinco niveles de autonomía: desde que te entienda y te conozca hasta que cree documentos, actúe en tus aplicaciones y trabaje sin ti. Con un caso práctico de consu">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Claude ya no es un chatbot: 30 conceptos para convertirlo en un agente autónomo que investiga, crea documentos, diseña carteles y trabaja mientras duermes">
+  <meta property="og:description" content="Claude ha dejado de ser un simple chatbot para convertirse en un equipo de trabajo autónomo. Xavier Mitjana desglosa en 30 conceptos los cinco niveles de autonomía: desde que te entienda y te conozca hasta que cree documentos, actúe en tus aplicaciones y trabaje sin ti. Con un caso práctico de consu">
+  <meta property="og:image" content="https://i.ytimg.com/vi/ih1YLZH716Y/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-ih1YLZH716Y.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude ya no es un chatbot: 30 conceptos para convertirlo en un agente autónomo que investiga, crea documentos, diseña carteles y trabaja mientras duermes">
+  <meta name="twitter:description" content="Claude ha dejado de ser un simple chatbot para convertirse en un equipo de trabajo autónomo. Xavier Mitjana desglosa en 30 conceptos los cinco niveles de autonomía: desde que te entienda y te conozca hasta que cree documentos, actúe en tus aplicaciones y trabaje sin ti. Con un caso práctico de consu">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/ih1YLZH716Y/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-ih1YLZH716Y.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Claude ya no es un chatbot: 30 conceptos para convertirlo en un agente autónomo que investiga, crea documentos, diseña carteles y trabaja mientras duermes</h1>
+        <div class="metadata">
+          <span>Por <strong>Xavier Mitjana</strong></span>
+          <time datetime='2026-11-29T17:01:38.463462-05:00'>2026-11-29</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/ih1YLZH716Y" title="Claude ya no es un chatbot: 30 conceptos para convertirlo en un agente autónomo que investiga, crea documentos, diseña carteles y trabaja mientras duermes" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=ih1YLZH716Y" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Claude ha dejado de ser un simple chatbot para convertirse en un equipo de trabajo autónomo. Xavier Mitjana desglosa en 30 conceptos los cinco niveles de autonomía: desde que te entienda y te conozca hasta que cree documentos, actúe en tus aplicaciones y trabaje sin ti. Con un caso práctico de consultoría para 12 gimnasios, demuestra cómo generar un informe con 310 fuentes en cinco minutos y medio, una propuesta, una presentación, un cartel, una calculadora interactiva y 12 diagnósticos individualizados, incluyendo tareas programadas que se ejecutan con el ordenador apagado. La advertencia es clara: el prompt injection y la supervisión en tareas delicadas siguen siendo riesgos reales.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Xavier Mitjana</strong>: <a href="https://www.youtube.com/watch?v=ih1YLZH716Y" target="_blank" rel="noopener">Todo lo que necesitas saber del nuevo Claude en 20 minutos</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Del prompt al encargo: el primer nivel para que Claude te entienda</h3>
+<p>La mayoría de los usuarios sigue tratando a Claude como un buscador conversacional: escriben una instrucción corta y esperan magia. El primer salto de calidad consiste en pasar del <em>prompt</em> al <strong>encargo</strong>. En lugar de dictar pasos, se fija un objetivo y se pide un resultado concreto, aportando el contexto que un consultor humano necesitaría: quién eres, cuál es el proyecto, qué condiciones hay y qué formato se espera. Un ejemplo efectivo es: «Soy una empresa de formación. Mi cliente tiene 12 gimnasios y quiere que sus encargados usen la IA para cuadrar turnos, atender a socios y llevar redes sociales. Te adjunto su correo y una captura de su web. Quiero una propuesta de dos páginas en tono cercano y con tres opciones de precio».</p>
+<p>Claude acepta prácticamente cualquier archivo —PDF, Excel, Word, capturas— para empaparse del contexto del cliente. Además, el modo voz del móvil permite dictar encargos mientras se camina, lo que elimina la fricción de escribir instrucciones largas. La regla del consultor es sencilla: tratar a Claude como a alguien brillante que no te lee la mente. Sin contexto, objetivo, archivos y formato esperado, el resultado será genérico.</p>
+<p>La elección del modelo es otra palanca clave. <strong>Haiku</strong> sirve para lo mecánico y rápido; <strong>Sonnet</strong> cubre el 90% de las tareas de ejecución; <strong>Opus</strong> se reserva para decisiones que requieren criterio; y <strong>Fable</strong> actúa como el senior de la familia, contrastando y tumbando decisiones. El regulador de esfuerzo permite ajustar el nivel de dedicación: alto o máximo cuando te juegas el contrato, mínimo para correos rápidos con Sonnet. Un consejo práctico: abrir un chat nuevo para cada tarea y no cambiar de modelo dentro de la misma conversación, porque el costo de contexto se dispara.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Memoria, proyectos y preferencias: el segundo nivel para que Claude te conozca</h3>
+<p>El segundo nivel consiste en que Claude te conozca. En <strong>Ajustes &gt; «To Claude»</strong> se configuran preferencias persistentes, como «respóndeme siempre en español de España, ve directo al grano y no me pongas listas de puntos si no te las pido». También se pueden guardar los sistemas de diseño —colores, tipografías, componentes— para que Claude los use en diseños, presentaciones y prototipos. La memoria de la cuenta es única y se actualiza con el uso, por lo que conviene revisarla y limpiarla periódicamente en <strong>Ajustes &gt; Memoria</strong>; también se puede desactivar. Para consultas puntuales que no deben quedar registradas, existe el <strong>chat de incógnito</strong>, que no guarda historial ni usa los datos para entrenar al modelo.</p>
+<p>Los <strong>proyectos</strong> son espacios aislados por cliente o tema, con instrucciones, contexto y documentos propios. Dentro de un proyecto se puede desactivar la memoria de la cuenta para aislarlo por completo. Si necesitas rescatar un dato de una conversación vieja, basta con pedirle a Claude que busque en chats anteriores. Esta combinación de memoria controlada y proyectos estancos evita que la información de un cliente se filtre en el trabajo de otro.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Investigación a fondo y artefactos: el tercer nivel para que Claude cree</h3>
+<p>El tercer nivel es el de la creación. Para investigación seria, el botón «+» ofrece la opción <strong>«investigación a fondo»</strong>: se pega el prompt indicando qué quieres saber, para qué lo necesitas y cómo quieres el informe. Claude muestra su plan, consulta fuentes y entrega un informe con enlaces verificables. En el caso práctico de los gimnasios, consultó <strong>310 fuentes en cinco minutos y medio</strong> y entregó un documento con resumen, casos de éxito y riesgos legales. Es una capacidad que transforma la due diligence de un consultor.</p>
+<p>Los <strong>artefactos</strong> son piezas interactivas que se crean en la ventana lateral. Pueden ser una calculadora de precios con barras deslizantes que se comparte por enlace público y se usa en móvil sin instalar nada, o una calculadora de gimnasio que dibuja la barra con discos, calcula la repetición máxima y los macros. Los artefactos se pueden convertir en aplicaciones instalables. Además, <strong>Claude Docs</strong> permite documentos colaborativos editables por todo el equipo en tiempo real; <strong>Claude Slides</strong> genera presentaciones a partir de un documento —en el caso práctico, ocho diapositivas con portada, encargo, metodología, opciones de precio, desglose, calendario y cierre, avisando de que el plazo de respuesta ya había pasado—; y <strong>Claude Design</strong> crea carteles, folletos y banners con colores y tipografías de marca, exportables en PDF. El cartel en A3 con colores naranja y negro se generó en poco más de un minuto, explicando decisiones de diseño como el título en negro por legibilidad sobre naranja.</p>
+<p>En fase beta aparecen <strong>Claude Dashboards</strong>, que conecta fuentes de datos como Salesforce o BigQuery para montar paneles de gráficos en minutos, y <strong>Claude Motion</strong>, que convierte un informe en un vídeo animado editable.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Conectores, skills, plugins y modo agente: el cuarto nivel para que Claude actúe</h3>
+<p>El cuarto nivel es la acción. Los <strong>conectores</strong> son enchufes directos entre Claude y más de <strong>950 aplicaciones</strong> —Gmail, Calendar y un largo etcétera— para que actúe en ellas. Un ejemplo: «Busca el último correo del cliente de los gimnasios y mira mi agenda para proponerle dos huecos libres esta semana». Las <strong>skills</strong> son documentos con pasos, formato y restricciones para resolver tareas recurrentes; se crean pidiendo: «Al terminar una tarea, guarda todos los pasos que hemos seguido hoy como una skill para hacer presupuestos». Claude las consulta cuando detecta la tarea. Los <strong>plugins</strong> agrupan varias skills y conectores para optimizar procesos completos de departamentos como ventas, marketing o finanzas.</p>
+<p>El <strong>modo agente</strong>, antes llamado Coworker, es el salto autónomo para tareas con muchos archivos. Se añade una carpeta, se pega el prompt, se da permiso y el agente divide el trabajo en tareas paralelas y entrega un documento por cada archivo. En el caso práctico procesó una carpeta con <strong>20 archivos de 12 gimnasios</strong>, cruzó datos y generó <strong>12 diagnósticos individuales</strong>; identificó que los centros con peor rendimiento comparten falta de personal en recepción a mediodía. Esa es la clase de hallazgo que un consultor tardaría días en detectar.</p>
+<p>La integración con <strong>Office</strong> (Word, Excel, PowerPoint, Outlook) y <strong>Google Workspace</strong> (Docs, Sheets, Slides) permite que los archivos compartan espacio de trabajo y se actualicen automáticamente; está disponible desde octubre. <strong>Claude in Chrome</strong> gestiona formularios en webs sin conector, pero conviene configurar una regla estricta: que rellene formularios y deje correos en borradores, sin pulsar enviar sin revisión. En Slack, Claude puede integrarse en canales como un compañero más al que mencionar y encargar tareas.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Tareas programadas y el quinto nivel: que Claude trabaje sin ti</h3>
+<p>El quinto nivel es la autonomía real. Las <strong>tareas programadas</strong> se configuran en el menú «Programadas» y pueden ejecutarse en servidores de Anthropic con tu ordenador apagado. Un ejemplo potente: «Cada lunes a las 8 busca noticias sobre IA en el sector de los gimnasios, revisa mi Gmail por si el cliente ha contestado, si pide cambios actualiza la propuesta y déjame la respuesta en borradores sin enviarla». En el caso práctico, el lunes a las 8, Claude leyó un correo del domingo, añadió un módulo extra a la propuesta, recalculó el presupuesto y dejó la respuesta en borradores. La recomendación es empezar automatizando una tarea que se repita cada semana, comprobar que Claude la hace bien y luego programarla. Para tareas programadas, la orden debe estar cerrada al milímetro porque no estarás delante para corregir.</p>
+<p>La advertencia de seguridad es obligatoria: cuidado con el <strong>prompt injection</strong>, órdenes ocultas en correos o archivos, por ejemplo en letra blanca sobre fondo blanco. Aunque Claude tiene filtros, conviene configurar reglas estrictas y revisar siempre las tareas delicadas. La conclusión es que Claude ya no es un chatbot, es un equipo de trabajo; se debe empezar automatizando una tarea semanal y comprobar su funcionamiento antes de delegar más.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El caso práctico: de un correo a un ecosistema completo para 12 gimnasios</h3>
+<p>El hilo conductor de los 30 conceptos es un encargo real de consultoría. Una cadena de 12 gimnasios quiere que sus encargados usen la IA para cuadrar turnos, atender a socios y llevar redes sociales. Claude generó un <strong>informe de mercado con 310 fuentes</strong>, una propuesta de dos páginas con tres opciones de precio, una presentación de ocho diapositivas, un cartel en A3, una calculadora interactiva para socios y un diagnóstico individualizado por gimnasio tras procesar 20 archivos. El coste de este ecosistema es prácticamente el de la suscripción a Claude, que permite aprovechar muchos conceptos gratis, aunque no se detallan precios de planes.</p>
+<p>El caso demuestra que la IA no sustituye al consultor, pero multiplica su capacidad. La investigación a fondo, la generación de artefactos y el modo agente convierten lo que antes era una semana de trabajo en una tarde. La clave está en la calidad del encargo y en la supervisión humana en los puntos críticos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Infraestructura y automatización: Hostinger, VPS y agentes instalables</h3>
+<p>Para quienes quieren llevar la automatización más allá, Xavier Mitjana menciona <strong>Hostinger</strong> como proveedor de hosting, dominios, correo, VPS y hosting para aplicaciones. Su oferta de Black Friday arranca en <strong>5,49 € al mes</strong> y el cupón <strong>XAVIERVPS</strong> añade un 10% de descuento extra. Hostinger incluye <strong>Hostinger Connector (MCP)</strong>, un conector que permite a Claude, Cursor o Codex desplegar webs, conectar dominios y publicar sin entrar en el panel de gestión; está incluido en todos los planes.</p>
+<p>En un VPS de Hostinger se pueden instalar en un clic agentes como <strong>OpenClaw</strong>, <strong>Hermes</strong> o la plataforma de automatización <strong>n8n</strong>. Esta combinación permite montar un centro de operaciones autónomo donde Claude no solo crea documentos, sino que despliega infraestructura y ejecuta flujos de trabajo sin intervención manual.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Regla del consultor: trata a Claude como alguien brillante que no te lee la mente; dale siempre contexto, objetivo, archivos y formato esperado.</li>
+<li>Elige modelo según la tarea: Haiku para lo mecánico, Sonnet para el 90% de ejecución, Opus para criterio y Fable para contrastar decisiones.</li>
+<li>Abre un chat nuevo para cada tarea y no cambies de modelo dentro de la misma conversación para no disparar el costo de contexto.</li>
+<li>Para tareas programadas, deja la orden cerrada al milímetro porque no estarás delante para corregir; revisa siempre las tareas delicadas por riesgo de prompt injection.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Claude (Anthropic)</strong> — Asistente de IA con modelos Haiku, Sonnet, Opus y Fable; permite encargos, investigación, creación de documentos, presentaciones, diseños, artefactos, conectores, skills, plugins, modo agente y tareas programadas.</li>
+<li><a href="https://hostinger.com/XAVIERVPS" target="_blank" rel="noopener"><strong>Hostinger</strong></a> — Proveedor de hosting, dominios, correo, VPS y hosting para aplicaciones; incluye Hostinger Connector (MCP) para gestionar webs y servidores desde Claude, Cursor o Codex.</li>
+<li><strong>Hostinger Connector (MCP)</strong> — Conector MCP que permite a Claude, Cursor o Codex desplegar webs, conectar dominios y publicar sin entrar en el panel de gestión; incluido en todos los planes.</li>
+<li><strong>OpenClaw</strong> — Agente de inteligencia artificial que se puede instalar en un VPS de Hostinger en un clic.</li>
+<li><strong>Hermes</strong> — Agente de inteligencia artificial que se puede instalar en un VPS de Hostinger en un clic.</li>
+<li><strong>n8n</strong> — Plataforma de automatización que se puede instalar en un VPS de Hostinger en un clic.</li>
+<li><strong>Claude Projects</strong> — Espacios aislados por cliente o tema con instrucciones, contexto y documentos propios; permite desactivar la memoria de la cuenta.</li>
+<li><strong>Claude Artifacts</strong> — Piezas interactivas (calculadoras, aplicaciones pequeñas) que se crean en la ventana lateral, se comparten por enlace público o se instalan como aplicación.</li>
+<li><strong>Claude Docs</strong> — Procesador de textos integrado para crear y editar documentos colaborativos en tiempo real.</li>
+<li><strong>Claude Slides</strong> — Generador de presentaciones a partir de documentos, con edición directa de elementos.</li>
+<li><strong>Claude Design</strong> — Herramienta para crear carteles, folletos y banners con colores y tipografías de marca; exporta en PDF.</li>
+<li><strong>Claude Dashboards</strong> — Conexión a fuentes de datos como Salesforce o BigQuery para montar paneles de gráficos en minutos (en beta).</li>
+<li><strong>Claude Motion</strong> — Convierte un informe en un vídeo animado editable (en beta).</li>
+<li><strong>Claude Connectors</strong> — Enchufes directos entre Claude y más de 950 aplicaciones (Gmail, Calendar, etc.) para actuar en ellas.</li>
+<li><strong>Claude Skills</strong> — Documentos con pasos, formato y restricciones para resolver tareas recurrentes; Claude los consulta cuando detecta la tarea.</li>
+<li><strong>Claude Plugins</strong> — Agrupan varias skills y conectores para optimizar procesos completos de departamentos.</li>
+<li><strong>Claude Agent Mode (antes Coworker)</strong> — Modo autónomo para procesar muchos archivos con criterio, dividir trabajo en tareas paralelas y generar documentos individualizados.</li>
+<li><strong>Claude in Chrome</strong> — Extensión de navegador para que Claude realice gestiones en webs sin conector, como rellenar formularios.</li>
+<li><strong>Claude in Office y Google Workspace</strong> — Integración dentro de Word, Excel, PowerPoint, Outlook, Google Docs, Sheets y Slides para compartir espacio de trabajo y actualizar datos automáticamente.</li>
+<li><strong>Claude Tasks (tareas programadas)</strong> — Encargos con hora fijada que se ejecutan en servidores de Anthropic con el ordenador apagado; se configuran desde el menú &#x27;Programadas&#x27;.</li>
+<li><strong>Slack</strong> — Claude puede integrarse en canales como un compañero más al que mencionar y encargar tareas (Claude TAC).</li>
+<li><a href="https://acumbamail.com/newform/web/XsIjg8yogJeW43falVneB2kTXlsGut5NTQCwfavcXvxNTppqzYJo3/64389/" target="_blank" rel="noopener"><strong>Guía de skills gratuita</strong></a> — Documento descargable que explica cómo crear y mantener skills efectivas.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-ih1YLZH716Y.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
