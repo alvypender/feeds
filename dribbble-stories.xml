@@ -3,7 +3,444 @@
 <title>Dribbble Stories – Diseño y Curaduría</title>
 <link href="https://dribbble.com/stories"/>
 <id>https://dribbble.com/stories</id>
-<updated>2026-11-21T03:31:03+00:00</updated>
+<updated>2026-11-30T11:49:22+00:00</updated>
+<entry>
+  <title>How We Design Fintech Apps People Trust (ft. Broex, Fintarget and KEM)</title>
+  <link href="https://dribbble.com/stories/2026/11/30/fintech-app-design-case-studies"/>
+  <id>https://dribbble.com/stories/2026/11/30/fintech-app-design-case-studies</id>
+  <published>2026-11-30T11:49:22+00:00</published>
+  <updated>2026-11-30T11:49:22+00:00</updated>
+  <link rel="enclosure" type="image/png" href="https://cdn.dribbble.com/uploads/73640/original/79be9224e4a9839acc0898ad5c277f83.png?1796039321"/>
+  <media:content url="https://cdn.dribbble.com/uploads/73640/original/79be9224e4a9839acc0898ad5c277f83.png?1796039321" medium="image" type="image/png"/>
+  <media:thumbnail url="https://cdn.dribbble.com/uploads/73640/original/79be9224e4a9839acc0898ad5c277f83.png?1796039321"/>
+  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/73640/original/79be9224e4a9839acc0898ad5c277f83.png?1796039321</webfeeds:featuredImage>
+  <summary>Users won’t trust an app with their money until the design earns it. Georgy Putilov shows how three Purrweb fintech projects earned that trust.</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://cdn.dribbble.com/uploads/73640/original/79be9224e4a9839acc0898ad5c277f83.png?1796039321" alt="Portada" style="max-width:100%; height:auto; border-radius:6px;" / class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
+&lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;Users won’t trust an app with their money until the design earns it. Georgy Putilov shows how three Purrweb fintech projects earned that trust.&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;By Georgy Putilov, Head of Design Services at Purrweb&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;&lt;em&gt;About the Author:&lt;/em&gt;&lt;/strong&gt; &lt;em&gt;Georgy Putilov leads the design services practice at Purrweb, a full-cycle IT company that has shipped more than 550 products for international markets since 2014. Its work spans fintech,&lt;/em&gt; &lt;a href="https://www.purrweb.com/services/custom-healthcare-software-development/" rel="nofollow noopener" target="_blank"&gt;healthtech and medtech&lt;/a&gt;&lt;em&gt;, IoT, Smart TV and edtech. He hosts public design teardowns, including a healthtech series, and speaks at external webinars and conferences.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Before anyone uses a fintech app for what it was built to do, they have to feel safe putting money into it. The moments that matter are specific: the first deposit, the choice of a strategy, the first transfer to a friend. At each one, the interface has to make the next step clear enough to take.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Three projects from our fintech app design work (Broex, Fintarget and KEM) taught our team the same thing: trust comes from design decisions that remove uncertainty when money changes hands, far more than from added features.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;That principle runs through all three projects, and the sections below break down the design decisions behind each one. If you need more hands-on support with your own fintech product, &lt;a href="https://www.purrweb.com/" rel="nofollow noopener" target="_blank"&gt;our team at Purrweb&lt;/a&gt; can help bring an MVP to life in four months. To see more of this work in pixels, &lt;a href="https://dribbble.com/Purrweb" rel="nofollow noopener" target="_blank"&gt;browse our shots on Dribbble&lt;/a&gt;.&lt;/p&gt;
+
+&lt;figure class="wp-block-video"&gt;&lt;video controls="" src="https://cdn.dribbble.com/userupload/3926004/file/original-d89a8826c7841e179db5fe3823a84695.mp4"&gt;&lt;/video&gt;&lt;/figure&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Treat trust as the first problem in fintech app design&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Financial products ask people to act while they’re unsure. Is this the right strategy? Where will this transfer go? What happens after I confirm? The interface has to show the decision, its consequences and the next action together.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;That doubt peaks when money enters the flow. In Baymard Institute’s 2025 checkout research, 19% of U.S. online shoppers surveyed had abandoned a checkout in the previous three months because they didn’t trust the site with their card details. In its usability tests, those concerns surfaced at the card form, not at the address or shipping steps. The lesson carries over to fintech: people are most cautious where money is involved.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The doubt also changes with the user. Someone new to crypto may stop at a single unfamiliar action, while an investor comparing strategies is weighing a real transfer of money.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Our team treats fintech &lt;a href="https://dribbble.com/hire/app-designers" rel="nofollow noopener" target="_blank"&gt;app design&lt;/a&gt; as a way to remove that doubt. Cutting taps matters less to us than making sure a person understands what they’re agreeing to before they commit.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Borrow familiar patterns for first-time crypto wallet users&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Broex was a multicurrency crypto wallet for people who had never used crypto, and newcomers tend to start out skeptical. In a 2024 Pew Research Center survey, 63% of U.S. adults said they had little or no confidence that current ways to invest in, trade or use cryptocurrency are reliable and safe. Among those familiar with crypto who had never invested, the figure rose to 82%.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Designing for that audience moved our first challenge away from explaining technical terms and toward making the wallet easy to navigate from the first screen.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/73641/original/349b2f86d7fed93ef45d0254bef3836d.png?1796039907" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Broex crypto wallet app design, onboarding to profile screens&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;A consistent visual logic carries from onboarding into everyday wallet tasks.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Jakob’s Law, formulated by usability researcher Jakob Nielsen, explains why: people spend most of their time on other sites and apps, so they expect yours to behave like the ones they already know. We started with patterns people recognized from other fintech apps. On the balance screen, we placed the card above the transaction history, the same structure familiar banking interfaces use. Users could check their balance and buy, exchange or withdraw currency without learning a new visual language first.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;I see familiarity as a design decision in its own right. For a first-time crypto user, recognizable patterns are what make the first step feel safe enough to take.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Keep secondary wallet tasks from competing with the main one&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Secondary actions in Broex needed the same clarity. When users filtered their transaction history, a backdrop dimmed the rest of the screen and kept attention on the filter. That small detail stops a secondary decision from competing with the whole interface.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;We also reduced the number of pages, so users could reach an action without getting lost between screens. My takeaway for any crypto wallet: before introducing a new financial tool, make its basic actions feel recognizable.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Show the basis for an investment decision before asking for money&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Fintarget was a web app for brokers and investors. People studied investment strategies, chose one and transferred money to a trust manager. Compared with a first crypto transaction, the stakes in an investment app change: the user is putting capital behind someone else’s judgment.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;This is where our &lt;a href="https://www.purrweb.com/services/fintech-software-development/" rel="nofollow noopener" target="_blank"&gt;fintech software development&lt;/a&gt; projects start: show the basis for a financial decision before asking a person to act. In Fintarget, advanced search narrows the options by market, instrument and risk level.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/73647/original/0ac19acec53a61b9720eacacbf17114d.png?1796040156" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Fintarget investment app strategy search with risk and ROI filters&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Risk and return filters frame the choice before a strategy is opened.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Once users open a strategy, they see an expected rate of return and can discuss it in a lobby of professional investors. That gives them context for the decision in place of an opaque performance promise.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/73643/original/5b7f8fe1df130947122228f4d859ec8a.jpg?1796039932" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Fintarget strategy card with investor profile and annual return&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Performance is easier to judge when a strategy is tied to a person and a stated risk profile.&lt;/em&gt;&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Keep the commitment visible after the money moves&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Simple forms, large buttons and informative notifications keep the noise down. After the choice, a dashboard keeps account statistics and the performance of acquired strategies in view, so a returning user doesn’t have to reconstruct an earlier decision.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/73644/original/e5e951dcc4fbfbcb2a00901dc464995a.jpg?1796039944" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Fintarget investment dashboard with portfolio performance&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Account data stays visible after the decision, not only at the moment of choice.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Trust management can’t remove risk. What an interface can do is make the commitment legible before and after money changes hands.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Match a P2P payment app’s tone to the people using it&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;KEM began with a different trust problem. In Kuwait, not everyone had access to online banking, so the app had to make sending or requesting money feel approachable for people who might be doing it from a phone for the first time. That gap between phones and accounts is global: the World Bank’s Global Findex 2025 counts 1.3 billion adults without a financial account, and about 900 million of them already own a mobile phone.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;We kept money movement simple: register with a phone number, add card details, then send or request a transfer from a contact.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/73645/original/7be39b984ecac04c3453952be9fee507.jpg?1796039957" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;KEM P2P payment app send screen with Send and Request controls&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;A clear payment direction makes a first mobile transfer feel manageable.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;We chose not to copy the visual severity of a bank. KEM used a bright green and purple palette and a tone closer to a social product, because these payments happened between friends.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Returning users got the same care. A PIN spared registered users from entering a phone number every time, while transaction history, a list of requests and reminders helped them keep track of money already in motion.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Design the fintech MVP so investors can judge the product&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The client needed an MVP to pitch the concept to banks and attract investment. Before any production code existed, the product had to be believable enough to evaluate.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/73646/original/53bdda9515f667ff79288667bc88eb40.jpg?1796039967" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;KEM fintech MVP request screen with contact and amount&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;With the person and the amount in one view, a request reads as a social exchange.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;For KEM, the MVP did more than describe a future service. It gave banks and investors a product they could assess before the full system existed, and that process ultimately helped KEM secure more than $1 million in pre-seed funding.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Apply five fintech app design principles that build trust&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Broex, Fintarget and KEM serve different users at different financial moments, yet they led us to the same decisions.&lt;/p&gt;
+
+&lt;ul class="wp-block-list"&gt;
+&lt;li&gt;
+&lt;strong&gt;Start from the familiar.&lt;/strong&gt; Broex shows that recognizable patterns let people focus on a financial decision instead of learning their way around a new tool.&lt;/li&gt;
+
+
+
+&lt;li&gt;
+&lt;strong&gt;Keep the decision in one view.&lt;/strong&gt; Fintarget makes strategy, risk and return easier to assess when their hierarchy is clear.&lt;/li&gt;
+
+
+
+&lt;li&gt;
+&lt;strong&gt;Treat numbers as content.&lt;/strong&gt; Typography, contrast and spacing determine whether users can read a balance, compare a return or spot a change.&lt;/li&gt;
+
+
+
+&lt;li&gt;
+&lt;strong&gt;Show the people behind a decision.&lt;/strong&gt; A stated strategy and a professional-investor lobby give more context than a performance figure alone.&lt;/li&gt;
+
+
+
+&lt;li&gt;
+&lt;strong&gt;Match the tone to the relationship with money.&lt;/strong&gt; An approachable tone suits payments between friends. Trading and banking call for more restraint.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p class="wp-block-paragraph"&gt;If you’re hiring app designers or &lt;a href="https://dribbble.com/hire/mobile-ui-designers" rel="nofollow noopener" target="_blank"&gt;mobile UI designers&lt;/a&gt; for an investment app or another fintech product, these five principles make a useful checklist for that conversation.&lt;/p&gt;
+&lt;p&gt; ⁠&lt;/p&gt;
+
+
+
+                &lt;p class="find-more-prompt"&gt;&lt;em&gt;
+                  Find more &lt;a href="/stories/categories/community"&gt;Community&lt;/a&gt; stories on our blog &lt;a href="/stories"&gt;Courtside&lt;/a&gt;.
+                  Have a suggestion? Contact &lt;a href="mailto:stories@dribbble.com"&gt;stories@dribbble.com&lt;/a&gt;.
+                &lt;/em&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>How to Turn Brand Positioning Into Visual Identity</title>
+  <link href="https://dribbble.com/stories/2026/11/30/how-to-turn-brand-positioning-into-visual-identity"/>
+  <id>https://dribbble.com/stories/2026/11/30/how-to-turn-brand-positioning-into-visual-identity</id>
+  <published>2026-11-30T11:43:50+00:00</published>
+  <updated>2026-11-30T11:43:50+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://cdn.dribbble.com/uploads/73639/original/cb7423271aeda0b7f873da2b6314fc13.jpg?1796038760"/>
+  <media:content url="https://cdn.dribbble.com/uploads/73639/original/cb7423271aeda0b7f873da2b6314fc13.jpg?1796038760" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://cdn.dribbble.com/uploads/73639/original/cb7423271aeda0b7f873da2b6314fc13.jpg?1796038760"/>
+  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/73639/original/cb7423271aeda0b7f873da2b6314fc13.jpg?1796038760</webfeeds:featuredImage>
+  <summary>A visual identity should do more than make a brand look distinctive. A practical guide to translating brand positioning into design decisions that help customers understand what a business offers, who it serves, and why it matters.</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://cdn.dribbble.com/uploads/73639/original/cb7423271aeda0b7f873da2b6314fc13.jpg?1796038760" alt="Portada" style="max-width:100%; height:auto; border-radius:6px;" / class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
+&lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;A visual identity should do more than make a brand look distinctive. A practical guide to translating brand positioning into design decisions that help customers understand what a business offers, who it serves, and why it matters.&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
+&lt;p class="wp-block-paragraph"&gt;By Quincy Samycia, Co-founder and Head of Brand &amp;amp; Growth at The Branded Agency&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Put these two pieces of eye-care design side by side. One is a summer eyewear promotion, complete with a pink flamingo. The other shows a woman putting in eye drops. Both came from our studio. What would you guess each business wants you to do next?&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The answer gets at a problem I have with the brief “make it feel trustworthy.” Trust someone to do what? Choosing the clinic where you’ll get an eye exam and buying a product you’ll use at home are different decisions. They deserve different design briefs, even when the same person makes both choices on the same day.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Brand positioning defines why a particular customer would choose you. Visual identity gives that customer clues they can recognize before anyone explains the strategy. To get from one to the other, I start with the decision the customer faces, identify what they need to believe to make it, and choose a real place where the design has to earn that belief.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Look Optometry give people permission to enjoy choosing frames&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://www.brandedagency.com/case-studies/look-optometry" rel="nofollow noopener" target="_blank"&gt;Look Optometry&lt;/a&gt; had a combination worth designing around. People came in for professional eye care, but choosing frames was also one of the few parts of the visit they would wear on their face every day. A practice could be excellent at both and still look, from the street, like a hundred other clinics.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Our line for Look was “For those with good taste and bad eyesight.” Read it aloud and you can hear the design brief. The first half gives the team permission to care about finish, materials, and presentation. The second half lets everyone relax a little. Take the joke away and the brand could belong to an expensive eyewear boutique. Take the craft away and the joke would have to carry a medical practice.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Look at the summer promotion again. The little pair of glasses at the top is the Look mark. The illustrations draw you in, and the navy lettering keeps the offer legible against the busier artwork. In the clinic, marble and brass can carry more of the identity. A summer flyer has room for a flamingo. An exam room asks for a lighter touch. I’d judge those executions by whether they feel like two things the same practice would do, even at different volumes.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Eyecart made the product easier to picture at home&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://www.brandedagency.com/case-studies/eyecart" rel="nofollow noopener" target="_blank"&gt;Eyecart&lt;/a&gt; faced a different problem. An optometrist had founded the business to make clinical-grade products easier to access. As it grew, shoppers could mistake that convenience for the main reason to buy. A bigger discount badge might win attention while reinforcing the very impression the business wanted to change.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Our team borrowed from skincare, where showing how a product fits into someone’s day is familiar territory. Look at the open brochure. The photograph takes up nearly the whole left page. You see the gesture of applying drops before you read the product name on the right. The open space around the type gives you room to move from the action to the detail. That sequence is a design decision a customer can experience in a second.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Imagine replacing that photograph with a shot of three pristine bottles on a shelf. The composition might be beautiful. It would answer “What does the range look like?” The published photograph answers a question closer to this customer’s life: “Where does this fit into my day?” That’s a distinction you can use to brief a photographer, choose a crop, or settle a disagreement about the next campaign.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;How to evaluate two good design directions&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;At The Branded Agency, our &lt;a href="https://www.brandedagency.com/about-us/the-golden-spiral-methodology" rel="nofollow noopener" target="_blank"&gt;Golden Spiral™ methodology&lt;/a&gt; starts with Brand Truth: the point where what a business believes and consistently delivers meets something its customers value. In a design review, I translate that into three questions. They work whether you’re a designer presenting the work or a founder paying for it.&lt;/p&gt;
+
+&lt;h3 class="wp-block-heading"&gt;1. What should a customer understand before reading the headline?&lt;/h3&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Cover the headline on each concept. Give someone a few seconds with the image, then ask what they think the company offers and who it’s for. Write down their actual words. If you wanted “specialist advice” and heard “good place to find a deal,” you’ve learned more than you would from asking whether the design feels premium. You also have a specific problem the designer can work on.&lt;/p&gt;
+
+&lt;h3 class="wp-block-heading"&gt;2. Which design choice earns its place?&lt;/h3&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Pick one consequential choice and try a plausible substitute. Swap illustration for photography. Give the price the largest type on the page. Replace the person using the product with the product alone. Ask what your customer would take away from each version. I’m happy to hear “I like the first one better.” The useful follow-up is “What did the first one help you understand?”&lt;/p&gt;
+
+&lt;h3 class="wp-block-heading"&gt;3. Where is this direction hardest to use?&lt;/h3&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Give both concepts the same ordinary assignment. For a clinic, try a sign someone needs to read from the pavement. For an online retailer, try a mobile page for two products with similar names. Use the actual copy, dimensions, and product information. A direction that depends on a full-screen photograph may need a stronger typographic identity once the photograph is gone. That’s worth discovering while the team can still change it.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;At the end of the review, ask the person who will commission the next piece of work to brief it back to you. For Look, that might sound like “Give people a reason to try on the frames, and keep the details of the offer easy to read.” For Eyecart, it might be “Show the moment someone uses the product, then give them the information they need to choose it.”&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Those are instructions a designer can act on tomorrow. When a positioning statement can guide a choice as small as which photograph belongs on a brochure, I’m comfortable approving the identity.&lt;/p&gt;
+&lt;p&gt; ⁠&lt;/p&gt;
+
+
+
+                &lt;p class="find-more-prompt"&gt;&lt;em&gt;
+                  Find more &lt;a href="/stories/categories/community"&gt;Community&lt;/a&gt; stories on our blog &lt;a href="/stories"&gt;Courtside&lt;/a&gt;.
+                  Have a suggestion? Contact &lt;a href="mailto:stories@dribbble.com"&gt;stories@dribbble.com&lt;/a&gt;.
+                &lt;/em&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>What Should a Brand Strategy Actually Include?</title>
+  <link href="https://dribbble.com/stories/2026/11/30/what-should-a-brand-strategy-actually-include"/>
+  <id>https://dribbble.com/stories/2026/11/30/what-should-a-brand-strategy-actually-include</id>
+  <published>2026-11-30T11:36:14+00:00</published>
+  <updated>2026-11-30T11:36:14+00:00</updated>
+  <link rel="enclosure" type="image/png" href="https://cdn.dribbble.com/uploads/73638/original/De_plantillas_a_interfaces_personalizadas.png?1796038544"/>
+  <media:content url="https://cdn.dribbble.com/uploads/73638/original/De_plantillas_a_interfaces_personalizadas.png?1796038544" medium="image" type="image/png"/>
+  <media:thumbnail url="https://cdn.dribbble.com/uploads/73638/original/De_plantillas_a_interfaces_personalizadas.png?1796038544"/>
+  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/73638/original/De_plantillas_a_interfaces_personalizadas.png?1796038544</webfeeds:featuredImage>
+  <summary>A brand strategy is only useful if it helps a team make better decisions. A practical guide to defining who your brand serves, what makes it worth choosing, and how to turn that position into consistent messaging and creative work.</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://cdn.dribbble.com/uploads/73638/original/De_plantillas_a_interfaces_personalizadas.png?1796038544" alt="Portada" style="max-width:100%; height:auto; border-radius:6px;" / class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
+&lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;A brand strategy is only useful if it helps a team make better decisions. A practical guide to defining who your brand serves, what makes it worth choosing, and how to turn that position into consistent messaging and creative work.&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
+&lt;p class="wp-block-paragraph"&gt;By Quincy Samycia, Co-founder and Head of Brand &amp;amp; Growth at The Branded Agency&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Imagine it’s Monday morning. Your designer has room for one image at the top of the homepage. Your copywriter has twelve words to explain why someone should care. The founder wants to lead with the company’s history. Sales wants to lead with price. You approved the brand strategy on Friday. Can anyone use it to settle the argument?&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;When someone asks me what a brand strategy should include, my answer is a priority customer, the alternatives that customer considers, a clear reason to choose the business, evidence for that claim, and guidance on how to express it. The most revealing part of the handoff is watching someone use those decisions on a piece of work the agency hasn’t designed yet.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Start with the moment someone has to choose&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Consider a hypothetical specialty clinic. Its intake form might tell you that a patient is 48, lives nearby, and found the practice through a referral. That helps with targeting. It still leaves a designer guessing about what belongs on the homepage.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Now imagine asking that patient, “What happened the week before you called?” They say they already had an assessment, left with unanswered questions, and wanted someone to explain their options. Suddenly the real competition comes into view. The patient could return to the original provider, book a specialist, or put the whole thing off.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;That changes the brief. A portrait of a clinician walking someone through their options now has a job. So does a section explaining what to bring to a second-opinion appointment. If you’re commissioning audience research, ask to see the moment of choice in the customer’s own words and which other customers the team considered prioritizing. That last question tells you whether anyone actually made a choice.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Ask what gives the brand the right to make its promise&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;At The Branded Agency, our &lt;a href="https://www.brandedagency.com/about-us/the-golden-spiral-methodology" rel="nofollow noopener" target="_blank"&gt;Golden Spiral™ methodology&lt;/a&gt; starts with what we call Brand Truth. We look for the overlap between the company’s convictions, the things it can reliably do unusually well, and what matters to the person choosing it. Each of those questions can change the answer to the other two.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Say the clinic’s founder tells us, “We believe patients deserve clarity.” I’d want to see what a patient actually takes home. Do they leave with a written explanation of their options? Who prepares it? Is it part of every relevant appointment? If the clinic can deliver that consistently and patients value it, we have the beginnings of a position. If patients routinely phone the front desk to ask what happens next, we’ve found an operational decision the founder needs to make before that promise belongs on the website.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;This is where the spiral comes back around. After launch, listen to the questions patients still ask. If several call to ask whether the specialist will review an existing assessment, that language belongs in the next round of messaging. The strategy gets better because someone paid attention after the presentation.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;What to ask for in a brand strategy proposal&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Our &lt;a href="https://www.brandedagency.com/blog/how-to-build-brand-strategy" rel="nofollow noopener" target="_blank"&gt;guide to building a brand strategy&lt;/a&gt; covers the broader planning process. When I’m looking at the deliverables themselves, I want to know which decision each one will settle and who will use it first.&lt;/p&gt;
+
+&lt;figure class="wp-block-table"&gt;&lt;table class="has-fixed-layout"&gt;&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Deliverable&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;Decision it settles&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;Where it gets used&lt;/strong&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Audience priority&lt;/td&gt;
+&lt;td&gt;Whose decision matters most, and what triggers it?&lt;/td&gt;
+&lt;td&gt;Audience brief and homepage opening&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Competitive context&lt;/td&gt;
+&lt;td&gt;What else would this customer realistically do?&lt;/td&gt;
+&lt;td&gt;Sales conversations and comparison pages&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Positioning and value proposition&lt;/td&gt;
+&lt;td&gt;Why should this person choose us?&lt;/td&gt;
+&lt;td&gt;Creative brief and sales introduction&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Reasons to believe&lt;/td&gt;
+&lt;td&gt;What evidence can we put beside each claim?&lt;/td&gt;
+&lt;td&gt;Product pages, proposals, and service descriptions&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Messaging hierarchy and voice&lt;/td&gt;
+&lt;td&gt;What do we say first, and how should it sound?&lt;/td&gt;
+&lt;td&gt;Homepage copy, emails, and campaigns&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Application and feedback plan&lt;/td&gt;
+&lt;td&gt;Where will we try the strategy and what will we listen for?&lt;/td&gt;
+&lt;td&gt;Launch brief and post-launch review&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;A mission or values statement can earn its place here, too. Ask what the business has done because of that belief. A founder who can name a lucrative opportunity they turned down has given the team something much more revealing than a list of adjectives.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Put the strategy to work before signing it off&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;One exercise I’d ask for in a &lt;a href="https://www.brandedagency.com/services/branding" rel="nofollow noopener" target="_blank"&gt;branding engagement&lt;/a&gt; is a live review of a page the team already uses. Bring the current homepage, a sales email, or a product page. Take twenty minutes and make three edits together using the proposed strategy. Pay attention to where people still have to guess.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;For our hypothetical clinic, I’d start with the headline. “Expert care, centred on you” leaves the patient to work out whether this is the right place for a second opinion. “A second opinion on your diagnosis, with time to discuss your options” answers that question. Next, I’d place a short explanation of the review process beside the specialist’s credentials. Finally, I’d change the booking button from “Learn more” to “Request a second opinion,” provided the team can actually route that request.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Those edits also clarify the scope you’re buying. A sample headline can demonstrate the positioning. A finished website, a visual identity system, and a complete set of sales materials each require their own production work. Ask the agency to identify which examples it will use to demonstrate the strategy and which finished assets your team will receive.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;When the review is over, give someone who missed the workshop a different assignment. Ask them to rewrite the appointment confirmation email. If they can decide what the patient needs to hear, find evidence for the promise, and explain why they chose those words, I’d sign off. That’s a brand strategy your team can use on Tuesday.&lt;/p&gt;
+&lt;p&gt; ⁠&lt;/p&gt;
+
+
+
+                &lt;p class="find-more-prompt"&gt;&lt;em&gt;
+                  Find more &lt;a href="/stories/categories/community"&gt;Community&lt;/a&gt; stories on our blog &lt;a href="/stories"&gt;Courtside&lt;/a&gt;.
+                  Have a suggestion? Contact &lt;a href="mailto:stories@dribbble.com"&gt;stories@dribbble.com&lt;/a&gt;.
+                &lt;/em&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>When Your Website Has Outgrown Its Template</title>
+  <link href="https://dribbble.com/stories/2026/11/30/when-your-website-has-outgrown-its-template"/>
+  <id>https://dribbble.com/stories/2026/11/30/when-your-website-has-outgrown-its-template</id>
+  <published>2026-11-30T11:27:04+00:00</published>
+  <updated>2026-11-30T11:27:04+00:00</updated>
+  <link rel="enclosure" type="image/png" href="https://cdn.dribbble.com/uploads/73637/original/a81633d7878d0128be70ac719f7fe65c.png?1796037836"/>
+  <media:content url="https://cdn.dribbble.com/uploads/73637/original/a81633d7878d0128be70ac719f7fe65c.png?1796037836" medium="image" type="image/png"/>
+  <media:thumbnail url="https://cdn.dribbble.com/uploads/73637/original/a81633d7878d0128be70ac719f7fe65c.png?1796037836"/>
+  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/73637/original/a81633d7878d0128be70ac719f7fe65c.png?1796037836</webfeeds:featuredImage>
+  <summary>A website template can become a limitation when a business outgrows its original structure. A practical guide to identifying what needs to change, what can be customized, and when a broader redesign is worth the investment.</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://cdn.dribbble.com/uploads/73637/original/a81633d7878d0128be70ac719f7fe65c.png?1796037836" alt="Portada" style="max-width:100%; height:auto; border-radius:6px;" / class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
+&lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;A website template can become a limitation when a business outgrows its original structure. A practical guide to identifying what needs to change, what can be customized, and when a broader redesign is worth the investment.&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
+&lt;p class="wp-block-paragraph"&gt;By Quincy Samycia&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;A website has outgrown its template when the structure repeatedly prevents customers from understanding the offer or makes routine publishing unnecessarily difficult. Customization becomes worthwhile when those limitations are specific, consequential and difficult to resolve with the existing settings, content or layout.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;That is a more useful threshold than deciding the website looks too familiar.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;A template can give a business a sensible starting point. The difficulty begins when the business changes and the website keeps asking it to fit the same assumptions. A new service needs a different explanation. A product needs a comparison the page cannot accommodate. Marketing starts collecting workarounds.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;For me, the question is how much useful work those compromises are preventing. The answer should determine the scope of the design investment.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;What does “outgrowing a template” actually mean?&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;People use “template” to mean several things: a purchased website design, a Shopify theme, or a reusable layout for a particular page. Those distinctions matter when someone recommends replacing one.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://help.shopify.com/en/manual/online-store/themes/theme-structure/templates" rel="nofollow noopener" target="_blank"&gt;Shopify’s documentation&lt;/a&gt; describes templates as groups of sections, with the available sections depending on the theme. A limitation in one product-page layout does not automatically establish a limitation of Shopify itself.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;A similar distinction should guide a Webflow project: is the difficulty in the current design, the way content has been organized, or a requirement that needs a different technical approach?&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Custom website design can still produce reusable templates. In fact, that is often the point: create a structure suited to the business, then make it repeatable. Bespoke work does not require inventing a separate layout for every page.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;The clearest warning sign is repeated compromise&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Consider a hypothetical equipment company selling three models. Each has different installation requirements, compatible accessories and operating conditions. The website gives every model a photograph, a description and a purchase button.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The team keeps adding paragraphs to explain the differences. Customers still ask which model is appropriate. A salesperson sends a comparison document that contains the information the website struggles to present.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;I would investigate the missing decision support. Can people compare the relevant specifications? Can they understand compatibility before ordering? Does the page explain who each model is for?&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;That is a concrete design brief. It could justify a comparison module, structured product information or a different product template. A new homepage may contribute very little to solving it.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The B2B equivalent is a service page that treats every offering identically even though buyers need different evidence. One service may require a process explanation; another may need technical detail or a relevant project example. Consistency should leave room for those differences.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Check the content before blaming the layout&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;A page cannot display information the company has never agreed on. If the product differences are unclear internally, a more flexible interface will simply provide more places to express that uncertainty.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Before proposing development, I would test the existing structure with accurate copy, useful photography and the evidence customers need. Review the available settings and components with someone who understands the implementation.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Sometimes the remedy is straightforward: rewrite a heading, change the order of sections, expose a useful detail or remove competing messages. Sometimes the theme already supports a layout nobody has configured.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;This diagnosis protects the budget and strengthens the case for custom work. A designer should be able to explain what remains difficult after reasonable improvements to the current system.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;“We need more flexibility” is incomplete. “Customers cannot compare these three specifications without opening separate pages” gives the team something it can design and test.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Brand expression can become a structural requirement&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Not every constraint is a missing feature. A template can also make it difficult to communicate what gives the business its value.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;A company selling a considered, highly configurable product may need space to explain materials, choices and craftsmanship. A specialist consultancy may need to show how its expertise applies to a particular problem. Compressing either story into a generic headline and three benefit cards can leave important questions unanswered.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The design task is to give that information an appropriate form. Typography, imagery, sequence and interaction should help people understand the offer while making the brand recognizable.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;I would ask what a proposed visual change allows someone to notice or understand. A distinctive composition can have a clear purpose. An unfamiliar navigation pattern needs a stronger justification than being different from other websites.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Customization can build on what already works&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Our work at &lt;a href="https://www.brandedagency.com/" rel="nofollow noopener" target="_blank"&gt;The Branded Agency&lt;/a&gt; for &lt;a href="https://www.brandedagency.com/case-studies/milton-coffee-co" rel="nofollow noopener" target="_blank"&gt;Milton Coffee Co.&lt;/a&gt; illustrates this middle ground. The brand’s customizable coffee machines needed a stronger digital presentation, while the existing branding and photography were retained.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;We refined the interface and copy, then built the Shopify experience on a template foundation that was heavily customized. The work included dynamic product templates, product data migration and a third-party “design your own” integration.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The useful lesson is the scope of the intervention. An existing foundation and tailored design were compatible. We could retain valuable material while adapting how products were presented and managed.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;That example describes the work delivered. It does not establish that customization alone caused a particular commercial result.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Choose the smallest change that solves the real limitation&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;I would assess three levels of intervention before recommending a rebuild.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;First, improve the current setup. Use this route when the problem can be resolved through content, settings, section order or an existing component. It is appropriate when the underlying structure still fits the business.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Second, customize the parts that are holding the experience back. A new product template, comparison component or service-page structure may address the requirement while preserving the rest of the website.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Third, redesign the broader system. This becomes more defensible when connected limitations affect navigation, content relationships, brand expression and publishing. At that point, isolated fixes may keep recreating the same problem.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;A platform migration is another decision and needs its own justification. Outgrowing a particular Shopify theme or Webflow implementation does not, by itself, explain why the business should leave that platform.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;For each route, consider implementation cost, ongoing maintenance and the work required from the client team. A custom solution that only its original developer can update may introduce a different constraint.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Prove the improvement on a difficult page&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Before approving a larger investment, I would prototype one representative page using real content. Choose a complicated product or service, rather than the easiest example in the catalogue.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Ask potential customers to complete the decision the new design is intended to support. Can they identify the right option, explain an important difference and find the next step? Observe where they need clarification.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Then ask the internal team to add or update an example. A layout can be clear for visitors and still be impractical to maintain.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;These checks give the proposal a firmer basis than visual preference. After launch, assess the same tasks and relevant business outcomes, while recognizing that pricing, demand and service also influence results.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Custom design should earn its place&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;A template is useful for as long as it helps the business communicate and operate effectively. Reaching its limits is a reason to investigate, not an automatic instruction to start again.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The value of custom design lies in making a specific experience clearer, more distinctive or easier to manage. The strongest brief identifies the compromise, explains its consequences and defines what a better result would allow people to do.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Before asking for a custom website, name the decision your current website makes unnecessarily difficult. That is where the design work should begin.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Quincy Samycia is co-founder and Head of Brand &amp;amp; Growth at The Branded Agency, where he works with teams on branding, website strategy and digital experiences across Webflow and Shopify.&lt;/p&gt;
+&lt;p&gt; ⁠&lt;/p&gt;
+
+
+
+                &lt;p class="find-more-prompt"&gt;&lt;em&gt;
+                  Find more &lt;a href="/stories/categories/community"&gt;Community&lt;/a&gt; stories on our blog &lt;a href="/stories"&gt;Courtside&lt;/a&gt;.
+                  Have a suggestion? Contact &lt;a href="mailto:stories@dribbble.com"&gt;stories@dribbble.com&lt;/a&gt;.
+                &lt;/em&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
   <title>Brand Architecture: What Should Your Brands Share—and What Should Stay Different?</title>
   <link href="https://dribbble.com/stories/2026/11/20/brand-architecture-what-should-your-brands-shareand-what-should-stay-different"/>
@@ -1978,479 +2415,6 @@
 
 &lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
 &lt;p&gt; ⁠&lt;/p&gt;
-
-
-                &lt;p class="find-more-prompt"&gt;&lt;em&gt;
-                  Find more &lt;a href="/stories/categories/community"&gt;Community&lt;/a&gt; stories on our blog &lt;a href="/stories"&gt;Courtside&lt;/a&gt;.
-                  Have a suggestion? Contact &lt;a href="mailto:stories@dribbble.com"&gt;stories@dribbble.com&lt;/a&gt;.
-                &lt;/em&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>Small Business Website Design After AI: Nobody Commissions the Plumber's Website Anymore</title>
-  <link href="https://dribbble.com/stories/2026/10/25/small-business-website-design-ai"/>
-  <id>https://dribbble.com/stories/2026/10/25/small-business-website-design-ai</id>
-  <published>2026-10-26T01:43:43+00:00</published>
-  <updated>2026-10-26T01:43:43+00:00</updated>
-  <link rel="enclosure" type="image/png" href="https://cdn.dribbble.com/uploads/72849/original/efc0e92ce9d3d9c1bb9f84e0b2bdf75b.png?1792975501"/>
-  <media:content url="https://cdn.dribbble.com/uploads/72849/original/efc0e92ce9d3d9c1bb9f84e0b2bdf75b.png?1792975501" medium="image" type="image/png"/>
-  <media:thumbnail url="https://cdn.dribbble.com/uploads/72849/original/efc0e92ce9d3d9c1bb9f84e0b2bdf75b.png?1792975501"/>
-  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/72849/original/efc0e92ce9d3d9c1bb9f84e0b2bdf75b.png?1792975501</webfeeds:featuredImage>
-  <summary>AI website builders took the bottom rung of small business website design. Boris Sage of DesWave explains what clients still pay a design studio for.</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://cdn.dribbble.com/uploads/72849/original/efc0e92ce9d3d9c1bb9f84e0b2bdf75b.png?1792975501" alt="Portada" style="max-width:100%; height:auto; border-radius:6px;" / class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
-&lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;AI website builders took the bottom rung of small business website design. Boris Sage of DesWave explains what clients still pay a design studio for.&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;About the Author:&lt;/em&gt;&lt;br /&gt;&lt;em&gt;&lt;em&gt;Boris Sage is the Principal Consultant at&amp;nbsp;&lt;a href="https://www.deswave.com/" target="_blank" rel="noreferrer noopener nofollow"&gt;DesWave&lt;/a&gt;, a design and development agency helping businesses build websites, e-commerce platforms, and brand identities that convert visitors into customers.&lt;/em&gt;&lt;/em&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;We run a design and branding studio. Most of what I do sits between the people who need design and the people who make it, so I see a lot of inbound. Over the last year, something shifted in that inbound. I have not seen it described properly anywhere, so I am going to describe it.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Every inquiry now arrives with an artifact attached.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A logo generated from a prompt. A landing page someone put together in an afternoon. Increasingly, a whole site, already live, with the domain already pointed at it. Two years ago, people wrote to me describing what they wanted. Now they send me a file and ask what I think.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;That shift is changing small business website design faster than most studios admit, and it has changed how I talk about our work.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;Why I stopped saying AI only makes design work faster&lt;/h2&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/72850/original/778dce8b2a6b27d9cc4a5e05bd8a931c.png?1792975520" alt="" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;For most of this year, I said AI makes the work faster without taking anybody’s job. I said it on calls. I put it in emails. I believed it, because it was true of my own studio.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;I have stopped saying it, and the reason is worth explaining.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Somebody used to build the plumber’s website. The barber’s, the roofer’s, the mobile dog groomer’s. Four or five pages, a contact form, a gallery, and a phone number. It was unglamorous work, but it was a real book of business. For many independent &lt;a href="https://dribbble.com/hire/web-designers" target="_blank" rel="noopener"&gt;web designers&lt;/a&gt;, it was the whole book.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;That work has left.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The plumber now builds the site himself in the evening with an AI website builder. It is fine, and fine is what he needed. The demand is still there, but it moved into tools that cost less than any designer. People who couldn&amp;#8217;t move up the market with it are gone.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;So the accurate version is that the market floor was deleted. The people still standing are the ones who could climb. I happen to be one of them, which is exactly why I believed the comfortable version for so long.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;“Can you just clean this up?” Three checks for AI-built websites&lt;/h2&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/72851/original/85afc8559aa792e880eee74bcd8c8c88.png?1792975536" alt="" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Here is what replaced the floor, in my inbox at least.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;People arrive having built something, and they ask for refinement. Polish. A few professional touches. Sometimes that is precisely right, and a few hundred dollars of work gets them where they want to be.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Often, it is a rebuild wearing refinement’s clothes.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The difference is almost never visible from the front of the site. It sits in three places:&lt;/p&gt;
-
-&lt;ol class="wp-block-list"&gt;
-&lt;li&gt;Whether anybody non-technical can change a paragraph of text without calling somebody.&lt;/li&gt;
-
-
-
-&lt;li&gt;Whether the site can be exported, or whether it is welded into the tool it was made in.&lt;/li&gt;
-
-
-
-&lt;li&gt;Whether the logo exists as a vector or only as a PNG. &lt;a href="https://dribbble.com/hire/logo-designers" target="_blank" rel="noopener"&gt;Logo designers&lt;/a&gt; work in vector because it decides whether the mark can ever go on a sign, a van or anything embroidered.&lt;/li&gt;
-&lt;/ol&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A site that fails all three is a good-looking prototype, however finished it appears. A prototype is a genuinely different object from a product. Prototypes are supposed to look finished. That is their entire point.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;This is now the hardest commercial conversation of my week, and I don&amp;#8217;t think our industry has worked out how to have it yet. The client believes they are buying the last mile. You are looking at the first one. Quote the last mile, and you lose money. Quote the first, and you sound like you are inventing problems to inflate an invoice.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;I now walk people through those three checks before I quote anything, so they reach the conclusion rather than me. It has not failed me yet. I wrote a longer version for business owners, covering &lt;a href="https://deswave.com/blog/you-made-it-with-ai-here-is-what-happens-next/" target="_blank" rel="noreferrer noopener nofollow"&gt;the checks and what they actually mean&lt;/a&gt;. The more owners self-diagnose before they call anyone, the better the conversation goes for everybody.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;What I got wrong about clients arriving with AI drafts&lt;/h2&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/72852/original/7a718d4349fc051f6611aab501f56b26.png?1792975553" alt="" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;I assumed a client arriving with a draft would make my job easier. It would be a starting point, a reference, something to react to instead of a blank page.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;It makes production easier. It makes consulting considerably harder, and I didn&amp;#8217;t notice that for months.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;When a client arrived with an idea in their head, it was soft. You put three or four directions in front of them, and the imagined version quietly dissolves. It was never really a picture. It was a feeling wearing the costume of a picture. They pick the direction that actually works, and they are usually relieved.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A rendered draft does not dissolve. They have already seen their idea executed, and they are attached to one specific version, with a particular typeface and a particular blue. The question has quietly shifted from “what should this be” to “can you make this better.” Those two questions do not produce the same answer.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The cost shows up in the most expensive place. The generated draft is competent and generic, because the model averages everything it has ever seen. Generic is the one thing a small business cannot afford when it needs to look different from four competitors in the same town. You are now arguing against an artifact instead of a vague preference, and artifacts win arguments.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;I do not have a clean solution. What has helped is asking one question early, before anyone falls in love with anything: what will this brand have to do in a room you are not in? It asks about the job before the look. That question has no draft attached, so it reopens the space the draft closed.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;What AI did not change about design project timelines&lt;/h2&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/72853/original/0a74f3f44136f6807e7b9909e0e4fb59.png?1792975569" alt="" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Production time has come down. I will not pretend otherwise, and studios claiming nothing has changed aren&amp;#8217;t being straight with anyone.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Production time was never what made projects long, though.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The gap between a four-week project and a ten-week project almost never comes from how fast anyone draws. It comes from how long feedback takes to arrive, how scattered it is when it does, and how many people must agree before anything moves. &lt;a href="https://dribbble.com/services/210376-Professional-Identity-Package" target="_blank" rel="noreferrer noopener nofollow"&gt;A logo project can be sold honestly&lt;/a&gt; as two weeks and still run five. Not a single hour of that delay happens at a desk.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;No model has touched that, and I do not think one will. It is a decision problem, and decisions live in the client’s calendar.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Which is mildly funny, when you think about it. We got faster at the part that was never the bottleneck.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;When clients assume your design studio uses AI&lt;/h2&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/72854/original/bc2f7a396e6420bf8e2f0bdbe41db612.png?1792975583" alt="" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;This comes up constantly, and designers get defensive. I think the defensiveness is a mistake.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Clients increasingly assume &lt;a href="https://dribbble.com/DesWave" target="_blank" rel="noreferrer noopener nofollow"&gt;we use AI somewhere in the process&lt;/a&gt;. We do, in places, and I am not interested in pretending otherwise. Being seen as a studio that has adapted is better than being seen as one that has not.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;It only works as an asset when it comes with a clear answer about what clients pay for that the tool does not do. On its own, “they assume you use AI” becomes a discount argument the client builds in their own head. It is the same pressure that deleted the floor of the market.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;My answer, for what it is worth, has four parts. Clients pay for judgment about what to build before they spend money building it. They pay for the parts that have to survive print, embroidery, signage, and a phone screen in sunlight. They &lt;a href="https://deswave.com/service/branding/" target="_blank" rel="noreferrer noopener nofollow"&gt;pay for a system, not a file&lt;/a&gt;. And they pay for somebody who is accountable in eight months when something breaks.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;That is a shorter list than it was three years ago. I also think it is a more honest one.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;Where I have landed on AI and small business design&lt;/h2&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/72855/original/ee0d4e58a182c1d6bac7e719de6cb0b3.png?1792975596" alt="" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The optimistic and pessimistic reads are both partly right, which is why the argument never resolves.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;AI came for the bottom rung of the ladder, which happened to be the rung most people used to climb on. The work above it got more interesting and, in my experience, better paid. The work below it is gone and won&amp;#8217;t come back.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;If you are early in your career and planned to learn the trade by building small business sites, that route is closing. Learn the judgment part instead: working out what a business actually needs before anyone opens a design tool. That is the piece that survived. Most people who arrive in my inbox with a finished-looking draft have no idea they skipped it.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;I do not know how much of this will still be true in a year. Ask me then.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-&lt;p&gt; ⁠&lt;/p&gt;
-
-
-                &lt;p class="find-more-prompt"&gt;&lt;em&gt;
-                  Find more &lt;a href="/stories/categories/community"&gt;Community&lt;/a&gt; stories on our blog &lt;a href="/stories"&gt;Courtside&lt;/a&gt;.
-                  Have a suggestion? Contact &lt;a href="mailto:stories@dribbble.com"&gt;stories@dribbble.com&lt;/a&gt;.
-                &lt;/em&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>The Cost of Endless Options: Why AI Branding Needs Creative Direction</title>
-  <link href="https://dribbble.com/stories/2026/10/23/why-ai-branding-needs-creative-direction"/>
-  <id>https://dribbble.com/stories/2026/10/23/why-ai-branding-needs-creative-direction</id>
-  <published>2026-10-23T23:41:02+00:00</published>
-  <updated>2026-10-23T23:41:02+00:00</updated>
-  <link rel="enclosure" type="image/png" href="https://cdn.dribbble.com/uploads/72815/original/44cdb86ced63ad7ad1866fc412101608.png?1792795360"/>
-  <media:content url="https://cdn.dribbble.com/uploads/72815/original/44cdb86ced63ad7ad1866fc412101608.png?1792795360" medium="image" type="image/png"/>
-  <media:thumbnail url="https://cdn.dribbble.com/uploads/72815/original/44cdb86ced63ad7ad1866fc412101608.png?1792795360"/>
-  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/72815/original/44cdb86ced63ad7ad1866fc412101608.png?1792795360</webfeeds:featuredImage>
-  <summary>AI can generate a hundred brand directions in an afternoon. Quincy Samycia of The Branded Agency explains why AI branding needs creative direction to turn that abundance into a recognizable brand.</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://cdn.dribbble.com/uploads/72815/original/44cdb86ced63ad7ad1866fc412101608.png?1792795360" alt="Portada" style="max-width:100%; height:auto; border-radius:6px;" / class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
-&lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;AI can generate a hundred brand directions in an afternoon. Quincy Samycia of The Branded Agency explains why AI branding needs creative direction to turn that abundance into a recognizable brand.&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;About the Author:&lt;/em&gt;&lt;br /&gt;&lt;em&gt;Quincy Samycia is Head of Brand and Growth at&amp;nbsp;The Branded Agency, a branding, creative, website, and growth agency working with ambitious companies across Canada, the United States, and international markets. He helps organizations connect brand strategy with the creative, digital experiences and marketing systems responsible for measurable growth.&lt;/em&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Generative AI can now produce in an afternoon what once took a creative team several days. Names, headlines, moodboards, and campaign concepts arrive almost on request. That is real progress, and it changes the problem creative leaders have to solve. The bottleneck is moving from the cost of making an option to the judgment needed to choose one.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;At The Branded Agency, we use AI to accelerate research, exploration, and production. I do not think defending slow work is a serious strategy. A 2023 experiment published in &lt;a href="https://www.science.org/doi/10.1126/science.adh2586" target="_blank" rel="noreferrer noopener nofollow"&gt;Science&lt;/a&gt; found that ChatGPT cut time spent on professional writing tasks by 40% and raised evaluated output quality by 18%.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Speed still leaves the direction open. A business can generate a hundred plausible identities before it answers the question that should govern them all: what are we trying to make recognizable?&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The tools create abundance. Brands are built through selection, coherence, and repetition, and AI does none of those on its own. That gap is why AI branding needs creative direction.&lt;/p&gt;
-
-&lt;h2 id="abundance-changes-the-creative-problem" class="wp-block-heading"&gt;Abundance changes the creative problem&lt;/h2&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/72812/original/f35c3f074c8187329b759b06b47304ff.png?1792795284" alt="" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The &lt;a href="https://hai.stanford.edu/ai-index/2026-ai-index-report/economy" target="_blank" rel="noreferrer noopener nofollow"&gt;2026 AI Index from Stanford HAI&lt;/a&gt; reports that 70% of surveyed organizations use generative AI in at least one business function. AI-assisted production is now part of the normal environment in which brands compete. Early adopters no longer own it as an advantage.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;When every competitor can produce more campaign routes, landing pages, and social assets, output stops being scarce. More competent-looking material does not automatically create more meaning.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Generative systems quickly produce a polished interpretation of a category. Ask for a modern technology brand, and you get something that looks familiar. That helps during exploration. It becomes dangerous when the category average turns into the strategic answer. Plenty of AI-generated ideas are good. My concern is that many of them are good in the same way.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A &lt;a href="https://www.science.org/doi/10.1126/sciadv.adn5290" target="_blank" rel="noreferrer noopener nofollow"&gt;2024 Science Advances study&lt;/a&gt; by Anil Doshi and Oliver Hauser examined AI assistance in short-story writing. Individual stories became more creative, especially for writers who are less naturally creative. Across the group, the stories became more similar.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The study examined short fiction, so it does not settle a design question. The tension still matters to anyone building brands. A tool can improve each option while making the whole field look more alike. The value shifts to people who can spot an answer that shouldn&amp;#8217;t look like everyone else’s and develop it.&lt;/p&gt;
-
-&lt;h2 id="the-hidden-cost-of-endless-options" class="wp-block-heading"&gt;The hidden cost of endless options&lt;/h2&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/72816/original/4242201b05ffb40c4593bbe800f2ddbf.png?1792795451" alt="" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The hardest reviews I sit in tend to have plenty of options. What they lack is agreement on what those options are meant to prove.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;AI can multiply that review debt. When another route takes minutes to produce, asking for one more feels cheap. Resolving it is expensive. Senior people compare subtle variations, &lt;a href="https://dribbble.com/hire/brand-designers" target="_blank" rel="noopener"&gt;brand designers&lt;/a&gt; merge incompatible ideas, and consensus rewards whatever draws the fewest objections. More choices can postpone the responsibility to decide.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A brand is also a set of exclusions. Strategy defines who the company serves and what it promises. Creative direction gives those decisions form and rules out attractive tones, colors, and references that do not belong. Without shared criteria, preference replaces judgment. A useful direction protects a point of view from every new opinion that enters the room.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;I think of good creative direction as a theory of recognition. It answers two questions: which signals should people encounter repeatedly, and why should those signals belong to this company?&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The &lt;a href="https://marketingscience.info/learn-with-us/commercial-research/distinctive-asset" target="_blank" rel="noreferrer noopener nofollow"&gt;Ehrenberg-Bass Institute’s work on distinctive brand assets&lt;/a&gt; evaluates assets through fame and uniqueness. An element becomes valuable when people know it and link it to the right brand, not the category in general.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;AI can generate a shape or a phrase in seconds. Twenty new alternatives every quarter will never make any of them famous. Distinctiveness takes discipline: choose something and keep repeating it.&lt;/p&gt;
-
-&lt;h2 id="what-creative-direction-means-in-ai-branding" class="wp-block-heading"&gt;What creative direction means in AI branding&lt;/h2&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/72813/original/1ba4ef3add941ce1c26c33419c475329.png?1792795315" alt="" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;In AI branding, creative direction sets the criteria for three things: what AI explores, what people select, and what the organization repeats. It connects positioning to execution, so faster production builds recognition instead of fragmenting it. The goal is a brand that stays coherent as more people produce work for it.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;I see four responsibilities inside that definition.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;First, establish a point of view.&lt;/strong&gt; “We want to feel innovative” is a wish. The team needs to choose more sharply what kind of innovation the company represents. Is it precise or provocative? Quietly expert or visibly ambitious? Built for insiders, or designed to make a complex category accessible? Each answer changes the work.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Second, create productive constraints.&lt;/strong&gt; A good constraint concentrates creativity. A limited palette, a disciplined type system, a particular photographic perspective, or a clear rule for writing claims gives the team something to push against. AI becomes more useful when the brief includes decisions, not just adjectives.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Third, select what deserves to survive.&lt;/strong&gt; Generating is additive; directing is editorial. Someone has to tell an interesting image apart from an idea with the relevance, range, and ownership to carry a brand. That call cannot go to whichever output arrived first or collected the most votes.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Fourth, turn the selection into a system.&lt;/strong&gt; The chosen direction must work across formats, technical messages, and everyday applications. It also has to hold when someone outside the original team picks it up a year later. A large-screen visual should stay clear as an email header, and a salesperson should be able to build a new deck from it. An identity is only as strong as its most ordinary applications.&lt;/p&gt;
-
-&lt;h2 id="use-ai-to-widen-first-then-narrow-hard" class="wp-block-heading"&gt;Use AI to widen first, then narrow hard&lt;/h2&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/72811/original/e2796fa9105247ea1dabc66811b3da5f.png?1792795221" alt="" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Keeping AI to minor production tasks would miss much of its value. The practical response is to separate exploration from commitment.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;I think of the sequence in four stages: framing, exploring, selecting, and systematizing. People lead the framing, because it requires understanding the business and its audience. AI accelerates exploration. People stay accountable for selection. The resulting system should make both human and AI-assisted execution more consistent.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;During exploration, AI can surface references, challenge obvious metaphors, create rough compositions, and test visual territories. Abundance is productive as long as the work stays provisional. The team can move past the first idea without committing to every alternative.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Then the process has to narrow. We evaluate the strongest directions against positioning, audience, competitive context, and implementation. The key question is whether an idea is merely attractive, suitable for the category, or capable of becoming recognizably ours.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Once a direction is chosen, AI can widen again inside the system. It can adapt assets, develop campaign expressions, and test new formats. At that stage, the tool works within a brand decision instead of continually replacing it.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;This sequence makes judgment visible. Teams should understand why they chose a direction, what informed it, and which rules will help it build recognition over time. Writing that reasoning down is creative work and deserves the same care.&lt;/p&gt;
-
-&lt;h2 id="distinctiveness-has-to-survive-the-channel" class="wp-block-heading"&gt;Distinctiveness has to survive the channel&lt;/h2&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/72814/original/9c29bfc32dfe8ebef6deb4ede80cdce1.png?1792795343" alt="" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The harder test begins after approval. Can a product page, a performance ad and an operational email feel like the same company? Can a salesperson build a deck without inventing a parallel identity?&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A fragile identity can produce beautiful hero images, then collapse in everyday communication. A strong one gives different teams flexibility while keeping the signals people should remember.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;When in-house teams and freelance &lt;a href="https://dribbble.com/hire/graphic-designers" target="_blank" rel="noopener"&gt;graphic designers&lt;/a&gt; generate assets independently, production can rise while recognition weakens. Governance should specify what can vary, what stays fixed, and who is accountable when an execution stretches the system. Leaders should ask creative partners to make those decisions usable when the original creators are not in the room.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Consistency also affects discoverability. Search engines and AI answer systems meet a brand through its website, profiles, articles, and reviews. Clear positioning and repeated language give both people and these systems a more coherent set of signals.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Asset volume measures efficiency. Brand strength shows up elsewhere. The better test is whether the work gets easier to recognize and to reproduce coherently. It should also become more firmly tied to the position the business wants to own.&lt;/p&gt;
-
-&lt;h2 id="the-value-of-choosing" class="wp-block-heading"&gt;The value of choosing&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;AI is lowering the cost of making, and that should be welcomed. It gives small teams new capabilities and experienced teams more room to explore. It also raises the value of choosing.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The brands that stand out will know which options matter. They will make those choices distinctive and repeat them until the market recognizes the result.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Creative direction is the operating logic that makes the work belong to a brand. Treating it as a human finishing touch after the machine has done the real work reverses the order.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;When production becomes abundant, a brand has to protect clarity.&lt;/p&gt;
-&lt;p&gt; ⁠&lt;/p&gt;
-
-
-                &lt;p class="find-more-prompt"&gt;&lt;em&gt;
-                  Find more &lt;a href="/stories/categories/community"&gt;Community&lt;/a&gt; stories on our blog &lt;a href="/stories"&gt;Courtside&lt;/a&gt;.
-                  Have a suggestion? Contact &lt;a href="mailto:stories@dribbble.com"&gt;stories@dribbble.com&lt;/a&gt;.
-                &lt;/em&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>10 Agencies With Excellent Client Onboarding</title>
-  <link href="https://dribbble.com/stories/2026/10/20/agencies-with-excellent-client-onboarding"/>
-  <id>https://dribbble.com/stories/2026/10/20/agencies-with-excellent-client-onboarding</id>
-  <published>2026-10-20T21:27:34+00:00</published>
-  <updated>2026-10-20T21:27:34+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://cdn.dribbble.com/uploads/72712/original/fddc6f8cfaf9f387988b456a83674e0a.jpg?1792439898"/>
-  <media:content url="https://cdn.dribbble.com/uploads/72712/original/fddc6f8cfaf9f387988b456a83674e0a.jpg?1792439898" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://cdn.dribbble.com/uploads/72712/original/fddc6f8cfaf9f387988b456a83674e0a.jpg?1792439898"/>
-  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/72712/original/fddc6f8cfaf9f387988b456a83674e0a.jpg?1792439898</webfeeds:featuredImage>
-  <summary>Ten design agencies, studios, and independent designers share their approaches to client onboarding, from detailed discovery and clear expectations to early delivery and ongoing communication.</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://cdn.dribbble.com/uploads/72712/original/fddc6f8cfaf9f387988b456a83674e0a.jpg?1792439898" alt="Portada" style="max-width:100%; height:auto; border-radius:6px;" / class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
-&lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;Ten design agencies, studios, and independent designers share their approaches to client onboarding, from detailed discovery and clear expectations to early delivery and ongoing communication.&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
-&lt;p class="wp-block-paragraph"&gt;A strong portfolio may get a client’s attention, but the first days of a project often determine how the rest of the relationship will work. Clear expectations, smart discovery, fast communication, and a well-defined process can make the difference between a smooth collaboration and weeks of unnecessary back-and-forth.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;After reviewing agencies and studios across &lt;strong&gt;&lt;a href="https://dribbble.com/resources/agencies/branding-agencies-with-excellent-client-onboarding" target="_blank" rel="noopener"&gt;branding&lt;/a&gt;&lt;/strong&gt;, &lt;a href="https://dribbble.com/resources/agencies/ui-ux-and-web-design-companies-with-excellent-client-onboarding/" target="_blank" rel="noopener"&gt;&lt;strong&gt;UI/UX &lt;/strong&gt;and &lt;strong&gt;web design&lt;/strong&gt;&lt;/a&gt;, &lt;strong&gt;&lt;a href="https://dribbble.com/resources/agencies/product-design-companies-with-excellent-client-onboarding" target="_blank" rel="noopener"&gt;product design&lt;/a&gt;&lt;/strong&gt;, and &lt;a href="https://dribbble.com/resources/agencies/app-and-web-development-companies-with-excellent-client-onboarding" target="_blank" rel="noopener"&gt;&lt;strong&gt;web&lt;/strong&gt; and &lt;strong&gt;app development&lt;/strong&gt;&lt;/a&gt;, we selected 10 that stood out for the way they bring new clients into a project. Some rely on detailed discovery and early strategic alignment, while others simplify onboarding, deliver something useful almost immediately, or create systems that keep everyone informed from day one.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;What connects them is simple: their onboarding process gives both sides a clearer idea of what they are building, why they are building it, and what happens next.&lt;/p&gt;
-
-&lt;div class="wp-block-rank-math-toc-block" id="rank-math-toc"&gt;&lt;h2&gt;Table of Contents&lt;/h2&gt;&lt;nav&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="#r-design-studio"&gt;R Design Studio&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="#flatonica"&gt;Flatonica&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="#xmethod"&gt;Xmethod&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="#coloristy-media"&gt;Coloristy Media&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="#cozmiq-ux-ui-design-agency"&gt;Cozmiq &amp;#8211; UX/UI Design Agency&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="#ivan-pokazka"&gt;Ivan Pokazka&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="#orbix-studio"&gt;Orbix Studio&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="#chatto-cagatayhan"&gt;Chatto (Cagatayhan)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="#16-pixel"&gt;16pixel&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="#design-share"&gt;DesignShare&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="#what-the-best-onboarding-processes-have-in-common"&gt;What the Best Onboarding Processes Have in Common&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/nav&gt;&lt;/div&gt;
-
-&lt;h2 id="r-design-studio" class="wp-block-heading"&gt;&lt;a href="https://dribbble.com/Ramadan_01" target="_blank" rel="noopener"&gt;R Design Studio&lt;/a&gt;&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;R Design Studio works across branding, web design, and digital experiences for businesses that want a stronger and more polished presence. Its portfolio includes websites for service companies, creators, and independent brands, along with visual identity work. The studio focuses on clean layouts, clear communication, and design that supports the client’s business rather than adding unnecessary complexity.&lt;/p&gt;
-
-&lt;blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;“We use a ‘Clarity Before Canvas’ approach. Before significant creative work begins, we establish what we are solving, why it matters, and how we will know the project succeeded. We then share an early creative direction and document key decisions, expectations, timelines, and feedback so clients stay involved without losing clarity.”&lt;/em&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;h2 id="flatonica" class="wp-block-heading"&gt;&lt;a href="https://dribbble.com/flatonica" target="_blank" rel="noopener"&gt;Flatonica&lt;/a&gt;&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Flatonica specializes in digital products for industries such as fintech, Web3, DeFi, GameFi, dApps, and iGaming. Its work covers product design, websites, mobile apps, and frontend development. Because many of these products are technically complex, the team focuses on making interfaces easier to understand while still giving each product a strong visual identity.&lt;/p&gt;
-
-&lt;blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;“Before kickoff, we clarify the redesign goals, audience, market, competitive advantages, scope, budget, and timeline. The initial meeting then goes deeper into marketing and branding goals, success criteria, technical constraints, users, competitors, and any additional teams the project may need. We also use audits and brand-personality exercises where useful, giving us a much fuller picture before design begins.”&lt;/em&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;h2 id="xmethod" class="wp-block-heading"&gt;&lt;a href="https://dribbble.com/xmethod" target="_blank" rel="noopener"&gt;Xmethod&lt;/a&gt;&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Xmethod designs and develops digital products from the early planning stage through launch. The team works on UX/UI design, web and mobile development, MVPs, and product strategy for industries such as healthcare, fintech, and Web3. Its strength lies in combining design and development, helping clients keep the product consistent from the first idea to the final build.&lt;/p&gt;
-
-&lt;blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;“Every project begins with a free presale phase where the client works with our product owner, business analyst, design lead, project manager, and tech lead before committing financially. Together, we map user flows and create an initial design concept, then move into a paid analysis phase if the fit is right. It lets clients see how we think before making a larger commitment.”&lt;/em&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;h2 id="coloristy-media" class="wp-block-heading"&gt;&lt;a href="https://dribbble.com/coloristy" target="_blank" rel="noopener"&gt;Coloristy Media&lt;/a&gt;&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Coloristy Media combines UX/UI design, web design, and branding for digital companies. Its work includes SaaS, fintech, AI, healthtech, B2B platforms, dashboards, and websites. The agency is especially well suited to products with complex information, where the main challenge is making the experience easier to understand without losing the personality of the brand.&lt;/p&gt;
-
-&lt;blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;“We avoid generic intake forms. Instead, we find a reference website or brand the client already relates to, break it into specific components, and build questions around those examples. Once the project starts, clients also receive an onboarding package showing what we need from them, due dates, responsibilities, and who is handling each part on our side.”&lt;/em&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;h2 id="cozmiq-ux-ui-design-agency" class="wp-block-heading"&gt;&lt;a href="https://dribbble.com/cozmiq" target="_blank" rel="noopener"&gt;Cozmiq &amp;#8211; UX/UI Design Agency&lt;/a&gt;&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Cozmiq provides ongoing design support for startups and growing companies. The studio works on SaaS products, dashboards, websites, landing pages, and other UX/UI needs across industries such as fintech, healthcare, logistics, and consumer apps. Its subscription model is designed for teams that need regular access to product and web design without building a large internal design department.&lt;/p&gt;
-
-&lt;blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;“Our onboarding starts with a structured discovery form followed by a kickoff call. We use those steps to align on business goals, target users, scope, deliverables, timeline, and approvals before sharing a project roadmap with milestones and next steps. It cuts down on unnecessary back-and-forth and scope confusion.”&lt;/em&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;h2 id="ivan-pokazka" class="wp-block-heading"&gt;&lt;a href="https://dribbble.com/pokazka" target="_blank" rel="noopener"&gt;Ivan Pokazka&lt;/a&gt;&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Ivan Pokazka works on web, mobile, and product design, with a strong focus on information-dense interfaces. His portfolio includes SaaS products, trading platforms, gaming products, and digital asset tools. Much of the work centers on dashboards, responsive interfaces, and product systems that need to stay clear even when the underlying product is complex.&lt;/p&gt;
-
-&lt;blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;“Every project starts with an intake form that asks about business goals, what is broken today, and what went wrong with previous freelancers or agencies. That last question tells me which expectations need to be addressed immediately. I also establish a 48-hour feedback window and use Loom walkthroughs so clients understand the reasoning behind decisions and know exactly what happens next.”&lt;/em&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;h2 id="orbix-studio" class="wp-block-heading"&gt;&lt;a href="https://dribbble.com/OrbixstudioLLC" target="_blank" rel="noopener"&gt;Orbix Studio&lt;/a&gt;&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Orbix Studio focuses on UX/UI design for complex enterprise software. The agency works on dashboards, internal tools, customer platforms, design systems, accessibility, and frontend development. Its work is particularly relevant for companies with large or growing products that need clearer structure, better usability, and a design system that can support new features over time.&lt;/p&gt;
-
-&lt;blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;“As for our onboarding approach, we swear by a &amp;#8220;Project Discovery Questionnaire&amp;#8221; that we send clients before our kickoff call. It helps us understand their goals and pain points beforehand, allowing us to hit the ground running during the meeting and ensure we&amp;#8217;re immediately focused on the most critical tasks.”&lt;/em&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;h2 id="chatto-cagatayhan" class="wp-block-heading"&gt;&lt;a href="https://dribbble.com/itschatto" target="_blank" rel="noopener"&gt;Chatto (Cagatayhan)&lt;/a&gt;&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Chatto works on digital products and websites for startups and technology companies in areas such as AI, SaaS, Web3, fintech, ecommerce, and B2B. His work includes mobile apps, dashboards, marketing websites, branding, design systems, and Framer builds. A common focus across these projects is making technical products easier to understand and easier to use.&lt;/p&gt;
-
-&lt;blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;“Our main onboarding principle is removing ambiguity early. Before starting, we align on goals, scope, deliverables, timelines, communication channels, and success metrics. We also use asynchronous updates and Loom recordings so clients can stay informed without filling their calendars with meetings.”&lt;/em&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;h2 id="16-pixel" class="wp-block-heading"&gt;&lt;a href="https://dribbble.com/16pixel" target="_blank" rel="noopener"&gt;16pixel&lt;/a&gt;&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;16pixel designs digital products for web and mobile, including SaaS platforms, AI products, dashboards, and apps. The studio has worked across healthcare, finance, ecommerce, and technology, supporting startups and larger companies. Its portfolio combines modern interface design with practical product thinking, especially for products that need to turn complex features into a simple user experience.&lt;/p&gt;
-
-&lt;blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;“Before we design a screen, we align on the product, business goals, users, and success metrics. A kickoff workshop helps us map priorities, agree on scope, and establish communication from day one. That shared understanding reduces revisions and keeps the project moving around the same set of goals.”&lt;/em&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;h2 id="design-share" class="wp-block-heading"&gt;&lt;a href="https://dribbble.com/designshare" target="_blank" rel="noopener"&gt;DesignShare&lt;/a&gt;&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;DesignShare focuses on practical product design for B2B software. The team works on dashboards, admin panels, onboarding flows, settings, permissions, tables, design systems, and other parts of a product that users rely on every day. It also offers ongoing design support for companies that need regular UX/UI, Webflow, or Framer work without hiring a full in-house team.&lt;/p&gt;
-
-&lt;blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;“We removed onboarding as a separate phase. Once a client subscribes, their project manager gets in touch quickly and the first request can enter the queue the same day. We learn the client’s preferences through feedback on real work, while one project manager remains the single point of contact so the client never has to repeat the same brief to multiple people.”&lt;/em&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;h2 id="what-the-best-onboarding-processes-have-in-common" class="wp-block-heading"&gt;What the Best Onboarding Processes Have in Common&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The agencies on this list take different approaches, but the strongest processes all reduce uncertainty early. Some do that through detailed discovery, others through faster delivery, shared workspaces, early concepts, or clear communication rules.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;For clients, onboarding is also a useful preview of the working relationship ahead. A clear process at the start usually makes scope, feedback, responsibilities, and next steps easier to manage throughout the project.&lt;/p&gt;
-&lt;p&gt; ⁠&lt;/p&gt;
-
-
-                &lt;p class="find-more-prompt"&gt;&lt;em&gt;
-                  Find more &lt;a href="/stories/categories/inspiration"&gt;Inspiration&lt;/a&gt; stories on our blog &lt;a href="/stories"&gt;Courtside&lt;/a&gt;.
-                  Have a suggestion? Contact &lt;a href="mailto:stories@dribbble.com"&gt;stories@dribbble.com&lt;/a&gt;.
-                &lt;/em&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>B2B Website Design in Webflow: What Matters After Launch</title>
-  <link href="https://dribbble.com/stories/2026/10/16/cl-the-branded-agency-b2b-website-design-webflow"/>
-  <id>https://dribbble.com/stories/2026/10/16/cl-the-branded-agency-b2b-website-design-webflow</id>
-  <published>2026-10-16T16:36:09+00:00</published>
-  <updated>2026-10-16T16:36:09+00:00</updated>
-  <link rel="enclosure" type="image/png" href="https://cdn.dribbble.com/uploads/72679/original/7822d73b867076eb0d93e59cb31e6fd8.png?1792165999"/>
-  <media:content url="https://cdn.dribbble.com/uploads/72679/original/7822d73b867076eb0d93e59cb31e6fd8.png?1792165999" medium="image" type="image/png"/>
-  <media:thumbnail url="https://cdn.dribbble.com/uploads/72679/original/7822d73b867076eb0d93e59cb31e6fd8.png?1792165999"/>
-  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/72679/original/7822d73b867076eb0d93e59cb31e6fd8.png?1792165999</webfeeds:featuredImage>
-  <summary>Dribbble Community Leader and The Branded Agency Head of Brand and Growth Quincy Samycia shares how Webflow design systems free B2B marketing teams from constant agency dependence.</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://cdn.dribbble.com/uploads/72679/original/7822d73b867076eb0d93e59cb31e6fd8.png?1792165999" alt="Portada" style="max-width:100%; height:auto; border-radius:6px;" / class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
-&lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;Dribbble Community Leader and The Branded Agency Head of Brand and Growth Quincy Samycia shares how Webflow design systems free B2B marketing teams from constant agency dependence.&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;About the Author:&lt;br /&gt;Quincy Samycia is Head of Brand and Growth at &lt;a href="http://www.brandedagency.com" rel="nofollow noopener" target="_blank"&gt;The Branded Agency&lt;/a&gt;, a branding, creative, website and growth agency working with ambitious companies across Canada, the United States and international markets. He helps organizations connect brand strategy with the creative, digital experiences and marketing systems responsible for measurable growth.&lt;/em&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The promise of building a website in an afternoon is easy to appreciate when you run a business. There is always something waiting to be launched, explained or improved, and rarely enough time to give it the attention it deserves. A tool that lets a small team make progress without a lengthy production cycle is worth taking seriously.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;I say that as someone who co-founded an agency. I have an obvious interest in the future of creative work, and I think our industry should welcome the pressure to explain its value. Clients are entitled to ask why they should pay for something technology has made easier. “This is how we’ve always done it” is a poor answer.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;My reservation is about what we consider finished.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A convincing first version can be valuable. It can help a founder express an idea, give a marketing team something concrete to debate, or get a modest campaign into the market. For some businesses, that may be enough. I would be reluctant to turn a straightforward requirement into an elaborate agency engagement simply because we know how to deliver one.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;Why B2B websites need to keep evolving&lt;/h2&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/72680/original/dda0588c6d537ab1bfa1ffb48a99d584.png?1792166014" alt="" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;An established B2B company has a different set of demands. Its website has to represent a business that keeps changing, often through decisions made by people with different priorities. The person approving the brand expression may have little involvement in product claims. The sales team may need evidence that marketing has not yet collected. A technical expert may be the only person qualified to approve a sentence that everyone else thinks sounds perfectly reasonable.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;These are ordinary business realities. They tend to become visible just after the launch everyone worked so hard to achieve.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Product marketing needs a page for a new solution. Sales wants a customer story relevant to an unfamiliar industry. The leadership team has refined the company’s position. A campaign deadline is approaching, and the people responsible for the website are trying to accommodate all of it without undoing the work they just approved.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;That is where I would start judging the investment. Can the company respond confidently? Does the website make the next decision easier, or does each request reopen the entire project?&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The next hundred changes are a useful way to think about it. Some will be trivial. Others will reveal whether the business bought a coherent system or a collection of pages that happened to look coherent on launch day.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;A Webflow design system should leave room for change&lt;/h2&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/72681/original/dc07d85ec3a465b5554e8a14b1fcfe9a.png?1792166025" alt="" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;I care about that distinction because good design is valuable precisely when it survives contact with real business needs. A longer headline should not wreck the hierarchy. A technical diagram should have a considered place to live. A page for an engineering evaluator may need more explanation than a page for a finance leader. Both should feel unmistakably like the same company.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Giving a marketing team that flexibility takes judgment. Too little structure creates inconsistency; too much makes every new idea a struggle. There is a point at which protecting the design becomes protecting it from the people it was supposed to help.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;That balance is one of the reasons I find Webflow useful. It gives &lt;a href="https://dribbble.com/hire/webflow-designers" target="_blank" rel="noopener"&gt;Webflow designers&lt;/a&gt; and developers a way to establish a visual system that other people can work within. The quality of the result depends heavily on how that system is designed, how its content is organized, and whether the people inheriting it understand the choices available to them.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A platform can provide the means to work well. The company and its partners still have to decide how they will use them.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Consider a customer story. Publishing it is a relatively small task. Making it useful across the business takes more thought: which industry it belongs to, which product claims it supports, where a prospect should encounter it, and whether sales can find it when a relevant question arises. The most useful development work may be the part that saves someone from making those connections manually every time.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;There is a similar judgment involved in deciding what a team should be able to change on its own. Routine publishing should be routine. A new integration, a substantial change to the brand, or a more complex interactive experience may warrant specialist involvement. Independence works best when people understand both their freedom and its limits.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;Furiosa’s Webflow migration and the value of a good handoff&lt;/h2&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/72682/original/ef3dfbf5ea946707c02bfa091f7eea6e.png?1792166037" alt="" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Our &lt;a href="https://www.brandedagency.com/case-studies/furiosa" rel="nofollow noopener" target="_blank"&gt;website design and development work with Furiosa&lt;/a&gt;, an AI infrastructure company, is a good illustration. The brief was to migrate its existing website from Craft CMS to Webflow, preserving the experience while creating a more manageable foundation.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;We rebuilt the design in Figma, developed a style guide and reusable components, and organized the Webflow CMS for blog posts, careers and newsroom content. The site then went through testing across pages, components and screen sizes. We also delivered three training sessions covering Webflow fundamentals, CMS management and ongoing maintenance.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;I think the training deserves attention in that story. It is easy to admire a finished page and overlook what someone needs to know to maintain it six months later. The ambition should be a client team that can use what has been built and knows where to turn when its requirements change.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;That raises an uncomfortable question for agencies: how much of the dependence we create is actually necessary?&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;There will always be work that benefits from specialist expertise. But if a client needs us for every routine edit because the structure is confusing or the handoff was inadequate, I would struggle to describe that as a successful relationship. A strong partnership should make the client more capable. There is plenty of worthwhile work beyond being the only person who knows how the website functions.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;AI makes web design faster. Judgment still matters.&lt;/h2&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/72683/original/9dedd5f16260196e9116483261b36d37.png?1792166050" alt="" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;AI gives this question more urgency. At The Branded Agency, we use it to support efficient production, and I want clients to benefit from that progress. Faster exploration can give us more room to refine an idea. Less repetitive work can give experienced &lt;a href="https://dribbble.com/hire/web-designers" target="_blank" rel="noopener"&gt;web designers&lt;/a&gt; more time to resolve the difficult parts. Those are practical improvements, provided someone remains responsible for the quality of what leaves the studio.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Creative direction still matters. Some clients have a clear vision and need help realizing it accurately. Others know their current presentation feels wrong but cannot yet describe what would feel right. Generating more options can help either conversation, although it can also prolong a decision when nobody has established what makes one option appropriate.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;For me, the human contribution includes listening closely enough to distinguish those situations. It means being able to explain why a design choice serves the business, recognizing when an attractive idea misrepresents the product, and knowing when a client’s hesitation is telling us something we have missed. That work requires attention even when the tools become faster.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Webflow’s recent product announcements are interesting in this context. Its &lt;a href="https://webflow.com/blog/2026-builder-keynote" rel="nofollow noopener" target="_blank"&gt;builder updates at Webflow Conf 2026&lt;/a&gt; included visual editing for AI code components and reusable components within CMS rich text. It also introduced &lt;a href="https://webflow.com/blog/webflow-conf-2026-announcements" rel="nofollow noopener" target="_blank"&gt;Source by Webflow&lt;/a&gt;, announced as a limited research preview connecting code, marketing tools and work by people and AI agents.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;What interests me about that direction is the prospect of giving more people useful control over the work. I am less persuaded by a demonstration of speed alone. I want to know whether a team can understand the result, refine it and maintain it. The distinction between a capability available today and a product in preview also matters when a business is making a commitment.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;Website bottlenecks often start inside the business&lt;/h2&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/72684/original/38d6ff70b68bf19cac80460d96a762bd.png?1792166060" alt="" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;There is another side to this that an agency should be honest about. Sometimes the website is waiting on the company.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A campaign can be ready to publish while several stakeholders debate the message. A product page can remain outdated because nobody is responsible for confirming the information. A new tool may remove production work without changing either situation. Leadership still has to decide who owns the decision and how much review it reasonably needs.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;This is why I am cautious about treating every slow website process as a technology problem. It might be a poorly built system. It might be an overcomplicated approval process. It might be a perfectly sensible pause to check something that matters. Knowing the difference is part of running the business.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;For a company selling complex products or services, the stakes extend beyond publication speed. The website may help a prospect understand an unfamiliar offer, give an internal champion something useful to share, or answer a question that would otherwise delay a sales conversation. A team needs enough control to keep that information relevant and enough discipline to keep it trustworthy.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;The everyday work that makes a website valuable&lt;/h2&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/72685/original/675a3227221f319a9069b90e33c2c526.png?1792166071" alt="" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A beautiful launch is worth celebrating. So is the quieter achievement of a marketing team publishing good work without a crisis, a salesperson finding the right evidence, or a new employee understanding how the website is meant to operate.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;When I think about the value of a website, I think about those ordinary working days. The business will change its mind, learn something about its customers and pursue an opportunity nobody anticipated in the original brief. Good creative and technical work should leave it better equipped to do that.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;AI makes me optimistic about how much easier parts of this work can become. It also makes me more demanding about the choices we make with the time we gain. The next hundred changes will give us a much better answer about the quality of a website than launch day ever could.&lt;/p&gt;
 
 
                 &lt;p class="find-more-prompt"&gt;&lt;em&gt;
