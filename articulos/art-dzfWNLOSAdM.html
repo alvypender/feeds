@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MAGI-2 vs Seedance 2.5: el modelo 5 veces más barato que compite cara a cara en calidad para cine con IA — Frame &amp; Prompt</title>
+  <meta name="description" content="MAGI-2, disponible en OpenArt, iguala en la práctica la calidad de Seedance 2.5 para generar video cinematográfico, pero cuesta aproximadamente cinco veces menos. En pruebas de texto a video, control de voz, consistencia de personajes y un cortometraje de 30 segundos, MAGI-2 demostró que puede produ">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="MAGI-2 vs Seedance 2.5: el modelo 5 veces más barato que compite cara a cara en calidad para cine con IA">
+  <meta property="og:description" content="MAGI-2, disponible en OpenArt, iguala en la práctica la calidad de Seedance 2.5 para generar video cinematográfico, pero cuesta aproximadamente cinco veces menos. En pruebas de texto a video, control de voz, consistencia de personajes y un cortometraje de 30 segundos, MAGI-2 demostró que puede produ">
+  <meta property="og:image" content="https://i.ytimg.com/vi/dzfWNLOSAdM/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-dzfWNLOSAdM.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MAGI-2 vs Seedance 2.5: el modelo 5 veces más barato que compite cara a cara en calidad para cine con IA">
+  <meta name="twitter:description" content="MAGI-2, disponible en OpenArt, iguala en la práctica la calidad de Seedance 2.5 para generar video cinematográfico, pero cuesta aproximadamente cinco veces menos. En pruebas de texto a video, control de voz, consistencia de personajes y un cortometraje de 30 segundos, MAGI-2 demostró que puede produ">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/dzfWNLOSAdM/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-dzfWNLOSAdM.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">MAGI-2 vs Seedance 2.5: el modelo 5 veces más barato que compite cara a cara en calidad para cine con IA</h1>
+        <div class="metadata">
+          <span>Por <strong>AI Video School</strong></span>
+          <time datetime='2026-11-30T17:02:21.600071-05:00'>2026-11-30</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/dzfWNLOSAdM" title="MAGI-2 vs Seedance 2.5: el modelo 5 veces más barato que compite cara a cara en calidad para cine con IA" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=dzfWNLOSAdM" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">MAGI-2, disponible en OpenArt, iguala en la práctica la calidad de Seedance 2.5 para generar video cinematográfico, pero cuesta aproximadamente cinco veces menos. En pruebas de texto a video, control de voz, consistencia de personajes y un cortometraje de 30 segundos, MAGI-2 demostró que puede producir cortos y largometrajes con calidad suficiente, aunque Seedance 2.5 conserva ventajas puntuales en el manejo de objetos narrativos. El bajo costo de MAGI-2 permite más iteraciones y libertad creativa, lo que lo convierte en un punto de inflexión para cineastas de IA.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>AI Video School</strong>: <a href="https://www.youtube.com/watch?v=dzfWNLOSAdM" target="_blank" rel="noopener">Is MAGI-2 Better Than Seedance 2.5 for AI Films?</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El costo como variable creativa: cinco clips por el precio de uno</h3>
+<p>La comparación entre MAGI-2 y Seedance 2.5 no es solo una cuestión de calidad visual, sino de economía de la producción. En OpenArt, los créditos necesarios para generar un solo clip con Seedance 2.5 alcanzan para producir aproximadamente cinco clips con MAGI-2. Esa diferencia de precio transforma la forma de trabajar: donde antes había que elegir con cuidado una única toma, ahora es posible generar múltiples variaciones y seleccionar la mejor. El creador de AI Video School lo resume con claridad: con MAGI-2 puede hacer cinco versiones de una escena por el costo de una sola en Seedance 2.5, lo que multiplica las oportunidades de perfeccionar el resultado.</p>
+<p>Esa ventaja económica se traduce en libertad creativa. Proyectos que antes resultaban prohibitivos por el gasto en generaciones se vuelven viables, y la iteración deja de ser un lujo para convertirse en parte normal del flujo de trabajo. MAGI-2 genera en 1080p, una resolución que el creador prefiere para evitar el aspecto de video escalado, y soporta relaciones de aspecto como 21:9 para un look más cinematográfico. Además, OpenArt ofrece un código de descuento del 15% (AIVS15) para quienes quieran probar la plataforma.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Texto a video: primer asalto y sorpresa en los detalles</h3>
+<p>La primera prueba consistió en un clip de estilo Blade Runner generado en 1080p. MAGI-2 mostró un rostro realista, con textura de piel y cabello bien resueltos, y un enfoque selectivo que daba profundidad a la escena. El creador no encontró diferencias significativas frente a Seedance 2.5, y destacó que había logrado ese resultado por una quinta parte del costo. La comparación se extendió a una escena con dinámica de agua, movimiento de cámara, rack focus y una explosión: Seedance 2.5 mostró el yate volcado y la explosión desde un lado, mientras que MAGI-2 también logró el efecto con diferencias menores. La conclusión fue contundente: por el precio de una generación en Seedance 2.5, se podrían hacer cinco versiones en MAGI-2 y elegir la mejor.</p>
+<p>En una prueba de referencia de animación graybox, se subió un video de Blender como referencia de movimiento junto con hojas de referencia de personajes y entorno. MAGI-2 capturó el movimiento de cámara y añadió una acción extra no presente en el graybox: un espectador que intenta subir al escenario y es detenido por seguridad. Además, mostró gran detalle en primeros planos, con ojos y cabello bien definidos. Seedance 2.5, en cambio, no incluyó esa acción extra ni el gulp solicitado, aunque su zoom y close-up fueron buenos. El creador prefirió la versión de MAGI-2 por su detalle y fidelidad al prompt.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Control de voz y consistencia: la prueba de fuego</h3>
+<p>Para controlar la voz del personaje, se subió un clip de audio de referencia y se añadió al prompt una instrucción precisa: «that audio clip supplies her vocal timber, resonance, texture, and accent. Its spoken words are reference material only and must not appear in the generated dialogue». MAGI-2 logró la interpretación deseada, con detalles como el lamido de labios y la pulsación de branquias, y permitió generar múltiples tomas con variaciones. El creador consideró que la calidad es equiparable a la de Seedance 2.5 y que el bajo costo facilita más iteraciones para afinar el resultado.</p>
+<p>La consistencia de personajes se puso a prueba con hasta diez referencias de personajes. MAGI-2 mantuvo la posición de los personajes (una rana y un hacker) a través de movimientos de cámara y cambios de enfoque, un resultado que el creador atribuiría normalmente a Seedance. Aunque advierte que demasiadas referencias pueden afectar la calidad y conviene probar con menos si es necesario, el logro es notable. En una escena de acción de Juana de Arco, MAGI-2 mostró salpicaduras de agua en cámara, cabello mojado en capas y un buen desenfoque; Seedance 2.5 tuvo mejor encuadre final, pero la salpicadura resultó extraña. Con MAGI-2, el creador puede repetir la generación cinco veces para perfeccionar cada detalle.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El cortometraje &#x27;Gift of the Magi&#x27;: narrativa y límites</h3>
+<p>La prueba más ambiciosa fue un cortometraje de 30 segundos titulado &#x27;Gift of the Magi&#x27;, generado con nueve imágenes de referencia y resolución 21:9. MAGI-2 contó la historia de forma comprensible, pero tuvo problemas con la textura de la piel, posiblemente porque las referencias se crearon con GPT Image 2, y la cadena del reloj apareció dos veces. Seedance 2.5 manejó mejor la revelación de los peines, aunque su cadena parecía un collar. El creador sugiere dividir en escenas más cortas para mejorar la consistencia y evitar estos errores.</p>
+<p>En una prueba adicional con un prompt de usuario sobre pérdida de memoria, MAGI-2 sorprendió al manejar un flashback y mantener la continuidad narrativa en un solo prompt, mostrando capacidad de recordar y conectar partes de la historia. Para escenas de acción o VFX, el creador recomienda ser específico en el prompt sobre la dirección de la cámara y los efectos, y dividir escenas largas en generaciones de 4 a 10 segundos para poder hacer múltiples tomas y elegir la mejor. También aconseja usar imágenes de referencia de personajes (character sheets) en lugar de una sola imagen para mejorar la consistencia facial y de vestuario, y para transformaciones usar imágenes de antes y después, así como referencias de objetos clave (un reloj, una cadena) para mantener la continuidad.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Veredicto: un punto de inflexión para el cine con IA</h3>
+<p>La conclusión general es que MAGI-2 es un cambio de juego para el cine con IA. Su calidad es muy cercana a la de Seedance 2.5, pero su costo aproximadamente cinco veces menor permite más libertad creativa y la realización de proyectos antes prohibitivos. No es perfecto, y tampoco lo es Seedance 2.5, pero la diferencia de precio inclina la balanza hacia MAGI-2. El creador lo considera suficientemente bueno para producir cortos y largometrajes, y destaca que la posibilidad de generar múltiples tomas de una misma línea de diálogo por el costo de una sola en Seedance 2.5 representa una ventaja estratégica para cualquier cineasta de IA.</p>
+<p>Seedance 2.5 conserva algunas ventajas puntuales, como el manejo de objetos en la narrativa, pero MAGI-2 demuestra que la calidad cinematográfica ya no está reñida con el presupuesto. La recomendación práctica es aprovechar el bajo costo para iterar, dividir escenas largas en fragmentos de 4 a 10 segundos, usar referencias múltiples y ajustar la resolución según el proyecto. Con estas tácticas, MAGI-2 se posiciona como una herramienta central para la próxima generación de cineastas que trabajan con inteligencia artificial.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Fórmula de prompt para control de voz: «that audio clip supplies her vocal timber, resonance, texture, and accent. Its spoken words are reference material only and must not appear in the generated dialogue».</li>
+<li>Regla de iteración: con MAGI-2 se pueden generar aproximadamente 5 clips por el costo de 1 clip de Seedance 2.5 en OpenArt.</li>
+<li>Código de descuento OpenArt: AIVS15 (15% de descuento).</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://tolt.link/aivideoschool-magi2" target="_blank" rel="noopener"><strong>MAGI-2</strong></a> — Modelo de generación de video IA de alta calidad y bajo costo, disponible en OpenArt.</li>
+<li><strong>Seedance 2.5</strong> — Modelo de generación de video IA de referencia, usado como comparación.</li>
+<li><a href="https://tolt.link/aivideoschool-magi2" target="_blank" rel="noopener"><strong>OpenArt</strong></a> — Plataforma que aloja MAGI-2 y otros modelos; ofrece créditos y descuentos.</li>
+<li><strong>ChatGPT</strong> — Usado para mapear movimiento de cámara en Blender y generar prompts o referencias.</li>
+<li><strong>Blender</strong> — Para crear animaciones graybox que sirven como referencia de movimiento de cámara.</li>
+<li><strong>GPT Image 2</strong> — Generador de imágenes usado para crear las imágenes de referencia del cortometraje.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-dzfWNLOSAdM.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reconstrucción 4D de los terremotos de LAX: cómo God&#x27;s Eye View fusiona sismógrafos, vuelos y audio para revivir los momentos críticos — Frame &amp; Prompt</title>
+  <meta name="description" content="Dos terremotos sacudieron Los Ángeles el 28 de noviembre de 2026: un M5.0 a las 9:30:29 y un M4.5 a las 11:41:21. La reconstrucción 4D con la herramienta de código abierto God&#x27;s Eye View revela que no hubo segundos de alerta ShakeAlert en la costa, que la onda S llegó a LAX en 4.9 y 5.2 segundos res">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Reconstrucción 4D de los terremotos de LAX: cómo God&#x27;s Eye View fusiona sismógrafos, vuelos y audio para revivir los momentos críticos">
+  <meta property="og:description" content="Dos terremotos sacudieron Los Ángeles el 28 de noviembre de 2026: un M5.0 a las 9:30:29 y un M4.5 a las 11:41:21. La reconstrucción 4D con la herramienta de código abierto God&#x27;s Eye View revela que no hubo segundos de alerta ShakeAlert en la costa, que la onda S llegó a LAX en 4.9 y 5.2 segundos res">
+  <meta property="og:image" content="https://i.ytimg.com/vi/4xo8a7zcZFk/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-4xo8a7zcZFk.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Reconstrucción 4D de los terremotos de LAX: cómo God&#x27;s Eye View fusiona sismógrafos, vuelos y audio para revivir los momentos críticos">
+  <meta name="twitter:description" content="Dos terremotos sacudieron Los Ángeles el 28 de noviembre de 2026: un M5.0 a las 9:30:29 y un M4.5 a las 11:41:21. La reconstrucción 4D con la herramienta de código abierto God&#x27;s Eye View revela que no hubo segundos de alerta ShakeAlert en la costa, que la onda S llegó a LAX en 4.9 y 5.2 segundos res">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/4xo8a7zcZFk/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-4xo8a7zcZFk.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Reconstrucción 4D de los terremotos de LAX: cómo God&#x27;s Eye View fusiona sismógrafos, vuelos y audio para revivir los momentos críticos</h1>
+        <div class="metadata">
+          <span>Por <strong>Bilawal Sidhu</strong></span>
+          <time datetime='2026-11-30T17:02:11.600071-05:00'>2026-11-30</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/4xo8a7zcZFk" title="Reconstrucción 4D de los terremotos de LAX: cómo God&#x27;s Eye View fusiona sismógrafos, vuelos y audio para revivir los momentos críticos" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=4xo8a7zcZFk" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Dos terremotos sacudieron Los Ángeles el 28 de noviembre de 2026: un M5.0 a las 9:30:29 y un M4.5 a las 11:41:21. La reconstrucción 4D con la herramienta de código abierto God&#x27;s Eye View revela que no hubo segundos de alerta ShakeAlert en la costa, que la onda S llegó a LAX en 4.9 y 5.2 segundos respectivamente, y que dos vuelos de Delta abortaron el aterrizaje a unos 200 pies tras la orden de la torre: «go around, we&#x27;re having a big earthquake». El humo confundido con una explosión provenía de las antorchas de Chevron El Segundo.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Bilawal Sidhu</strong>: <a href="https://www.youtube.com/watch?v=4xo8a7zcZFk" target="_blank" rel="noopener">“Go Around, We&#x27;re Having a Big Earthquake!” - LAX Quakes 3D Replay in God&#x27;s Eye View</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La herramienta que convierte datos públicos en una línea de tiempo 4D</h3>
+<p>La reconstrucción de los terremotos que azotaron Los Ángeles el 28 de noviembre de 2026 no proviene de una sala de crisis gubernamental, sino de <strong>God&#x27;s Eye View</strong>, una plataforma de código abierto desarrollada por Bilawal Sidhu que fusiona datos públicos dispares —sismógrafos, seguimiento de vuelos ADS-B, audio de la torre de control y videos de testigos— en una única línea de tiempo tridimensional. El resultado es una película del evento que permite ver, segundo a segundo, cómo la física de las ondas sísmicas se cruza con las decisiones humanas en el aire y en tierra.</p>
+<p>El flujo de trabajo exige rigor técnico: las ondas P y S se modelan con velocidades típicas de <strong>5.6-6.0 km/s y 3.4-3.5 km/s</strong> respectivamente, y luego se verifican contra las estaciones sismográficas reales. Las posiciones de las aeronaves se interpolan entre fijaciones ADS-B —que llegan cada ~8 segundos— para generar trayectorias suaves en 3D. En los cortes subterráneos, la topografía y el fondo marino se exageran verticalmente <strong>3.8 veces</strong> para mayor claridad, aunque la profundidad de los hipocentros se mantiene a escala real. El código está disponible en GitHub para quien quiera replicar o adaptar el método.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Primer terremoto: la onda S llega a LAX en 4.9 segundos y dos Delta abortan</h3>
+<p>El primer sismo, de magnitud <strong>M5.01</strong>, se originó a 12.8 km de profundidad bajo Santa Monica Bay, a 5 km (3.3 millas) al suroeste de Manhattan Beach, con una distancia oblicua a LAX de 17.3 km (11.7 km epicentral). La reconstrucción confirma un dato inquietante: <strong>no hubo segundos de alerta ShakeAlert en la costa</strong>. La onda S, viajando a 3.4 km/s, alcanzó el aeropuerto <strong>4.9 segundos después de la ruptura</strong>, un margen demasiado corto para activar protocolos automáticos de alerta temprana.</p>
+<p>En ese lapso, el vuelo <strong>Delta 1972</strong> se aproximaba a la pista 24R. A unos <strong>200 pies sobre el umbral</strong>, la torre de control emitió la orden que da título al video: «go around, we&#x27;re having a big earthquake». El piloto abortó el aterrizaje; el <strong>Delta 1628</strong> hizo lo mismo. La visualización sincroniza el audio de la torre con las trayectorias de ambos aviones, mostrando cómo la reacción humana —no un sistema automatizado— evitó que los aviones tocaran pista durante el sismo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La falsa explosión: tres cámaras y un registro de calidad del aire descartan el humo de Chevron</h3>
+<p>Minutos después del primer sismo, reportes ciudadanos comenzaron a circular sobre una supuesta explosión en la refinería de Chevron en El Segundo. La reconstrucción 4D permitió descartar la hipótesis al cruzar <strong>tres ángulos de cámara distintos</strong> con los registros de calidad del aire del South Coast AQMD (Rule 1118 Filing #914488). El humo provenía de las <strong>antorchas de Chevron El Segundo</strong>, un evento rutinario de quema de excedentes que coincidió con el sismo y generó confusión.</p>
+<p>Este episodio ilustra el valor periodístico de la herramienta: al superponer capas de datos independientes —video, registros industriales y calidad del aire—, God&#x27;s Eye View no solo reconstruye lo que ocurrió, sino que <strong>desmiente falsos positivos</strong> que en redes sociales pueden amplificarse en minutos. La misma lógica se aplicó para verificar la secuencia de aterrizajes y las inspecciones de pista posteriores.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Segundo terremoto: el Delta 829 aterriza justo cuando llega la onda S</h3>
+<p>El segundo sismo, de magnitud <strong>M4.50</strong>, se localizó a 1.1 km al oeste-suroeste del primero, con una distancia oblicua a LAX de 17.7 km. La onda S llegó al aeropuerto en <strong>5.2 segundos</strong>, justo cuando el <strong>Delta 829</strong> aterrizaba en la pista 24R. La reconstrucción muestra la coincidencia temporal con precisión: el avión tocó tierra mientras el suelo aún se movía. La torre retiró entonces al <strong>Delta 867</strong> de la pista 24L para una inspección de pista que duró aproximadamente <strong>11 minutos</strong>.</p>
+<p>No hubo parada en tierra de la FAA: solo dos inspecciones de pista de ~11 minutos cada una y ningún herido reportado. En las 24 horas siguientes se registraron <strong>más de 120 réplicas</strong>, 11 de ellas de magnitud 3 o superior, y más de <strong>28,700 reportes de sentimiento</strong> enviados al USGS. El pronóstico del USGS para la semana siguiente, al 28 de noviembre, indicaba un <strong>5% de probabilidad</strong> de otro sismo M5+, que se redujo a ~3.5% al día siguiente.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Qué falla causó los sismos y qué revela la reconstrucción sobre la alerta temprana</h3>
+<p>Los tensores de momento revisados confirman rupturas de tipo <strong>empuje/reversa</strong> con orientación WNW-ESE, pero la falla causante exacta no está confirmada: los candidatos son la <strong>zona de falla Palos Verdes</strong> o una ramificación inversa offshore. La reconstrucción no resuelve esa incógnita geológica, pero sí evidencia el problema de la alerta temprana en la costa: con la onda S llegando en menos de 5 segundos a LAX, los sistemas automáticos tienen un margen mínimo para actuar.</p>
+<p>La herramienta demuestra que fusionar datos públicos —sismógrafos, ADS-B, audio de torre, video ciudadano y registros ambientales— permite reconstruir eventos complejos con un nivel de detalle que ningún informe oficial ofrece por sí solo. Para periodistas, investigadores y equipos de emergencia, God&#x27;s Eye View se convierte en un <strong>laboratorio de análisis post-evento</strong> replicable y de código abierto, capaz de mostrar no solo qué pasó, sino por qué las decisiones se tomaron en el orden en que se tomaron.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Velocidades de onda para modelar sismos: P ~5.6-6.0 km/s; S ~3.4-3.5 km/s.</li>
+<li>Interpolar posiciones ADS-B cada ~8 segundos para trayectorias suaves en 3D.</li>
+<li>Exageración vertical de 3.8x en cortes subterráneos para claridad visual, manteniendo profundidad real a escala.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://godseyeview.ai" target="_blank" rel="noopener"><strong>God&#x27;s Eye View</strong></a> — Plataforma de código abierto para reconstrucciones 3D/4D de eventos fusionando datos públicos.</li>
+<li><a href="https://github.com/bilawalsidhu/gods-eye-view" target="_blank" rel="noopener"><strong>Repositorio GitHub de God&#x27;s Eye View</strong></a> — Código fuente del proyecto para crear reconstrucciones personalizadas.</li>
+<li><a href="https://godseyeview.ai/reconstructions/" target="_blank" rel="noopener"><strong>Galería de reconstrucciones</strong></a> — Ejemplos de reconstrucciones 4D publicadas con la herramienta.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-4xo8a7zcZFk.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
