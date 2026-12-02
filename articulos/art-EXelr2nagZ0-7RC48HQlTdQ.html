@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seedance 2.5 vs MAGI 2: calidad frente a precio en la generación de video IA, y tutorial para lograr consistencia facial perfecta en anuncios 4K — Frame &amp; Prompt</title>
+  <meta name="description" content="Seedance 2.5 sigue siendo el rey de la calidad en video IA, pero MAGI 2 irrumpe con un precio imbatible de 0,08 $/s frente a 0,56 $/s, ofreciendo resultados sorprendentemente cercanos en pruebas de referencia y estilizados. Dan Kieft lo demuestra con siete experimentos: MAGI 2 falla en voces, texto ">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Seedance 2.5 vs MAGI 2: calidad frente a precio en la generación de video IA, y tutorial para lograr consistencia facial perfecta en anuncios 4K">
+  <meta property="og:description" content="Seedance 2.5 sigue siendo el rey de la calidad en video IA, pero MAGI 2 irrumpe con un precio imbatible de 0,08 $/s frente a 0,56 $/s, ofreciendo resultados sorprendentemente cercanos en pruebas de referencia y estilizados. Dan Kieft lo demuestra con siete experimentos: MAGI 2 falla en voces, texto ">
+  <meta property="og:image" content="https://i.ytimg.com/vi/EXelr2nagZ0/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-EXelr2nagZ0-7RC48HQlTdQ.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Seedance 2.5 vs MAGI 2: calidad frente a precio en la generación de video IA, y tutorial para lograr consistencia facial perfecta en anuncios 4K">
+  <meta name="twitter:description" content="Seedance 2.5 sigue siendo el rey de la calidad en video IA, pero MAGI 2 irrumpe con un precio imbatible de 0,08 $/s frente a 0,56 $/s, ofreciendo resultados sorprendentemente cercanos en pruebas de referencia y estilizados. Dan Kieft lo demuestra con siete experimentos: MAGI 2 falla en voces, texto ">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/EXelr2nagZ0/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-EXelr2nagZ0-7RC48HQlTdQ.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Seedance 2.5 vs MAGI 2: calidad frente a precio en la generación de video IA, y tutorial para lograr consistencia facial perfecta en anuncios 4K</h1>
+        <div class="metadata">
+          <span>Por <strong>Dan Kieft + CyberJungle</strong></span>
+          <time datetime='2026-12-02T17:05:33.785574-05:00'>2026-12-02</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/EXelr2nagZ0" title="Seedance 2.5 vs MAGI 2: calidad frente a precio en la generación de video IA, y tutorial para lograr consistencia facial perfecta en anuncios 4K" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=EXelr2nagZ0" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Seedance 2.5 sigue siendo el rey de la calidad en video IA, pero MAGI 2 irrumpe con un precio imbatible de 0,08 $/s frente a 0,56 $/s, ofreciendo resultados sorprendentemente cercanos en pruebas de referencia y estilizados. Dan Kieft lo demuestra con siete experimentos: MAGI 2 falla en voces, texto y cortes, pero es ideal para concepting y presupuestos ajustados. Mientras, CyberJungle revela un flujo de trabajo con Seedance 2.5 y Seedream 5.5 para crear anuncios 4K con tu propio rostro sin filmar, incluyendo una fórmula de prompt de seis bloques y automatización con Claude vía MCP.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Dan Kieft</strong>: <a href="https://www.youtube.com/watch?v=EXelr2nagZ0" target="_blank" rel="noopener">Can an 0.08$/sec AI Video Generator Beat Seedance 2.5?</a> · <strong>CyberJungle</strong>: <a href="https://www.youtube.com/watch?v=7RC48HQlTdQ" target="_blank" rel="noopener">How to Start Making AI Videos Look Real in 2027 (Perfect Consistency)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La batalla del precio: MAGI 2 a 0,08 $/s contra Seedance 2.5 a 0,56 $/s</h3>
+<p>La generación de video con inteligencia artificial vive una carrera dual: por un lado, la búsqueda de la máxima calidad fotorrealista y consistencia; por otro, la reducción de costes para democratizar la producción. En ese cruce aparece <strong>MAGI 2</strong>, un modelo disponible en la plataforma <strong>Higgsfield</strong> que cuesta <strong>0,08 $ por segundo en 1080p</strong>, frente a los <strong>0,56 $ por segundo</strong> de <strong>Seedance 2.5</strong>. La diferencia es abismal: un clip de 30 segundos cuesta <strong>2,40 $ en MAGI 2</strong> y <strong>16,80 $ en Seedance 2.5</strong>, aproximadamente seis veces más. Dan Kieft, creador especializado en herramientas de IA, se propuso comprobar si esa economía se traduce en una calidad aceptable para distintos casos de uso.</p>
+<p>Para ello diseñó una batería de siete pruebas que abarcan desde referencias 3D hasta anuncios UGC, pasando por estilizados retro y animación. En cada una midió calidad visual, consistencia, tiempos de generación y coste en créditos. El resultado, adelantado en la sinopsis, es matizado: <strong>Seedance 2.5 mantiene la corona en calidad global</strong>, pero <strong>MAGI 2 se acerca peligrosamente en tareas de referencia visual y estilización</strong>, y su precio lo convierte en una opción muy atractiva para etapas tempranas de creación. La conclusión práctica es que la elección depende del objetivo: para trabajo profesional con presupuesto, Seedance 2.5; para iterar, conceptos o presentaciones a clientes, MAGI 2.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Siete experimentos cara a cara: dónde gana cada modelo</h3>
+<p>El primer test utilizó una <strong>referencia de Blender</strong> para evaluar el seguimiento de movimiento de cámara. MAGI 2 siguió decentemente el movimiento, pero Seedance 2.5 fue claramente superior en calidad de imagen. El coste fue de <strong>70 créditos en MAGI 2 frente a 476 en Seedance 2.5</strong>, y el tiempo de generación de <strong>9 minutos frente a 5</strong>. En el segundo test, un <strong>estilo iPhone realista</strong> con referencias de cara, voz y character sheet, MAGI 2 clonó bien los detalles faciales y el movimiento, pero falló en la consistencia de la voz y produjo cortes toscos; Seedance 2.5 ofreció una imagen más nítida y realista, aunque su voz en la escena del humano tampoco convenció. Los tiempos fueron de <strong>13 minutos frente a 7</strong>.</p>
+<p>El tercer experimento, un <strong>estilizado PS1/PS2</strong> con character sheets y audios, arrojó un resultado muy bueno en MAGI 2, adecuado para tendencias de redes sociales; Seedance 2.5 fue más consistente en detalle, pero su audio resultó peor. MAGI 2 tardó <strong>10 minutos</strong> y Seedance <strong>6</strong>. En el cuarto, <strong>animación</strong>, MAGI 2 sorprendió por su calidad, usable para animación a una fracción del precio; Seedance 2.5 fue más consistente entre planos. Los tiempos: <strong>7 minutos frente a 2</strong>. El quinto test, un <strong>cinemático de terror</strong> con referencias de científico, hombre lobo y laboratorio, mostró resultados muy similares; Seedance 2.5 tuvo mejor imagen, pero MAGI 2 fue usable aunque con un aspecto algo plástico.</p>
+<p>El sexto test, <strong>acción solo texto</strong>, evidenció las limitaciones de MAGI 2: resultado tosco, elementos mal conectados y baja calidad; Seedance 2.5 fue mejor en acción y nitidez. Curiosamente, en text-to-video puro Seedance tardó <strong>8 minutos</strong> frente a <strong>7:08</strong> de MAGI 2, casi empatados. El séptimo, un <strong>anuncio UGC de producto</strong> (Bruiser Fuel), generó un resultado decente en MAGI 2 pero con voz artificial y cortes raros; Seedance 2.5 fue mejor en cara, iluminación y continuidad. Ninguno sirvió directamente como anuncio sin ajustes. El octavo test, un <strong>anuncio de producto de aceite para robot</strong> con solo character sheet, dio resultados muy similares; Seedance 2.5 fue más nítido en el detalle de la gota, pero falló en el texto; MAGI 2 mantuvo el tipo. El noveno, <strong>diálogo y voces</strong>, confirmó que MAGI 2 no mantiene la voz de Bruiser ni la del humano; Seedance 2.5 se acercó más, pero confundió palabras (&#x27;figure of speech&#x27; → &#x27;figure of pelage&#x27;) y requeriría una regeneración costosa (<strong>10-15 $ adicionales</strong>).</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El veredicto de Dan Kieft: cuándo usar cada modelo y por qué</h3>
+<p>Tras las pruebas, Dan Kieft es claro: <strong>Seedance 2.5 sigue siendo superior para profesionales, publicidad y cine</strong>, gracias a su capacidad de upscaling a 4K, mayor detalle en 1080p y mejor consistencia general. Sin embargo, <strong>MAGI 2 es una excelente opción económica para principiantes, hobbyistas, concepting y presentaciones a clientes</strong>. Su bajo coste permite muchas iteraciones sin preocuparse por el gasto, y acepta hasta <strong>10 imágenes, 5 videos y 5 archivos de audio como referencias</strong> por generación, lo que facilita mantener personajes y escenarios. Eso sí, no permite upscaling a 4K, por lo que si se necesita alta resolución hay que generar en Seedance 480p y escalar después.</p>
+<p>El creador también lanza una hipótesis interesante: <strong>MAGI 2 podría estar entrenado sobre Seedance 2.5</strong>, de forma similar a como modelos chinos abiertos imitan a ChatGPT y Claude. Sería eficiente pero más lento, y probablemente se abrirá en código en el futuro. En la leaderboard de Higgsfield, Seedance 2.5 gana el <strong>60% de las veces</strong>, pero Dan estima que en sus pruebas gana el <strong>70% o más</strong>. Para quien necesite muchas iteraciones baratas, MAGI 2 es la elección; para trabajo final con presupuesto, Seedance 2.5.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Tutorial de CyberJungle: consistencia facial en anuncios 4K con Seedance 2.5 y Seedream 5.5</h3>
+<p>Mientras Dan Kieft comparaba modelos, el canal <strong>CyberJungle</strong> publicó un tutorial para exprimir Seedance 2.5 en la creación de un anuncio cinematográfico en 4K protagonizado por el propio creador, sin rodar nada. El flujo comienza con la escritura del guion en <strong>&#x27;beats&#x27;</strong>: cada beat es un momento corto que especifica qué se ve, cuánto dura y quién habla. Por ejemplo, &#x27;Nice shot, can you zoom in?&#x27; en 6 segundos. Una regla clave es usar <strong>etiquetas (nombres propios)</strong> en lugar de pronombres para cada persona, lugar u objeto, porque la IA se pierde con &#x27;él&#x27; o &#x27;ella&#x27;.</p>
+<p>Para el rostro, el creador recomienda tomar <strong>3 o 4 selfies</strong> (frontal, cada lado, un poco desde abajo) junto a una ventana, sin gafas de sol, filtros ni modo belleza, y solo tú en la foto. Con esas imágenes se genera una <strong>hoja de personaje (character sheet)</strong> usando <strong>Seedream 5.5</strong> en 3K 16:9. El prompt exacto es: <em>&#x27;Use my uploaded selfies as identity references for one person. Create a 16:9 character sheet on a plain background with three views. On the left, show my outfit from the neck down. In the center, show a full-body rear view. On the right, show one large, front-facing portrait. Match my facial proportions, hairline, hair texture, and build across all three views. Dress me in [describe your outfit]. Use soft window light and natural skin texture. Leave the sheet free of text and labels.&#x27;</em> Antes de generar video, hay que verificar la hoja: ¿es realmente yo? ¿se ve piel real? ¿el pelo es igual por detrás? ¿hay texto? Corregir antes de gastar créditos es fundamental.</p>
+<p>Para el video, se usa el <strong>modo Reference de Seedance 2.5</strong> subiendo la hoja de personaje. En el prompt se indica qué representa cada imagen: &#x27;Image 1 defines Chihan&#x27;s face, hair, build and clothing&#x27;. Una recomendación clave es <strong>no empezar en 4K</strong>: usar el modo borrador a 480p para ahorrar créditos y luego mejorar a HD o 4K solo el clip que guste. La estructura del prompt se divide en <strong>seis bloques, siempre en el mismo orden</strong>: 1) Quién (una línea por referencia, incluyendo alturas y proporciones), 2) Dónde (lugar, hora, qué se mueve, de dónde viene la luz), 3) Cámara (quién la sostiene, dónde está, cómo se mueve, escrito como acciones humanas), 4) Look (estilo de película, luz, color; por ejemplo, &#x27;Matte film look in the style of Arrival&#x27;), 5) Sonido (qué se oye y qué no; especificar &#x27;no music, no score, no soundtrack&#x27;), 6) Acción (los beats segundo a segundo, con acciones corporales concretas).</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Diálogos, correcciones y automatización con Claude vía MCP</h3>
+<p>Para los diálogos, el tutorial indica usar corchetes: &#x27;Dana says in clipped British English, dry, {Nice shot, can you zoom in?}&#x27;. Añadir la regla: &#x27;only the words inside the brackets are spoken, once&#x27;. Es crucial dar tiempo suficiente a cada línea: <strong>6 palabras ≈ 2,5 segundos</strong>; si se apresura, el audio sale entrecortado. Además, no hay que describir sentimientos sino acciones físicas: &#x27;Sihan&#x27;s eyebrows lift a millimeter and the corner of his mouth tightens into a small confident half smile&#x27;. Para mantener la misma voz entre clips, se generan primero las líneas en <strong>ElevenLabs</strong> y se suben como referencia de audio; luego se indica: &#x27;Lip sync Dana to her own line&#x27;.</p>
+<p>El creador establece tres reglas de oro: 1) generar un solo clip primero para verificar el look y la identidad, luego el resto; 2) si un clip falla, rehacer solo ese clip dando una instrucción clara de corrección, por ejemplo, &#x27;Remake it with the terrace and the tiny figure in frame&#x27;; 3) si la IA copia algo no deseado de una referencia, indicarle explícitamente qué ignorar, como &#x27;ignore where the glasses are in image 2. There is exactly one pair of glasses in the whole frame&#x27;. Para nuevos outfits, se crea una nueva hoja de personaje subiendo la anterior y pidiendo &#x27;change only the outfit&#x27;; nunca dos outfits en una misma hoja. Para escenarios recurrentes, se crea una hoja del lugar vacío (sin personas ni texto) con su tamaño y luz, y luego se genera un segundo ángulo: &#x27;The uploaded image is this exact place. Show the same rooftop terrace from the opposite end.&#x27; Nombrar cada hoja y usar ese nombre exacto en cada prompt es una práctica recomendada.</p>
+<p>Finalmente, la automatización: se puede conectar <strong>Claude a Artlist vía MCP</strong> (Model Context Protocol) en solo 30 segundos desde Settings &gt; Connectors &gt; Artlist. Claude puede subir hojas, escribir prompts y generar videos. Se le puede dar un archivo de habilidades (skill file) para que escriba prompts con tu estilo, o empezar solo con los seis bloques. Los costes en Artlist son: <strong>100 créditos por hoja de personaje</strong> y <strong>2000 créditos por segundo de video en 4K</strong>. Hay una oferta de doble créditos en el primer mes, 40% de descuento en planes anuales de AI durante el primer año, y dos meses gratis al registrarse por el enlace del creador. Seedance 2.5 Flash es una alternativa más económica que ofrece la mayor parte del look por una fracción del precio.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>MAGI 2: 0,08 $/s en 1080p; Seedance 2.5: 0,56 $/s. Un clip de 30 s cuesta 2,40 $ vs 16,80 $.</li>
+<li>Fórmula de prompt en seis bloques: Quién, Dónde, Cámara, Look, Sonido, Acción (siempre en ese orden).</li>
+<li>Para diálogos: 6 palabras ≈ 2,5 segundos; usar corchetes para las líneas habladas.</li>
+<li>Coste en Artlist: hoja de personaje 100 créditos; video 4K 2000 créditos por segundo.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://dankieft.com/higgsfield" target="_blank" rel="noopener"><strong>MAGI 2</strong></a> — Generador de video IA económico (0,08 $/s en 1080p) con soporte de hasta 10 imágenes, 5 videos y 5 audios de referencia.</li>
+<li><strong>Seedance 2.5</strong> — Modelo de video IA de referencia en calidad, consistencia, 4K y velocidad; mejor para trabajo profesional.</li>
+<li><a href="https://dankieft.com/higgsfield" target="_blank" rel="noopener"><strong>Higgsfield</strong></a> — Plataforma que da acceso a MAGI 2 mediante créditos; única vía actual para usar MAGI 2.</li>
+<li><a href="https://artlist.io/artlist-70446/?artlist_aid=cyberjungle_3759&amp;utm_source=affiliate_p&amp;utm_medium=cyberjungle_3759&amp;utm_campaign=cyberjungle_3759" target="_blank" rel="noopener"><strong>Artlist</strong></a> — Plataforma que integra Seedream 5.5 y Seedance 2.5 para generar imágenes y videos AI, con modo borrador y 4K.</li>
+<li><strong>Seedream 5.5</strong> — Modelo de generación de imágenes para crear hojas de personaje y de escenarios con consistencia.</li>
+<li><strong>ElevenLabs</strong> — Generación de voces para mantener la misma voz en todos los clips y usarla como referencia de audio para lip-sync.</li>
+<li><strong>Claude</strong> — Asistente AI que, conectado a Artlist vía MCP, puede escribir prompts, subir hojas y generar videos automáticamente.</li>
+<li><strong>MCP (Model Context Protocol)</strong> — Protocolo que conecta Claude con otras aplicaciones como Artlist para automatizar flujos de trabajo.</li>
+<li><a href="https://magi-vs-seedance.vercel.app/" target="_blank" rel="noopener"><strong>Página de prompts MAGI vs Seedance</strong></a> — Repositorio gratuito con todos los prompts usados en la comparativa de Dan Kieft.</li>
+<li><a href="https://www.skool.com/nextgenai" target="_blank" rel="noopener"><strong>Skool NextGenAI</strong></a> — Comunidad gratuita del creador con prompts y discusión sobre IA.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-EXelr2nagZ0-7RC48HQlTdQ.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

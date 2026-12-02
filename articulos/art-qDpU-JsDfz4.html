@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeepMind presenta WeatherNext 3: predicción meteorológica por IA con resolución de 5 km y errores reducidos hasta un 60% — Frame &amp; Prompt</title>
+  <meta name="description" content="DeepMind ha lanzado WeatherNext 3, un sistema de IA que genera pronósticos meteorológicos cada hora con una resolución espacial de 5 km, multiplicando por cinco la precisión de su predecesor. Entrenado con datos crudos de satélites y estaciones, reduce los errores en temperatura y humedad en un 40% ">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="DeepMind presenta WeatherNext 3: predicción meteorológica por IA con resolución de 5 km y errores reducidos hasta un 60%">
+  <meta property="og:description" content="DeepMind ha lanzado WeatherNext 3, un sistema de IA que genera pronósticos meteorológicos cada hora con una resolución espacial de 5 km, multiplicando por cinco la precisión de su predecesor. Entrenado con datos crudos de satélites y estaciones, reduce los errores en temperatura y humedad en un 40% ">
+  <meta property="og:image" content="https://i.ytimg.com/vi/qDpU-JsDfz4/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-qDpU-JsDfz4.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DeepMind presenta WeatherNext 3: predicción meteorológica por IA con resolución de 5 km y errores reducidos hasta un 60%">
+  <meta name="twitter:description" content="DeepMind ha lanzado WeatherNext 3, un sistema de IA que genera pronósticos meteorológicos cada hora con una resolución espacial de 5 km, multiplicando por cinco la precisión de su predecesor. Entrenado con datos crudos de satélites y estaciones, reduce los errores en temperatura y humedad en un 40% ">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/qDpU-JsDfz4/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-qDpU-JsDfz4.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">DeepMind presenta WeatherNext 3: predicción meteorológica por IA con resolución de 5 km y errores reducidos hasta un 60%</h1>
+        <div class="metadata">
+          <span>Por <strong>Two Minute Papers</strong></span>
+          <time datetime='2026-12-02T17:05:23.785574-05:00'>2026-12-02</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/qDpU-JsDfz4" title="DeepMind presenta WeatherNext 3: predicción meteorológica por IA con resolución de 5 km y errores reducidos hasta un 60%" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=qDpU-JsDfz4" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">DeepMind ha lanzado WeatherNext 3, un sistema de IA que genera pronósticos meteorológicos cada hora con una resolución espacial de 5 km, multiplicando por cinco la precisión de su predecesor. Entrenado con datos crudos de satélites y estaciones, reduce los errores en temperatura y humedad en un 40% y en precipitación hasta un 60%. Aunque aún depende de modelos físicos y presenta artefactos ocasionales, ya está disponible gratuitamente en el navegador y se integrará en Search, Maps y Gemini.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Two Minute Papers</strong>: <a href="https://www.youtube.com/watch?v=qDpU-JsDfz4" target="_blank" rel="noopener">DeepMind Just Showed Us What AI Was Made For</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Una malla que se adapta a lo que importa</h3>
+<p>El avance central de WeatherNext 3 es su <strong>malla adaptativa</strong>, que sustituye la cuadrícula uniforme de los modelos convencionales por un muestreo jerárquico: concentra la resolución en las regiones de mayor interés, como la superficie terrestre, y la relaja en altura. Esta estrategia permite alcanzar una resolución de <strong>5 km</strong> en variables clave como temperatura y humedad, multiplicando por cinco la resolución espacial de la versión anterior. El aumento de datos por altitud sería de 25 veces, pero el muestreo adaptativo evita que el coste computacional se dispare.</p>
+<p>El sistema genera un nuevo pronóstico <strong>cada hora</strong>, frente a las seis horas de actualización de los modelos globales tradicionales. Para lograrlo, el modelo se entrena con <strong>datos crudos de satélites y estaciones meteorológicas</strong>, evitando heredar los errores de modelos secundarios. Esta combinación de resolución temporal y espacial permite capturar tanto patrones globales como detalles locales, algo que los sistemas previos no lograban simultáneamente.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Pruebas en estaciones reales: errores a la baja</h3>
+<p>La validación se realizó en <strong>estaciones meteorológicas reales no vistas durante el entrenamiento</strong>. Los resultados muestran una reducción del <strong>40% en los errores de temperatura y humedad superficial</strong> en comparación con métodos físicos y de IA anteriores. En el caso de la precipitación, evaluada con datos de radar satelital de lluvia, la mejora alcanza hasta un <strong>60%</strong>. Estas cifras suponen un salto cualitativo en la fiabilidad de los pronósticos a corto plazo, especialmente en fenómenos extremos.</p>
+<p>El paper que detalla el sistema tiene <strong>43 páginas</strong> y describe tanto la arquitectura como los experimentos de validación. A pesar de los buenos resultados, los autores identifican limitaciones: el modelo aún requiere <strong>modelos físicos tradicionales como apoyo</strong> para corregir discrepancias, y aparecen <strong>artefactos hexagonales ocasionales</strong> debido a la propia malla. Además, la resolución de 5 km no se aplica a la variable viento, que sigue empleando una resolución menor.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Disponibilidad gratuita y hoja de ruta</h3>
+<p>WeatherNext 3 ya está disponible de forma <strong>gratuita en el navegador</strong> para consultar pronósticos globales en vivo. Sin embargo, a diferencia de la versión 2, los pesos del modelo no se han liberado, lo que limita la reproducibilidad por parte de la comunidad. DeepMind ha anunciado que el sistema se integrará en productos como <strong>Google Search, Maps y Gemini</strong>, lo que podría democratizar el acceso a pronósticos de alta resolución para millones de usuarios.</p>
+<p>Para quienes deseen experimentar con modelos similares, la plataforma <strong>Lambda GPU Cloud</strong> ofrece recursos para entrenar y ejecutar modelos de IA, reproducir papers y realizar pruebas con GPUs NVIDIA. El enlace proporcionado en la descripción del video (&lt;a href=&quot;https://lambda.com/papers&quot;&gt;lambda.com/papers&lt;/a&gt;) sirve como punto de entrada para acceder a estos recursos.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Resolución espacial: 5 km para temperatura y humedad; el viento mantiene una resolución menor.</li>
+<li>Frecuencia de actualización: cada hora, frente a las 6 horas de los modelos globales tradicionales.</li>
+<li>Reducción de errores: 40% en temperatura y humedad superficial; 60% en precipitación.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://deepmind.google/science/weathernext/" target="_blank" rel="noopener"><strong>WeatherNext 3</strong></a> — Sistema de predicción meteorológica por IA con malla adaptativa y alta resolución, disponible gratuitamente en el navegador.</li>
+<li><a href="https://lambda.com/papers" target="_blank" rel="noopener"><strong>Lambda GPU Cloud</strong></a> — Plataforma para entrenar y ejecutar modelos de IA, reproducir papers y experimentar con GPUs NVIDIA.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-qDpU-JsDfz4.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
