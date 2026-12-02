@@ -3,7 +3,55 @@
 <title>El Blog de Enrique Dans</title>
 <link href="https://www.enriquedans.com/"/>
 <id>https://www.enriquedans.com/</id>
-<updated>2026-12-01T07:59:29+00:00</updated>
+<updated>2026-12-02T10:39:10+00:00</updated>
+<entry>
+  <title>A caballo regalado, mírale la factura de AWS</title>
+  <link href="https://www.enriquedans.com/2026/12/a-caballo-regalado-mirale-la-factura-de-aws.html"/>
+  <id>https://www.enriquedans.com/2026/12/a-caballo-regalado-mirale-la-factura-de-aws.html#v1</id>
+  <published>2026-12-02T10:39:10+00:00</published>
+  <updated>2026-12-02T10:39:10+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://alvypender.github.io/feeds/posters/aud_a-caballo-regalado-mirale-la-factu_473864.jpg"/>
+  <media:content url="https://alvypender.github.io/feeds/posters/aud_a-caballo-regalado-mirale-la-factu_473864.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://alvypender.github.io/feeds/posters/aud_a-caballo-regalado-mirale-la-factu_473864.jpg"/>
+  <webfeeds:featuredImage>https://alvypender.github.io/feeds/posters/aud_a-caballo-regalado-mirale-la-factu_473864.jpg</webfeeds:featuredImage>
+  <summary>Amazon acaba de anunciar su primer modelo propio de pesos abiertos, Ergo, especializado en programación y en tareas que un agente tarda muchos pasos en completar, y que los usuarios pueden o bien descargar, adaptar y ejecutar en sus propias infraestructuras, o bien contratarlo en AWS a través de Bedrock. El modelo no es como …</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/aud_a-caballo-regalado-mirale-la-factu_473864.jpg" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/enriquedans_a-caballo-regalado-mirale-la-factura-de-aws.jpg" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+
+
+&lt;div class="wp-block-image"&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE.jpg"&gt;&lt;img fetchpriority="high" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE-1024x1024.jpg" alt="IMAGE: A robotic gift horse with an orange bow hands a startled customer a comically long cloud computing bill. " class="wp-image-59299" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;/div&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;Amazon acaba de &lt;a href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener"&gt;anunciar&lt;/a&gt; su primer &lt;a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/" target="_blank" rel="noopener"&gt;modelo propio de pesos abiertos&lt;/a&gt;, &lt;a href="https://aws.amazon.com/products/ergo/" target="_blank" rel="noopener"&gt;Ergo&lt;/a&gt;, especializado en programación y en tareas que un agente tarda muchos pasos en completar, y que los usuarios pueden o bien descargar, adaptar y ejecutar en sus propias infraestructuras, o bien contratarlo en AWS a través de &lt;a href="https://aws.amazon.com/bedrock/" target="_blank" rel="noopener"&gt;Bedrock&lt;/a&gt;. El modelo no es como tal &lt;em&gt;open source&lt;/em&gt;, porque &lt;a href="https://opensource.org/ai/open-source-ai-definition" target="_blank" rel="noopener"&gt;la Open Source Initiative exige libertad de uso, código de entrenamiento e información suficiente sobre los datos&lt;/a&gt;, y Amazon restringe determinados usos comerciales: si el cliente quiere ofrecerlo a terceros como servicio y su facturación supera los veinte millones de dólares anuales, está obligado a firmar un acuerdo aparte. Es &lt;a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html" target="_blank" rel="noopener"&gt;estrictamente&lt;/a&gt; un modelo de pesos abiertos, &lt;a href="https://en.wikipedia.org/wiki/Open_weights" target="_blank" rel="noopener"&gt;&lt;em&gt;open weights&lt;/em&gt;&lt;/a&gt;. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;¿Qué gana Amazon al abrir los pesos de su modelo? Fundamentalmente, hacer caja: que AWS pueda cobrar por ejecutar un modelo que distribuye de manera gratuita, un modelo que además está diseñado para obtener su mejor rendimiento cuando se ejecuta sobre sus chips &lt;a href="https://aws.amazon.com/ai/machine-learning/trainium/" target="_blank" rel="noopener"&gt;Trainium&lt;/a&gt;, con el fin de que así resulte más atractivo ejecutarlo en su nube. La idea es ofrecer &lt;a href="https://www.axios.com/2026/12/01/amazon-ai-price-wars-ergo-open-weight-model" target="_blank" rel="noopener"&gt;alternativas&lt;/a&gt; a unos &lt;a href="https://www.cnbc.com/2026/07/07/chinese-ai-models-costs-us-openai-anthropic.html" target="_blank" rel="noopener"&gt;modelos chinos&lt;/a&gt; como &lt;a href="https://www.washingtonpost.com/technology/2026/07/14/silicon-valley-hottest-ai-models-face-powerful-source-competition/" target="_blank" rel="noopener"&gt;Qwen, Kimi o DeepSeek&lt;/a&gt;, que se estaban &lt;a href="https://www.uscc.gov/sites/default/files/2026-11/Chapter_8--Silicon_to_Sovereignty_Chinas_Bid_to_Control_the_AI_Tech_Stack.pdf" target="_blank" rel="noopener"&gt;popularizando rápidamente en entornos empresariales norteamericanos&lt;/a&gt; debido a sus bajos costes, al tiempo que la compañía amplía su alianza con OpenAI en Bedrock: si el cliente prefiere usar GPT, Amazon también le cobra por servírselo. Es, básicamente, un modelo de &amp;#8220;sí, el modelo es tuyo, pero los chips son míos&amp;#8221;. &lt;em&gt;Ergo&lt;/em&gt;, alguien tiene que pagar la nube. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Conviene recordar &lt;a href="https://techcrunch.com/2026/07/13/satya-nadella-has-issued-a-shocking-warning-to-companies-using-ai/" target="_blank" rel="noopener"&gt;el argumento formulado por Satya Nadella&lt;/a&gt; y por otros, la &lt;em&gt;&lt;a href="https://snscratchpad.com/posts/reverse-information-paradox/" target="_blank" rel="noopener"&gt;reverse information paradox&lt;/a&gt;&lt;/em&gt;: las instrucciones, las herramientas que usa un agente y, sobre todo, las correcciones hechas a lo largo del tiempo y con la experiencia del uso por los empleados revelan cómo trabaja una empresa. Tanto &lt;a href="https://openai.com/business-data/" target="_blank" rel="noopener"&gt;OpenAI&lt;/a&gt; como &lt;a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training" target="_blank" rel="noopener"&gt;Anthropic&lt;/a&gt; dicen que, por defecto, excluyen del entrenamiento las entradas y salidas de sus servicios empresariales, pero la pregunta interesante es quién tiene el control sobre ese aprendizaje propio, quién puede aprovechar esas interacciones para mejorar el sistema, y si la empresa puede conservar ese aprendizaje cuando cambie de modelo. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;¿Podemos considerar Ergo dentro de los llamados &amp;#8220;modelos de frontera&amp;#8221;? Depende mucho de la tarea que le pidamos. En las cifras publicadas por Amazon, Ergo logra un 74,2% en DeepSWE, por delante de Opus 5.5 y GPT‑6 Astra y por detrás de Kimi K3.1 Pro. En Terminal‑Bench Science se queda en el 21,3%, frente al 61,2% de Opus y el 67,9% de Astra. Parece que hay base para situarlo &lt;a href="https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/" target="_blank" rel="noopener"&gt;entre los mejores modelos de pesos abiertos en programación&lt;/a&gt;, aunque con importantes diferencias según la prueba. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Los modelos de pesos abiertos ya han llegado al 72% de los &lt;em&gt;tokens&lt;/em&gt; de los 50 modelos más usados en &lt;a href="https://openrouter.ai/blog/insights/open-weight-vs-closed-weight-models/" target="_blank" rel="noopener"&gt;OpenRouter&lt;/a&gt; a finales de septiembre. &lt;a href="https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/" target="_blank" rel="noopener"&gt;Menlo Ventures, inversor en Anthropic y OpenRouter, estima que un 19% de los &lt;em&gt;tokens&lt;/em&gt; y un 4% del gasto empresarial tendrá lugar vinculado a modelos abiertos&lt;/a&gt; (OpenRouter mide el tráfico de su plataforma, mientras que Menlo estima el uso y el gasto empresariales). La hipótesis aparentemente defendible es que los pesos abiertos absorban gran parte del volumen rutinario, mientras los laboratorios sigan cobrando por resolver tareas en las que la diferencia de rendimiento resulta muy significativa.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Para los que peinamos canas y hemos tenido la fortuna de vivir la tecnología de uso general anterior, &lt;a href="https://www.computerhistory.org/timeline/networking-the-web/" target="_blank" rel="noopener"&gt;internet&lt;/a&gt;, puede ser interesante &lt;a href="https://www.investing.com/news/economy/verizon-to-sell-media-business-including-yahoo-aol-to-apollo-for-5-billion-2492848" target="_blank" rel="noopener"&gt;trazar&lt;/a&gt; los paralelismos: compañías como AOL o CompuServe nos permitieron ver lo que pasa cuando los usuarios dejan de depender de una puerta de entrada. Yahoo! o Lycos ilustran claramente cómo se puede perder centralidad aunque la marca sobreviva. Si trasladamos esa distinción a compañías actuales como OpenAI y Anthropic, ¿qué pasa cuando una empresa puede cambiar de modelo sin perder sus datos, sus evaluaciones ni sus procesos? ¿Cuánto poder va a poder conservar quien fabrica el modelo, y cuánto pasa a quien controla la infraestructura o la aplicación? Aquí todo el mundo quiere ser Google, pero a alguien le va a tocar ser &lt;a href="https://cincodias.elpais.com/cincodias/2010/08/16/tecnologia/1282196806_850215.html" target="_blank" rel="noopener"&gt;Lycos&lt;/a&gt;&amp;#8230; &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+</content>
+</entry>
 <entry>
   <title>Tu dinero está seguro: este problema no entra en el examen</title>
   <link href="https://www.enriquedans.com/2026/12/tu-dinero-esta-seguro-este-problema-no-entra-en-el-examen.html"/>
@@ -21,7 +69,7 @@
 
 
 &lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/11/AI-and-encryption-DallE.jpg"&gt;&lt;img fetchpriority="high" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/11/AI-and-encryption-DallE-1024x1024.jpg" alt="IMAGE: An AI robot unravels a bank vault’s mathematical lock while the security committee calmly drinks coffee." class="wp-image-59291" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/11/AI-and-encryption-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/11/AI-and-encryption-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/11/AI-and-encryption-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/11/AI-and-encryption-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/11/AI-and-encryption-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/11/AI-and-encryption-DallE.jpg"&gt;&lt;img decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/11/AI-and-encryption-DallE-1024x1024.jpg" alt="IMAGE: An AI robot unravels a bank vault’s mathematical lock while the security committee calmly drinks coffee." class="wp-image-59291" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/11/AI-and-encryption-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/11/AI-and-encryption-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/11/AI-and-encryption-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/11/AI-and-encryption-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/11/AI-and-encryption-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
 &lt;/div&gt;
 
 
@@ -149,7 +197,7 @@
 
 
 &lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/11/Thoughtful-AI-DallE.jpg"&gt;&lt;img decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/11/Thoughtful-AI-DallE-1024x1024.jpg" alt="IMAGE: A thoughtful AI robot holds back a flurry of sales emails and discount offers, allowing a customer to work peacefully in a sunlit office." class="wp-image-59287" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/11/Thoughtful-AI-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/11/Thoughtful-AI-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/11/Thoughtful-AI-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/11/Thoughtful-AI-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/11/Thoughtful-AI-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/11/Thoughtful-AI-DallE.jpg"&gt;&lt;img loading="lazy" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/11/Thoughtful-AI-DallE-1024x1024.jpg" alt="IMAGE: A thoughtful AI robot holds back a flurry of sales emails and discount offers, allowing a customer to work peacefully in a sunlit office." class="wp-image-59287" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/11/Thoughtful-AI-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/11/Thoughtful-AI-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/11/Thoughtful-AI-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/11/Thoughtful-AI-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/11/Thoughtful-AI-DallE.jpg 1254w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
 &lt;/div&gt;
 
 
@@ -626,134 +674,6 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;&lt;em&gt;In English on Medium, &amp;#8220;&lt;a href="https://medium.com/enrique-dans/end-to-end-encryption-meets-its-match-the-ai-agent-looking-over-your-shoulder-efb267f34d33?sk=da9731774284703d03e0838e42d73d6a" data-type="link" data-id="https://medium.com/enrique-dans/end-to-end-encryption-meets-its-match-the-ai-agent-looking-over-your-shoulder-efb267f34d33?sk=da9731774284703d03e0838e42d73d6a" target="_blank" rel="noopener"&gt;End-to-end encryption meets its match: the AI agent looking over your shoulder&lt;/a&gt;&amp;#8221; &lt;/em&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-</content>
-</entry>
-<entry>
-  <title>La inteligencia artificial empresarial después del transformer</title>
-  <link href="https://www.enriquedans.com/2026/11/la-inteligencia-artificial-empresarial-despues-del-transformer.html"/>
-  <id>https://www.enriquedans.com/2026/11/la-inteligencia-artificial-empresarial-despues-del-transformer.html#v1</id>
-  <published>2026-11-22T09:38:16+00:00</published>
-  <updated>2026-11-22T09:38:16+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://alvypender.github.io/feeds/posters/enriquedans_la-inteligencia-artificial-empresarial-despue.jpg"/>
-  <media:content url="https://alvypender.github.io/feeds/posters/enriquedans_la-inteligencia-artificial-empresarial-despue.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://alvypender.github.io/feeds/posters/enriquedans_la-inteligencia-artificial-empresarial-despue.jpg"/>
-  <webfeeds:featuredImage>https://alvypender.github.io/feeds/posters/enriquedans_la-inteligencia-artificial-empresarial-despue.jpg</webfeeds:featuredImage>
-  <summary>La primera ola transformó el trabajo individual. La segunda transformará las organizaciones Como profesor de innovación, hay una diapositiva específica que siempre incluyo en mis presentaciones cada vez que inicio una sesión sobre inteligencia artificial: un fragmento de la primera página del artículo “Attention Is All You Need“, publicado en 2017.</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/enriquedans_la-inteligencia-artificial-empresarial-despue.jpg" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-full"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/11/Attention-Is-All-You-Need-paper-cover.jpg"&gt;&lt;img loading="lazy" decoding="async" width="450" height="453" src="https://www.enriquedans.com/wp-content/uploads/2026/11/Attention-Is-All-You-Need-paper-cover.jpg" alt="IMAGE: A screen capture of the cover of the &amp;quot;Attention is all you need&amp;quot; paper" class="wp-image-59223" srcset="https://www.enriquedans.com/wp-content/uploads/2026/11/Attention-Is-All-You-Need-paper-cover.jpg 450w, https://www.enriquedans.com/wp-content/uploads/2026/11/Attention-Is-All-You-Need-paper-cover-298x300.jpg 298w, https://www.enriquedans.com/wp-content/uploads/2026/11/Attention-Is-All-You-Need-paper-cover-150x150.jpg 150w" sizes="auto, (max-width: 450px) 100vw, 450px" /&gt;&lt;/a&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-
-&lt;h3 class="wp-block-heading"&gt;La primera ola transformó el trabajo individual. La segunda transformará las organizaciones&lt;/h3&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Como profesor de innovación, hay una diapositiva específica que siempre incluyo en mis presentaciones cada vez que inicio una sesión sobre inteligencia artificial: un fragmento de la primera página del artículo &lt;em&gt;&amp;#8220;&lt;a href="https://arxiv.org/pdf/1706.03762" target="_blank" rel="noopener"&gt;Attention Is All You Need&lt;/a&gt;&amp;#8220;&lt;/em&gt;, publicado en 2017. Solo muestro un fragmento porque no pretendo para nada que los estudiantes lo lean&amp;#8230; por lo general, evito recurrir a muchos artículos académicos cuando imparto clases a alumnos de MBA o a directivos: suelen resultar tediosos, y este no es una excepción; además, no es precisamente fácil de leer. Sin embargo, es un documento histórico: redactado por ocho investigadores de Google, define la arquitectura &amp;#8220;&lt;a href="https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/" target="_blank" rel="noopener"&gt;Transformer&lt;/a&gt;&amp;#8221; que, entre otras cosas, se convirtió en la base de GPT y de gran parte de la oleada de inteligencia artificial generativa que le siguió. El resto, como suele decirse, es historia. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El Transformer no fue solo una arquitectura de modelo exitosa; representó, además, una ruptura arquitectónica de gran calado. El avance de 2017 permitió reorganizar por completo la computación en torno al mecanismo de &amp;#8220;autoatención&amp;#8221; (&lt;em&gt;self-attention&lt;/em&gt;), eliminando la recurrencia y facilitando enormemente el entrenamiento en paralelo. Al hacerlo, &lt;a href="https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/" target="_blank" rel="noopener"&gt;no se limitó a ampliar lo que ya existía, sino que transformó radicalmente la propia arquitectura&lt;/a&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;En 2017, Google entendió la tecnología, pero subestimó la categoría que podía llegar a crear. No ignoró el Transformer —de hecho, integró esta arquitectura en productos como Google Translate y el buscador—, pero no supo convertir su propio hallazgo en el producto que definiría la siguiente era. OpenAI, fundada dos años antes de la publicación del artículo, supo ver su potencial a mayor escala y desarrolló GPT —y, posteriormente, ChatGPT— basándose en él. Por su parte, los ocho autores terminaron abandonando Google: siete de ellos se convirtieron en fundadores de otras empresas y uno se unió a OpenAI. En este contexto, el término &amp;#8220;momento Transformer&amp;#8221; se refiere a un principio organizador cuya importancia, a largo plazo, supera con creces su aplicación inicial. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-
-
-
-&lt;h3 class="wp-block-heading"&gt;¿Dar más capacidades a un trabajador artificial o hacer inteligente una organización? &lt;/h3&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Llevo &lt;a href="https://www.enriquedans.com/2026/05/el-emperador-esta-desnudo-los-llm-nunca-fueron-disenados-para-dirigir-una-empresa.html" target="_blank" rel="noopener"&gt;mucho tiempo insistiendo en esto&lt;/a&gt;: un individuo —ya sea humano o artificial— puede realizar tareas; sin embargo, una empresa, además de eso, debe mantener un estado, coordinar capacidades especializadas, ejercer autoridad, recordar resultados y adaptarse a lo largo del tiempo. En este sentido, los modelos &lt;em&gt;transformer&lt;/em&gt; han proporcionado la base arquitectónica para lograr avances extraordinarios en las capacidades a nivel de modelo y de tarea. No obstante, existe todavía una brecha considerable hasta alcanzar un nivel de desempeño propio de una organización empresarial.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;En una encuesta de McKinsey de 2026, &lt;a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" target="_blank" rel="noopener"&gt;el 80 % de los encuestados señaló una mejora en la productividad individual, pero solo el 37 % indicó una contribución positiva al EBIT (beneficio antes de intereses e impuestos) de la empresa&lt;/a&gt;, sin diferencias significativas respecto al año anterior. Esto pone de manifiesto la distancia que existe entre el aumento de las capacidades individuales y la obtención de resultados organizacionales. McKinsey señala, además, que las empresas con mejor desempeño suelen ser aquellas que rediseñan sus flujos de trabajo, en lugar de limitarse a integrar la inteligencia artificial en los procesos ya existentes.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;En la práctica, el punto de partida actual del sector parece ser el «agente». &lt;a href="https://www.anthropic.com/research/building-effective-agents" target="_blank" rel="noopener"&gt;Anthropic, por ejemplo, parte explícitamente del concepto de &amp;#8220;LLM aumentado&amp;#8221;&lt;/a&gt; —un modelo dotado de mecanismos de recuperación de información, herramientas y memoria—, mientras que &lt;a href="https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns" target="_blank" rel="noopener"&gt;Microsoft propone diversos patrones multiagente, como los de ejecución secuencial o concurrente, chats grupales o transferencia de tareas entre agentes&lt;/a&gt;. Aunque se trata de técnicas útiles, casi todas parten de la figura de un &amp;#8220;trabajador artificial&amp;#8221; y se plantean cómo conectarlo con otros trabajadores. ¿Es la coordinación de agentes lo mismo que diseñar una organización inteligente? En mi modesta opinión, son conceptos completamente distintos.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-
-
-
-&lt;h3 class="wp-block-heading"&gt;La proliferación de patrones es la prueba de una base inestable.&lt;/h3&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El problema no es solo la variedad: lo que falla es que cada implementación, cada proyecto basado en agentes, reconstruye una y otra vez las mismas capacidades subyacentes (identidad, permisos, estado, políticas, evidencias, recuperación y aprendizaje), debido a la ausencia de una base común.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Si observamos las previsiones de Gartner, estas indican que &lt;a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"&gt;más del 40 % de los proyectos basados ​​en agentes serán cancelados antes de finales de 2027&lt;/a&gt;, ya sea por sus costes, por una propuesta de valor poco clara o por controles de riesgo inadecuados. Esto refuerza la idea de que la capacidad de los modelos, por sí sola, resulta insuficiente. Asimismo, Gartner recomienda explícitamente centrarse en la productividad empresarial global, en lugar de limitarse a potenciar tareas individuales.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;¿Cuál es, entonces, el verdadero problema? Dicho de forma sencilla: el agente no debería ser la unidad organizativa fundamental. El eje central debería ser, en cambio, un sistema organizativo persistente orientado a objetivos. Si bien los modelos y los agentes pueden aportar capacidad de razonamiento o ejecución, es el sistema a nivel empresarial el que gestiona la representación del negocio, su estado operativo, sus objetivos, sus restricciones, su autoridad y su experiencia acumulada.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Para que una arquitectura de este tipo funcione correctamente en una organización, debe contar con un estado organizativo persistente; objetos, relaciones y acciones permitidas definidos formalmente; objetivos y criterios de compensación (&lt;em&gt;trade-offs&lt;/em&gt;); mecanismos de autorización deterministas independientes del modelo; agentes y credenciales efímeros; protocolos de escalado; y un registro de solo adición (&lt;em&gt;append-only&lt;/em&gt;) que vincule la intención, la acción y el resultado. Las &lt;a href="https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems" target="_blank" rel="noopener"&gt;directrices recientes del NIST&lt;/a&gt; respaldan firmemente la separación arquitectónica entre el razonamiento y las políticas, las decisiones de acceso deterministas y el uso de evidencias inmutables. Y la &lt;a href="https://learn.microsoft.com/en-us/startups/build/identity-management/enterprise-readiness-ai-agent-identity" target="_blank" rel="noopener"&gt;arquitectura de referencia de Microsoft&lt;/a&gt; también separa el entorno de ejecución de los agentes, la capa de políticas, las herramientas, los sistemas de registro y los mecanismos de auditoría. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-
-
-
-&lt;h3 class="wp-block-heading"&gt;¿Cuál debería ser el criterio para determinar si algo es un verdadero avance arquitectónico?&lt;/h3&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Por tanto, la prueba de un avance real no debería consistir en si un sistema supera a un agente en una determinada métrica de referencia. Un avance genuino debería simplificar considerablemente la gestión de varios problemas aparentemente independientes —coordinación, gobernanza, memoria, capacidad de sustitución, rendición de cuentas y aprendizaje continuo—, al abordarlos mediante un mismo diseño subyacente.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Google inventó el modelo Transformer y desplegó con éxito sus derivados, como &lt;a href="https://blog.google/products-and-platforms/products/search/search-language-understanding-bert/"&gt;BERT&lt;/a&gt;. Sin embargo, no logró capitalizar el momento clave para el mercado de consumo tal como lo hizo OpenAI. Quizás esto se debió a la incertidumbre sobre el impacto de esta tecnología en su modelo de negocio —un fenómeno similar al descrito por &lt;a href="https://en.wikipedia.org/wiki/Clayton_Christensen" target="_blank" rel="noopener"&gt;Clayton Christensen&lt;/a&gt; en &lt;em&gt;&amp;#8220;&lt;a href="https://en.wikipedia.org/wiki/The_Innovator's_Dilemma"&gt;The Innovator&amp;#8217;s Dilemma&lt;/a&gt;&amp;#8220;&lt;/em&gt;: los LLM resultaban mucho más costosos de ejecutar para las búsquedas web, ofrecían respuestas completas que desincentivaban a los usuarios a hacer clic en los anuncios y, en ocasiones, generaban alucinaciones, lo que ponía en riesgo la confianza en sus resultados, una confianza que a Google le había costado décadas construir.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Más tarde, &lt;a href="https://www.enriquedans.com/2023/02/y-google-defraudo.html" target="_blank" rel="noopener"&gt;la apresurada respuesta de Alphabet con Bard derivó en errores&lt;/a&gt; y en &lt;a href="https://www.investing.com/news/stock-market-news/google-ai-chatbot-bard-offers-inaccurate-information-in-company-ad-2998343" target="_blank" rel="noopener"&gt;una pérdida de valor de mercado de aproximadamente 100.000 millones de dólares en febrero de 2023&lt;/a&gt;. Como podemos observar, el liderazgo en investigación no se traduce automáticamente en un liderazgo en productos o categorías. Aunque Google ha mejorado notablemente desde entonces y ha superado a otros competidores en diversas ocasiones, en aquel momento dejó escapar la oportunidad de aprovechar lo que podría haber sido una clara ventaja de pionero.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Cuando Larry Page y Sergey Brin presentaron PageRank, intentaron licenciar su tecnología a varias empresas que, por aquel entonces, eran los gigantes de Internet. &lt;a href="https://www.sfgate.com/news/article/Mining-gold-in-the-ivory-tower-How-U-S-2729622.php" target="_blank" rel="noopener"&gt;Yahoo! ni siquiera aceptó reunirse con ellos; Excite, por su parte, cuestionó el valor comercial de PageRank y rechazó la licencia&lt;/a&gt;. Estas empresas consolidadas evaluaron una ventaja tecnológica desconocida como si fuera simplemente otra tecnología de búsqueda —cuyo valor, además, ponían en duda— y optaron por seguir con lo que sabían que les funcionaba&amp;#8230; hasta que dejó de hacerlo. Una vez más: el resto, como suele decirse, es historia.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;¿Reconocerán los líderes actuales de la inteligencia artificial a la «inteligencia organizacional» como una nueva categoría? ¿O la descartarán porque sus primeras implementaciones parecen más limitadas que la arquitectura final a la que aspiran? Al insistir en situar al LLM en el centro de todo, están cometiendo el mismo error que estos gigantes de internet cometieron con Google —y un error similar, al interpretar mal la categoría, al igual que ocurrió con Google y el modelo Transformer—. Poner al LLM o al agente en el centro conlleva el riesgo de optimizar el paradigma anterior en lugar de descubrir el siguiente.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El actual paradigma centrado en los agentes deja un vacío arquitectónico claramente identificable. Quien proporcione el principio organizador de la inteligencia a escala organizacional tendrá la oportunidad de transformar por completo el sector. Y esa arquitectura, que hoy falta, no será necesariamente construida por el actual líder en modelos de inteligencia artificial.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;La única incógnita es si los líderes actuales de la inteligencia artificial sabrán reconocer ese momento o si, por el contrario, brindarán a otra empresa la oportunidad de definirlo en su lugar.&lt;/p&gt;
-
-
-
-&lt;hr class="wp-block-separator has-alpha-channel-opacity"/&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;(This article was &lt;a href="https://www.fastcompany.com/91634049/enterprise-ai-waiting-transformer-moment" target="_blank" rel="noopener"&gt;previously published on Fast Company&lt;/a&gt;)&lt;br /&gt;&lt;/em&gt;&lt;/p&gt;
 
 
 

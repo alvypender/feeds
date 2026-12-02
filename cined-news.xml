@@ -3,7 +3,355 @@
 <title>News | CineD – Completo</title>
 <link href="https://www.cined.com/news/"/>
 <id>https://www.cined.com/news/</id>
-<updated>2026-12-01T16:08:00+00:00</updated>
+<updated>2026-12-02T13:48:04+00:00</updated>
+<entry>
+  <title>DaVinci Resolve 21.2.1 Released – Blackmagic Ambisonic Microphone Support, 2,048 Audio Buses and Panasonic V-Log for RW2</title>
+  <link href="https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2/"/>
+  <id>https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2/</id>
+  <published>2026-12-02T13:48:04+00:00</published>
+  <updated>2026-12-02T13:48:04+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/davinci-resolve-21-2-1-fairlight-3d-panner-featured.jpg"/>
+  <media:content url="https://www.cined.com/content/uploads/2026/12/davinci-resolve-21-2-1-fairlight-3d-panner-featured.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/davinci-resolve-21-2-1-fairlight-3d-panner-featured.jpg"/>
+  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/davinci-resolve-21-2-1-fairlight-3d-panner-featured.jpg</webfeeds:featuredImage>
+  <summary>Blackmagic Design has released DaVinci Resolve 21.2.1, a point update that prepares the software for the Blackmagic Ambisonic Microphone. Both editions now handle up to 2,048 audio bus channels and read Panasonic V-Gamut and V-Log in RW2 raw stills. DaVinci Resolve Studio also ad</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/davinci-resolve-21-2-1-fairlight-3d-panner-featured.jpg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
+&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;Blackmagic Design has released DaVinci Resolve 21.2.1, a point update that prepares the software for the Blackmagic Ambisonic Microphone. Both editions now handle up to 2,048 audio bus channels and read Panasonic V-Gamut and V-Log in RW2 raw stills. DaVinci Resolve Studio also adds 6th and 7th order ambisonics and extends the AI assistant integration through MCP.&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;DaVinci Resolve 21.2.1, DaVinci Resolve Studio 21.2.1 and Fusion Studio 21.2.1 are free updates for macOS, Windows, Windows for Arm and Linux. The release notes are dated November 30, 2026, and Blackmagic put the downloads on its support page on December 2. The update arrives less than a month after &lt;a href="https://www.cined.com/davinci-resolve-21-2-released-proled-xdr-touch-support-gen-6-color-science-luts-up-to-5x-faster-rendering-on-m5-pro-and-m5-max/" target="_blank" rel="noopener"&gt;DaVinci Resolve 21.2&lt;/a&gt;, which added support for the touch screen MacBook Pro with PROLED XDR display and Generation 6 color science LUTs. Most of the 21.2.1 changes affect the Fairlight page, and the free version gets a shorter list than Studio.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img fetchpriority="high" decoding="async" width="1920" height="1080" class="wp-image-447146" src="https://www.cined.com/content/uploads/2026/11/blackmagic-ambisonic-microphone-product.jpg" alt="Blackmagic Ambisonic Microphone with its mount and USB-C cable" srcset="https://www.cined.com/content/uploads/2026/11/blackmagic-ambisonic-microphone-product.jpg 1920w, https://www.cined.com/content/uploads/2026/11/blackmagic-ambisonic-microphone-product-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/blackmagic-ambisonic-microphone-product-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/blackmagic-ambisonic-microphone-product-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/blackmagic-ambisonic-microphone-product-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/blackmagic-ambisonic-microphone-product-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/blackmagic-ambisonic-microphone-product-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/blackmagic-ambisonic-microphone-product-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/blackmagic-ambisonic-microphone-product-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Blackmagic Ambisonic Microphone with the Blackmagic Ambisonic Microphone Mount. Image credit: Blackmagic Design&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Ambisonic microphone support in Studio&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The headline item is &amp;#8220;Support for Blackmagic Ambisonic Microphone.&amp;#8221; We reported on the &lt;a href="https://www.cined.com/blackmagic-ambisonic-microphone-announced-7th-order-ambisonics-108-mems-microphones-single-usb-c-cable/" target="_blank" rel="noopener"&gt;Blackmagic Ambisonic Microphone&lt;/a&gt; when it was announced in November. It has 108 MEMS capsules, encodes 7th order ambisonics internally and sends the 64-channel signal over one USB-C cable to the URSA Cine Immersive, to a computer that runs Fairlight Live, or to an iPhone with the Blackmagic Camera app. Until now, Blackmagic had only named those three hosts and its own Ambisonic Recorder app for macOS. With 21.2.1, the Fairlight page in Resolve Studio is the post-production end of that chain.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Studio now also supports 6th order (6OA, 49 channels) and 7th order (7OA, 64 channels) ambisonics, and it reads higher order ambisonics in CAF files. In the media pool, source previews of ambisonic clips now play the omni channel, so you hear a usable mono signal when you scrub through a bin of 64-channel recordings. Two fixes address iPhone spatial audio: such clips no longer import as four mono tracks, and track mute now works with them. Blackmagic does not say which ambisonic formats were supported before this release. According to the readme of the free version, surround sound and immersive audio stay Studio features.&lt;/p&gt;
+
+
+&lt;!-- wp:embed/video --&gt;
+&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;div class="wp-block-embed__wrapper"&gt;
+&lt;iframe title="Introducing Blackmagic Ambisonic Microphone" width="500" height="281" src="https://www.youtube-nocookie.com/embed/JDptvYR65lI?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;
+&lt;/div&gt;&lt;/figure&gt;
+&lt;!-- /wp:embed/video --&gt;
+
+
+&lt;h2 class="wp-block-heading"&gt;2,048 audio buses in both versions&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Both the free version and Studio now support up to 2,048 audio bus channels. The number refers to channels, not to buses, and a single 7th order ambisonic bus already uses 64 of them. Blackmagic does not give the previous limit in the release notes. For large immersive mixes with several ambisonic stems, object beds and stereo or 5.1 deliverables in one project, the higher channel count gives more room in the FlexBus structure.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" class="wp-image-450459" src="https://www.cined.com/content/uploads/2026/12/davinci-resolve-21-2-1-fairlight-bus-assign.jpg" alt="Fairlight page in DaVinci Resolve with main, submix and bus assignments for sound effects tracks" srcset="https://www.cined.com/content/uploads/2026/12/davinci-resolve-21-2-1-fairlight-bus-assign.jpg 1920w, https://www.cined.com/content/uploads/2026/12/davinci-resolve-21-2-1-fairlight-bus-assign-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/davinci-resolve-21-2-1-fairlight-bus-assign-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/davinci-resolve-21-2-1-fairlight-bus-assign-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/davinci-resolve-21-2-1-fairlight-bus-assign-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/davinci-resolve-21-2-1-fairlight-bus-assign-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/davinci-resolve-21-2-1-fairlight-bus-assign-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/davinci-resolve-21-2-1-fairlight-bus-assign-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/davinci-resolve-21-2-1-fairlight-bus-assign-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Bus assignments on the Fairlight page in DaVinci Resolve. Image credit: Blackmagic Design&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Other audio changes apply to both versions. A new app menu action adds an audio volume keyframe. Auto Sync Audio now works with paired mono left and right files, and ripple delete silence works correctly when transitions overlap the silent parts. Blackmagic also fixed problems with clip EQ in combination with other clip effects, audio issues in media managed timelines, several ASIO problems on Windows and voiceover recording with some USB headsets on Windows. In Studio, the Music Editor can now retime very short clips.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Panasonic V-Log for RW2 stills&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Resolve 21 added the Photo page and &lt;a href="https://www.cined.com/davinci-resolve-21-final-release-now-available-new-photo-page-expanded-ai-toolset-krokodove-in-fusion-and-wide-raw-support/" target="_blank" rel="noopener"&gt;wide raw still support&lt;/a&gt;. Version 21.2.1 adds Panasonic V-Gamut and V-Log for RW2 images, the raw still format of LUMIX cameras. The release notes say nothing more, but the change should let you decode RW2 files into the same color space and gamma as V-Log video, so stills and footage from one LUMIX shoot can share a grade or a V-Log LUT. Resolve FX also get small fixes: the global defocus control in Lens Flare works again, Glow now behaves with non-square pixel aspect ratios, and Detail Recovery has an improved slider range.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;AI assistant, IMF and Fusion&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Resolve Studio 21.1 introduced a native MCP server that lets AI assistants such as Claude control a project with plain-language instructions, as we described in our &lt;a href="https://www.cined.com/davinci-resolve-21-1-released-ai-assistant-integration-via-mcp-individual-hdr-trims-and-python-scripting-moves-to-studio/" target="_blank" rel="noopener"&gt;Resolve 21.1 article&lt;/a&gt;. The 21.2.1 readme lists one line on it: &amp;#8220;AI Assistant MCP supports skills and deeper integrations.&amp;#8221; The summary on the Blackmagic download page goes further and says the update &amp;#8220;expands AI assistant support for transcription, silence removal, clip organization and timeline rendering.&amp;#8221; Blackmagic gives no detail on how skills work in Resolve or which commands are new. Studio also gets &amp;#8220;multiple scripting API improvements&amp;#8221;.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" class="wp-image-438495" src="https://www.cined.com/content/uploads/2026/09/DaVinci-21.1-01.jpg" alt="DaVinci Resolve Studio Edit page with an AI assistant panel connected through MCP" srcset="https://www.cined.com/content/uploads/2026/09/DaVinci-21.1-01.jpg 1920w, https://www.cined.com/content/uploads/2026/09/DaVinci-21.1-01-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/09/DaVinci-21.1-01-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/09/DaVinci-21.1-01-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/09/DaVinci-21.1-01-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/09/DaVinci-21.1-01-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/09/DaVinci-21.1-01-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/09/DaVinci-21.1-01-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/09/DaVinci-21.1-01-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;An AI assistant connected to DaVinci Resolve Studio through the MCP server, shown here in version 21.1. Image credit: Blackmagic Design&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;For mastering, Studio now supports vertical timelines with Dolby Vision for IMF workflows, and it fixes HDR Vivid issues with IMF supplemental packages. Other Studio fixes cover rendering Magic Mask in place on keyframed nodes and a Film Look Creator flicker issue on the Fusion page. Both versions get fixes for power windows that stayed after pasting grades, HDR10 brightness metadata in HEVC renders, SRT exports, KeyKode in data burn-in, wrong frame rates when capturing above HD, and RED clips that uploaded to Blackmagic Cloud again after a relaunch. Smart bins and filters now also find clips that use Super Scale.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The standalone &lt;a href="https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba" target="_blank" rel="noopener"&gt;Fusion Studio 21.2.1&lt;/a&gt; fixes Text+ multithread rendering and underlines, OpenPBR metal materials that rendered black areas, multilayer EXR exports with embedded timecode and Film Look Creator flicker presets. It also adds tool scripting reference documentation in the Developer folder and font metrics scripting APIs. The download page summary also says the update &amp;#8220;reduces memory usage in large 3D scenes&amp;#8221;, a point that the readme does not list separately.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Before you install&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The project library note from earlier 21.x versions still applies. Libraries stay compatible with DaVinci Resolve 20.3.2, but a project that you create or open in 21.2.1 no longer opens in 20.3.2, so Blackmagic recommends a full library backup and individual project backups. System requirements are macOS 15 Sequoia or later on Apple silicon, Windows 10 Creators Update, Windows 11 for Arm on Snapdragon X Elite or NVIDIA RTX Spark, and Rocky Linux 8.6. For Studio, Blackmagic lists at least 16 GB of memory (16 GB of VRAM on Windows and Linux) for the advanced AI tools.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;If you want to learn Resolve from the ground up, our MZed course &lt;a href="https://www.mzed.com/courses/the-definitive-guide-to-davinci-resolve?tap_a=17272-420962&amp;amp;tap_s=10607075-b39769&amp;amp;utm_source=cined&amp;amp;utm_medium=article&amp;amp;utm_campaign=davinci-resolve-21-2-1-released" target="_blank" rel="noopener"&gt;The Definitive Guide to DaVinci Resolve&lt;/a&gt; covers editing, color, Fusion and Fairlight audio.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Price and availability&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;DaVinci Resolve 21.2.1, DaVinci Resolve Studio 21.2.1 and Fusion Studio 21.2.1 are available now from the &lt;a href="https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion" target="_blank" rel="noopener"&gt;Blackmagic Design support center&lt;/a&gt;. The release notes are available for the &lt;a href="https://www.blackmagicdesign.com/support/readme/41b257c64a734eef8e37cddfcde55377" target="_blank" rel="noopener"&gt;free version&lt;/a&gt; and for &lt;a href="https://www.blackmagicdesign.com/support/readme/26c0f3fee6c042a09b025c5d14accb01" target="_blank" rel="noopener"&gt;DaVinci Resolve Studio&lt;/a&gt;. The update is free for existing users. A DaVinci Resolve Studio license costs &lt;a href="https://www.bhphotovideo.com/c/product/1366318-REG/blackmagic_design_dv_resstud_davinci_resolve_stud_color.html/BI/7953/KBID/8488/" target="_blank" rel="noopener"&gt;$335 at B&amp;amp;H&lt;/a&gt;. CVP currently sells it at a promotional price of &lt;a href="https://cvp.com/product/blackmagic-bmd-dv-resstud-davinci-resolve?aff_id=101" target="_blank" rel="noopener"&gt;€219.95&lt;/a&gt; / &lt;a href="https://cvp.com/product/blackmagic-bmd-dv-resstud-davinci-resolve?aff_id=101" target="_blank" rel="noopener"&gt;£183.50&lt;/a&gt; before VAT. The Blackmagic Ambisonic Microphone is listed as &amp;#8220;coming soon&amp;#8221; at &lt;a href="https://www.bhphotovideo.com/c/product/2014906-REG/blackmagic_design_dvfl_adfqimm108_ambisonic_microphone.html/BI/7953/KBID/8488/" target="_blank" rel="noopener"&gt;$1,909 at B&amp;amp;H&lt;/a&gt;, and the kit with windshield and locking USB-C cable is &lt;a href="https://www.bhphotovideo.com/c/product/2014907-REG/blackmagic_design_dvfl_adfqimm108_kit_ambisonic_microphone_kit_with.html/BI/7953/KBID/8488/" target="_blank" rel="noopener"&gt;$2,405 at B&amp;amp;H&lt;/a&gt;. CVP does not list the microphone yet.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Do you plan to record and mix 7th order ambisonics in Resolve, or is immersive audio still outside your work? And have you tried the MCP AI assistant in Resolve Studio yet? Don&amp;#8217;t hesitate to let us know in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>FUJINON XF50-140mm F2.8 R LM OIS WR II Announced – 38% Lighter, Internal Zoom, 0.5m Close Focus</title>
+  <link href="https://www.cined.com/fujinon-xf50-140mm-f2-8-r-lm-ois-wr-ii-announced-38-lighter-internal-zoom-0-5m-close-focus/"/>
+  <id>https://www.cined.com/fujinon-xf50-140mm-f2-8-r-lm-ois-wr-ii-announced-38-lighter-internal-zoom-0-5m-close-focus/</id>
+  <published>2026-12-02T10:11:22+00:00</published>
+  <updated>2026-12-02T10:11:22+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-4.jpeg"/>
+  <media:content url="https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-4.jpeg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-4.jpeg"/>
+  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-4.jpeg</webfeeds:featuredImage>
+  <summary>FUJIFILM has announced the FUJINON XF50-140mm F2.8 R LM OIS WR II, the second generation of its constant-aperture telephoto zoom for X Series cameras. The new version is about 38% lighter and 40mm shorter than the original, keeps the internal zoom design, and adds a floating focu</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-4.jpeg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
+&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;FUJIFILM has announced the FUJINON XF50-140mm F2.8 R LM OIS WR II, the second generation of its constant-aperture telephoto zoom for X Series cameras. The new version is about 38% lighter and 40mm shorter than the original, keeps the internal zoom design, and adds a floating focus system, a much closer minimum focusing distance and an Aperture Click Switch for video work.&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The XF50-140mm II, as FUJIFILM abbreviates it, covers a 76-213mm full-frame equivalent range at a constant F2.8. It joins the company&amp;#8217;s Red Badge series, the flagship line of XF lenses, and FUJIFILM positions it for sports, wildlife, portraits, events and video. According to the company, the lens forms a compact professional F2.8 zoom pair together with the FUJINON XF16-55mm F2.8 R LM WR II. It is also the first FUJIFILM zoom lens with a floating focus system. Let&amp;#8217;s take a closer look.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img loading="lazy" decoding="async" width="900" height="506" src="https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-3-900x506.jpeg" alt="" class="wp-image-450338" srcset="https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-3-900x506.jpeg 900w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-3-300x169.jpeg 300w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-3-768x432.jpeg 768w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-3-340x190.jpeg 340w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-3-1536x864.jpeg 1536w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-3-460x259.jpeg 460w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-3-409x230.jpeg 409w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-3-1600x900.jpeg 1600w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-3.jpeg 1920w" sizes="auto, (max-width: 900px) 100vw, 900px" /&gt;&lt;figcaption class="wp-element-caption"&gt;FUJINON XF50-140mmF2.8 R LM OIS WR II. Image credit: FUJIFILM&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Smaller, lighter and without a tripod collar&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;According to FUJIFILM, the new lens is approximately 38% lighter and 40mm (1.6in) shorter than its predecessor. It weighs 615g (1.4 lb) and measures 78.3 x 135.5mm (3.1 x 5.3in) in diameter and length. The zoom is internal, so the physical length of the lens stays the same across the whole focal range. FUJIFILM says this design also reduces changes in the center of gravity while zooming, which is relevant for gimbal operators and for handheld work, where a lens that extends moves the balance point of the rig.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Because of the lower weight, FUJIFILM no longer supplies a tripod collar with the lens. The company presents this as a step toward lighter, on-the-go use. The press material states that a tripod collar is not included with the product and does not mention an optional one. In the box, buyers get the FLCP-72 II front cap, the RLCP-001 rear cap, a lens hood and a lens wrapping cloth.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img loading="lazy" decoding="async" width="900" height="506" src="https://www.cined.com/content/uploads/2026/12/Size-comparison-original-XF50-140mm-right-and-XF50-140mm-II-left.-900x506-1.jpeg" alt="" class="wp-image-450524" srcset="https://www.cined.com/content/uploads/2026/12/Size-comparison-original-XF50-140mm-right-and-XF50-140mm-II-left.-900x506-1.jpeg 900w, https://www.cined.com/content/uploads/2026/12/Size-comparison-original-XF50-140mm-right-and-XF50-140mm-II-left.-768x432-1.jpeg 768w, https://www.cined.com/content/uploads/2026/12/Size-comparison-original-XF50-140mm-right-and-XF50-140mm-II-left.-1536x864-1.jpeg 1536w, https://www.cined.com/content/uploads/2026/12/Size-comparison-original-XF50-140mm-right-and-XF50-140mm-II-left.-300x169-1.jpeg 300w, https://www.cined.com/content/uploads/2026/12/Size-comparison-original-XF50-140mm-right-and-XF50-140mm-II-left.-340x190-1.jpeg 340w, https://www.cined.com/content/uploads/2026/12/Size-comparison-original-XF50-140mm-right-and-XF50-140mm-II-left.-460x259-1.jpeg 460w, https://www.cined.com/content/uploads/2026/12/Size-comparison-original-XF50-140mm-right-and-XF50-140mm-II-left.-409x230-1.jpeg 409w, https://www.cined.com/content/uploads/2026/12/Size-comparison-original-XF50-140mm-right-and-XF50-140mm-II-left.-1600x900-1.jpeg 1600w, https://www.cined.com/content/uploads/2026/12/Size-comparison-original-XF50-140mm-right-and-XF50-140mm-II-left.-.jpeg 1920w" sizes="auto, (max-width: 900px) 100vw, 900px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Size comparison, original XF50-140mm (right) and XF50-140mm II (left). Image credit: FUJIFILM&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Optical design&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The optical formula has 18 elements in 13 groups, including four aspherical elements, two Super ED elements and two ED elements. FUJIFILM says these suppress chromatic aberration and keep resolving performance high throughout the zoom range. The company also credits its aspherical lens processing for high resolution and smooth bokeh, while it allowed a more compact optical design. The angle of view runs from 31.7° to 11.6°.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The aperture ranges from F2.8 to F22 in 1/3 EV steps (19 stops in total). The diaphragm has 11 blades with a rounded opening. The lens has a weather-resistant construction, takes 72mm filters and is compatible with the FUJINON XF1.4X TC WR and XF2X TC WR teleconverters.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;First FUJIFILM zoom with floating focus&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The XF50-140mm II is the first FUJIFILM zoom lens with a floating focus system. Two focus groups move together to control aberrations at different focusing distances. As a result, the minimum focusing distance drops from 1m (3.3ft) on the original lens to 0.5m (19.7in) on the new version.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;At the telephoto end, the maximum magnification increases to 0.29x, which equals 0.44x in 35mm format. FUJIFILM says this gives more flexibility for small subjects and details. For event and wedding shooters, it means close-ups of details such as rings, hands, or props are possible without a change of lens.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img loading="lazy" decoding="async" width="900" height="506" src="https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-2-900x506.jpeg" alt="" class="wp-image-450346" srcset="https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-2-900x506.jpeg 900w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-2-300x169.jpeg 300w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-2-768x432.jpeg 768w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-2-340x190.jpeg 340w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-2-1536x864.jpeg 1536w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-2-460x259.jpeg 460w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-2-409x230.jpeg 409w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-2-1600x900.jpeg 1600w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-2.jpeg 1920w" sizes="auto, (max-width: 900px) 100vw, 900px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Image credit: FUJIFILM&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;What changes for video shooters?&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;FUJIFILM describes the video improvements as one of the main points of the update. The new Aperture Click Switch turns the click stops of the aperture ring on or off. With the switch set to OFF, click sounds and vibrations are suppressed and the aperture changes smoothly, which the company compares to the behavior of a cinema lens. This allows exposure changes during a take without audible steps on the camera microphone.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The Optical Image Stabilization gives up to 5.5 stops of benefit, according to FUJIFILM. Together with the internal zoom and the lower weight, this supports handheld shooting and gimbal use when a tripod is not practical. The press material does not give information about focus breathing or about the autofocus drive, so these points remain open until the lens can be tested.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img loading="lazy" decoding="async" width="900" height="506" src="https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-900x506.jpeg" alt="" class="wp-image-450350" srcset="https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-900x506.jpeg 900w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-300x169.jpeg 300w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-768x432.jpeg 768w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-340x190.jpeg 340w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-1536x864.jpeg 1536w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-460x259.jpeg 460w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-409x230.jpeg 409w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-1600x900.jpeg 1600w, https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II.jpeg 1920w" sizes="auto, (max-width: 900px) 100vw, 900px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Image credit: FUJIFILM&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Price and availability&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The FUJINON XF50-140mmF2.8 R LM OIS WR II is scheduled to be available in February 2027. The manufacturer&amp;#8217;s suggested retail price is $1,799.95 in the US and CA$2,299.99 in Canada. More details are on the &lt;a href="https://www.fujifilm-x.com/en-us/products/lenses/xf50-140mmf28-r-lm-ois-wr-ii/" target="_blank" rel="noopener"&gt;FUJIFILM XF50-140mm II product page&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Would a lighter XF50-140mm without a tripod collar change the way you pack an X Series kit for events or documentary work? Let us know in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>FUJIFILM X-T6 Announced – 40.2MP X-Trans CMOS 6 HR, 8K/30p, 8-Stop IBIS, and New FORTE CHROME Film Simulation</title>
+  <link href="https://www.cined.com/fujifilm-x-t6-announced-40-2mp-x-trans-cmos-6-hr-8k-30p-8-stop-ibis-and-new-forte-chrome-film-simulation/"/>
+  <id>https://www.cined.com/fujifilm-x-t6-announced-40-2mp-x-trans-cmos-6-hr-8k-30p-8-stop-ibis-and-new-forte-chrome-film-simulation/</id>
+  <published>2026-12-02T10:02:54+00:00</published>
+  <updated>2026-12-02T10:02:54+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-4.jpeg"/>
+  <media:content url="https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-4.jpeg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-4.jpeg"/>
+  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-4.jpeg</webfeeds:featuredImage>
+  <summary>FUJIFILM has announced the X-T6, the first camera of the sixth generation of its X Series. It combines a new 40.2MP back-illuminated X-Trans CMOS 6 HR sensor with the X-Processor 6, records 8K/30p 4:2:2 10-bit video with F-Log and F-Log2, and offers in-body image stabilization ra</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-4.jpeg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;FUJIFILM has announced the X-T6, the first camera of the sixth generation of its X Series. It combines a new 40.2MP back-illuminated X-Trans CMOS 6 HR sensor with the X-Processor 6, records 8K/30p 4:2:2 10-bit video with F-Log and F-Log2, and offers in-body image stabilization rated at up to 8.0 stops. The redesigned top-plate dials, a new high-capacity battery and much brighter screens complete the update.&lt;/strong&gt; (Our first look review and sample footage can be found &lt;a href="https://www.cined.com/fujifilm-x-t6-first-look-and-sample-footage/" target="_blank" rel="noreferrer noopener"&gt;here&lt;/a&gt;)&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The X-T series is FUJIFILM&amp;#8217;s line of APS-C cameras with dedicated analog dials on the top plate, and the X-T6 follows the X-T5. FUJIFILM targets photographers and creatives who want tactile controls, solid handling, and high image quality. Most of the press material is about stills, but the camera also brings 8K video and F-Log2. Let&amp;#8217;s take a closer look at what the new sensor and processor bring, and what they mean for video shooters.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img loading="lazy" decoding="async" width="900" height="506" src="https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-5-900x506.jpeg" alt="" class="wp-image-450313" srcset="https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-5-900x506.jpeg 900w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-5-300x169.jpeg 300w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-5-768x432.jpeg 768w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-5-340x190.jpeg 340w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-5-1536x864.jpeg 1536w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-5-460x259.jpeg 460w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-5-409x230.jpeg 409w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-5-1600x900.jpeg 1600w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-5.jpeg 1920w" sizes="auto, (max-width: 900px) 100vw, 900px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Caption: FUJIFILM X-T6. Image credit: FUJIFILM]&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;X-Trans CMOS 6 HR sensor and X-Processor 6&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The new APS-C sensor (23.5 x 15.7mm) has approximately 40.2 million pixels and produces still images of 7,728 x 5,152 pixels. FUJIFILM says it keeps the image quality of the X-Trans CMOS 5 HR sensor in the X-T5. The main change is in the phase-detection pixels. The X-Trans CMOS 5 HR uses green pixels for phase detection, while the new sensor uses highly sensitive white pixels, which react to red and blue light as well as green. According to FUJIFILM, this improves low-light phase-detection AF performance by one stop and reduces AF hunting in low light and low contrast.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The X-Processor 6 is approximately 20% faster than the X-Processor 5. For deep-learning models, FUJIFILM quotes approximately 100x higher computational performance than the previous processor. The company uses this capacity for the new subject detection, noise reduction and dynamic range functions. The ISO range is ISO 125 to 12800 in 1/3 steps.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;8K/30p, 10-bit 4:2:2 and F-Log2&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;For video, the X-T6 records up to 8K (7,680 x 4,320, 16:9) at 29.97p. Both F-Log and F-Log2 are available. FUJIFILM presents this as higher-resolution video and more flexibility in post-production compared with the X-T5 and other X Series models. Exposure compensation in movie mode is ±2.0EV in 1/3EV steps.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The highest recording quality is 8K in H.265 All-Intra 4:2:2 10-bit at 720Mbps. H.265 Long GOP is also available, in 4:2:0 or 4:2:2 and at different data rates. For 4K and Full HD recording, the camera also offers H.264 in different variants. An intraframe H.265 option at this bitrate is useful for editing, because each frame is encoded on its own and the files are lighter to decode than Long GOP footage at the same resolution.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;There is no 6K recording mode. For a RAW workflow, the X-T6 can output RAW video over HDMI to an external recorder. High-frame-rate recording is limited to Full HD, at up to 240fps, with 120fps also available. This is similar to the X-T5.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;8K uses the sensor without a crop, but it is limited to 29.97p. The 4K HQ mode is also limited to 29.97p. Standard 4K goes up to 60p with a slight crop. The available information does not list recording time limits.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img loading="lazy" decoding="async" width="900" height="506" src="https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-6-900x506.jpeg" alt="" class="wp-image-450309" srcset="https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-6-900x506.jpeg 900w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-6-300x169.jpeg 300w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-6-768x432.jpeg 768w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-6-340x190.jpeg 340w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-6-1536x864.jpeg 1536w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-6-460x259.jpeg 460w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-6-409x230.jpeg 409w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-6-1600x900.jpeg 1600w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-6.jpeg 1920w" sizes="auto, (max-width: 900px) 100vw, 900px" /&gt;&lt;figcaption class="wp-element-caption"&gt;FUJIFILM X-T6, rear view. Image credit: FUJIFILM]&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Autofocus with Distance Mapping&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;FUJIFILM says it has extensively refined the AF algorithm compared with the X-T5 and other X Series models. The aim is to reduce unintended focus shifts to subjects other than the intended one, and, together with the new sensor, to reduce AF hunting in low light and low contrast. The deep-learning subject detection is completely redesigned. According to FUJIFILM, it detects the intended subject more accurately when several subjects overlap in the frame, with fewer false detections.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The X-Processor 6 runs subject detection up to twice as often as the X-Processor 5, so the camera can track fast-moving subjects more continuously. The new Distance Mapping function uses deep learning to estimate the relative distances between foreground, subject and background in real time, based on the sensor image data. Because Distance Mapping works together with subject detection, the camera forms an AF area that follows the shape of the detected subject. FUJIFILM says this reduces focus jumps to the foreground or background, for example with birds and wildlife. A Distance Mapping Display setting shows the status of the function on screen.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;For video shooters, unwanted focus shifts to the foreground or background are often more visible than in stills, because they stay in the shot. The press material does not say if Distance Mapping and the new subject detection are available in movie mode, so this is a point to check in practice.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img loading="lazy" decoding="async" width="900" height="506" src="https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-3-900x506.jpeg" alt="" class="wp-image-450329" srcset="https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-3-900x506.jpeg 900w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-3-768x432.jpeg 768w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-3-300x169.jpeg 300w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-3-1536x864.jpeg 1536w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-3-340x190.jpeg 340w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-3-460x259.jpeg 460w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-3-409x230.jpeg 409w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-3-1600x900.jpeg 1600w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-3.jpeg 1920w" sizes="auto, (max-width: 900px) 100vw, 900px" /&gt;&lt;figcaption class="wp-element-caption"&gt;FUJIFILM X-T6. Dual SD card slots, mic in, headphones (USB-C) and micro HDMI connector. Credit: FUJIFILM&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Up to 8 stops of IBIS&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The five-axis in-body image stabilization gives up to 8.0 stops at the center of the frame and 7.5 stops at the periphery. FUJIFILM measured these values to the CIPA 2024 standard, with yaw, pitch and roll correction and the FUJINON XF35mmF1.4 R lens. The company names night scenes and street photography as typical uses. For handheld video, the press material does not describe a digital or electronic stabilization mode in addition to IBIS.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Noise reduction, dynamic range and FORTE CHROME&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The High ISO Noise Reduction function has a new IMAGE QUALITY PRIORITY setting. It uses a deep-learning algorithm and, according to FUJIFILM, reduces noise by approximately 1.5 stops compared with the X-T5 while it keeps sharpness. The new AREA OPTIMAL D RANGE setting divides the image into many small areas and calculates the optimal tone for each area. A separate AREA OPTIMAL D RANGE (Night) version makes night scenes brighter and clearer. All three functions are for still photography only. With IMAGE QUALITY PRIORITY on, image recording also takes longer.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The X-T6 also introduces FORTE CHROME, the 21st Film Simulation. FUJIFILM based it on FUJICHROME fortiaSP color reversal film. The company describes very high color saturation and well-defined tonal gradation, with more vivid color, deeper contrast and a more dramatic look than Velvia. Suggested subjects are landscapes and nature scenes such as cherry blossoms, sunsets and blue skies. The press material does not say whether FORTE CHROME is available in movie mode.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img loading="lazy" decoding="async" width="900" height="506" src="https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-2-900x506.jpeg" alt="" class="wp-image-450322" srcset="https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-2-900x506.jpeg 900w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-2-300x169.jpeg 300w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-2-768x432.jpeg 768w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-2-1536x864.jpeg 1536w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-2-340x190.jpeg 340w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-2-460x259.jpeg 460w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-2-409x230.jpeg 409w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-2-1600x900.jpeg 1600w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-2.jpeg 1920w" sizes="auto, (max-width: 900px) 100vw, 900px" /&gt;&lt;figcaption class="wp-element-caption"&gt;FUJIFILM X-T6 top plate with dials, black and silver versions. Credit: FUJIFILM&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Redesigned dials and new finishes&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The top-plate dials are redesigned. The lower dials are now integrated into the top plate, which FUJIFILM says gives a more solid look and makes the dials easier to operate from behind the camera. The internal structure of the dials is also new, for more precise settings and less operating noise, with a distinct click. The drive dial now has a lock, and the CH (high-speed continuous) position is at the end of the dial for quick access.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The X-T6 comes in silver and black. The black version has a new glossy semi-matte finish and black strap lugs, while the silver version keeps the finish of the current model. Other changes are a machined aluminum shutter button with an anodized finish, a new selector button design that integrates the MENU/OK button, and a new compact, circular eyecup. With the mechanical shutter, the camera shoots up to 15fps at full resolution. With the electronic shutter, it reaches up to 20fps with a 1.29x crop.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img loading="lazy" decoding="async" width="900" height="506" src="https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-7-900x506.jpeg" alt="" class="wp-image-450321" srcset="https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-7-900x506.jpeg 900w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-7-300x169.jpeg 300w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-7-768x432.jpeg 768w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-7-340x190.jpeg 340w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-7-1536x864.jpeg 1536w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-7-460x259.jpeg 460w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-7-409x230.jpeg 409w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-7-1600x900.jpeg 1600w, https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-7.jpeg 1920w" sizes="auto, (max-width: 900px) 100vw, 900px" /&gt;&lt;figcaption class="wp-element-caption"&gt;X-T6 back view. Image credit: FUJIFILM&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Brighter screens, battery and connections&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The EVF has a maximum luminance of 3,000 cd/m², and the rear LCD reaches 2,000 cd/m². FUJIFILM says this makes the LCD 2.8x and the EVF 3.7x brighter than on the X-T5, which helps in strong sunlight. The rear screen is a 3.0in, three-direction tilting touch LCD with approximately 1.84 million dots.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The new NP-W255 battery gives up to 770 frames per charge in Economy mode. It is compatible with all cameras that take the NP-W235, and it has a lighter gray color for easy identification. The X-T6 can also use the NP-W235. The camera weighs approximately 578g (1.27 lb) with battery and memory card and measures 129.5 x 91 x 62.9mm (5.01 x 3.58 x 2.48in), so its size is comparable to the current model.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Recording media are SD, SDHC and SDXC cards up to 2TB, with UHS-I, UHS-II and Video Speed Class V90 support. The press material does not mention CFexpress. Connections are a USB-C port with up to 10Gbps, Micro HDMI (Type D), a 3.5mm microphone input, a 2.5mm remote release port and a hot shoe. The specification sheet does not list a headphone output. Wireless connections are Bluetooth and Wi-Fi 6E. With the FUJIFILM XApp, the live view image on a phone now scales with the orientation of the device, and users can operate the camera body, change settings and take pictures while the live view shows on the phone.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Price and availability&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The FUJIFILM X-T6 is expected to be available in late December 2026, in black and silver. The manufacturer&amp;#8217;s suggested retail price for the body is $2,099.95 in the US and CA$2,729.99 in Canada. A kit with the FUJINON XF16-50mm F2.8-4.8 R LM WR lens costs $2,499.95 and CA$3,279.99. The press material does not include European or UK pricing. More details are on the &lt;a href="https://www.fujifilm-x.com/en-us/products/cameras/x-t6/" target="_blank" rel="noopener"&gt;FUJIFILM X-T6 product page&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Is 8K/30p with F-Log2 enough to make the X-T6 a serious B-camera for you? And do you prefer the dial-based X-T handling for video work? Let us know in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
   <title>Sony BURANO Firmware 4.0 Coming in 2027 – X-OCN ST, Multi Camera System Control, and OpenTrackIO</title>
   <link href="https://www.cined.com/sony-burano-firmware-4-0-coming-2027-x-ocn-st-multi-camera-system-opentrackio/"/>
@@ -1460,413 +1808,5 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Do you know which of your Adobe tools write a generative AI record into your files? Have you checked your images or clips with Adobe&amp;#8217;s Inspect tool yet? Let me know what you think in the comments below.&lt;/strong&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>Leitz Photographica Auction 49 – 220° Fisheye-Nikkor 6mm, One-Off Leica BOX Prototype and Lomo Anamorphics</title>
-  <link href="https://www.cined.com/leitz-photographica-auction-49-fisheye-nikkor-6mm-leica-box-prototype-lomo-anamorphic/"/>
-  <id>https://www.cined.com/leitz-photographica-auction-49-fisheye-nikkor-6mm-leica-box-prototype-lomo-anamorphic/</id>
-  <published>2026-11-27T17:08:41+00:00</published>
-  <updated>2026-11-27T17:08:41+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-f2-8-nikkormat-ft-leitz-auction-49-2.jpg"/>
-  <media:content url="https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-f2-8-nikkormat-ft-leitz-auction-49-2.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-f2-8-nikkormat-ft-leitz-auction-49-2.jpg"/>
-  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-f2-8-nikkormat-ft-leitz-auction-49-2.jpg</webfeeds:featuredImage>
-  <summary>Tomorrow, November 28, 2026, Leitz Photographica Auction holds its 49th camera auction in Wetzlar, Germany, with 514 lots in the catalog. For me, the most exciting lot is not a Leica: it is the legendary Fisheye-Nikkor 2.8/6mm with its 220° angle of view. Next to it, a one-off wo</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-f2-8-nikkormat-ft-leitz-auction-49-2.jpg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
-&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;Tomorrow, November 28, 2026, Leitz Photographica Auction holds its 49th camera auction in Wetzlar, Germany, with 514 lots in the catalog. For me, the most exciting lot is not a Leica: it is the legendary Fisheye-Nikkor 2.8/6mm with its 220° angle of view. Next to it, a one-off working Leica BOX prototype, a Soviet lunar camera, a set of Lomo anamorphic cine lenses and the Leica R6 that Sebastião Salgado took to the burning oil fields of Kuwait go under the hammer.&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The auction starts at 12:00 pm CET at Am Leitz-Park in Wetzlar, and pre-bidding is already open in the &lt;a href="https://www.leitz-auction.com/en/Cameras/Auction-49/" target="_blank" rel="noopener"&gt;online catalog of Auction 49&lt;/a&gt;. You can bid in the room, live online at leitz-auction.com or through LiveAuctioneers (which adds a 5% fee plus VAT), by phone, or with an absentee bid. The buyer&amp;#8217;s premium is 20% of the hammer price, plus applicable taxes. All bids I quote below are the current bids at the time of writing (Friday afternoon, Central European Time), so expect them to change quickly.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img fetchpriority="high" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-side-view-nikkormat-ft-lot-442-leitz-auction-49.jpg" alt="Side view of the Fisheye-Nikkor 2.8/6mm with its tripod foot and Nikkormat FT (lot 442)." class="wp-image-449799" srcset="https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-side-view-nikkormat-ft-lot-442-leitz-auction-49.jpg 1920w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-side-view-nikkormat-ft-lot-442-leitz-auction-49-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-side-view-nikkormat-ft-lot-442-leitz-auction-49-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-side-view-nikkormat-ft-lot-442-leitz-auction-49-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-side-view-nikkormat-ft-lot-442-leitz-auction-49-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-side-view-nikkormat-ft-lot-442-leitz-auction-49-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-side-view-nikkormat-ft-lot-442-leitz-auction-49-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-side-view-nikkormat-ft-lot-442-leitz-auction-49-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-side-view-nikkormat-ft-lot-442-leitz-auction-49-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Side view of the Fisheye-Nikkor 2.8/6mm with its tripod foot and Nikkormat FT (lot 442). Image credit: Leitz Photographica Auction&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;A lens that sees behind itself&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Lot 442 is the &lt;a href="https://www.leitz-auction.com/en/Nikon-Fisheye-Nikkor-2.8-6mm-Auto-2200/A04029" target="_blank" rel="noopener"&gt;Nikon Fisheye-Nikkor 2.8/6mm Auto 220°&lt;/a&gt;. Nikon introduced it in 1972 and built it only to special order. Its 220° angle of view lets it record slightly behind the plane of the camera, and it does that at a maximum aperture of f/2.8. The optical design has 12 elements in 9 groups, and the lens weighs approximately 5.2 kg / 11.5 lb. According to the catalog, its retrofocus construction permits normal reflex viewing, so, unlike earlier Nikon fisheyes, you do not have to lock up the mirror.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The example on offer, no. 628651, is a late AI version. The auction house grades it A- (near mint) with clean and clear optics, and the catalog gives 1990 as the year of manufacture. It comes with the special leather front cap, the rear cap, the original metal carrying case and a Nikkormat FT body (no. 3779925). The estimate is €80,000 to €90,000, and after three bids, the lot is already at €80,000.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f8.jpg" alt="Sample image taken with the Fisheye-Nikkor 2.8/6mm at f/8." class="wp-image-449817" srcset="https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f8.jpg 1920w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f8-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f8-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f8-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f8-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f8-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f8-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f8-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f8-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Sample image taken with the Fisheye-Nikkor 2.8/6mm at f/8. Image credit: Leitz Photographica Auction&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Leitz published two sample images with the lens, one at f/8 and one wide open at f/2.8. Look at the edges of the circle: the lens shows things at the sides of and slightly behind the camera position. For filmmakers, this is more of a museum piece than a production tool. It is a stills lens for the Nikon F mount with a circular image, and the auction house uses it on a 35mm film body. My guess is that it goes to a collector and not to a rental house. Still, I would love to see a few seconds of motion footage through this thing (Leitz, if you read this: a short clip would be great!).&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f2-8.jpg" alt="Sample image taken with the Fisheye-Nikkor 2.8/6mm at f/2.8, its maximum aperture." class="wp-image-449813" srcset="https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f2-8.jpg 1920w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f2-8-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f2-8-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f2-8-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f2-8-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f2-8-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f2-8-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f2-8-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-sample-image-f2-8-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Sample image taken with the Fisheye-Nikkor 2.8/6mm at f/2.8, its maximum aperture. Image credit: Leitz Photographica Auction&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Very rare lenses do come up for sale from time to time. A few years ago, we reported on a &lt;a href="https://www.cined.com/canon-ef-1200mm-f5-6-l-for-sale-worlds-longest-af-slr-lens/" target="_blank" rel="noopener"&gt;Canon EF 1200mm f/5.6L that was offered for sale&lt;/a&gt;, another lens that the manufacturer built only in very small numbers. The 6mm Fisheye-Nikkor is in the same category, and the auction house says that it is rarely offered in such good condition.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-metal-case-leitz-auction-49.jpg" alt="The Fisheye-Nikkor 2.8/6mm with its original metal carrying case, front cap and Nikkormat FT." class="wp-image-449757" srcset="https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-metal-case-leitz-auction-49.jpg 1920w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-metal-case-leitz-auction-49-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-metal-case-leitz-auction-49-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-metal-case-leitz-auction-49-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-metal-case-leitz-auction-49-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-metal-case-leitz-auction-49-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-metal-case-leitz-auction-49-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-metal-case-leitz-auction-49-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/nikon-fisheye-nikkor-6mm-metal-case-leitz-auction-49-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The Fisheye-Nikkor 2.8/6mm with its original metal carrying case, front cap and Nikkormat FT. Image credit: Leitz Photographica Auction&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;The top lot: a working Leica BOX prototype&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The highest estimate in the catalog goes to lot 37, the &lt;a href="https://www.leitz-auction.com/en/Leica-BOX-18x24mm-prototype/A03864" target="_blank" rel="noopener"&gt;Leica BOX 18x24mm prototype&lt;/a&gt; with serial number 000.01. Leitz developed it in the mid-1950s as a compact half-frame camera that uses 35mm film in the Agfa KARAT cassette system. According to the auction house, it is the only fully functional Leica BOX known to exist. The only other known example is a non-working design study in the Leica Camera Archive / Leica Museum.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;This camera has a fixed Leitz Summaron 3.5cm lens, an integrated optical viewfinder and a central shutter speed control. An unusual detail: the lens flange also releases the removable base plate. The estimate is €400,000 to €500,000, and the current bid is €320,000.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/11/leica-box-18x24mm-prototype-leitz-auction-49.jpg" alt="Leica BOX 18x24mm prototype no. 000.01 with fixed Summaron 3.5cm lens (lot 37)." class="wp-image-449761" srcset="https://www.cined.com/content/uploads/2026/11/leica-box-18x24mm-prototype-leitz-auction-49.jpg 1920w, https://www.cined.com/content/uploads/2026/11/leica-box-18x24mm-prototype-leitz-auction-49-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/leica-box-18x24mm-prototype-leitz-auction-49-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/leica-box-18x24mm-prototype-leitz-auction-49-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/leica-box-18x24mm-prototype-leitz-auction-49-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/leica-box-18x24mm-prototype-leitz-auction-49-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/leica-box-18x24mm-prototype-leitz-auction-49-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/leica-box-18x24mm-prototype-leitz-auction-49-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/leica-box-18x24mm-prototype-leitz-auction-49-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Leica BOX 18x24mm prototype no. 000.01 with fixed Summaron 3.5cm lens (lot 37). Image credit: Leitz Photographica Auction&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Lot 89, the &lt;a href="https://www.leitz-auction.com/en/Leica-MP-105-black-chrome/A03676" target="_blank" rel="noopener"&gt;Leica MP-105&lt;/a&gt;, follows with an estimate of €300,000 to €400,000 (starting price €150,000, no bids yet). It is one of only 141 black paint Leica MP cameras. In 1975, Leica fitted a black/chrome top plate and a new back door, and the original Leica invoice for this work (DM 103.27) comes with the camera. Lot 83, a &lt;a href="https://www.leitz-auction.com/en/Leica-M3-black-paint-Black-Dial/A03021" target="_blank" rel="noopener"&gt;first-version black paint Leica M3 with black dial&lt;/a&gt; from 1958, has an estimate of €150,000 to €180,000.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/11/leica-mp-105-black-paint-leitz-auction-49.jpg" alt="Leica MP-105 with black/chrome top plate and Leicavit MP (lot 89)." class="wp-image-449765" srcset="https://www.cined.com/content/uploads/2026/11/leica-mp-105-black-paint-leitz-auction-49.jpg 1920w, https://www.cined.com/content/uploads/2026/11/leica-mp-105-black-paint-leitz-auction-49-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/leica-mp-105-black-paint-leitz-auction-49-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/leica-mp-105-black-paint-leitz-auction-49-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/leica-mp-105-black-paint-leitz-auction-49-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/leica-mp-105-black-paint-leitz-auction-49-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/leica-mp-105-black-paint-leitz-auction-49-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/leica-mp-105-black-paint-leitz-auction-49-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/leica-mp-105-black-paint-leitz-auction-49-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Leica MP-105 with black/chrome top plate and Leicavit MP (lot 89). Image credit: Leitz Photographica Auction&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;What&amp;#8217;s in it for filmmakers?&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Leitz auctions are mostly about stills cameras, but this catalog has a few lots that cinematographers will notice. Lot 469 is a 1970s &lt;a href="https://www.leitz-auction.com/en/Lomo-Anamorphic-cine-lenses-outfit/A03759" target="_blank" rel="noopener"&gt;outfit of four Lomo anamorphic lenses in PL mount&lt;/a&gt;: a 35mm f/2.5, a 50mm f/2, an 80mm f/2 and a 25-250mm f/3.5 zoom, plus two additional 50-500 lens attachments (that is the wording in the catalog). The auction house describes all of them as in very good condition. The estimate is €20,000 to €24,000, and the current bid is €10,000.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/11/lomo-anamorphic-cine-lenses-pl-mount-leitz-auction-49.jpg" alt="Lomo anamorphic cine lenses outfit in PL mount: 35mm, 50mm, 80mm and 25-250mm (lot 469)." class="wp-image-449769" srcset="https://www.cined.com/content/uploads/2026/11/lomo-anamorphic-cine-lenses-pl-mount-leitz-auction-49.jpg 1920w, https://www.cined.com/content/uploads/2026/11/lomo-anamorphic-cine-lenses-pl-mount-leitz-auction-49-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/lomo-anamorphic-cine-lenses-pl-mount-leitz-auction-49-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/lomo-anamorphic-cine-lenses-pl-mount-leitz-auction-49-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/lomo-anamorphic-cine-lenses-pl-mount-leitz-auction-49-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/lomo-anamorphic-cine-lenses-pl-mount-leitz-auction-49-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/lomo-anamorphic-cine-lenses-pl-mount-leitz-auction-49-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/lomo-anamorphic-cine-lenses-pl-mount-leitz-auction-49-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/lomo-anamorphic-cine-lenses-pl-mount-leitz-auction-49-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Lomo anamorphic cine lenses outfit in PL mount: 35mm, 50mm, 80mm and 25-250mm (lot 469). Image credit: Leitz Photographica Auction&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Vintage Soviet anamorphics are popular with DPs who want an organic look, so in my opinion, this is the lot where a rental house or a working cinematographer could outbid the collectors. That is only my feeling, of course. A set like this in PL mount is ready to go on a modern cinema camera, which is not true for most of the other lots in this auction.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;There are also three Kino Plasmat lenses by Meyer Görlitz from the 1930s. Lot 405 is the &lt;a href="https://www.leitz-auction.com/en/Meyer-Goerlitz-f.-C-Mount-Kino-Plasmat-1.5-5cm/A03739" target="_blank" rel="noopener"&gt;Kino Plasmat 1.5/5cm in C-mount&lt;/a&gt;, a true cine lens. After seven bids, it is at €24,000, against an estimate of €24,000 to €28,000. Lots 316 and 317 are the Kino Plasmat 1.5/7.5cm portrait lens in Leica M39 screw mount, with estimates of €20,000 to €24,000 and €28,000 to €34,000.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/11/meyer-gorlitz-kino-plasmat-1-5-5cm-c-mount-leitz-auction-49.jpg" alt="Meyer Görlitz Kino Plasmat 1.5/5cm in C-mount (lot 405)." class="wp-image-449773" srcset="https://www.cined.com/content/uploads/2026/11/meyer-gorlitz-kino-plasmat-1-5-5cm-c-mount-leitz-auction-49.jpg 1920w, https://www.cined.com/content/uploads/2026/11/meyer-gorlitz-kino-plasmat-1-5-5cm-c-mount-leitz-auction-49-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/meyer-gorlitz-kino-plasmat-1-5-5cm-c-mount-leitz-auction-49-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/meyer-gorlitz-kino-plasmat-1-5-5cm-c-mount-leitz-auction-49-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/meyer-gorlitz-kino-plasmat-1-5-5cm-c-mount-leitz-auction-49-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/meyer-gorlitz-kino-plasmat-1-5-5cm-c-mount-leitz-auction-49-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/meyer-gorlitz-kino-plasmat-1-5-5cm-c-mount-leitz-auction-49-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/meyer-gorlitz-kino-plasmat-1-5-5cm-c-mount-leitz-auction-49-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/meyer-gorlitz-kino-plasmat-1-5-5cm-c-mount-leitz-auction-49-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Meyer Görlitz Kino Plasmat 1.5/5cm in C-mount (lot 405). Image credit: Leitz Photographica Auction&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Space, military and a Salgado camera&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Lot 478 is a &lt;a href="https://www.leitz-auction.com/en/Kiev-Arsenal-SKD-Space-Camera/A03863" target="_blank" rel="noopener"&gt;Kiev Arsenal SKD space camera&lt;/a&gt; from 1968-69, developed for the Soviet lunar program. It is a single-lens reflex camera for perforated 70mm film that makes 50 x 50mm negatives. Each of its two magazines holds approximately 100 exposures, or up to 180 with special thin-base film. The set includes Vega-12S 4/90mm, Mir-3S 3.5/65mm and Tair-33 5.6/300mm lenses, and a data system imprints information such as the exact time of exposure on the film. The estimate is €90,000 to €100,000, and the current bid is €55,000.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/11/kiev-arsenal-skd-space-camera-leitz-auction-49.jpg" alt="Kiev Arsenal SKD space camera with two 70mm magazines and three lenses (lot 478)." class="wp-image-449777" srcset="https://www.cined.com/content/uploads/2026/11/kiev-arsenal-skd-space-camera-leitz-auction-49.jpg 1920w, https://www.cined.com/content/uploads/2026/11/kiev-arsenal-skd-space-camera-leitz-auction-49-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/kiev-arsenal-skd-space-camera-leitz-auction-49-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/kiev-arsenal-skd-space-camera-leitz-auction-49-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/kiev-arsenal-skd-space-camera-leitz-auction-49-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/kiev-arsenal-skd-space-camera-leitz-auction-49-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/kiev-arsenal-skd-space-camera-leitz-auction-49-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/kiev-arsenal-skd-space-camera-leitz-auction-49-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/kiev-arsenal-skd-space-camera-leitz-auction-49-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Kiev Arsenal SKD space camera with two 70mm magazines and three lenses (lot 478). Image credit: Leitz Photographica Auction&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Lot 225 is a red &lt;a href="https://www.leitz-auction.com/en/ELCAN-Leica-UW-Underwater-Housing-for-the-U.S.-Army/A03845" target="_blank" rel="noopener"&gt;Leica UW underwater housing&lt;/a&gt; that Ernst Leitz Canada (ELCAN) made for the U.S. Army around 1970. It has a fixed ELCAN 90° f/2.8 wide-angle lens and holds a Leica MDa body without a serial number from the ELCAN development department. According to the auction house, fewer than ten of these housings exist. The estimate is €80,000 to €100,000 (current bid €65,000). Lot 236, the &lt;a href="https://www.leitz-auction.com/en/Leica-W.H.-Rundbildkamera-E2-Outfit/A03991" target="_blank" rel="noopener"&gt;Leica W.H. Rundbildkamera E2 outfit&lt;/a&gt;, is a complete German military panoramic system from 1943 for artillery observation, with an estimate of €140,000 to €160,000.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/11/elcan-leica-uw-underwater-housing-us-army-leitz-auction-49.jpg" alt="ELCAN Leica UW underwater housing for the U.S. Army (lot 225)." class="wp-image-449781" srcset="https://www.cined.com/content/uploads/2026/11/elcan-leica-uw-underwater-housing-us-army-leitz-auction-49.jpg 1920w, https://www.cined.com/content/uploads/2026/11/elcan-leica-uw-underwater-housing-us-army-leitz-auction-49-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/elcan-leica-uw-underwater-housing-us-army-leitz-auction-49-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/elcan-leica-uw-underwater-housing-us-army-leitz-auction-49-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/elcan-leica-uw-underwater-housing-us-army-leitz-auction-49-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/elcan-leica-uw-underwater-housing-us-army-leitz-auction-49-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/elcan-leica-uw-underwater-housing-us-army-leitz-auction-49-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/elcan-leica-uw-underwater-housing-us-army-leitz-auction-49-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/elcan-leica-uw-underwater-housing-us-army-leitz-auction-49-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;ELCAN Leica UW underwater housing for the U.S. Army (lot 225). Image credit: Leitz Photographica Auction&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The lot with the strongest story is, for me, lot 205: the &lt;a href="https://www.leitz-auction.com/en/Leica-R6-Sebastiao-Salgado/A03903" target="_blank" rel="noopener"&gt;Leica R6 that Sebastião Salgado used&lt;/a&gt; in 1991 to photograph the burning oil fields of Kuwait. Together with a Macro-Elmarit-R 2.8/60mm, it made a large part of that series, which later became part of his Workers project. The lot includes two signed gelatin silver prints (40 x 50cm) and Artist&amp;#8217;s Proof No. 7 of the limited edition of the book Workers. The estimate is €28,000 to €32,000, and the current bid is €17,000.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/11/leica-r6-sebastiao-salgado-kuwait-leitz-auction-49.jpg" alt="Leica R6 used by Sebastião Salgado in Kuwait in 1991, with the book Workers (lot 205)." class="wp-image-449785" srcset="https://www.cined.com/content/uploads/2026/11/leica-r6-sebastiao-salgado-kuwait-leitz-auction-49.jpg 1920w, https://www.cined.com/content/uploads/2026/11/leica-r6-sebastiao-salgado-kuwait-leitz-auction-49-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/leica-r6-sebastiao-salgado-kuwait-leitz-auction-49-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/leica-r6-sebastiao-salgado-kuwait-leitz-auction-49-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/leica-r6-sebastiao-salgado-kuwait-leitz-auction-49-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/leica-r6-sebastiao-salgado-kuwait-leitz-auction-49-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/leica-r6-sebastiao-salgado-kuwait-leitz-auction-49-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/leica-r6-sebastiao-salgado-kuwait-leitz-auction-49-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/leica-r6-sebastiao-salgado-kuwait-leitz-auction-49-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Leica R6 used by Sebastião Salgado in Kuwait in 1991, with the book Workers (lot 205). Image credit: Leitz Photographica Auction&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;There are recent collectibles too. Lot 162 is the &lt;a href="https://www.leitz-auction.com/en/Leica-M11-D-100-Years-Of-Leica-No.-100-100/A04049" target="_blank" rel="noopener"&gt;Leica M11-D &amp;#8220;100 Years of Leica&amp;#8221; set No. 100/100&lt;/a&gt;, the last numbered set of the edition, with an estimate of €60,000 to €80,000. If you want to know how Leica got from crisis to where it is today, read our analysis of &lt;a href="https://www.cined.com/the-leica-transformation-how-a-camera-icon-went-from-crisis-to-e596m-by-killing-the-rangefinder/" target="_blank" rel="noopener"&gt;the Leica transformation&lt;/a&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;The auction starts tomorrow at 12:00 pm CET, and I am very curious where the Fisheye-Nikkor ends up. Would you bid on a 5.2 kg fisheye, or are the Lomo anamorphics more your thing? Let me know what you think in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>Angelbird Black Friday – APEX, EDGE, RAW and SHIFT Card and Reader Bundles with Free T-Shirt</title>
-  <link href="https://www.cined.com/angelbird-black-friday-apex-edge-raw-and-shift-card-and-reader-bundles-with-free-t-shirt/"/>
-  <id>https://www.cined.com/angelbird-black-friday-apex-edge-raw-and-shift-card-and-reader-bundles-with-free-t-shirt/</id>
-  <published>2026-11-27T14:50:43+00:00</published>
-  <updated>2026-11-27T14:50:43+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/11/AV-PRO-SE-CFexpress-B-v4-1TB-and-Performance-Card-Reader-CFexpress-B-with-an-Angelbird-T-shirt.jpg"/>
-  <media:content url="https://www.cined.com/content/uploads/2026/11/AV-PRO-SE-CFexpress-B-v4-1TB-and-Performance-Card-Reader-CFexpress-B-with-an-Angelbird-T-shirt.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://www.cined.com/content/uploads/2026/11/AV-PRO-SE-CFexpress-B-v4-1TB-and-Performance-Card-Reader-CFexpress-B-with-an-Angelbird-T-shirt.jpg"/>
-  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/11/AV-PRO-SE-CFexpress-B-v4-1TB-and-Performance-Card-Reader-CFexpress-B-with-an-Angelbird-T-shirt.jpg</webfeeds:featuredImage>
-  <summary>Angelbird’s Black Friday 2026 offers are available from today: APEX, EDGE, RAW, and SHIFT Card and Reader Bundles with a free T-shirt, each pairing a memory card with a matching card reader. APEX, EDGE, RAW, and SHIFT cover CFexpress Type B v4, CFexpress Type A and SD workflows, </summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/11/AV-PRO-SE-CFexpress-B-v4-1TB-and-Performance-Card-Reader-CFexpress-B-with-an-Angelbird-T-shirt.jpg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
-&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;Angelbird&amp;#8217;s Black Friday 2026 offers are available from today: APEX, EDGE, RAW, and SHIFT Card and Reader Bundles with a free T-shirt, each pairing a memory card with a matching card reader. APEX, EDGE, RAW, and SHIFT cover CFexpress Type B v4, CFexpress Type A and SD workflows, and every bundle comes with a free Art is Human T-shirt while supplies last. The drop goes live on November 27 and runs through November 30, only at &lt;a href="https://www.angelbird.com/category/current-deals-110/?campaign=397&amp;amp;utm_campaign=397" data-type="link" data-id="https://www.angelbird.com/category/current-deals-110/?campaign=397&amp;amp;utm_campaign=397" target="_blank" rel="noreferrer noopener"&gt;angelbird.com&lt;/a&gt;. Here is what each bundle contains and who it&amp;#8217;s for.&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The four bundles are aimed at different types of users: high-end productions, Sony shooters, everyday SD camera users, and hybrid shooters looking to move up to CFexpress Type B. All four bundles are listed on Angelbird&amp;#8217;s &lt;a href="https://www.angelbird.com/category/current-deals-110/?campaign=397&amp;amp;utm_campaign=397" target="_blank" rel="noreferrer noopener"&gt;Current Deals page&lt;/a&gt;. We have covered most of the products in these bundles before, including the &lt;a href="https://www.cined.com/angelbird-av-pro-se-cfexpress-b-v4-cards-introduced-up-to-4tb-capacity/" target="_blank" rel="noreferrer noopener"&gt;AV PRO SE CFexpress B v4 cards&lt;/a&gt;, the &lt;a href="https://www.cined.com/angelbird-high-speed-card-readers-pkt-announced-for-cfexpress-ab-and-sd-cards/" target="_blank" rel="noreferrer noopener"&gt;Card Reader PKT series&lt;/a&gt; and the &lt;a href="https://www.cined.com/angelbird-performance-card-reader-cfexpress-b-review-3gb-s-speed-makes-it-an-ssd-replacement/" target="_blank" rel="noreferrer noopener"&gt;Performance Card Reader CFexpress B, which we reviewed&lt;/a&gt;.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img loading="lazy" decoding="async" width="900" height="506" src="https://www.cined.com/content/uploads/2026/11/bundle-900x506.jpg" alt="Angelbird four Black Friday Bundles APEX, EDGE, RAW, and SHIFT." class="wp-image-449356" srcset="https://www.cined.com/content/uploads/2026/11/bundle-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/bundle-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/bundle-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/bundle-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/bundle-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/bundle-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/bundle-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/bundle-1600x900.jpg 1600w, https://www.cined.com/content/uploads/2026/11/bundle.jpg 1920w" sizes="auto, (max-width: 900px) 100vw, 900px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Black Friday 2026 bundles: APEX, EDGE, RAW and SHIFT. Image credit: Angelbird&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Each bundle combines one card with the reader for its format. The three PKT readers have a colored end cap that matches the bundle: orange for EDGE, green for RAW, and lime for SHIFT. &lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;APEX: 1TB CFexpress Type B v4 and the Performance Card Reader&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The &lt;a href="https://www.angelbird.com/prod/apex-4153/?campaign=397&amp;amp;utm_campaign=397" target="_blank" rel="noreferrer noopener"&gt;APEX bundle&lt;/a&gt; is the high-end option. Angelbird positions it for cinematographers, DITs and high-end productions that record long takes on CFexpress Type B. It combines the AV PRO SE CFexpress B v4 with 1TB capacity and the Performance Card Reader CFexpress B.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The 1TB card uses the CFexpress v4 Type B interface with PCIe 4.0 x2. Angelbird lists a maximum read speed of 3,700MB/s, a maximum write speed of 2,300MB/s and a sustained write speed of 2,100MB/s at this capacity. The company&amp;#8217;s Stable Stream technology is designed to keep that write speed consistent across the whole card, which matters for sustained high-bitrate recording. Protection is designed to save buffered data and shut the card down safely if the camera loses power.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The Performance Card Reader CFexpress B connects via USB-C 4.0 Gen 3&amp;#215;2 at up to 40Gb/s and runs on bus power. It also works with Thunderbolt 3, 4, and 5 hosts, and the box includes a 32cm / 12.6 in USB-C 4.0 Solid Flex cable. In our &lt;a href="https://www.cined.com/angelbird-performance-card-reader-cfexpress-b-review-3gb-s-speed-makes-it-an-ssd-replacement/" target="_blank" rel="noreferrer noopener"&gt;review&lt;/a&gt;, we measured about 3,000MB/s for both read and write with a 2TB AV PRO SE CFexpress B v4 card. With the 1TB card in this bundle, write transfers are limited by the card&amp;#8217;s own rating.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img loading="lazy" decoding="async" width="900" height="506" src="https://www.cined.com/content/uploads/2026/11/angelbird-edge-bundle-cfexpress-a-330gb-card-reader-pkt-cfexpress-a-900x506.jpg" alt="Angelbird EDGE bundle: Card Reader PKT CFexpress A and AV PRO SE CFexpress A 330GB." class="wp-image-449362" srcset="https://www.cined.com/content/uploads/2026/11/angelbird-edge-bundle-cfexpress-a-330gb-card-reader-pkt-cfexpress-a-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/angelbird-edge-bundle-cfexpress-a-330gb-card-reader-pkt-cfexpress-a-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/angelbird-edge-bundle-cfexpress-a-330gb-card-reader-pkt-cfexpress-a-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/angelbird-edge-bundle-cfexpress-a-330gb-card-reader-pkt-cfexpress-a-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/angelbird-edge-bundle-cfexpress-a-330gb-card-reader-pkt-cfexpress-a-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/angelbird-edge-bundle-cfexpress-a-330gb-card-reader-pkt-cfexpress-a-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/angelbird-edge-bundle-cfexpress-a-330gb-card-reader-pkt-cfexpress-a-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/angelbird-edge-bundle-cfexpress-a-330gb-card-reader-pkt-cfexpress-a-1600x900.jpg 1600w, https://www.cined.com/content/uploads/2026/11/angelbird-edge-bundle-cfexpress-a-330gb-card-reader-pkt-cfexpress-a.jpg 1920w" sizes="auto, (max-width: 900px) 100vw, 900px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The EDGE bundle: Card Reader PKT CFexpress A and AV PRO SE CFexpress A 330GB. Image credit: Angelbird&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;EDGE: CFexpress Type A for Sony shooters&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The &lt;a href="https://www.angelbird.com/prod/edge-4154/?campaign=397&amp;amp;utm_campaign=397" target="_blank" rel="noreferrer noopener"&gt;EDGE bundle&lt;/a&gt; targets solo creators and small crews on Sony Alpha and FX cameras with CFexpress Type A slots. It pairs the &lt;a href="https://www.cined.com/angelbird-av-pro-cfexpress-type-a-se-cards-with-160-gb-and-330-gb-capacity-announced/" target="_blank" rel="noreferrer noopener"&gt;AV PRO SE CFexpress A 2.0&lt;/a&gt; with 330GB capacity and the Card Reader PKT CFexpress A. The card is rated for a maximum read speed of 820MB/s, a maximum write speed of 730MB/s and a sustained write speed of 650MB/s. It uses the CFexpress 2.0 Type A interface (PCIe 3.0 x1).&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The Card Reader PKT CFexpress A transfers at up to 20Gb/s via USB-C 3.2 Gen 2&amp;#215;2. Like all PKT readers, it has an aluminum housing, a write-protect switch for read-only offloads and a recessed USB-C port that Angelbird calls Solid Connect. It measures 70 x 45.5 x 9.5mm / 2.76 x 1.79 x 0.37in and weighs about 50g / 1.8oz. The reader also installs firmware updates on Angelbird CFexpress Type A cards.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;For this bundle, Angelbird has partnered with &lt;a href="https://rsv.repair/" target="_blank" rel="noreferrer noopener"&gt;rsv.repair&lt;/a&gt;, the browser-based tool that &lt;a href="https://www.cined.com/rsv-repair-by-ottomatic-introduced-free-recovery-tool-for-sony-rsv-files/" target="_blank" rel="noreferrer noopener"&gt;recovers interrupted Sony .rsv recordings&lt;/a&gt;. When we reported on its launch in June, the tool was free. The website now shows a free preview and charges a one-off fee per recovered file. According to Angelbird, every paid file recovery fix completed on rsv.repair during the Black Friday offer earns a 15% discount voucher for the next order in the Angelbird webshop.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img loading="lazy" decoding="async" width="900" height="506" src="https://www.cined.com/content/uploads/2026/11/angelbird-raw-bundle-av-pro-sd-v60-128gb-card-reader-pkt-sd-900x506.jpg" alt="Angelbird RAW bundle: Card Reader PKT SD and AV PRO SD V60 128GB." class="wp-image-449365" srcset="https://www.cined.com/content/uploads/2026/11/angelbird-raw-bundle-av-pro-sd-v60-128gb-card-reader-pkt-sd-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/angelbird-raw-bundle-av-pro-sd-v60-128gb-card-reader-pkt-sd-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/angelbird-raw-bundle-av-pro-sd-v60-128gb-card-reader-pkt-sd-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/angelbird-raw-bundle-av-pro-sd-v60-128gb-card-reader-pkt-sd-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/angelbird-raw-bundle-av-pro-sd-v60-128gb-card-reader-pkt-sd-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/angelbird-raw-bundle-av-pro-sd-v60-128gb-card-reader-pkt-sd-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/angelbird-raw-bundle-av-pro-sd-v60-128gb-card-reader-pkt-sd-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/angelbird-raw-bundle-av-pro-sd-v60-128gb-card-reader-pkt-sd-1600x900.jpg 1600w, https://www.cined.com/content/uploads/2026/11/angelbird-raw-bundle-av-pro-sd-v60-128gb-card-reader-pkt-sd.jpg 1920w" sizes="auto, (max-width: 900px) 100vw, 900px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The RAW bundle: Card Reader PKT SD and AV PRO SD V60 128GB. Image credit: Angelbird&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;RAW: an SD card and a pocket reader&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The &lt;a href="https://www.angelbird.com/prod/raw-4155/?campaign=397&amp;amp;utm_campaign=397" target="_blank" rel="noreferrer noopener"&gt;RAW bundle&lt;/a&gt; is the SD card option. Angelbird describes it as a bundle for any camera with an SD slot, whether as the main card, the second slot, or a travel spare. It contains the AV PRO SD V60 with 128GB and the Card Reader PKT SD.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The AV PRO SD V60 is a UHS-II card with a maximum read speed of 280MB/s, a maximum write speed of 160MB/s and a sustained write speed of 140MB/s. Its V60 rating guarantees a minimum sustained write speed of 60MB/s under the conditions of the SD Video Speed Class standard. As always, check your camera&amp;#8217;s media requirements for the recording format you intend to use. It has a mechanical write-protect switch and no sticker on the card body. The Card Reader PKT SD reads UHS-I and UHS-II cards via USB-C 3.2 Gen 1 at up to 5Gb/s.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img loading="lazy" decoding="async" width="900" height="506" src="https://www.cined.com/content/uploads/2026/11/angelbird-shift-bundle-cfexpress-b-512gb-card-reader-pkt-cfexpress-b-900x506.jpg" alt="Angelbird SHIFT bundle: Card Reader PKT CFexpress B and AV PRO SE CFexpress B v4 512GB." class="wp-image-449368" srcset="https://www.cined.com/content/uploads/2026/11/angelbird-shift-bundle-cfexpress-b-512gb-card-reader-pkt-cfexpress-b-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/angelbird-shift-bundle-cfexpress-b-512gb-card-reader-pkt-cfexpress-b-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/angelbird-shift-bundle-cfexpress-b-512gb-card-reader-pkt-cfexpress-b-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/angelbird-shift-bundle-cfexpress-b-512gb-card-reader-pkt-cfexpress-b-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/angelbird-shift-bundle-cfexpress-b-512gb-card-reader-pkt-cfexpress-b-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/angelbird-shift-bundle-cfexpress-b-512gb-card-reader-pkt-cfexpress-b-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/angelbird-shift-bundle-cfexpress-b-512gb-card-reader-pkt-cfexpress-b-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/angelbird-shift-bundle-cfexpress-b-512gb-card-reader-pkt-cfexpress-b-1600x900.jpg 1600w, https://www.cined.com/content/uploads/2026/11/angelbird-shift-bundle-cfexpress-b-512gb-card-reader-pkt-cfexpress-b.jpg 1920w" sizes="auto, (max-width: 900px) 100vw, 900px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The SHIFT bundle: Card Reader PKT CFexpress B and AV PRO SE CFexpress B v4 512GB. Image credit: Angelbird&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;SHIFT: a step up to CFexpress Type B v4&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The &lt;a href="https://www.angelbird.com/prod/shift-4100/?campaign=397&amp;amp;utm_campaign=397" target="_blank" rel="noreferrer noopener"&gt;SHIFT bundle&lt;/a&gt; is for photo and video shooters looking to move to CFexpress Type B v4. It combines the AV PRO SE CFexpress B v4 with 512GB and the Card Reader PKT CFexpress B. At this capacity, the card is rated for a maximum read speed of 3,700MB/s, a maximum write speed of 1,100MB/s, and a sustained write speed of 1,050MB/s. That is half the sustained write speed of the 1TB card in the APEX bundle, so it is worth checking this figure against your camera&amp;#8217;s recording media requirements.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The Card Reader PKT CFexpress B uses USB-C 3.2 Gen 2&amp;#215;2 at up to 20Gb/s. That is half the maximum interface bandwidth of the Performance Card Reader in the APEX bundle, but the PKT reader is much smaller and lighter (about 50g / 1.8oz compared to about 175g / 6.17oz). It also installs firmware updates on Angelbird CFexpress Type B cards.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;To benefit from the maximum transfer speeds of either reader, your computer must support the corresponding USB standard.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img decoding="async" src="https://www.cined.com/content/uploads/2026/11/angelbird-black-friday-2026-art-is-human-t-shirt-featured-16x9-3-900x506.jpg" alt="Angelbird Art is Human t-shirt."/&gt;&lt;figcaption class="wp-element-caption"&gt;Each bundle includes a free Art is Human t-shirt. Image credit: Angelbird&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Warranty, data recovery and the free T-shirt&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Every bundle is covered by Angelbird&amp;#8217;s Data Recovery Service and a 3-year limited warranty. To get the 3-year warranty, buyers must activate their products on Angelbird&amp;#8217;s website within 30 days of purchase. The data recovery service is free of charge during the warranty period. Each bundle also includes a free &lt;a href="https://www.angelbird.com/category/apparel-116/" target="_blank" rel="noreferrer noopener"&gt;Art is Human t-shirt&lt;/a&gt; while supplies last. Angelbird sells the shirt separately for $24.99.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Price and availability&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The Angelbird Black Friday offer starts on November 27 at midnight CET (November 26, 6:00 PM EST) and runs through November 30. The bundles are available only at &lt;a href="https://www.angelbird.com/category/current-deals-110/?campaign=397&amp;amp;utm_campaign=397" target="_blank" rel="noreferrer noopener"&gt;angelbird.com&lt;/a&gt;. Here is an overview of the bundle prices (US prices before sales tax, euro prices including German VAT):&lt;/p&gt;
-
-
-
-&lt;ul class="wp-block-list"&gt;
-&lt;li&gt;&lt;a href="https://www.angelbird.com/prod/apex-4153/?campaign=397&amp;amp;utm_campaign=397" target="_blank" rel="noreferrer noopener"&gt;APEX&lt;/a&gt;: $807.98 / €854.96 (instead of $1,009 / €1,068.71)&lt;/li&gt;
-
-
-
-&lt;li&gt;&lt;a href="https://www.angelbird.com/prod/edge-4154/?campaign=397&amp;amp;utm_campaign=397" target="_blank" rel="noreferrer noopener"&gt;EDGE&lt;/a&gt;: $283.98 / €338.66 (instead of $354.98 / €423.32&lt;/li&gt;
-
-
-
-&lt;li&gt;&lt;a href="https://www.angelbird.com/prod/raw-4155/?campaign=397&amp;amp;utm_campaign=397" target="_blank" rel="noreferrer noopener"&gt;RAW&lt;/a&gt;: $219.98 / €241.85 (instead of $274.98 / €302.32)&lt;/li&gt;
-
-
-
-&lt;li&gt;&lt;a href="https://www.angelbird.com/prod/shift-4100/?campaign=397&amp;amp;utm_campaign=397" target="_blank" rel="noreferrer noopener"&gt;SHIFT&lt;/a&gt;: $411.98 / €556.48 (instead of $514.98 / €695.59)&lt;/li&gt;
-&lt;/ul&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;For more offers, see &lt;a href="https://www.cined.com/labels/black-friday-2026/" data-type="link" data-id="https://www.cined.com/labels/black-friday-2026/" target="_blank" rel="noreferrer noopener"&gt;our Black Friday 2026 coverage&lt;/a&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Which of the four bundles fits your camera, and are you moving to CFexpress Type B v4 this year? Let us know in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>Skills, Not Gear: A Four-Week MZed Pro Watchlist for Black Friday</title>
-  <link href="https://www.cined.com/skills-not-gear-a-four-week-mzed-pro-watchlist-for-black-friday/"/>
-  <id>https://www.cined.com/skills-not-gear-a-four-week-mzed-pro-watchlist-for-black-friday/</id>
-  <published>2026-11-27T13:29:53+00:00</published>
-  <updated>2026-11-27T13:29:53+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/11/01-featured-skills-not-gear.jpg"/>
-  <media:content url="https://www.cined.com/content/uploads/2026/11/01-featured-skills-not-gear.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://www.cined.com/content/uploads/2026/11/01-featured-skills-not-gear.jpg"/>
-  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/11/01-featured-skills-not-gear.jpg</webfeeds:featuredImage>
-  <summary>Today your inbox is full of gear deals. Here is one Black Friday offer that makes you better with the gear you already own: MZed Pro is $199 for one year instead of $349, for a limited time. Single courses are up to 75% off. To make it concrete, we put together a four-week watchl</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/11/01-featured-skills-not-gear.jpg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
-&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;Today your inbox is full of gear deals. Here is one Black Friday offer that makes you better with the gear you already own: MZed Pro is $199 for one year instead of $349, for a limited time. Single courses are up to 75% off. To make it concrete, we put together a four-week watchlist of eight courses, with the real running times.&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Full disclosure first: MZed is CineD&amp;#8217;s sister company, and I run both. So read this as a recommendation from the owner, not as a review.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Every Black Friday the same thing happens. We buy a lens, a light or a gimbal, and in January we shoot the same way as before. A new camera does not teach you where to put it. So this year, instead of one more list of discounts, here is a plan: what to actually watch in your first month of &lt;a href="https://www.mzed.com/mzedpro?tap_a=17272-420962&amp;amp;tap_s=10607075-b39769&amp;amp;utm_source=cined&amp;amp;utm_medium=article&amp;amp;utm_campaign=bf2026-watchlist" target="_blank" rel="noreferrer noopener"&gt;MZed Pro&lt;/a&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The plan has eight courses and runs 34 hours and 29 minutes in total. That is less than a tenth of the MZed library, which currently holds 71 courses, 937 lessons and 385 hours of video.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img fetchpriority="high" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/11/02-four-week-plan.jpg" alt="A four-week MZed Pro watchlist with eight courses and 34 hours 29 minutes of watch time." class="wp-image-449674" srcset="https://www.cined.com/content/uploads/2026/11/02-four-week-plan.jpg 1920w, https://www.cined.com/content/uploads/2026/11/02-four-week-plan-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/02-four-week-plan-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/02-four-week-plan-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/02-four-week-plan-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/02-four-week-plan-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/02-four-week-plan-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/02-four-week-plan-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/02-four-week-plan-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The four-week MZed Pro watchlist: eight courses, 34 hours and 29 minutes. Image credit: MZed&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Week 1: Light (5h 09m)&lt;/h2&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/11/03-week-1-light.jpg" alt="Week 1 of the MZed Pro watchlist: Light, with the two course covers." class="wp-image-449682" srcset="https://www.cined.com/content/uploads/2026/11/03-week-1-light.jpg 1920w, https://www.cined.com/content/uploads/2026/11/03-week-1-light-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/03-week-1-light-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/03-week-1-light-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/03-week-1-light-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/03-week-1-light-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/03-week-1-light-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/03-week-1-light-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/03-week-1-light-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Week 1: Light. Image credit: MZed&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Start with &lt;a href="https://www.mzed.com/courses/introduction-to-lighting?tap_a=17272-420962&amp;amp;tap_s=10607075-b39769&amp;amp;utm_source=cined&amp;amp;utm_medium=article&amp;amp;utm_campaign=bf2026-watchlist" target="_blank" rel="noreferrer noopener"&gt;Introduction to Lighting&lt;/a&gt; by Ollie Kenchington. It is only 1 hour and 16 minutes long, and it covers the basics that everything else builds on: how shading creates depth, what a backlight does, and how tones and colors set an atmosphere.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Then move on to &lt;a href="https://www.mzed.com/courses/lighting-people-on-location?tap_a=17272-420962&amp;amp;tap_s=10607075-b39769&amp;amp;utm_source=cined&amp;amp;utm_medium=article&amp;amp;utm_campaign=bf2026-watchlist" target="_blank" rel="noreferrer noopener"&gt;Lighting People – On Location&lt;/a&gt; (3h 53m). Paul Atkins, ASC and Stephen Lighthill, ASC light real people in real rooms and outdoors, with what the location gives them. If you shoot documentaries or interviews, this is the one to watch with a notebook.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Week 2: Story (8h 46m)&lt;/h2&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/11/04-week-2-story.jpg" alt="Week 2 of the MZed Pro watchlist: Story, with the two course covers." class="wp-image-449690" srcset="https://www.cined.com/content/uploads/2026/11/04-week-2-story.jpg 1920w, https://www.cined.com/content/uploads/2026/11/04-week-2-story-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/04-week-2-story-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/04-week-2-story-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/04-week-2-story-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/04-week-2-story-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/04-week-2-story-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/04-week-2-story-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/04-week-2-story-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Week 2: Story. Image credit: MZed&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;In &lt;a href="https://www.mzed.com/courses/art-of-visual-storytelling?tap_a=17272-420962&amp;amp;tap_s=10607075-b39769&amp;amp;utm_source=cined&amp;amp;utm_medium=article&amp;amp;utm_campaign=bf2026-watchlist" target="_blank" rel="noreferrer noopener"&gt;The Art of Visual Storytelling&lt;/a&gt; (4h 13m), Alex Buono goes through lens selection, blocking, camera movement and visual structure. It is the widest course on this list, and a good test of what you want to go deeper into later.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://www.mzed.com/courses/cinematography-for-directors?tap_a=17272-420962&amp;amp;tap_s=10607075-b39769&amp;amp;utm_source=cined&amp;amp;utm_medium=article&amp;amp;utm_campaign=bf2026-watchlist" target="_blank" rel="noreferrer noopener"&gt;Cinematography for Directors&lt;/a&gt; (4h 33m) by Tal Lazar answers a question that many of us never learned properly: which decisions belong to the director, which to the cinematographer, and how do you talk about them? Members rate it 4.8 out of 5.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Week 3: The cut and the grade (15h 44m)&lt;/h2&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/11/05-week-3-cut-and-grade.jpg" alt="Week 3 of the MZed Pro watchlist: The cut and the grade, with the two course covers." class="wp-image-449698" srcset="https://www.cined.com/content/uploads/2026/11/05-week-3-cut-and-grade.jpg 1920w, https://www.cined.com/content/uploads/2026/11/05-week-3-cut-and-grade-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/05-week-3-cut-and-grade-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/05-week-3-cut-and-grade-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/05-week-3-cut-and-grade-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/05-week-3-cut-and-grade-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/05-week-3-cut-and-grade-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/05-week-3-cut-and-grade-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/05-week-3-cut-and-grade-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Week 3: The cut and the grade. Image credit: MZed&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;This is the long week, so plan for it. &lt;a href="https://www.mzed.com/courses/the-art-technique-of-film-editing?tap_a=17272-420962&amp;amp;tap_s=10607075-b39769&amp;amp;utm_source=cined&amp;amp;utm_medium=article&amp;amp;utm_campaign=bf2026-watchlist" target="_blank" rel="noreferrer noopener"&gt;The Art &amp;amp; Technique of Film Editing&lt;/a&gt; runs 8 hours and 14 minutes. Oscar-winning editor Tom Cross, ACE takes apart scenes from his own films, among them Whiplash, La La Land and First Man, and explains how a feature film editor works.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://www.mzed.com/courses/mastering-color?tap_a=17272-420962&amp;amp;tap_s=10607075-b39769&amp;amp;utm_source=cined&amp;amp;utm_medium=article&amp;amp;utm_campaign=bf2026-watchlist" target="_blank" rel="noreferrer noopener"&gt;Mastering Color&lt;/a&gt; (7h 30m) with colorist Ollie Kenchington goes from the principles of color and contrast to HDR workflows with raw media. It also has a member rating of 4.8 out of 5.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Week 4: New tools (4h 50m)&lt;/h2&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/11/06-week-4-new-tools.jpg" alt="Week 4 of the MZed Pro watchlist: New tools, with the two course covers." class="wp-image-449706" srcset="https://www.cined.com/content/uploads/2026/11/06-week-4-new-tools.jpg 1920w, https://www.cined.com/content/uploads/2026/11/06-week-4-new-tools-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/06-week-4-new-tools-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/06-week-4-new-tools-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/06-week-4-new-tools-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/06-week-4-new-tools-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/06-week-4-new-tools-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/06-week-4-new-tools-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/06-week-4-new-tools-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Week 4: New tools. Image credit: MZed&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The last week is short and practical. In &lt;a href="https://www.mzed.com/courses/the-efficient-filmmaker-video-masking?tap_a=17272-420962&amp;amp;tap_s=10607075-b39769&amp;amp;utm_source=cined&amp;amp;utm_medium=article&amp;amp;utm_campaign=bf2026-watchlist" target="_blank" rel="noreferrer noopener"&gt;The Efficient Filmmaker: AI Video Masking for the Rest of Us&lt;/a&gt; (1h 29m), CineD&amp;#8217;s own Mascha Deikova shows how tools like Magic Mask and Roto Brush let editors and colorists do masking jobs themselves, without VFX skills.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://www.mzed.com/courses/ai-video-for-filmmakers?tap_a=17272-420962&amp;amp;tap_s=10607075-b39769&amp;amp;utm_source=cined&amp;amp;utm_medium=article&amp;amp;utm_campaign=bf2026-watchlist" target="_blank" rel="noreferrer noopener"&gt;Directing the Future: Ethical AI Video for Filmmakers&lt;/a&gt; (3h 21m) by Drew Geraci is about generative AI video that starts from your own ideas and your own footage.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;The price&lt;/h2&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/11/07-price-comparison.jpg" alt="Six MZed courses bought one by one cost $636 at the Black Friday course prices (regular $914); one year of MZed Pro with all 71 courses is $199." class="wp-image-449714" srcset="https://www.cined.com/content/uploads/2026/11/07-price-comparison.jpg 1920w, https://www.cined.com/content/uploads/2026/11/07-price-comparison-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/07-price-comparison-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/07-price-comparison-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/07-price-comparison-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/07-price-comparison-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/07-price-comparison-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/07-price-comparison-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/07-price-comparison-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Six single courses at the Black Friday course prices versus one year of MZed Pro. Image credit: MZed&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Here is the part that makes this a Black Friday article. MZed has two offers running. The first one: single courses, which you buy once and keep, are up to 75% off. Cinema Sound by Mark Edward Lewis, for example, is $249 instead of $999, and 45 courses in total are reduced.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Six of the eight courses on this watchlist are sold one by one. At the Black Friday course prices they add up to $636 instead of $914. The two AI courses are available in the membership only.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The second offer is the one I would take: one year of MZed Pro includes all eight, and the other 63 courses, for $199 instead of $349. That amount is billed today for the first year, and the membership renews at $199 per year. There is a 7-day money-back guarantee. The monthly plan stays at $49.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Members who join or renew an annual plan during the sale also get the Black Friday Goodie Bag: 40% off a ShotDeck annual subscription, three months of Soundsnap, 60% off any Filmstro annual plan, access to B&amp;amp;H EDU Advantage pricing (opt in by December 7 in your MZed account, available where B&amp;amp;H ships), and two e-books, The CineD Lab Test Compendium and Drew Geraci&amp;#8217;s Timelapse Field Guide.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The sale is MZed&amp;#8217;s only one of the year, and it runs for a limited time. You can find it &lt;a href="https://www.mzed.com/mzedpro?tap_a=17272-420962&amp;amp;tap_s=10607075-b39769&amp;amp;utm_source=cined&amp;amp;utm_medium=article&amp;amp;utm_campaign=bf2026-watchlist" target="_blank" rel="noreferrer noopener"&gt;here&lt;/a&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Which course would you put on a first-month watchlist, and which skill do you want to work on next year? Let us know in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
