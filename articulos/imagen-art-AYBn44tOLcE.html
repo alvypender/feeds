@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Higgsfield MCP 2.0 dentro de Claude: crea personajes consistentes, anuncios UGC y ediciones sociales sin salir del chat — Frame &amp; Prompt</title>
+  <meta name="description" content="Higgsfield MCP 2.0 convierte a Claude en el centro de mando de todo un estudio creativo: desde una hoja de personaje generada con GPT Image 2.6 hasta un anuncio UGC con Seedance 2.5, un comercial de TV y una edición social con Katana, todo orquestado desde un único chat. Sin clave API y usando solo ">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Higgsfield MCP 2.0 dentro de Claude: crea personajes consistentes, anuncios UGC y ediciones sociales sin salir del chat">
+  <meta property="og:description" content="Higgsfield MCP 2.0 convierte a Claude en el centro de mando de todo un estudio creativo: desde una hoja de personaje generada con GPT Image 2.6 hasta un anuncio UGC con Seedance 2.5, un comercial de TV y una edición social con Katana, todo orquestado desde un único chat. Sin clave API y usando solo ">
+  <meta property="og:image" content="https://i.ytimg.com/vi/AYBn44tOLcE/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-AYBn44tOLcE.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Higgsfield MCP 2.0 dentro de Claude: crea personajes consistentes, anuncios UGC y ediciones sociales sin salir del chat">
+  <meta name="twitter:description" content="Higgsfield MCP 2.0 convierte a Claude en el centro de mando de todo un estudio creativo: desde una hoja de personaje generada con GPT Image 2.6 hasta un anuncio UGC con Seedance 2.5, un comercial de TV y una edición social con Katana, todo orquestado desde un único chat. Sin clave API y usando solo ">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/AYBn44tOLcE/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-AYBn44tOLcE.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Higgsfield MCP 2.0 dentro de Claude: crea personajes consistentes, anuncios UGC y ediciones sociales sin salir del chat</h1>
+        <div class="metadata">
+          <span>Por <strong>Youri van Hofwegen</strong></span>
+          <time datetime='2026-12-02T17:07:26.323692-05:00'>2026-12-02</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/AYBn44tOLcE" title="Higgsfield MCP 2.0 dentro de Claude: crea personajes consistentes, anuncios UGC y ediciones sociales sin salir del chat" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=AYBn44tOLcE" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Higgsfield MCP 2.0 convierte a Claude en el centro de mando de todo un estudio creativo: desde una hoja de personaje generada con GPT Image 2.6 hasta un anuncio UGC con Seedance 2.5, un comercial de TV y una edición social con Katana, todo orquestado desde un único chat. Sin clave API y usando solo los créditos de Higgsfield, el flujo demuestra que la consistencia de personaje y producto ya no exige un editor externo. El veredicto es claro: la integración funciona y elimina la fricción entre herramientas, aunque exige prompts precisos y verificación manual en logos y audio.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Youri van Hofwegen</strong>: <a href="https://www.youtube.com/watch?v=AYBn44tOLcE" target="_blank" rel="noopener">Higgsfield 2.0 is Here (Don’t Miss This)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Un estudio creativo entero dentro de Claude: qué es Higgsfield MCP 2.0 y cómo se instala</h3>
+<p>La propuesta de Higgsfield MCP 2.0 es ambiciosa: en lugar de saltar entre generadores de imagen, video, audio y edición, todo el estudio creativo de Higgsfield se expone dentro de Claude mediante el Protocolo de Contexto de Modelo (MCP). El autor lo demuestra construyendo un ecosistema completo de contenido para un personaje ficticio, Jet, y una marca de auriculares, sin abandonar la ventana de chat en ningún momento. La instalación es sorprendentemente simple: se abre la aplicación de escritorio de Claude, se accede a la pestaña <strong>Code</strong>, se selecciona <strong>Local</strong> y se pega un mensaje pidiendo a Claude que instale Higgsfield, registre la cuenta y añada las habilidades complementarias. Claude ejecuta todos los pasos automáticamente, sin necesidad de clave API; la integración consume los créditos de la cuenta de Higgsfield. El registro a través del enlace del autor añade un paquete de bonos gratuitos, aunque el video no detalla precios concretos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La hoja de personaje: la pieza que garantiza consistencia en todo el flujo</h3>
+<p>El primer paso es crear una hoja de personaje reutilizable. Para ello se usa una plantilla de tres paneles: vista frontal sin cabeza (solo cuerpo y ropa), vista trasera completa y primer plano del rostro, todo sobre fondo gris plano y sin sombras. Esta plantilla se guarda para futuros proyectos. Al describir al personaje se especifican edad, estilo de ropa y accesorios; después se solicita la generación con <strong>GPT Image 2.6</strong> en calidad máxima 4K y relación de aspecto 16:9. El resultado mantiene la consistencia de la ropa y el rostro en las tres vistas, aunque el panel frontal sin cabeza pueda parecer extraño: es intencional para centrarse en el cuerpo y el vestuario. Esta hoja se convierte en la referencia maestra para todas las generaciones posteriores.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Del baile al reemplazo de personaje: Genjutsu y Seedance 2.5 en acción</h3>
+<p>Para insertar a Jet en un video de baile se emplea un <em>stand-in</em>: primero se genera un video de una mujer bailando con <strong>Seedance 2.5</strong> en formato vertical de 15 segundos a 1080p con audio. Después se usa <strong>Genjutsu</strong>, una herramienta de Higgsfield que reemplaza al personaje original manteniendo el movimiento y la cámara. El resultado conserva la coreografía y el encuadre, y Jet aparece con su chaqueta oliva característica. La conclusión es que cualquier movimiento generado con un sustituto puede transferirse a un personaje propio con una sola línea de comando. Para invocar comandos específicos de Higgsfield, el mensaje debe comenzar con la palabra <strong>Higgsfield</strong> seguida de una barra y el nombre del comando (por ejemplo, <em>Higgsfield /genjutsu</em>); para imágenes y videos normales basta con pedirlo en lenguaje natural.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Marca de auriculares: producto consistente, logo verificado y anuncio UGC con audio editado</h3>
+<p>El siguiente bloque construye la marca de auriculares. Se genera una foto frontal del producto y luego una vista lateral adjuntando la frontal como <strong>imagen 1</strong> y pidiendo que se mantenga el diseño exacto al girar 90 grados; así se comprueba que la consistencia del producto depende de adjuntar una referencia visual. Para el logo se solicitan varias direcciones creativas y se elige una con forma de copa de auricular y texto correcto; la verificación manual de la ortografía y la claridad del símbolo es esencial. El logo se pide en fondo transparente y formato 1x1 para reutilizarlo. Con estos activos se produce un anuncio UGC: se describe la escena, el problema y la solución, se especifica que la voz del personaje es lo más importante y que hable de forma rápida y casual, y se adjuntan la hoja del personaje y las fotos del producto como referencias. El video se genera con Seedance 2.5 y dura unos 20 segundos, pero surge un problema: el sonido ambiental no cambia cuando el personaje se pone los auriculares. La solución llega con <strong>Seed Audio</strong>: se generan efectos de sonido y música y se editan para que el ruido desaparezca y entre la música. El anuncio final dura 22 segundos e incluye una tarjeta final con el logo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Comercial estilo TV y edición social con Katana: mismo material, distintos formatos</h3>
+<p>Para el comercial estilo TV se solicita un video horizontal de unos 18 segundos, sin personas, con un look premium. Claude ofrece varias opciones de iluminación y planifica los planos con cortes duros y diseño de sonido; el resultado son cuatro planos con tres cortes duros. Así se obtienen anuncios para formatos vertical y horizontal desde las mismas fotos de producto, sin abrir un editor externo. La guinda es la edición social con <strong>Katana</strong>, una habilidad de Higgsfield para Claude que toma una edición de referencia y la reconstruye con tu propio personaje o producto. Se proporcionan la hoja del personaje, el anuncio UGC y las fotos del producto, y se elige el preset <em>Main Character</em>. Katana genera videos en un entorno consistente (una azotea al atardecer) y luego corta la edición siguiendo el ritmo de la referencia. Para que funcione bien, primero se genera un fondo vacío del lugar para que todos los planos ocurran en el mismo sitio. La edición final dura 16 segundos y utiliza 26 planos, incluyendo picture-in-picture de otros activos; se generan tres videos: seis planos en el concreto, cuatro en una silla de plástico blanca y seis más con los auriculares puestos. Por último, se pide a Claude que recorte el final silencioso, añada el logo en la tarjeta final y agregue subtítulos en <strong>Roboto Bold</strong> con un contorno negro fino.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Balance: lo que funciona, lo que exige atención y el valor real de la integración</h3>
+<p>El flujo completo demuestra que una hoja de personaje puede generar un ecosistema entero de contenido —baile, marca, anuncios y edición social— desde un solo chat. La consistencia de personaje y producto se logra combinando referencias visuales adjuntas con modelos como GPT Image 2.6 y Seedance 2.5, mientras que Genjutsu y Katana aportan la capa de reutilización y edición. Los puntos débiles aparecen en la verificación manual: los logos pueden contener errores tipográficos y el audio ambiental requiere edición posterior con Seed Audio. La integración no requiere clave API y se apoya en los créditos de Higgsfield, lo que simplifica la adopción. En conjunto, Higgsfield MCP 2.0 elimina la fricción entre herramientas y convierte a Claude en el director de orquesta de todo el proceso creativo, siempre que se dominen los prompts y se revise el resultado final.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Para comandos específicos de Higgsfield en Claude: escribe &#x27;Higgsfield /nombre_del_comando&#x27; (ej. Higgsfield /genjutsu); para imágenes y videos normales basta con pedirlo en lenguaje natural.</li>
+<li>Plantilla de hoja de personaje: tres paneles (cuerpo sin cabeza, vista trasera completa, primer plano del rostro) sobre fondo gris plano y sin sombras; guárdala para reutilizarla.</li>
+<li>Para mantener un producto idéntico en varias imágenes, adjunta una foto de referencia como &#x27;imagen 1&#x27; y pide que se conserve el diseño exacto al cambiar el ángulo.</li>
+<li>Para que Katana genere una edición coherente, primero crea un fondo vacío del lugar (ej. azotea al atardecer) para que todos los planos ocurran en el mismo sitio.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://youricreates.com/Higgsfield" target="_blank" rel="noopener"><strong>Higgsfield MCP 2.0</strong></a> — Integración que permite controlar todo el estudio creativo de Higgsfield desde Claude mediante el Protocolo de Contexto de Modelo (MCP).</li>
+<li><strong>Claude (Claude Opus 5.5)</strong> — Asistente de IA que, mediante la integración MCP, orquesta todas las herramientas de Higgsfield para crear contenido desde un solo chat.</li>
+<li><strong>GPT Image 2.6</strong> — Modelo de generación de imágenes usado para crear hojas de personaje y fotos de producto con alta calidad y consistencia.</li>
+<li><strong>Seedance 2.5</strong> — Modelo de generación de video usado para crear videos de baile, anuncios UGC y comerciales, con soporte de audio y alta resolución.</li>
+<li><strong>Seed Audio</strong> — Herramienta de generación de efectos de sonido y música a partir de prompts, utilizada para diseñar el audio de los anuncios.</li>
+<li><strong>Genjutsu</strong> — Herramienta de Higgsfield que permite reemplazar un personaje en un video existente manteniendo el movimiento y la cámara originales.</li>
+<li><strong>Katana</strong> — Habilidad de Higgsfield para Claude que toma una edición de referencia y la reconstruye con tu propio personaje o producto, generando una edición social completa.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-AYBn44tOLcE.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

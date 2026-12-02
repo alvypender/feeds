@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MAGI 2 vs Seedance 2.5: el generador de video IA a 0,08 $/s que planta cara al líder en referencias, animación y anuncios, pero falla en texto a video y voces — Frame &amp; Prompt</title>
+  <meta name="description" content="MAGI 2, el modelo económico de Higgsfield, cuesta 0,08 $/s en 1080p frente a los 0,56 $ de Seedance 2.5, es decir, seis veces menos: 2,40 $ frente a 16,80 $ por un clip de 30 segundos. Dan Kieft lo somete a siete pruebas reales y el veredicto es claro: Seedance 2.5 sigue siendo superior en calidad d">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="MAGI 2 vs Seedance 2.5: el generador de video IA a 0,08 $/s que planta cara al líder en referencias, animación y anuncios, pero falla en texto a video y voces">
+  <meta property="og:description" content="MAGI 2, el modelo económico de Higgsfield, cuesta 0,08 $/s en 1080p frente a los 0,56 $ de Seedance 2.5, es decir, seis veces menos: 2,40 $ frente a 16,80 $ por un clip de 30 segundos. Dan Kieft lo somete a siete pruebas reales y el veredicto es claro: Seedance 2.5 sigue siendo superior en calidad d">
+  <meta property="og:image" content="https://i.ytimg.com/vi/EXelr2nagZ0/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-EXelr2nagZ0.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MAGI 2 vs Seedance 2.5: el generador de video IA a 0,08 $/s que planta cara al líder en referencias, animación y anuncios, pero falla en texto a video y voces">
+  <meta name="twitter:description" content="MAGI 2, el modelo económico de Higgsfield, cuesta 0,08 $/s en 1080p frente a los 0,56 $ de Seedance 2.5, es decir, seis veces menos: 2,40 $ frente a 16,80 $ por un clip de 30 segundos. Dan Kieft lo somete a siete pruebas reales y el veredicto es claro: Seedance 2.5 sigue siendo superior en calidad d">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/EXelr2nagZ0/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-EXelr2nagZ0.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">MAGI 2 vs Seedance 2.5: el generador de video IA a 0,08 $/s que planta cara al líder en referencias, animación y anuncios, pero falla en texto a video y voces</h1>
+        <div class="metadata">
+          <span>Por <strong>Dan Kieft</strong></span>
+          <time datetime='2026-12-02T17:07:36.323692-05:00'>2026-12-02</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/EXelr2nagZ0" title="MAGI 2 vs Seedance 2.5: el generador de video IA a 0,08 $/s que planta cara al líder en referencias, animación y anuncios, pero falla en texto a video y voces" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=EXelr2nagZ0" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">MAGI 2, el modelo económico de Higgsfield, cuesta 0,08 $/s en 1080p frente a los 0,56 $ de Seedance 2.5, es decir, seis veces menos: 2,40 $ frente a 16,80 $ por un clip de 30 segundos. Dan Kieft lo somete a siete pruebas reales y el veredicto es claro: Seedance 2.5 sigue siendo superior en calidad de imagen, consistencia y velocidad, mientras MAGI 2 se queda cerca en referencias visuales y animación, pero falla en texto a video, voces y cortes. Para principiantes, concept art y presentaciones a clientes, MAGI 2 es imbatible en precio; para trabajo profesional, publicidad o cine, Seedance 2.5 justifica su coste.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Dan Kieft</strong>: <a href="https://www.youtube.com/watch?v=EXelr2nagZ0" target="_blank" rel="noopener">Can an 0.08$/sec AI Video Generator Beat Seedance 2.5?</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La ecuación económica que lo cambia todo</h3>
+<p>La propuesta de MAGI 2 es sencilla y demoledora: <strong>0,08 dólares por segundo en 1080p</strong> frente a los <strong>0,56 dólares de Seedance 2.5</strong>. Para un clip de 30 segundos, la diferencia es de <strong>2,40 $ a 16,80 $</strong>, un factor de seis. Esa brecha convierte a MAGI 2 en una herramienta casi de usar y tirar para experimentar, mientras que Seedance 2.5 se reserva para tomas que deben quedar bien a la primera. El creador Dan Kieft lo comprobó con un clip de referencia de Blender: <strong>70 créditos en MAGI 2 frente a 476 en Seedance 2.5</strong>, una diferencia que se multiplica si hay que regenerar.</p>
+<p>Pero el precio no lo es todo. MAGI 2, disponible únicamente a través de la plataforma <strong>Higgsfield</strong>, genera videos de hasta 30 segundos en 1080p y acepta <strong>hasta 10 imágenes, 5 videos y 5 archivos de audio como referencias</strong> por generación. Esa capacidad multimodal es clave para mantener personajes y escenarios, y explica por qué en varias pruebas se acerca al líder. Sin embargo, el modelo no permite <em>upscaling</em> a 4K, una limitación importante para producción profesional que Seedance 2.5 sí cubre (generando en 480p y escalando después).</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Siete pruebas, un patrón: MAGI 2 aguanta el tipo en referencias visuales</h3>
+<p>La primera prueba consistió en una animación 3D creada en Blender como referencia. MAGI 2 siguió decentemente el movimiento de cámara, pero la calidad de imagen quedó por debajo de Seedance 2.5, que además fue más rápido: <strong>5 minutos frente a 9</strong>. El coste, eso sí, fue seis veces menor. En la segunda prueba, un estilo iPhone realista con referencias de cara, voz y <em>character sheet</em>, MAGI 2 clonó bien los detalles faciales y el movimiento, pero falló en la consistencia de la voz y produjo cortes toscos; Seedance 2.5 ofreció una imagen más nítida y realista, aunque su voz tampoco convenció. Los tiempos: <strong>13 minutos de MAGI 2 frente a 7 de Seedance</strong>.</p>
+<p>El estilizado PS1/PS2 fue el terreno donde MAGI 2 brilló con luz propia. Con <em>character sheets</em> y audios de referencia, generó un resultado muy adecuado para tendencias de redes sociales, mientras que Seedance 2.5 fue más consistente en detalle pero peor en audio. MAGI 2 tardó 10 minutos; Seedance, 6. En animación, MAGI 2 sorprendió por calidad y sería usable para proyectos de animación a una fracción del precio, aunque Seedance 2.5 mantuvo mejor la consistencia entre planos. Los tiempos: <strong>7 minutos frente a 2</strong>. En el cinemático de terror con referencias de científico, hombre lobo y laboratorio, ambos resultados fueron muy similares; Seedance 2.5 tuvo mejor imagen, pero MAGI 2 resultó usable aunque con un aspecto algo plástico.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Donde MAGI 2 se desmorona: texto a video, voces y cortes</h3>
+<p>La sexta prueba fue la más reveladora: acción generada solo con texto, sin referencias visuales. MAGI 2 produjo resultados toscos, con elementos mal conectados y baja calidad; Seedance 2.5 fue claramente superior en acción y nitidez. Curiosamente, en esta modalidad los tiempos se invirtieron: <strong>Seedance tardó 8 minutos y MAGI 2, 7:08</strong>. El patrón se repitió en el anuncio UGC de producto (Bruiser Fuel): MAGI 2 generó un resultado decente pero con voz artificial y cortes raros; Seedance 2.5 ganó en cara, iluminación y continuidad. Ninguno de los dos sirve directamente como anuncio sin ajustes.</p>
+<p>El anuncio de producto de aceite para robot, con solo un <em>character sheet</em>, arrojó resultados muy similares; Seedance 2.5 fue más nítido en el detalle de la gota, pero falló en el texto, mientras MAGI 2 mantuvo el tipo. La prueba de diálogo y voces fue la puntilla: MAGI 2 no mantuvo la voz de Bruiser ni la del humano; Seedance 2.5 se acercó más, pero confundió palabras (<em>figure of speech</em> por <em>figure of pelage</em>) y habría requerido una regeneración costosa de <strong>10 a 15 dólares adicionales</strong>. En consistencia de voz, ninguno es fiable todavía.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El veredicto: dos herramientas para dos públicos</h3>
+<p>Dan Kieft lo tiene claro: <strong>Seedance 2.5 sigue siendo superior para profesionales, publicidad y cine</strong>. Ofrece 4K, un 1080p más detallado, mejor calidad de imagen y mayor consistencia. En la <em>leaderboard</em> de Higgsfield, Seedance 2.5 gana el 60% de las veces, pero Dan estima que en sus pruebas gana el 70% o más. Sin embargo, MAGI 2 es una <strong>excelente opción económica para principiantes, hobbyistas, <em>concepting</em> y presentaciones a clientes</strong>. Su bajo coste permite iterar sin miedo y mostrar ideas sin gastar créditos.</p>
+<p>El creador aventura una hipótesis: MAGI 2 podría estar entrenado sobre Seedance 2.5, de forma similar a como los modelos chinos abiertos imitan a ChatGPT y Claude. Es eficiente pero más lento, y probablemente se abrirá en código en el futuro. Mientras tanto, la recomendación práctica es usar MAGI 2 cuando el volumen de iteraciones importe más que la calidad final, y reservar Seedance 2.5 para tomas que deban quedar perfectas o para las que necesiten 4K. Los prompts completos de todas las pruebas están disponibles gratis en &lt;a href=&#x27;https://magi-vs-seedance.vercel.app/&#x27;&gt;magi-vs-seedance.vercel.app&lt;/a&gt;.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>MAGI 2: 0,08 $/s en 1080p; Seedance 2.5: 0,56 $/s en 1080p. Un clip de 30 s cuesta 2,40 $ vs 16,80 $.</li>
+<li>MAGI 2 acepta hasta 10 imágenes, 5 videos y 5 audios de referencia por generación; no permite upscaling a 4K.</li>
+<li>Para 4K, usar Seedance 480p y escalar después; MAGI 2 no lo permite.</li>
+<li>Regenerar un diálogo fallido en Seedance 2.5 cuesta 10-15 $ adicionales; en MAGI 2, unos 2,40 $ por clip de 30 s.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://dankieft.com/higgsfield" target="_blank" rel="noopener"><strong>MAGI 2</strong></a> — Generador de video IA económico (0,08 $/s en 1080p) con soporte de hasta 10 imágenes, 5 videos y 5 audios de referencia; ideal para concepting y pruebas de bajo coste.</li>
+<li><strong>Seedance 2.5</strong> — Modelo de video IA de referencia en calidad, consistencia, 4K y velocidad; mejor para trabajo profesional y publicitario.</li>
+<li><a href="https://dankieft.com/higgsfield" target="_blank" rel="noopener"><strong>Higgsfield</strong></a> — Plataforma que da acceso a MAGI 2 (y otros modelos) mediante créditos; única vía actual para usar MAGI 2.</li>
+<li><strong>Blender</strong> — Usado para crear una referencia 3D que luego se pasa a los modelos de video para probar el seguimiento de referencias.</li>
+<li><a href="https://www.skool.com/nextgenai" target="_blank" rel="noopener"><strong>Skool NextGenAI</strong></a> — Comunidad gratuita del creador con prompts y discusión sobre IA.</li>
+<li><a href="https://magi-vs-seedance.vercel.app/" target="_blank" rel="noopener"><strong>Página de prompts MAGI vs Seedance</strong></a> — Repositorio gratuito con todos los prompts usados en la comparativa.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-EXelr2nagZ0.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
