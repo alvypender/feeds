@@ -1321,107 +1321,6 @@
                 &lt;/em&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
-  <title>Film Industry Software: How We Designed an AI Analytics Platform That Film Studios Actually Use (Cinelytic)</title>
-  <link href="https://dribbble.com/stories/2026/11/30/film-industry-software-how-we-designed-an-ai-analytics-platform-that-film-studios-actually-use-cinelytic"/>
-  <id>https://dribbble.com/stories/2026/11/30/film-industry-software-how-we-designed-an-ai-analytics-platform-that-film-studios-actually-use-cinelytic</id>
-  <published>2026-11-30T05:00:00+00:00</published>
-  <updated>2026-11-30T05:00:00+00:00</updated>
-  <link rel="enclosure" type="image/png" href="https://cdn.dribbble.com/uploads/73735/original/8d4e57835f57aeab2153e9eee370fd1e.png?1796101299"/>
-  <media:content url="https://cdn.dribbble.com/uploads/73735/original/8d4e57835f57aeab2153e9eee370fd1e.png?1796101299" medium="image" type="image/png"/>
-  <media:thumbnail url="https://cdn.dribbble.com/uploads/73735/original/8d4e57835f57aeab2153e9eee370fd1e.png?1796101299"/>
-  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/73735/original/8d4e57835f57aeab2153e9eee370fd1e.png?1796101299</webfeeds:featuredImage>
-  <summary>Learn how Dtail Studio team has designed Cinelytic's AI analytics platform since 2018, turning film data into focused workflows for studios including Warner Bros., Sony Pictures and Lionsgate.</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://cdn.dribbble.com/uploads/73735/original/8d4e57835f57aeab2153e9eee370fd1e.png?1796101299" alt="Portada" style="max-width:100%; height:auto; border-radius:6px;" / class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
-&lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;Learn how Dtail Studio team has designed Cinelytic&amp;#x27;s AI analytics platform since 2018, turning film data into focused workflows for studios including Warner Bros., Sony Pictures and Lionsgate.&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;By Stan Hristov, Partner &amp;amp; Creative Director, Dtail Studio&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;&lt;em&gt;About the Author:&lt;/em&gt;&lt;/strong&gt; &lt;em&gt;Stan Hristov is Partner &amp;amp; Creative Director at Dtail Studio, a Barcelona-based branding and product design studio working with healthcare, AI and enterprise teams, including Elli Cares, OXOS, Cinelytic, Evolus and Cubee.&lt;/em&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Film studios make high-stakes calls every day: which project to back, how much a star is worth in a given territory, when and where to release. Cinelytic was built to bring data, predictive analytics and project management into those decisions, in one online platform.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Today, Warner Bros., Sony Pictures and Lionsgate are among the studios that use it. Our team has worked with Cinelytic since 2018, designing its logo and brand identity, the UI/UX of its platform, its website and the pitch decks and ads around it.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Cinelytic found us through a web search and our Dribbble portfolio. More than eight years later, the most useful thing I can share is what it takes to make film industry software that studio teams keep opening. If you’re building a data-heavy product of your own, &lt;a href="https://dtailstudio.com" rel="nofollow noopener" target="_blank"&gt;our team at Dtail Studio&lt;/a&gt; designs brands and platforms for AI and enterprise startups.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;1. Design for the decision, not the dataset&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The users of film industry software aren’t analysts exploring data for its own sake. They need an answer they can take into a greenlight or release conversation.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;When Warner Bros. Pictures International signed on in January 2020, the stated goal was to inform decisions around content and talent valuation to support release strategies. That is the level the interface has to work at. That’s the job the platform’s workflows are designed around: helping teams explore talent, evaluate projects, compare scenarios and decide faster.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A useful test for any analytics product: name the decision each screen supports. If you can’t, the screen is probably showing data because it exists, not because someone needs it.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;2. Turn thousands of data points into focused workflows&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Cinelytic combines large volumes of entertainment data with AI-driven forecasting. Put all of it on one screen and the product becomes unusable. Our approach was complexity without the clutter: focused workflows, clear hierarchy and visuals that take users from thousands of data points to what matters.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;In practice, that shows up across the platform:&lt;/p&gt;
-
-&lt;ul class="wp-block-list"&gt;
-&lt;li&gt;Talent and film cards with poster images.&lt;/li&gt;
-
-
-
-&lt;li&gt;Box office charts and film data panels for the details behind a decision.&lt;/li&gt;
-
-
-
-&lt;li&gt;A world map that shows predicted performance by territory at a glance.&lt;/li&gt;
-
-
-
-&lt;li&gt;Report screens built for industry analytics.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Each one serves the same goal: getting users from a large data set to the part of it that bears on their decision.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;3. Make comparison the core interaction&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Studio decisions are rarely about one number. They’re about this project versus that one, or one release plan versus another. That’s why comparing scenarios sits alongside exploring talent and evaluating projects in the platform’s core workflows.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The product’s depth makes this even more important. In April 2026, Cinelytic announced revenue forecasting across 80 territories, with what it reports as 88%-plus title-level accuracy. Forecasts at that scale are only useful if people can line up the scenarios that matter to them and see the differences quickly.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;For any &lt;a href="https://dribbble.com/hire/dashboard-designers" rel="nofollow noopener" target="_blank"&gt;data dashboard&lt;/a&gt;, the question isn’t how much you can show. It’s how easily someone can hold two options side by side and choose.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;4. Build a design system that can grow with the product&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Our collaboration has grown with the product. As Cinelytic added capabilities, data and use cases, we kept refining the experience around them.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;That only works with a flexible design system underneath, one that keeps the experience consistent and scalable as new screens arrive. Cinelytic’s scope keeps expanding, including the 2025 acquisition of Jumpcut Media, which brought AI tools for IP management and audience analysis into the company.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;When you design &lt;a href="https://dribbble.com/hire/product-designers" rel="nofollow noopener" target="_blank"&gt;SaaS products&lt;/a&gt; for a company that ships this often, the design system is one of the decisions that matters most over time.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;5. Let the brand and the platform tell the same story&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Studios meet Cinelytic in many places before they ever log in: pitch decks, print and online ads, the website. We designed the logo and brand identity, many iterations of pitch decks, ads and marketing materials, and the website, whose homepage opens with “Future-proofing the Entertainment Industry.”&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Our case study sums up both sides in one line: Hollywood, powered by data. For an AI company selling to an established industry, keeping the brand and the product consistent can be part of what makes the technology feel credible.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;6. Treat the platform as a long-term partnership&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Our engagement with Cinelytic has run continuously since 2018, with a team that has included a project manager, graphic artists and web designers as the work changed.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Dev Sen, Cinelytic’s co-founder and CTO, put what mattered to him plainly in a review of our work: “The most impressive thing about Dtail is their ability to create really great design within short timeframes.”&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;You can see more of the platform in our &lt;a href="https://dtailstudio.com/work/cinelytic" rel="nofollow noopener" target="_blank"&gt;Cinelytic case study&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;Film industry software works when the decision gets clearer&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Data alone doesn’t change how a studio decides. What changes it is an interface that turns forecasts, talent data and box office history into a clear view of the choice in front of you.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;That’s been the job on Cinelytic for more than eight years: keep the complexity in the product and out of the user’s way. If you’re building a data-heavy platform and need a team that can grow with it, &lt;a href="https://dtailstudio.com" rel="nofollow noopener" target="_blank"&gt;let’s talk&lt;/a&gt;.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-&lt;p&gt; ⁠&lt;/p&gt;
-
-
-
-                &lt;p class="find-more-prompt"&gt;&lt;em&gt;
-                  Find more &lt;a href="/stories/categories/community"&gt;Community&lt;/a&gt; stories on our blog &lt;a href="/stories"&gt;Courtside&lt;/a&gt;.
-                  Have a suggestion? Contact &lt;a href="mailto:stories@dribbble.com"&gt;stories@dribbble.com&lt;/a&gt;.
-                &lt;/em&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
   <title>Brand Architecture: What Should Your Brands Share—and What Should Stay Different?</title>
   <link href="https://dribbble.com/stories/2026/11/20/brand-architecture-what-should-your-brands-shareand-what-should-stay-different"/>
   <id>https://dribbble.com/stories/2026/11/20/brand-architecture-what-should-your-brands-shareand-what-should-stay-different</id>
@@ -2510,6 +2409,148 @@
 &lt;p class="wp-block-paragraph"&gt;Elon Musk captures that future simply: “You want to wake up in the morning and think the future is going to be great.” The growing number of space startups is making that optimism feel tangible.&lt;/p&gt;
 
 &lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+&lt;p&gt; ⁠&lt;/p&gt;
+
+
+                &lt;p class="find-more-prompt"&gt;&lt;em&gt;
+                  Find more &lt;a href="/stories/categories/community"&gt;Community&lt;/a&gt; stories on our blog &lt;a href="/stories"&gt;Courtside&lt;/a&gt;.
+                  Have a suggestion? Contact &lt;a href="mailto:stories@dribbble.com"&gt;stories@dribbble.com&lt;/a&gt;.
+                &lt;/em&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>Cross-Platform Design: Working Across Apple and Google Without Losing Your Point of View</title>
+  <link href="https://dribbble.com/stories/2026/10/30/cross-platform-design"/>
+  <id>https://dribbble.com/stories/2026/10/30/cross-platform-design</id>
+  <published>2026-10-30T17:16:15+00:00</published>
+  <updated>2026-10-30T17:16:15+00:00</updated>
+  <link rel="enclosure" type="image/png" href="https://cdn.dribbble.com/uploads/73052/original/62d450a09841dff7c8b89850d80aa1e6.png?1793380165"/>
+  <media:content url="https://cdn.dribbble.com/uploads/73052/original/62d450a09841dff7c8b89850d80aa1e6.png?1793380165" medium="image" type="image/png"/>
+  <media:thumbnail url="https://cdn.dribbble.com/uploads/73052/original/62d450a09841dff7c8b89850d80aa1e6.png?1793380165"/>
+  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/73052/original/62d450a09841dff7c8b89850d80aa1e6.png?1793380165</webfeeds:featuredImage>
+  <summary>Apple and Google each have strong design opinions. Nicolas Solerieu of Expo shares cross-platform design principles that respect both platforms while keeping your product recognizable.</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://cdn.dribbble.com/uploads/73052/original/62d450a09841dff7c8b89850d80aa1e6.png?1793380165" alt="Portada" style="max-width:100%; height:auto; border-radius:6px;" / class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
+&lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;Apple and Google each have strong design opinions. Nicolas Solerieu of Expo shares cross-platform design principles that respect both platforms while keeping your product recognizable.&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;About the Author:&lt;/em&gt;&lt;br /&gt;&lt;em&gt;Nicolas Solerieu is a product and brand designer at &lt;a href="https://expo.dev/" target="_blank" rel="noreferrer noopener nofollow"&gt;Expo&lt;/a&gt;, working across product, web, and brand identity. Previously at GitHub and Opendoor, he’s interested in software, the web, and the strange craft of arranging rectangles for a living.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Apple and Google have become increasingly opinionated about expressive design, making cross-platform design a fun, hot topic. It is also hard to navigate, given how many form factors and platforms exist today. &lt;a href="https://expo.dev/blog/liquid-glass-app-with-expo-ui-and-swiftui" target="_blank" rel="noreferrer noopener nofollow"&gt;Apple’s Liquid Glass&lt;/a&gt; leans into translucency, depth, and fluidity. Google’s Material 3 Expressive favors bold shapes, colors, typography, and springy motion. Both are compelling, and each has its own personality. Neither is guaranteed to suit your brand.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;That creates an interesting dilemma when you design one product for both ecosystems, and beyond.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Cross-platform development has long promised parity: one codebase, one design system, and ideally the same experience everywhere. The efficiency makes sense. A consistent product still doesn’t need to look identical on every platform, and making everything match can become a strange priority. None of your users compare screenshots. They’re just trying to use the thing.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Know the rules before breaking them&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Designing for multiple platforms requires some familiarity with each ecosystem. &lt;a href="https://dribbble.com/hire/app-designers" target="_blank" rel="noopener"&gt;App designers&lt;/a&gt; working across both should:&lt;/p&gt;
+
+&lt;ul class="wp-block-list"&gt;
+&lt;li&gt;Understand device constraints, safe areas, and system UI.&lt;/li&gt;
+
+
+
+&lt;li&gt;Follow established navigation and interaction patterns.&lt;/li&gt;
+
+
+
+&lt;li&gt;Know when to use native components and controls.&lt;/li&gt;
+
+
+
+&lt;li&gt;Use both platforms regularly, particularly their default apps.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p class="wp-block-paragraph"&gt;That last one is where the gold is.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;You can learn the guidelines and UI kits. Knowing how something should work still doesn’t tell you how it should feel. That’s where design judgment, or taste, comes in.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Opening a menu, dismissing a sheet, going back a screen: ordinary stuff, until something feels slightly off. Timing, gestures, and transitions are difficult to appreciate in a Figma file. Spending time on both platforms helps you notice the expectations you’ve stopped noticing on your own phone.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The documentation is extensive. The examples are in our pockets. We might as well use them.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Decide what makes it yours&lt;/h2&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/73053/original/16111b3ce8f81159b35bc08493f52b57.png?1793380189" alt="" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Before deciding what should change between platforms, establish what should stay consistent.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Your product’s identity might come from its typography, illustration, writing, or information hierarchy. Perhaps it’s a particular interaction or the physical product itself. Perhaps the content does most of the work, and the interface can stay quiet.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Consider a space travel app. I’m using a concept here, so we can conveniently skip the engineering complications of getting to Mars.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Large planetary imagery, spacecraft, deep black backgrounds, and compact flight information establish its visual world. Those qualities can carry across platforms even if the menus and navigation differ. The spacecraft looks cool, but at its core, this is an airline UX with booking, boarding, and onboard experiences.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The useful question is what people would recognize as yours. A particular corner radius probably won’t carry the whole brand, and neither will translucency.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;A checklist for the native-versus-custom debate&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;You don’t have to choose between fully native and fully custom. I’d argue that deciding for an entire app is usually the wrong approach.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Judge it at the component level. Here are a few questions worth bringing into a design review:&lt;/p&gt;
+
+&lt;ul class="wp-block-list"&gt;
+&lt;li&gt;&lt;strong&gt;What does the user already know?&lt;/strong&gt; Preserve familiar navigation, gestures, and controls unless changing them offers a clear benefit. Learning your app shouldn’t require them to unlearn their phone.&lt;/li&gt;
+
+
+
+&lt;li&gt;&lt;strong&gt;What does customization contribute?&lt;/strong&gt; A clearer visualization? A better interaction? Some personality? All valid reasons. “We wanted our own button” needs a little more explanation.&lt;/li&gt;
+
+
+
+&lt;li&gt;&lt;strong&gt;What should stay consistent?&lt;/strong&gt; Identify the language, information hierarchy, and visual qualities that define the product. Give the team something concrete to preserve.&lt;/li&gt;
+
+
+
+&lt;li&gt;&lt;strong&gt;Have we tried the whole flow on both devices?&lt;/strong&gt; Include the keyboard, menus, transitions, and system UI. Two tidy screenshots can hide two very different experiences.&lt;/li&gt;
+
+
+
+&lt;li&gt;&lt;strong&gt;Does it survive ordinary complications?&lt;/strong&gt; Larger text, long names, reduced motion, screen readers, loading, and errors. The flattering mockup is only one state.&lt;/li&gt;
+
+
+
+&lt;li&gt;&lt;strong&gt;Can we maintain it?&lt;/strong&gt; Involve &lt;a href="https://dribbble.com/hire/app-developers" target="_blank" rel="noopener"&gt;app developers&lt;/a&gt; early and document intentional differences. A clever variation becomes less charming when nobody remembers why it exists.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p class="wp-block-paragraph"&gt;These questions won’t make the decision for you. They should make the discussion more useful.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Put it to work: a flight to Mars&lt;/h2&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/73054/original/95e3b55419449e6b7a6e8ae5bea3bc35.png?1793380231" alt="" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;In the space travel concept, browsing destinations is a good place to build something custom. Large views of Mars and the Moon make exploration part of the experience. A shared layout gives unfamiliar information, such as gravity, transit time, and available bases, a predictable structure.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The imagery provides the spectacle. The hierarchy helps people compare. Both are worth preserving across platforms.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The boarding pass calls for a different balance. The spacecraft image gives it personality, but departure time, boarding status, seat, and barcode still need to be immediately readable. A beautiful ship won’t help someone find their gate. A boarding pass is a familiar pattern that doesn’t need reinventing.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;This is where the checklist becomes practical. What happens with a longer passenger name? Larger text? A delayed departure? Those states should influence the layout before we get too attached to it.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The flight tracker offers another chance to create a signature experience. A spacecraft above a planet gives the journey scale, while progress and telemetry communicate its status. That visualization could remain consistent across platforms, with motion respecting accessibility preferences.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Around these moments, passenger selection, sharing and routine menus can follow platform conventions. There’s plenty of room for personality without redesigning every supporting control.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Flexibility has a cost&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Some products benefit from leaning heavily into their operating system. Utility apps often gain more from familiarity and efficiency than from an elaborate visual identity.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Others, like Duolingo, have built a recognizable world of their own. Their personality is part of the experience. Most products sit somewhere in between.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;There’s work involved either way. Platform differences need designing and testing. Custom controls need accessibility and interaction details that standard components may already handle.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;For a small team, sharing most of the interface can be a perfectly reasonable choice. Spend the extra effort where you can explain what it improves. You don’t need a philosophical commitment to either extreme.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Let the technology follow&lt;/h2&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/73055/original/5a9bd821737fe66be3b91b6a095a8cd3.png?1793380284" alt="" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Frameworks like Expo make this approach practical. With &lt;a href="https://expo.dev/blog/expo-ui-stable-sdk-56" target="_blank" rel="noreferrer noopener nofollow"&gt;Expo UI&lt;/a&gt;, developers can use native SwiftUI and Jetpack Compose components alongside custom React Native interfaces. For the space travel concept, that could mean native booking controls alongside a custom planet browser and flight tracker. The implementation follows the role of each component.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The native-versus-React-Native debate often treats cross-platform as a compromise you make until you can afford something better. From a design and brand perspective, I find that framing pretty limiting. A shared interface can be a deliberate choice. Your product has its own point of view, and preserving it across devices is a perfectly good ambition.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;AI makes this even more interesting. Agentic workflows and simulators make it easier to generate separate implementations. Keeping them coherent, testing them, and refining the details still takes work. More code isn’t automatically more progress. I’d rather spend that effort improving the experience than maintaining differences nobody asked for.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;That’s why React Native and other cross-platform frameworks appeal to me as a designer. They give small teams room to build a recognizable product, share the work that benefits from consistency, and adapt where the platform calls for it. That flexibility serves both the brand and the reality of building something.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Respect the platform. Apple and Google already have art directors. Your product needs one too.&lt;/p&gt;
 &lt;p&gt; ⁠&lt;/p&gt;
 
 
