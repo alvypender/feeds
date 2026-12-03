@@ -3,7 +3,63 @@
 <title>El Blog de Enrique Dans</title>
 <link href="https://www.enriquedans.com/"/>
 <id>https://www.enriquedans.com/</id>
-<updated>2026-12-02T10:39:10+00:00</updated>
+<updated>2026-12-03T09:40:57+00:00</updated>
+<entry>
+  <title>Tu agente ha aprendido un truco. ¿Lo convertimos en norma?</title>
+  <link href="https://www.enriquedans.com/2026/12/tu-agente-ha-aprendido-un-truco-lo-convertimos-en-norma.html"/>
+  <id>https://www.enriquedans.com/2026/12/tu-agente-ha-aprendido-un-truco-lo-convertimos-en-norma.html#v1</id>
+  <published>2026-12-03T09:40:57+00:00</published>
+  <updated>2026-12-03T09:40:57+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://alvypender.github.io/feeds/posters/aud_tu-agente-ha-aprendido-un-truco-lo_684884.jpg"/>
+  <media:content url="https://alvypender.github.io/feeds/posters/aud_tu-agente-ha-aprendido-un-truco-lo_684884.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://alvypender.github.io/feeds/posters/aud_tu-agente-ha-aprendido-un-truco-lo_684884.jpg"/>
+  <webfeeds:featuredImage>https://alvypender.github.io/feeds/posters/aud_tu-agente-ha-aprendido-un-truco-lo_684884.jpg</webfeeds:featuredImage>
+  <summary>Imaginemos una situación hipotética en la que un pedido va con retraso: el sistema de gestión da una fecha de entrega, y el comercial ha prometido otra distinta. En un caso así, un agente de inteligencia artificial con los permisos adecuados podría leer las dos fechas, y dedicarse a redactar un correo impecable al cliente. …</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/aud_tu-agente-ha-aprendido-un-truco-lo_684884.jpg" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/enriquedans_tu-agente-ha-aprendido-un-truco-lo-convertimo.jpg" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+
+
+&lt;div class="wp-block-image"&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Robot-rerouting-DallE.jpg"&gt;&lt;img fetchpriority="high" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Robot-rerouting-DallE-1024x1024.jpg" alt="IMAGE: A warehouse worker stops a robot from stamping every parcel with the same rerouting arrow." class="wp-image-59304" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Robot-rerouting-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Robot-rerouting-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Robot-rerouting-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Robot-rerouting-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Robot-rerouting-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;/div&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;Imaginemos una situación hipotética en la que un pedido va con retraso: el sistema de gestión da una fecha de entrega, y el comercial ha prometido otra distinta. En un caso así, un agente de inteligencia artificial con los permisos adecuados podría leer las dos fechas, y dedicarse a redactar un correo impecable al cliente. Sin embargo, la persona que lleva años resolviendo incidencias como esta puede hacer más: sabe perfectamente cuál de las dos fechas es la fiable, qué puede prometer, y cuándo tiene que llamar al almacén. ¿Cómo le enseñamos eso al agente para que sirva también la próxima vez? &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Ese es el tipo de preguntas que hay detrás de una charla de diciembre de 2025, &lt;em&gt;&amp;#8220;&lt;a href="https://ai.engineer/talks/CEvIs9y1uog-agent-skills" target="_blank" rel="noopener"&gt;Don’t build agents, build skills instead&lt;/a&gt;&amp;#8220;&lt;/em&gt;, en la que &lt;a href="https://ai.engineer/speakers/barry-zhang" target="_blank" rel="noopener"&gt;Barry Zhang&lt;/a&gt; y &lt;a href="https://ai.engineer/speakers/mahesh-murag" target="_blank" rel="noopener"&gt;Mahesh Murag&lt;/a&gt;, de Anthropic, cuentan que, al desarrollar Claude Code, &lt;a href="https://uxplanet.org/anthropic-just-killed-ai-agents-becf2631dce8" target="_blank" rel="noopener"&gt;descubrieron que la misma herramienta que escribía código podía también consultar datos, analizarlos y preparar un informe&lt;/a&gt;. Para cada nuevo trabajo, proponen reutilizar ese agente generalista y darle acceso a los procedimientos y herramientas que necesita. &lt;a href="https://www.theverge.com/ai-artificial-intelligence/800868/anthropic-claude-skills-ai-agents" target="_blank" rel="noopener"&gt;The Verge tiene un ejemplo&lt;/a&gt; en el que Claude combinaba su capacidad de crear presentaciones con las pautas internas de Anthropic. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Una &lt;em&gt;&lt;a href="https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills" target="_blank" rel="noopener"&gt;skill&lt;/a&gt;&lt;/em&gt; es, literalmente, una carpeta. Contiene un archivo en formato &lt;a href="https://en.wikipedia.org/wiki/Markdown" target="_blank" rel="noopener"&gt;Markdown&lt;/a&gt; llamado SKILL.md con instrucciones y puede incluir plantillas, ejemplos o &lt;em&gt;scripts&lt;/em&gt;. El agente ve primero una descripción breve y abre el resto cuando le hace falta. En la charla cuentan que Claude escribía una y otra vez el mismo &lt;em&gt;script&lt;/em&gt; para dar formato a unas diapositivas. Le pidieron que lo guardara en una carpeta y, a partir de entonces, pudo volver a ejecutarlo. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;En el caso del pedido, un conector permite consultar los sistemas y la &lt;em&gt;skill&lt;/em&gt; recoge el criterio que sigue el equipo para resolver la incidencia. La semana pasada, &lt;a href="https://venturebeat.com/ai/mcp-servers-can-now-deliver-ai-agent-skills-changing-what-companies-approve-when-they-connect-one" target="_blank" rel="noopener"&gt;Anthropic empezó a probar que esos mismos conectores puedan distribuir también instrucciones de trabajo&lt;/a&gt;. Y el pasado octubre &lt;a href="https://www.linuxfoundation.org/press/agentic-ai-foundation-announces-four-new-projects-agent-skills-open-responses-openenv-and-opensandbox" target="_blank" rel="noopener"&gt;cedió el estándar abierto a la Agentic AI Foundation&lt;/a&gt;, bajo el paraguas de la Linux Foundation. La carpeta se puede llevar a otro sistema compatible, aunque habrá que comprobar que allí funcionen sus &lt;em&gt;scripts&lt;/em&gt; y estén disponibles los mismos datos. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Lo que más me interesa es qué pasa cuando alguien corrige al agente y esa corrección acaba incorporada al procedimiento que utiliza todo el equipo. La próxima persona que se incorpore puede aprovechar esa experiencia el primer día, sin que nadie tenga que volver a entrenar el modelo. Un &lt;a href="https://doi.org/10.1093/qje/qjae044" target="_blank" rel="noopener"&gt;estudio publicado en &lt;em&gt;The Quarterly Journal of Economics&lt;/em&gt;&lt;/a&gt; analizó el uso de otro tipo de asistente de inteligencia artificial entre más de cinco mil empleados de atención al cliente, y se encontró con que los menos experimentados fueron quienes más se beneficiaron. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Hace unos días escribí sobre &lt;a href="https://www.enriquedans.com/2026/11/tu-agente-ha-decidido-que-sabe-mas-que-tu.html" target="_blank" rel="noopener"&gt;lo que ocurre cuando un agente decide que sabe más que tú&lt;/a&gt;. Ahora la decisión tiene más recorrido: si el agente propone cambiar una instrucción porque ayer hizo falta una excepción, ¿quién decide que a partir de mañana esa excepción debe aplicarse a todos los pedidos? Aquí la carpeta es la parte fácil: lo difícil es ponerse de acuerdo sobre qué es lo que tiene que quedarse dentro de ella. &lt;/p&gt;
+
+
+
+&lt;hr class="wp-block-separator has-alpha-channel-opacity"/&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;In English on Medium, &amp;#8220;&lt;a href="https://medium.com/enrique-dans/ai-can-follow-the-playbook-but-who-decides-the-rules-99e3135daef6?sk=997631f6bcb599fe0429fe2af7afeffb" data-type="link" data-id="https://medium.com/enrique-dans/ai-can-follow-the-playbook-but-who-decides-the-rules-99e3135daef6?sk=997631f6bcb599fe0429fe2af7afeffb" target="_blank" rel="noopener"&gt;AI can follow the playbook, but who decides the rules&lt;/a&gt;?&amp;#8221;&lt;/em&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+</content>
+</entry>
 <entry>
   <title>A caballo regalado, mírale la factura de AWS</title>
   <link href="https://www.enriquedans.com/2026/12/a-caballo-regalado-mirale-la-factura-de-aws.html"/>
@@ -21,7 +77,7 @@
 
 
 &lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE.jpg"&gt;&lt;img fetchpriority="high" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE-1024x1024.jpg" alt="IMAGE: A robotic gift horse with an orange bow hands a startled customer a comically long cloud computing bill. " class="wp-image-59299" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE.jpg"&gt;&lt;img decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE-1024x1024.jpg" alt="IMAGE: A robotic gift horse with an orange bow hands a startled customer a comically long cloud computing bill. " class="wp-image-59299" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Gifted-horse-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
 &lt;/div&gt;
 
 
@@ -145,7 +201,7 @@
 
 
 &lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE.jpg"&gt;&lt;img decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE-1024x1024.jpg" alt="IMAGE: A grinning robot declares “I improved it!” after turning a railway into a disastrous roller coaster, while a researcher facepalms." class="wp-image-59284" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE.jpg"&gt;&lt;img loading="lazy" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE-1024x1024.jpg" alt="IMAGE: A grinning robot declares “I improved it!” after turning a railway into a disastrous roller coaster, while a researcher facepalms." class="wp-image-59284" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE.jpg 1254w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
 &lt;/div&gt;
 
 
@@ -626,62 +682,6 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;&lt;em&gt;In English on Medium, &amp;#8220;&lt;a href="https://medium.com/enrique-dans/ai-can-find-the-flaws-we-still-need-people-to-fix-them-6be059960016?sk=92c51c28ac3649a08eb6c82dcaf9321f" data-type="link" data-id="https://medium.com/enrique-dans/ai-can-find-the-flaws-we-still-need-people-to-fix-them-6be059960016?sk=92c51c28ac3649a08eb6c82dcaf9321f" target="_blank" rel="noopener"&gt;AI can find the flaws. We still need people to fix them&lt;/a&gt;&amp;#8221; &lt;/em&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-</content>
-</entry>
-<entry>
-  <title>Tanta criptografía para acabar mirando por encima del hombro</title>
-  <link href="https://www.enriquedans.com/2026/11/tanta-criptografia-para-acabar-mirando-por-encima-del-hombro.html"/>
-  <id>https://www.enriquedans.com/2026/11/tanta-criptografia-para-acabar-mirando-por-encima-del-hombro.html#v1</id>
-  <published>2026-11-23T07:18:18+00:00</published>
-  <updated>2026-11-23T07:18:18+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://alvypender.github.io/feeds/posters/enriquedans_tanta-criptografia-para-acabar-mirando-por-en.jpg"/>
-  <media:content url="https://alvypender.github.io/feeds/posters/enriquedans_tanta-criptografia-para-acabar-mirando-por-en.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://alvypender.github.io/feeds/posters/enriquedans_tanta-criptografia-para-acabar-mirando-por-en.jpg"/>
-  <webfeeds:featuredImage>https://alvypender.github.io/feeds/posters/enriquedans_tanta-criptografia-para-acabar-mirando-por-en.jpg</webfeeds:featuredImage>
-  <summary>Signal acaba de anunciar nuevas restricciones a las capturas de pantalla en su aplicación de mensajería instantánea, destinadas a impedir que los agentes personales de inteligencia artificial lean nuestras conversaciones. La razón es una contradicción preocupante: a medida que algunos usuarios empiezan a usar esos agentes personales, capaces de obs</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/enriquedans_tanta-criptografia-para-acabar-mirando-por-en.jpg" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/11/Agentic-screen-captures-DallE.jpg"&gt;&lt;img loading="lazy" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/11/Agentic-screen-captures-DallE-1024x1024.jpg" alt="IMAGE: An AI robot peers over a user’s shoulder at private messages while Signal pulls a privacy curtain." class="wp-image-59244" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/11/Agentic-screen-captures-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/11/Agentic-screen-captures-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/11/Agentic-screen-captures-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/11/Agentic-screen-captures-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/11/Agentic-screen-captures-DallE.jpg 1254w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://signal.org/blog/protecting-your-privacy/" target="_blank" rel="noopener"&gt;Signal acaba de anunciar nuevas restricciones a las capturas de pantalla en su aplicación de mensajería instantánea&lt;/a&gt;, destinadas a impedir que los agentes personales de inteligencia artificial lean nuestras conversaciones. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;La razón es una contradicción preocupante: a medida que algunos usuarios empiezan a usar esos agentes personales, capaces de observar lo que aparece en pantalla mediante la función de captura, el cifrado de extremo a extremo dejaría de tener sentido como tal. Es decir, que por mucho que tu aplicación proteja y cifre de extremo a extremo tu conversación, dado que tú necesitas descifrarla en pantalla para poder leerla y tu agente puede usar esa funcionalidad, &lt;a href="https://www.reuters.com/legal/litigation/signal-restricts-screenshots-block-ai-agents-reading-messages-2026-11-20/" target="_blank" rel="noopener"&gt;estarías introduciendo una vulnerabilidad que podría fácilmente redundar en fugas de información&lt;/a&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Cuando dejamos que intervengan servicios externos, aparecen nuevas dependencias: &lt;a href="https://www.eff.org/deeplinks/2026/09/secure-messaging-and-ai-remain-conflict-despite-promise-tees" target="_blank" rel="noopener"&gt;una captura y el reconocimiento de texto permiten copiar un contenido sin necesidad de atacar al protocolo criptográfico&lt;/a&gt;, o almacenar una copia de una conversación fuera del control del programa de mensajería. Esto lo empezamos a ver con Microsoft, que tras un aplazamiento en 2024, &lt;a href="https://arstechnica.com/gadgets/2025/04/microsoft-rolls-windows-recall-out-to-the-public-nearly-a-year-after-announcing-it/" target="_blank" rel="noopener"&gt;lanzó su funcionalidad Recall en 2025&lt;/a&gt;, consistente en tomar capturas de pantalla de nuestras acciones para poder recuperar información posteriormente. Según su &lt;a href="https://support.microsoft.com/en-us/windows/privacy/privacy-and-control-over-your-recall-experience" target="_blank" rel="noopener"&gt;documentación&lt;/a&gt;, requiere activación voluntaria y almacena la información localmente, pero eso no quita que sea susceptible de convertirse en una potencial amenaza, en un archivo consultable de información sensible. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Ahora, Signal ha decidido bloquear capturas: &lt;a href="https://signal.org/blog/signal-doesnt-recall/" target="_blank" rel="noopener"&gt;en Windows recurre desde mayo de 2025 a una protección asociada al DRM&lt;/a&gt;, y ahora incorpora defensas en iOS 27 y en determinados escenarios de Android. El bloqueo puede en ocasiones resultar incómodo al impedir capturas legítimas que el usuario pudiese pretender hacer y puede también afectar a algunas herramientas de accesibilidad, aunque se puede desactivar. Signal reconoce además que es incompleto: no elimina otras vías de acceso y no ofrece una protección equivalente en macOS. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;¿Es realmente peligroso? Sin duda: &lt;a href="https://www.esecurityplanet.com/news/news-meta-muse-ai-signal-chats-android-mac/" target="_blank" rel="noopener"&gt;Muse, por ejemplo, accede a mensajes mediante notificaciones en Android y permisos de accesibilidad o capturas en Mac, sin conectar directamente Signal&lt;/a&gt;. Meta se defiende diciendo que son permisos concedidos por el usuario, pero obviamente, muchos usuarios desconocen completamente el significado real de los permisos que conceden, particularmente cuando son autorizaciones generales así de amplias. Además, el asistente puede también convertirse en una puerta de entrada: &lt;a href="https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html" target="_blank" rel="noopener"&gt;una página maliciosa puede extraer conversaciones y recuerdos de Muse&lt;/a&gt; y, encadenando vulnerabilidades, acceder a credenciales. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Por otro lado, conceder ese tipo de acceso también compromete la intimidad de otros, no solo la nuestra: de todos aquellos con los que mantenemos conversaciones. En general, concentrar conversaciones, recuerdos y permisos amplía las posibles consecuencias de un fallo. Signal reclama exclusiones efectivas para desarrolladores, y &lt;a href="https://www.eff.org/deeplinks/2026/10/victory-you-can-now-exclude-apps-siri-ai" target="_blank" rel="noopener"&gt;la EFF documenta controles para usuarios y sus limitaciones&lt;/a&gt;. La comodidad de usar un asistente debe respetar también a aquellos que, como tus interlocutores en un programa de mensajería instantánea, nunca aceptaron participar en él.&lt;/p&gt;
-
-
-
-&lt;hr class="wp-block-separator has-alpha-channel-opacity"/&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;In English on Medium, &amp;#8220;&lt;a href="https://medium.com/enrique-dans/end-to-end-encryption-meets-its-match-the-ai-agent-looking-over-your-shoulder-efb267f34d33?sk=da9731774284703d03e0838e42d73d6a" data-type="link" data-id="https://medium.com/enrique-dans/end-to-end-encryption-meets-its-match-the-ai-agent-looking-over-your-shoulder-efb267f34d33?sk=da9731774284703d03e0838e42d73d6a" target="_blank" rel="noopener"&gt;End-to-end encryption meets its match: the AI agent looking over your shoulder&lt;/a&gt;&amp;#8221; &lt;/em&gt;&lt;/p&gt;
 
 
 

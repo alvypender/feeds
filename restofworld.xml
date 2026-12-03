@@ -3,7 +3,103 @@
 <title>Rest of World (Completo)</title>
 <link href="https://restofworld.org/"/>
 <id>https://restofworld.org/</id>
-<updated>2026-11-30T11:00:00+00:00</updated>
+<updated>2026-12-03T11:00:00+00:00</updated>
+<entry>
+  <title>The myth of the shutdown-proof satellite network</title>
+  <link href="https://restofworld.org/2026/satellite-internet-starlink-shutdown/"/>
+  <id>https://restofworld.org/2026/satellite-internet-starlink-shutdown/</id>
+  <published>2026-12-03T11:00:00+00:00</published>
+  <updated>2026-12-03T11:00:00+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://restofworld.org/wp-content/uploads/2026/01/illo_starlink2.jpg"/>
+  <media:content url="https://restofworld.org/wp-content/uploads/2026/01/illo_starlink2.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://restofworld.org/wp-content/uploads/2026/01/illo_starlink2.jpg"/>
+  <webfeeds:featuredImage>https://restofworld.org/wp-content/uploads/2026/01/illo_starlink2.jpg</webfeeds:featuredImage>
+  <summary>Satellite internet use is growing, but it is not a safeguard against internet shutdowns because of state controls, regulatory chokepoints, and the whims of the operator.</summary>
+  <content type="html">&lt;figure style="margin: 0 0 1.5em 0; text-align: center;"&gt;&lt;img src="https://restofworld.org/wp-content/uploads/2026/01/illo_starlink2.jpg" alt="The myth of the shutdown-proof satellite network" style="max-width: 100%; height: auto; border-radius: 6px;"/ class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;
+&lt;p style="color: #64748b; font-size: 0.9em; font-weight: 500; margin-bottom: 1em;"&gt;By Corinne Cath and Raquel Rennó Nunes&lt;/p&gt;
+&lt;p style="font-size: 1.15em; font-weight: 500; color: #334155; line-height: 1.5; margin-bottom: 1.5em;"&gt;&lt;em&gt;Satellite internet use is growing, but it is not a safeguard against internet shutdowns because of state controls, regulatory chokepoints, and the whims of the operator.&lt;/em&gt;&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;Satellite internet is routinely described as shutdown-proof. On the surface, it’s intuitive: a shutdown works by controlling internet infrastructure on the ground. Most satellites are not on the ground but in low earth orbit, hundreds of kilometers above us, so a dish pointed at the sky ought to be a way out.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Unfortunately, the ability of satellite internet to function as a way to “route around” internet shutdowns is limited. Yes, the &lt;a href="https://restofworld.org/2025/satellites-space-based-internet/"&gt;infrastructure is in orbit&lt;/a&gt;, seemingly beyond the grasp of states that want to control information flows. However, control is not out of their reach.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;There are many ways in which satellite internet is bound by earthly realities. Spectrum, licenses, equipment approvals, gateways, market access, and the commercial judgment of a small number of companies are all within reach of the people who order or execute shutdowns.&lt;/p&gt;
+
+
+&lt;figure class='pullquote--right-rail pullquote'&gt;&lt;blockquote&gt;&lt;p&gt;When it’s the only connection people can count on, it exposes them to real risk.&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;This reality of satellite internet matters as adoption grows in the face of more shutdowns. More than 50 countries hit the internet kill switch last year. Earlier this year, the Iranian regime kept the country &lt;a href="https://restofworld.org/2026/iran-internet-shutdown-diaspora-family/"&gt;offline for 88 days&lt;/a&gt;, the longest shutdown in its history, to smother protests and cover up evidence of atrocities. &lt;a href="https://www.article19.org/resources/myanmar-internet-shutdowns-torchings-killings/"&gt;Myanmar’s military&lt;/a&gt; has been cutting and throttling communications since the 2021 coup. Gaza experiences blackouts caused by destruction of infrastructure and by deliberate restriction, often both at once.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;To people living through shutdowns, the sky looks like the one route a government cannot close. So activists, journalists and funders are increasingly looking up.&lt;/p&gt;
+
+
+
+&lt;h2 id='builtin-kill-switch' class="wp-block-heading"&gt;&lt;strong&gt;Built-in kill switch&lt;/strong&gt;&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;To understand the potential of satellite internet it is important to understand the difference between shutdowns caused by incidental damage and those by political action. When a &lt;a href="https://restofworld.org/2025/web-beneath-waves-taiwan-underseas-cables/"&gt;cable is severed&lt;/a&gt; or a tower shelled, a satellite link can route around the wreckage; it did so in Tonga in 2022, after a volcanic eruption cut the country’s only submarine cable. Even then, satellite connection was a backup rather than a substitute for the public internet. It carried a fraction of what the damaged cable carried, and was aimed at enabling the work of emergency responders until the cable was repaired, rather than general communication.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;But most shutdowns are nothing like the Tonga case. They are an exercise of political control over the licensing, spectrum and market access that every network depends on. That authority does not thin out at the edge of the atmosphere – governments have control over satellite internet. They allocate frequencies, approve equipment, grant licenses and write the conditions attached to internet connectivity.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;After the shutdowns that accompanied student protests of 2024 in Bangladesh, the interim government struck a deal with Starlink. When the regulator finalized its guidelines, it required satellite traffic to pass through gateways &lt;a href="https://www.thedailystar.net/opinion/views/news/freedom-sky-limits-satellite-internet-bangladesh-3910386"&gt;on Bangladeshi soil&lt;/a&gt;. Satellite internet arrived in the country – but it did so with a built-in kill switch.&lt;/p&gt;
+
+
+
+&lt;h2 id='operator-authority' class="wp-block-heading"&gt;&lt;strong&gt;Operator authority&lt;/strong&gt; &lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The other hand on the switch belongs to the companies who build and operate satellite systems. In October 2025, SpaceX said it had &lt;a href="https://restofworld.org/2026/iran-starlink-internet-shutdown/"&gt;disabled&lt;/a&gt; more than 2,500 Starlink terminals near suspected scam compounds in Myanmar.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;On a number of occasions this year, Ukraine reported disruptions to the Starlink and Starshield services supplied by SpaceX through an agreement between the country and the U.S. government. In November, officials said terminals lost their connection above a certain speed, disrupting missions to intercept Russian attack drones. Starlink CEO Elon Musk said that the company had &lt;a href="https://www.bbc.com/news/articles/cvx28ljp8n4xo"&gt;throttled the service&lt;/a&gt; in Ukraine because it “violated Starlink terms of service and used it for offensive drone strikes.”&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;In this case, no one bombed a mast, and no dishes were confiscated. Instead, a restriction on how the service could be used was enough to interrupt the connection people relied on. That is the risk of making &lt;a href="https://restofworld.org/2025/starlink-musk-internet-expansion/"&gt;one satellite provider&lt;/a&gt; the default for essential connectivity or the main workaround for internet shutdowns. If the terms of access change, if software is updated, if the payment plan changes, users may be left with little recourse and no easy way to switch.&lt;/p&gt;
+
+
+&lt;figure class='pullquote--right-rail pullquote'&gt;&lt;blockquote&gt;&lt;p&gt;Satellite internet is not a long-term replacement for an open, plural infrastructure.&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;Even when satellite internet works as intended, using it can put people at risk. In Iran, authorities have detained people accused of possessing or selling Starlink equipment. In Ukraine, soldiers rely on Starlink to communicate on the frontline, but an active dish can give away their position. Satellite internet can be a lifeline during a shutdown but when it’s the only connection people can count on, it exposes them to real risk.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Hope is now turning to direct-to-device satellite services, which promise that ordinary phones can run over a satellite connection, without needing a dish. But that &lt;a href="https://www.article19.org/satellite-internet-during-shutdowns/"&gt;promise is premature&lt;/a&gt;, as our research shows. Removing the dish does not remove the chokepoints. Moreover, the standards bodies writing the rules treat these services as extensions of terrestrial mobile networks, not as rivals to them. Every increase in capability buys another dependency, and every dependency is one more place where access can be switched off.&lt;/p&gt;
+
+
+
+&lt;h2 id='supplementary-channel' class="wp-block-heading"&gt;&lt;strong&gt;Supplementary channel&lt;/strong&gt;&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The conversation about satellite connectivity needs to be grounded both in its potential and limitations. If satellite internet really did lie beyond the reach of states and the few firms that own it, the primary task would be distribution: getting the terminals out, getting the handsets working. But because it does not, the task is governance.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;What these systems become is being settled now, in spectrum allocations, licensing regimes and standards meetings where Starlink, and &lt;a href="https://restofworld.org/2026/china-america-tech-ai/"&gt;other owners&lt;/a&gt; of the infrastructure are represented and the people who will depend on them almost never are. Some of these decisions will be made at the World Radiocommunication Conference in 2027. Governments and the industry are already working through proposals, so it’s key that civil society gets involved early. Effective engagement requires time and resources to understand the technical context, the landscape of national delegations and who potential allies could be.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;We also need funders to pay for &lt;a href="https://restofworld.org/2026/india-github-geoblock-jack-dorsey-bitchat/"&gt;community networks&lt;/a&gt; and terrestrial repair alongside satellite capacity, instead of building programs dependent on a single provider.&amp;nbsp; And finally, providers themselves should stop treating decisions to cut off access as a private matter.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Satellite connectivity can be a supplementary channel during some internet disruptions. However, it is not a long-term replacement for an open, plural infrastructure. Right now, it provides neither a sufficiently dependable nor safe way around political shutdowns. Reliable, long-term solutions are needed to handle state-imposed internet shutdowns. Setting satellites up to that gargantuan task puts the hopes of millions into the exact single point of failure that shutdowns exploit. Instead, what we need is pluralistic connectivity that survives precisely because &lt;a href="https://restofworld.org/2025/starlink-musk-internet-expansion/"&gt;no single entity&lt;/a&gt; is given a kill switch.&lt;/p&gt;</content>
+</entry>
 <entry>
   <title>As U.S.-China tensions rise, Silicon Valley gathers around the mahjong table</title>
   <link href="https://restofworld.org/2026/mahjong-san-fancisco-tech-chinese-culture/"/>
@@ -1306,106 +1402,5 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;Building them demands a refocus in African AI policy, so that it treats resilience as seriously as adoption. As governments digitize and build AI on critical systems, they need human override mechanisms, segmentation, &lt;a href="https://restofworld.org/2026/ai-safety-independent-evaluation/"&gt;auditability&lt;/a&gt;, incident response, and credible offline fallbacks designed in from the beginning. That is the off switch, and on the day that M-Pesa and MoMo crash, it has to be in the hands of those who are responsible for protecting their citizens and their platforms.&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>AI models cost more when you don’t use English</title>
-  <link href="https://restofworld.org/2026/ai-tokenizer-tax-non-english-languages-cost-inequity/"/>
-  <id>https://restofworld.org/2026/ai-tokenizer-tax-non-english-languages-cost-inequity/</id>
-  <published>2026-10-26T10:00:22+00:00</published>
-  <updated>2026-10-26T10:00:22+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://alvypender.github.io/feeds/posters/aud_ai-tokenizer-tax-non-english-langu_894246.jpg"/>
-  <media:content url="https://alvypender.github.io/feeds/posters/aud_ai-tokenizer-tax-non-english-langu_894246.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://alvypender.github.io/feeds/posters/aud_ai-tokenizer-tax-non-english-langu_894246.jpg"/>
-  <webfeeds:featuredImage>https://alvypender.github.io/feeds/posters/aud_ai-tokenizer-tax-non-english-langu_894246.jpg</webfeeds:featuredImage>
-  <summary>Some languages require far more tokens for AI models to process, raising costs and reducing context for the people who use them.</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/aud_ai-tokenizer-tax-non-english-langu_894246.jpg" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;&lt;figure style="margin: 0 0 1.5em 0; text-align: center;"&gt;&lt;img src="https://restofworld.org/wp-content/uploads/2026/10/Ai-Cost-Languages-3-scaled.png" alt="AI models cost more when you don’t use English" style="max-width: 100%; height: auto; border-radius: 6px;"/ class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;
-&lt;p style="color: #64748b; font-size: 0.9em; font-weight: 500; margin-bottom: 1em;"&gt;By Ananya Bhattacharya&lt;/p&gt;
-&lt;p style="font-size: 1.15em; font-weight: 500; color: #334155; line-height: 1.5; margin-bottom: 1.5em;"&gt;&lt;em&gt;Some languages require far more tokens for AI models to process, raising costs and reducing context for the people who use them.&lt;/em&gt;&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;People who use less widely spoken languages could end up paying more to use artificial intelligence than those who speak English or other dominant languages.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;A &lt;a href="https://clear-languages.org/blog/the-tokenizer-tax"&gt;new study&lt;/a&gt; published last month by the Coalition for Language Equity in AI Research found AI models require far more tokens for some languages than others. Tokens are the units of text or data that the models process. The researchers have called this a hidden “tokenizer tax,” which can make AI more expensive in languages with smaller online presence. A tokenizer is a tool that breaks down raw text, images, or audio into tokens.&lt;/p&gt;
-
-
-		&lt;figure class="image--inline  image image--landscape unloaded" &gt;
-			&lt;div class="image__container"&gt;
-				&lt;div class="image__wrapper"&gt;
-					
-					&lt;img
-						src="https://fastly.restofworld.org/uploads/2026/10/Tokenization-CLEAR.jpg?width=800&amp;amp;dpr=2&amp;amp;crop=16:9"
-						srcset="https://fastly.restofworld.org/uploads/2026/10/Tokenization-CLEAR.jpg?width=1900&amp;amp;dpr=2 3800w, https://fastly.restofworld.org/uploads/2026/10/Tokenization-CLEAR.jpg?width=1700&amp;amp;dpr=2 3400w, https://fastly.restofworld.org/uploads/2026/10/Tokenization-CLEAR.jpg?width=1500&amp;amp;dpr=2 3000w, https://fastly.restofworld.org/uploads/2026/10/Tokenization-CLEAR.jpg?width=1300&amp;amp;dpr=2 2600w, https://fastly.restofworld.org/uploads/2026/10/Tokenization-CLEAR.jpg?width=1100&amp;amp;dpr=2 2200w, https://fastly.restofworld.org/uploads/2026/10/Tokenization-CLEAR.jpg?width=900&amp;amp;dpr=2 1800w, https://fastly.restofworld.org/uploads/2026/10/Tokenization-CLEAR.jpg?width=700&amp;amp;dpr=2 1400w, https://fastly.restofworld.org/uploads/2026/10/Tokenization-CLEAR.jpg?width=500&amp;amp;dpr=2 1000w, https://fastly.restofworld.org/uploads/2026/10/Tokenization-CLEAR.jpg?width=300&amp;amp;dpr=2 600w, https://fastly.restofworld.org/uploads/2026/10/Tokenization-CLEAR.jpg?width=100&amp;amp;dpr=2 200w, " 
-						sizes="(min-width: 640px) 600px, calc(100vw - 40px)"
-						alt="Text displaying a message in English and Malayalam about the benefits of AI for all people, regardless of their language"
-						 style='aspect-ratio: 1852/907'
-						loading="lazy"
-					/&gt;
-					
-				&lt;/div&gt;
-			&lt;/div&gt;
-				&lt;figcaption class="figcaption" itemprop="caption description"&gt;
-		&lt;span class='figcaption__caption'&gt;Tokenization example. A graphic representation of the tokenization of the sentence “People should benefit from AI, regardless of the language they speak.”in English and Malayalam using The OpenAI tokenizer API (https://platform.openai.com/tokenizer) . The English sentence gets split into recognizable words, while the Malayalam sentence gets multiple fragments per word without respect for multi-byte characters.&lt;/span&gt;
-		&lt;span class='figcaption__credit' itemprop='copyrightHolder'&gt;&lt;a href='https://clear-languages.org/blog/the-tokenizer-tax' target='_blank' rel='noopener noreferrer'&gt;CLEAR&lt;/a&gt;&lt;/span&gt;
-	&lt;/figcaption&gt;
-		&lt;/figure&gt;
-
-
-&lt;p class="wp-block-paragraph"&gt;Even within the 20 most popular languages on the internet, there is a gap in token usage, the research found. The most expensive of the languages used between 1.5 and 5 times more tokens than the cheapest. This gap widened when researchers expanded the set to 200 languages, with the token cost gap in one AI model growing by 17 times.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;“A startup in [Bengaluru] may pay a surcharge on every prompt and completion while its competitor in Austin does not,” the study said. “The tokenizer tax also has implications beyond cost. Higher token counts translate into higher latency and reduced effective context capacity. These penalties hit hardest where compute and connectivity are already limited. Tokenizer inequity is a constraint on who can participate in the AI economy.”&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Non-English languages leave less room for documents or conversation history, and require more work to generate the answer, according to Pratyush Choudhury, co-founder of Activate AI, India’s first venture capital fund dedicated exclusively to AI. Activate backs multilingual voice AI startups like ElevenLabs, Sarvam, and Wispr Flow.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;“Think about a tutor: Retaining the student’s earlier mistakes and explanations is part of delivering a good lesson. If that history consumes the context window much faster in one language, the disadvantage reaches into the quality of the service,” he said.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;One way to improve language processing is to improve the underlying data.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;“Open data efforts matter here, like RESPIN, a collaborative initiative with [the Indian Institute of Science] funded by the Gates Foundation, where we collected text from native speakers of 38 dialects along with read speech,” Raoul Nanavati, co-founder and CEO of Mumbai-based AI voice infrastructure startup &lt;a href="http://navana.ai"&gt;Navana.ai&lt;/a&gt;, told &lt;em&gt;Rest of World&lt;/em&gt;.&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;figure class="unloaded embed embed--datawrapper "&gt;&lt;div class="embed__wrapper"&gt;
-&lt;iframe data-src="https://datawrapper.dwcdn.net/Ni5OQ/4/" title='AI models need far more tokens for some languages than others'  height='833'   aria-label='Table' scrolling='no' frameborder='0'&gt;&lt;/iframe&gt;
-&lt;/div&gt;	&lt;div class="datawrapper__explore"&gt;
-		&lt;div class="datawrapper__explore-link explore-more-link meta"&gt;
-			&lt;a href="https://restofworld.org/charts/?utm_medium=row-charts-link" target="_blank" rel="noopener noreferrer"&gt;Explore charts &amp;gt;&amp;gt;&lt;/a&gt;
-		&lt;/div&gt;
-		
-		&lt;/button&gt;
-	&lt;/div&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;However, the study by the Coalition for Language Equity in AI Research found the rarity of a language isn’t the only determinant of how many tokens it uses. The script plays a big role.&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Asturian, which has relatively few speakers and no &lt;a href="https://commoncrawl.org/"&gt;Common Crawl data&lt;/a&gt;, “benefits from the Latin-script advantage, as well as the representation from other related Romance languages like Italian,” while languages written in scripts the tokenizer rarely saw — Burmese, Tibetan, Tifinagh, Khmer, Lao, and Ol Chiki — were at the greatest disadvantage consistently across nearly all models in the analysis.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Many tokenizers today remain disproportionately optimized for English and other high-resource languages, and the underlying issue is the lack of high-quality digital data, said Dheemanth Reddy, CEO of Maya Research, which is d&lt;a href="https://www.google.com/goto?url=CAES3gEB6zswFei40SJEVokAmGWOBr6InMY-fQ4E__44TkIeK77OWXTyvPEGY_xrsGHw4H7rgmlLJQp4ZYuHoPozWlnKQFV7LsVIbzMv_8KNwg-tKxFtefNOWeSDkRd4As1kpUYh5BxIwMmdib-RV-HMuM4PN4ymABXFNUEGYH5aaBzWtHo4teIVD5mRVMo34tlXslabPK3BX3pNfMx0Q2TtvsJYZCL89IFlIa2wGZ9PNtwz0hJN0dpq-_j5fW9PJ64Z3RN1NUdWVf7lAZwSjhpN_1z6NXbtlwSNcI3TMGzPf1Y"&gt;eveloping conversational AI models designed to speak and respond like native speakers for the next 5 billion internet users&lt;/a&gt;. But better training data alone doesn’t fix the tokenizer, he warned.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;“Token prices are falling very quickly, so the direct cost impact should become less severe over time, and better multilingual and synthetic data should improve model quality. But actually fixing the tokenization gap will still require labs to deliberately design future tokenizers to handle these languages and scripts better,” Reddy said.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Choudhury said language efficiency should be a product requirement, alongside accuracy, speed, and reliability.&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;“Perfect equality may be unrealistic. Large, persistent disparities should still require an explanation and an improvement plan,” he said. “I would ask every major lab to publish a language-by-language scorecard showing what it costs to complete comparable tasks successfully, and commit to measurable improvements for its worst-served languages.”&lt;/p&gt;</content>
 </entry>
 </feed>
