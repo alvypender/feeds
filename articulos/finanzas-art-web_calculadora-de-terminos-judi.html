@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadora de términos judiciales: la herramienta que evita perder un proceso por un día de más — Frame &amp; Prompt</title>
+  <meta name="description" content="Gerencie.com lanza una calculadora que determina con precisión la fecha de vencimiento de más de 40 actuaciones judiciales del CGP y de la tutela, aplicando el artículo 118 del CGP: días hábiles sin sábados, domingos, festivos ni vacancia judicial, y sumando los plazos de cada forma de notificación.">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Calculadora de términos judiciales: la herramienta que evita perder un proceso por un día de más">
+  <meta property="og:description" content="Gerencie.com lanza una calculadora que determina con precisión la fecha de vencimiento de más de 40 actuaciones judiciales del CGP y de la tutela, aplicando el artículo 118 del CGP: días hábiles sin sábados, domingos, festivos ni vacancia judicial, y sumando los plazos de cada forma de notificación.">
+  <meta property="og:image" content="https://www.gerencie.com/wp-content/uploads/calculadora-terminos-judiciales.png">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/finanzas-art-web_calculadora-de-terminos-judi.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calculadora de términos judiciales: la herramienta que evita perder un proceso por un día de más">
+  <meta name="twitter:description" content="Gerencie.com lanza una calculadora que determina con precisión la fecha de vencimiento de más de 40 actuaciones judiciales del CGP y de la tutela, aplicando el artículo 118 del CGP: días hábiles sin sábados, domingos, festivos ni vacancia judicial, y sumando los plazos de cada forma de notificación.">
+  <meta name="twitter:image" content="https://www.gerencie.com/wp-content/uploads/calculadora-terminos-judiciales.png">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/finanzas-art-web_calculadora-de-terminos-judi.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/finanzas.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · FC</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/finanzas.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Calculadora de términos judiciales: la herramienta que evita perder un proceso por un día de más</h1>
+        <div class="metadata">
+          <span>Por <strong>Gerencie.com</strong></span>
+          <time datetime='2026-12-03T17:14:11.304696-05:00'>2026-12-03</time>
+        </div>
+
+        
+
+        
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+<p><a href="https://www.gerencie.com/calculadora-de-terminos-judiciales.html" target="_blank" rel="noopener"><img src="https://www.gerencie.com/wp-content/uploads/calculadora-terminos-judiciales.png" alt="Calculadora de términos judiciales: vencimiento de los términos del CGP y de la tutela" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;"/></a></p>
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Gerencie.com lanza una calculadora que determina con precisión la fecha de vencimiento de más de 40 actuaciones judiciales del CGP y de la tutela, aplicando el artículo 118 del CGP: días hábiles sin sábados, domingos, festivos ni vacancia judicial, y sumando los plazos de cada forma de notificación. La herramienta permite agregar suspensiones, cierres del despacho y exportar el vencimiento a Excel, PDF o calendario .ics. Su valor es evidente: un error de un solo día puede costar una demanda, una apelación o una tutela.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Gerencie.com</strong>: <a href="https://www.gerencie.com/calculadora-de-terminos-judiciales.html" target="_blank" rel="noopener">Calculadora de términos judiciales: vencimiento de los términos del CGP y de la tutela</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El artículo 118 del CGP: la regla que gobierna todos los términos</h3>
+<p>La calculadora de términos judiciales de Gerencie.com no es un simple contador de días. Su motor aplica con rigor el <strong>artículo 118 del Código General del Proceso (CGP)</strong>, la norma que establece cómo se cuentan los plazos en la jurisdicción civil y que se ha convertido en el estándar para casi todas las actuaciones judiciales en Colombia. La regla es clara: en los términos de días <strong>no se cuentan los sábados, domingos, festivos ni los días de vacancia judicial</strong> (del 20 de diciembre al 10 de enero, y la Semana Santa). Solo se contabilizan los días hábiles, es decir, aquellos en que el despacho judicial efectivamente presta servicio.</p>
+<p>Para los términos de meses o años, el artículo 118 fija una regla distinta: el vencimiento ocurre el mismo día del mes o del año en que empezó a correr el término. Si ese día es inhábil, el plazo se traslada al primer día hábil siguiente. La calculadora incorpora ambas lógicas y permite seleccionar la unidad (días hábiles, meses o años) según la actuación. Además, el <strong>artículo 117 del CGP</strong> faculta al juez o a normas especiales para fijar términos distintos, y la herramienta incluye una pestaña &#x27;Otro término&#x27; para esos casos, donde el usuario indica la duración y la unidad.</p>
+<p>El sistema también contempla los <strong>días de cierre del juzgado</strong> y las suspensiones de términos decretadas por el Consejo Superior de la Judicatura. En el campo &#x27;Días no hábiles&#x27;, el usuario puede agregar fechas o rangos (usando la palabra &#x27;a&#x27; entre dos fechas) para reflejar, por ejemplo, una suspensión especial o un cierre extraordinario. La calculadora advierte, sin embargo, que no conoce suspensiones, interrupciones ni cierres no informados, por lo que el abogado o ciudadano debe verificar siempre el expediente y actuar antes del vencimiento calculado.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Notificaciones: el paso previo que define cuándo empieza a correr el término</h3>
+<p>Uno de los mayores riesgos en la gestión de términos es confundir la fecha de la notificación con la fecha en que efectivamente se entiende surtida. La calculadora dedica especial atención a este punto e incorpora los plazos de las distintas formas de notificación. Por ejemplo, si la notificación se realiza por <strong>mensaje de datos</strong> (correo electrónico), el término corre desde dos días hábiles después del envío o del acuse de recibo, conforme al <strong>artículo 8 de la Ley 2213 de 2022</strong>. La Corte Constitucional, en la <strong>Sentencia C-420 de 2020</strong>, precisó que la notificación se entiende surtida desde el acuse de recibo o desde que se pueda constatar el acceso al mensaje.</p>
+<p>Si la notificación es por <strong>aviso</strong>, se entiende surtida al finalizar el día siguiente a la entrega del aviso (<strong>artículo 292 del CGP</strong>). Además, deben sumarse los tres días para retirar copias de la demanda que establece el <strong>artículo 91 del CGP</strong> cuando la notificación es por aviso o por conducta concluyente. La calculadora suma automáticamente esos tres días. En el caso de la <strong>notificación por conducta concluyente</strong> (<strong>artículo 301 del CGP</strong>), el término corre desde la fecha del escrito en que la parte manifiesta conocer la providencia o desde la notificación del auto que reconoce personería.</p>
+<p>Para la <strong>notificación por estado</strong>, el término corre desde la fijación de la lista (<strong>artículo 110 del CGP</strong>). La calculadora permite seleccionar esta forma y ajusta el inicio del cómputo. En la <strong>apelación de sentencia</strong>, los cinco días para sustentar ante el superior corren desde la ejecutoria del auto que admite la apelación (<strong>artículo 12 de la Ley 2213 de 2022</strong>); la herramienta suma los tres días de ejecutoria. Para la <strong>reforma de la demanda</strong>, el traslado es la mitad del término inicial y corre pasados tres días desde la notificación por estado del auto que la admite (<strong>artículo 93 numeral 4 del CGP</strong>).</p>
+<p>La calculadora también incluye los plazos de <strong>comparecencia a notificarse personalmente</strong> del <strong>artículo 291 numeral 3 del CGP</strong>: cinco días hábiles si la citación es en el municipio del juzgado, diez días hábiles en otro municipio y treinta días hábiles en el exterior. Y recuerda que el <strong>artículo 109 del CGP</strong> establece que un escrito se entiende presentado a tiempo si se recibe antes del cierre del despacho; por eso, si se envía por correo electrónico, debe llegar dentro del horario del despacho.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Más de 40 actuaciones procesales: del traslado de la demanda a la casación</h3>
+<p>La herramienta cubre un espectro amplio de actuaciones del CGP y de la tutela. Entre las más consultadas están la <strong>contestación de la demanda verbal</strong> (20 días hábiles, artículo 369), la <strong>contestación de la demanda verbal sumaria</strong> (10 días hábiles, artículo 391), la <strong>contestación de la demanda divisoria</strong> (10 días hábiles, artículo 409), la <strong>expropiación</strong> (3 días hábiles, artículo 399 numeral 5), el <strong>monitorio</strong> (10 días hábiles, artículo 421), el <strong>pago de la obligación en mandamiento de pago</strong> (5 días hábiles, artículo 431) y la <strong>proposición de excepciones de mérito en ejecutivo</strong> (10 días hábiles, artículo 442 numeral 1).</p>
+<p>También incluye los términos para <strong>pronunciarse sobre excepciones previas</strong> (3 días hábiles, artículo 101 numeral 1), para <strong>pedir pruebas sobre excepciones de mérito</strong> en verbal (5 días hábiles, artículo 370), en verbal sumario (3 días hábiles, artículo 391) y en ejecutivo (10 días hábiles, artículo 443 numeral 1). Así mismo, el plazo para <strong>aportar o pedir pruebas tras la objeción al juramento estimatorio</strong> (5 días hábiles, artículo 206), para <strong>contradecir el dictamen pericial</strong> (3 días hábiles, artículo 228) y para la <strong>ejecutoria de providencia fuera de audiencia</strong> (3 días hábiles, artículo 302).</p>
+<p>En materia de recursos, la calculadora permite calcular la <strong>reposición contra auto</strong> (3 días hábiles, artículo 318), la <strong>apelación de auto o sentencia</strong> (3 días hábiles, artículos 322 numerales 1 y 3), el <strong>recurso de súplica</strong> (3 días hábiles, artículo 331), la <strong>interposición de casación</strong> (5 días hábiles, artículo 337), la <strong>presentación de la demanda de casación</strong> (30 días hábiles, artículo 343) y el <strong>recurso de revisión</strong> (2 años desde la ejecutoria, artículo 356).</p>
+<p>Para los plazos del juez, contempla el <strong>auto fuera de audiencia</strong> (10 días hábiles, artículo 120), la <strong>sentencia fuera de audiencia</strong> (40 días hábiles, artículo 120) y la <strong>duración de la primera instancia</strong> (1 año, artículo 121) y de la <strong>segunda instancia</strong> (6 meses, artículo 121). En materia de tutela, incluye la <strong>corrección de la solicitud</strong> (3 días hábiles, artículo 17 del Decreto 2591 de 1991), el <strong>informe</strong> (1 a 3 días hábiles según fije el juez, artículo 19), el <strong>fallo de primera instancia</strong> (10 días hábiles desde la presentación, artículo 86 de la Constitución y artículo 29 del Decreto 2591), la <strong>impugnación</strong> (3 días hábiles, artículo 31), la <strong>remisión de la impugnación al superior</strong> (2 días hábiles, artículo 32), el <strong>fallo de segunda instancia</strong> (20 días hábiles desde el recibo del expediente, artículo 32) y la <strong>remisión a la Corte Constitucional</strong> (10 días hábiles desde la ejecutoria, artículo 32).</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Cinco experimentos que revelan la precisión de la calculadora</h3>
+<p>Para comprobar su utilidad, la herramienta se sometió a cinco ejercicios prácticos con fechas reales. El primero: contestar una demanda verbal notificada por correo electrónico el jueves 3 de diciembre de 2026. La notificación se entiende surtida el lunes 7 de diciembre (dos días hábiles después). El primer día del término es el miércoles 9 de diciembre, porque el 8 de diciembre es festivo. Se excluyen 33 días no hábiles: la vacancia judicial del 20 de diciembre al 10 de enero y el festivo del 11 de enero. El vencimiento es el <strong>miércoles 27 de enero de 2027</strong>.</p>
+<p>El segundo ejercicio: notificación por aviso entregado el viernes 20 de marzo de 2026. La notificación se entiende surtida el martes 24 de marzo, porque el lunes 23 es festivo. Los tres días para retirar copias vencen el viernes 27 de marzo. La Semana Santa va del 30 de marzo al 5 de abril. El traslado de 20 días hábiles vence el <strong>lunes 4 de mayo de 2026</strong>, sin contar el festivo del 1 de mayo.</p>
+<p>El tercero: auto notificado por estado el jueves 17 de diciembre de 2026. La ejecutoria de 3 días tiene su primer día el viernes 18 de diciembre; luego se interrumpe por la vacancia judicial y el festivo del 11 de enero; el segundo día es el martes 12 de enero y el tercero, el miércoles 13 de enero de 2027, cuando queda ejecutoriado. El cuarto: auto admisorio notificado el viernes 27 de febrero de 2026. El término de 1 año para dictar sentencia (artículo 121 del CGP) corre desde el 28 de febrero de 2026 y vence el 28 de febrero de 2027, que es domingo, por lo que se traslada al <strong>lunes 1 de marzo de 2027</strong>.</p>
+<p>El quinto ejercicio es el más revelador: una tutela presentada el viernes 11 de diciembre de 2026. Con la vacancia judicial excluida, los 10 días hábiles para fallo vencen el <strong>lunes 18 de enero de 2027</strong>. Pero si se desmarca la opción de vacancia porque el asunto se tramita por turno durante ese período (algo común en tutelas), el vencimiento se adelanta al <strong>lunes 28 de diciembre de 2026</strong>. La diferencia de casi un mes demuestra la importancia de verificar cómo opera el despacho durante la vacancia.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Exportación y control: de la pantalla al calendario del abogado</h3>
+<p>La calculadora no se limita a mostrar una fecha. Permite descargar el vencimiento en tres formatos: <strong>Excel</strong>, para llevar un control de términos en firme; <strong>PDF</strong>, para archivar o compartir con el cliente; y <strong>calendario (.ics)</strong>, para agregar el vencimiento al calendario digital con un aviso el día anterior. Esta última función es especialmente útil para despachos pequeños o para el ciudadano que litiga en causa propia, pues reduce el riesgo de olvido.</p>
+<p>El sistema también incluye una pestaña &#x27;Otro término&#x27; para plazos fijados por el juez o por normas especiales, donde el usuario indica la duración y la unidad (días hábiles, meses o años). Es el caso de los términos del <strong>artículo 117 del CGP</strong> o de actuaciones especiales no listadas. La herramienta advierte que el último día para actuar es hasta el cierre del despacho y que, si se envía el escrito por correo electrónico, debe llegar dentro del horario del despacho (artículo 109 del CGP).</p>
+<p>Un detalle normativo reciente que la calculadora ya incorpora es el nuevo festivo del <strong>9 de julio</strong> (Día de Nuestra Señora del Rosario de Chiquinquirá), creado por la <strong>Ley 2578 de 2026</strong> y trasladable al lunes siguiente según la Ley 51 de 1983. Para los abogados, esto significa un día hábil menos en julio, y la herramienta lo descuenta automáticamente. También recuerda que la vacancia judicial puede desmarcarse si el despacho tiene vacaciones individuales o si el asunto se tramita por turno, como ocurre con las tutelas.</p>
+<p>La recomendación final es clara: use la calculadora como una primera aproximación rigurosa, pero verifique siempre el expediente y actúe antes del vencimiento calculado. La herramienta no conoce suspensiones, interrupciones ni cierres extraordinarios no informados, y un error de un solo día puede costar una demanda, una apelación o una tutela. En un sistema judicial donde los términos son fatales, contar con un cálculo automatizado y exportable es una ventaja competitiva para cualquier litigante.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Artículo 118 del CGP: términos en días hábiles excluyen sábados, domingos, festivos y vacancia judicial (20 dic-10 ene y Semana Santa); en meses o años vence el mismo día y si es inhábil se traslada al primer día hábil siguiente.</li>
+<li>Notificación por mensaje de datos: término corre 2 días hábiles después del envío o acuse de recibo (art. 8 Ley 2213 de 2022).</li>
+<li>Notificación por aviso: se entiende surtida al finalizar el día siguiente a la entrega (art. 292 CGP) y deben sumarse 3 días para retirar copias (art. 91 CGP).</li>
+<li>Apelación de sentencia: 5 días para sustentar desde la ejecutoria del auto que admite la apelación (art. 12 Ley 2213 de 2022).</li>
+<li>Tutela: fallo de primera instancia en 10 días hábiles; si se tramita por turno en vacancia, el plazo puede adelantarse casi un mes.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://www.gerencie.com/calculadora-de-terminos-judiciales.html" target="_blank" rel="noopener"><strong>Calculadora de términos judiciales de Gerencie.com</strong></a> — Calcula vencimientos del CGP y tutela con días hábiles, festivos, vacancia y notificaciones; exporta a Excel, PDF y .ics.</li>
+<li><a href="https://www.gerencie.com/liquidador-de-intereses" target="_blank" rel="noopener"><strong>Liquidador de intereses de Gerencie.com</strong></a> — Calcula intereses judiciales o de mora.</li>
+<li><a href="https://www.gerencie.com/liquidadores-laborales" target="_blank" rel="noopener"><strong>Liquidadores laborales de Gerencie.com</strong></a> — Calcula prestaciones sociales, vacaciones, indemnizaciones y otros conceptos laborales.</li>
+<li><a href="http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr004.html" target="_blank" rel="noopener"><strong>Código General del Proceso (Ley 1564 de 2012)</strong></a> — Norma que regula los términos procesales, notificaciones y plazos judiciales en Colombia.</li>
+<li><a href="http://www.secretariasenado.gov.co/senado/basedoc/decreto_2591_1991.html" target="_blank" rel="noopener"><strong>Decreto 2591 de 1991</strong></a> — Reglamenta la acción de tutela y fija sus términos (corrección, informe, fallo, impugnación, revisión).</li>
+<li><a href="http://www.secretariasenado.gov.co/senado/basedoc/ley_2213_2022.html" target="_blank" rel="noopener"><strong>Ley 2213 de 2022</strong></a> — Regula la notificación por mensaje de datos y los términos de apelación de sentencias.</li>
+<li><strong>Ley 2578 de 2026</strong> — Crea el festivo del 9 de julio (Día de Nuestra Señora del Rosario de Chiquinquirá), trasladable al lunes siguiente.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/finanzas-art-web_calculadora-de-terminos-judi.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
