@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude AI restaura fotos antiguas en Photoshop vía MCP sin cambiar los rostros: resultados, prompts y costos — Frame &amp; Prompt</title>
+  <meta name="description" content="Claude AI, conectado a Photoshop mediante el plugin Radbin y el protocolo MCP, restaura fotos antiguas en minutos preservando la identidad facial, algo que los métodos generativos anteriores no lograban. Con prompts detallados y correcciones puntuales, el flujo logra resultados profesionales por men">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Claude AI restaura fotos antiguas en Photoshop vía MCP sin cambiar los rostros: resultados, prompts y costos">
+  <meta property="og:description" content="Claude AI, conectado a Photoshop mediante el plugin Radbin y el protocolo MCP, restaura fotos antiguas en minutos preservando la identidad facial, algo que los métodos generativos anteriores no lograban. Con prompts detallados y correcciones puntuales, el flujo logra resultados profesionales por men">
+  <meta property="og:image" content="https://i.ytimg.com/vi/3k_-IRgRe-E/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-3k_-IRgRe-E.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude AI restaura fotos antiguas en Photoshop vía MCP sin cambiar los rostros: resultados, prompts y costos">
+  <meta name="twitter:description" content="Claude AI, conectado a Photoshop mediante el plugin Radbin y el protocolo MCP, restaura fotos antiguas en minutos preservando la identidad facial, algo que los métodos generativos anteriores no lograban. Con prompts detallados y correcciones puntuales, el flujo logra resultados profesionales por men">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/3k_-IRgRe-E/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-3k_-IRgRe-E.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Claude AI restaura fotos antiguas en Photoshop vía MCP sin cambiar los rostros: resultados, prompts y costos</h1>
+        <div class="metadata">
+          <span>Por <strong>Pouya Eti</strong></span>
+          <time datetime='2026-12-03T17:11:35.925171-05:00'>2026-12-03</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/3k_-IRgRe-E" title="Claude AI restaura fotos antiguas en Photoshop vía MCP sin cambiar los rostros: resultados, prompts y costos" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=3k_-IRgRe-E" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Claude AI, conectado a Photoshop mediante el plugin Radbin y el protocolo MCP, restaura fotos antiguas en minutos preservando la identidad facial, algo que los métodos generativos anteriores no lograban. Con prompts detallados y correcciones puntuales, el flujo logra resultados profesionales por menos de un dólar y entre 10 y 21 créditos por imagen, aunque requiere supervisión humana para evitar errores como piel verde o rasgos inventados.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Pouya Eti</strong>: <a href="https://www.youtube.com/watch?v=3k_-IRgRe-E" target="_blank" rel="noopener">Photoshop MCP: How to Restore Old Photos With Claude AI (And It Didn&#x27;t Change Her Face)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El puente MCP que convierte a Claude en un operador de Photoshop</h3>
+<p>La restauración de fotografías antiguas ha dependido tradicionalmente de herramientas generativas que, con frecuencia, reinventan los rostros y producen ese aspecto plástico tan característico de la IA. El plugin <strong>Radbin</strong> propone un enfoque distinto: actúa como puente <strong>MCP (Model Context Protocol)</strong> para que modelos como <strong>Claude</strong> o ChatGPT controlen directamente las herramientas nativas de Photoshop y, cuando se necesita, invoquen modelos generativos específicos. La conexión es gratuita, al igual que las herramientas propias de Photoshop, pero requiere un plan de pago de Claude o ChatGPT Plus para funcionar.</p>
+<p>La instalación y el uso se gestionan desde el chat: basta con describir la tarea en lenguaje natural y Claude ejecuta acciones sobre el documento abierto. Radbin ofrece una cuenta gratuita con <strong>40 créditos</strong> para probar la IA y planes desde <strong>9,97 dólares al mes</strong> (Starter). Cada restauración consume entre <strong>10 y 21 créditos</strong>, lo que equivale aproximadamente a entre <strong>0,50 y 1,00 dólares</strong> por imagen en ese plan, un costo marginal frente al tiempo que ahorra.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Retrato en blanco y negro: restauración, colorización y maquillaje con Seedream 5.5</h3>
+<p>El primer experimento parte de un retrato de estudio en blanco y negro con grietas visibles. El prompt inicial pide restaurar, eliminar grietas, retocar, colorizar, upscalear a alta resolución y mejorar colores e iluminación, con una condición clave: <em>mantener la originalidad del rostro y la ropa exactamente igual</em>. Además, se solicita que Claude determine el orden óptimo de las operaciones con la frase <em>“Do all these in the correct order”</em>, en lugar de seguir una secuencia literal. El resultado tarda <strong>5 minutos y consume 21 créditos</strong>.</p>
+<p>Sobre esa base, un segundo prompt pide aplicar un estilo de maquillaje con <strong>Seedream 5.5</strong>, regenerar la ropa con otro color y alta calidad manteniendo el estilo, y cambiar el fondo por uno que favorezca el retrato. Cuando el maquillaje no queda perfecto, el autor edita manualmente la máscara de la capa con un pincel negro para eliminar solo las áreas no deseadas, una muestra de que el flujo combina automatización y control fino. El resultado final preserva la identidad facial y añade textura de piel realista, sin el aspecto artificial de intentos anteriores.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Foto familiar descolorida: corrección de errores y límites de la reconstrucción</h3>
+<p>La segunda prueba es una fotografía familiar descolorida y dañada. El prompt de restauración y colorización sigue la misma estructura, y después se pide un look de día soleado usando <em>solo herramientas de Photoshop</em>, sin modelos generativos. Claude comete un error: la piel adquiere un tono verdoso. Lejos de ser un callejón sin salida, el autor señala el problema y solicita la corrección con las mismas herramientas; el modelo ajusta el color y recupera un aspecto natural. El proceso completo lleva <strong>4 minutos y 10 créditos</strong>.</p>
+<p>El resultado es bueno en general, aunque el rostro del padre debe reconstruirse en parte por la falta de información en la imagen original. Este caso ilustra un límite importante: la IA puede restaurar lo que existe, pero cuando los datos se han perdido, inventa detalles que requieren revisión humana. La supervisión sigue siendo necesaria para validar la fidelidad histórica y emocional de la foto.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La foto viral del año pasado: de la crítica a la identidad preservada</h3>
+<p>El tercer experimento retoma la foto del video viral del año pasado, que acumuló casi <strong>100.000 vistas</strong> y recibió críticas por cambiar la identidad facial. El nuevo prompt pide restaurar, retocar, recrear la textura de la piel, colorizar y upscalear. Después se solicita un look de estudio moderno con iluminación específica —<em>luz de fondo amarilla anaranjada, luz azul desde la derecha y buena luz facial</em>— y un cambio a traje blanco elegante. Para maximizar el detalle, se desactiva la capa de upscale previa y se realiza un upscale final con el modelo <strong>Ultra</strong>.</p>
+<p>El proceso tarda <strong>4 minutos y consume 13 créditos</strong>. El resultado es notablemente superior al del año anterior: mantiene la identidad facial, añade textura de piel realista y detalles nítidos, y evita el aspecto plástico de la IA generativa convencional. Este caso demuestra que la combinación de herramientas nativas de Photoshop y modelos especializados, orquestada por Claude, puede superar los enfoques puramente generativos cuando se trata de preservar la esencia de una persona.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Veredicto: una herramienta valiosa con supervisión humana</h3>
+<p>La conclusión general es que Claude con Photoshop MCP es capaz de restaurar fotos antiguas manteniendo la originalidad del rostro, a diferencia de métodos anteriores que lo modificaban. Aunque comete errores, se corrigen fácilmente con instrucciones adicionales, y el ahorro de tiempo es significativo: la miniatura del video fue creada por Claude en minutos, frente a las <strong>1 o 2 horas</strong> de trabajo manual que habría requerido. Para proyectos profesionales, el autor lo recomienda, siempre con revisión humana y con la posibilidad de editar máscaras o desactivar capas cuando sea necesario.</p>
+<p>El flujo también admite un consejo práctico para quienes escanean fotos antiguas: seguir las instrucciones de un PDF gratuito disponible en la descripción del video para reducir las conjeturas de la IA. En conjunto, Radbin y el protocolo MCP abren una vía intermedia entre la automatización total y el retoque manual, donde el modelo actúa como un asistente competente y el usuario conserva el control creativo.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Prompt base de restauración: restaurar, eliminar grietas, retocar, colorizar, upscalear, mejorar colores e iluminación, manteniendo rostro y ropa originales; añadir &#x27;Do all these in the correct order&#x27;.</li>
+<li>Para forzar solo herramientas de Photoshop: &#x27;now I want you to just use Photoshop tools to improve the image...&#x27;.</li>
+<li>Costo aproximado por restauración: 10-21 créditos, equivalente a $0.50-$1.00 en el plan Starter de Radbin ($9.97/mes).</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://radbin.ai/" target="_blank" rel="noopener"><strong>Radbin</strong></a> — Plugin de Photoshop que actúa como puente MCP para conectar Claude o ChatGPT a Photoshop y modelos de IA generativa.</li>
+<li><a href="https://radbin.ai/photoshop-mcp/" target="_blank" rel="noopener"><strong>Photoshop MCP</strong></a> — Protocolo que permite a modelos de IA interactuar directamente con Photoshop y ejecutar acciones.</li>
+<li><strong>Seedream 5.5</strong> — Modelo de IA generativa usado para aplicar maquillaje y modificar ropa o fondo dentro del flujo.</li>
+<li><strong>Ultra</strong> — Modelo de upscaling de imágenes disponible en Radbin para aumentar la resolución al final del proceso.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-3k_-IRgRe-E.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

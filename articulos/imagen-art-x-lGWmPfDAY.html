@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sistema no-code en n8n que escribe, genera y publica un YouTube Short diario con Claude y Seedance 2.5, con aprobación por Gmail — Frame &amp; Prompt</title>
+  <meta name="description" content="Un flujo automatizado en n8n, alojado en un VPS de Hostinger, produce cada día un short vertical de 30 segundos: Claude redacta el guion, Seedance 2.5 lo convierte en video y YouTube lo publica tras una aprobación manual por correo. El sistema evita repetir ideas con una tabla de datos y resuelve la">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Sistema no-code en n8n que escribe, genera y publica un YouTube Short diario con Claude y Seedance 2.5, con aprobación por Gmail">
+  <meta property="og:description" content="Un flujo automatizado en n8n, alojado en un VPS de Hostinger, produce cada día un short vertical de 30 segundos: Claude redacta el guion, Seedance 2.5 lo convierte en video y YouTube lo publica tras una aprobación manual por correo. El sistema evita repetir ideas con una tabla de datos y resuelve la">
+  <meta property="og:image" content="https://i.ytimg.com/vi/x-lGWmPfDAY/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-x-lGWmPfDAY.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sistema no-code en n8n que escribe, genera y publica un YouTube Short diario con Claude y Seedance 2.5, con aprobación por Gmail">
+  <meta name="twitter:description" content="Un flujo automatizado en n8n, alojado en un VPS de Hostinger, produce cada día un short vertical de 30 segundos: Claude redacta el guion, Seedance 2.5 lo convierte en video y YouTube lo publica tras una aprobación manual por correo. El sistema evita repetir ideas con una tabla de datos y resuelve la">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/x-lGWmPfDAY/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-x-lGWmPfDAY.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Sistema no-code en n8n que escribe, genera y publica un YouTube Short diario con Claude y Seedance 2.5, con aprobación por Gmail</h1>
+        <div class="metadata">
+          <span>Por <strong>Youri van Hofwegen</strong></span>
+          <time datetime='2026-12-03T17:11:45.925171-05:00'>2026-12-03</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/x-lGWmPfDAY" title="Sistema no-code en n8n que escribe, genera y publica un YouTube Short diario con Claude y Seedance 2.5, con aprobación por Gmail" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=x-lGWmPfDAY" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Un flujo automatizado en n8n, alojado en un VPS de Hostinger, produce cada día un short vertical de 30 segundos: Claude redacta el guion, Seedance 2.5 lo convierte en video y YouTube lo publica tras una aprobación manual por correo. El sistema evita repetir ideas con una tabla de datos y resuelve la generación asíncrona con un bucle de espera. La clave para mantener la monetización es la revisión humana antes de publicar.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Youri van Hofwegen</strong>: <a href="https://www.youtube.com/watch?v=x-lGWmPfDAY" target="_blank" rel="noopener">This AI System Makes YouTube Shorts While You Sleep (No Code)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La arquitectura del flujo: de la idea al short publicado</h3>
+<p>El corazón del sistema es un flujo de trabajo en <strong>n8n</strong>, la plataforma de automatización no-code, que se ejecuta de forma continua en un <strong>VPS de Hostinger</strong>. El plan recomendado es el <strong>KVM2</strong>, con 2 núcleos de CPU y 8 GB de RAM, suficiente para mantener n8n activo las 24 horas. La instalación se realiza desde el catálogo de <strong>Docker Manager</strong> de Hostinger, eligiendo la versión sin asistente de IA para simplificar la configuración. Un detalle crítico es ajustar la zona horaria del servidor para que el disparador diario, programado a las <strong>9:00 a.m.</strong>, se ejecute en la hora local deseada.</p>
+<p>El flujo comienza con un nodo de programación que se activa cada día. A continuación, un nodo de lectura consulta una tabla de datos llamada <strong>&#x27;used ideas&#x27;</strong>, con columnas &#x27;title&#x27; e &#x27;idea&#x27;, que almacena los temas ya utilizados. Para evitar que el flujo se detenga en la primera ejecución cuando la tabla está vacía, se activa la opción <strong>&#x27;Always Output Data&#x27;</strong>. Luego, un nodo LLM (Claude, a través del <strong>AI Router de Hostinger</strong>) recibe un prompt que incluye la configuración del canal (nicho, tono, narrador) y todos los títulos ya usados, y debe generar una idea nueva que no se acerque a ninguno. Es fundamental activar <strong>&#x27;Execute Once&#x27;</strong> en este nodo para que se ejecute una sola vez aunque reciba múltiples ítems, evitando así generar decenas de shorts no deseados.</p>
+<p>El prompt exige exactamente <strong>8 planos</strong>, cada uno con una línea de narrador y un subtítulo corto, y que la narración total tenga entre <strong>90 y 110 palabras</strong> para que quepa en 30 segundos. Para que los nodos posteriores puedan extraer los campos por nombre, se utiliza un <strong>parser de salida estructurada</strong> con un ejemplo JSON que incluye título, descripción, etiquetas y prompt de video. Así, Claude devuelve siempre el mismo formato y el flujo continúa sin ambigüedades.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Generación del video con Seedance 2.5 y el bucle de espera asíncrona</h3>
+<p>Con el guion listo, el flujo envía una petición HTTP a la <strong>API de Higgsfield</strong> para generar el video con el modelo <strong>Seedance 2.5</strong>. Los parámetros son específicos: 30 segundos de duración, resolución <strong>1080p</strong>, relación de aspecto <strong>9:16</strong> (vertical) y audio activado. La API devuelve un identificador de solicitud, pero la generación no es instantánea. Para manejar esta asincronía, se implementa un <strong>bucle de espera</strong>: tras la petición inicial, el flujo espera 1 minuto y consulta el estado; si el video aún no está completado, vuelve a esperar y repite la consulta hasta que esté listo.</p>
+<p>Este mecanismo es esencial para no saturar la API ni perder la solicitud. Una vez que el estado indica que el video está disponible, el flujo descarga el archivo. En el nodo de descarga se establece el formato de respuesta como <strong>&#x27;file&#x27;</strong> para obtener el binario que YouTube necesita. La autenticación con Higgsfield se realiza mediante una credencial de tipo <strong>&#x27;generic credential type&#x27;</strong> con &#x27;header off&#x27;, y en el valor se escribe la palabra <strong>&#x27;key&#x27;</strong> seguida de un espacio y la clave API. Este detalle, aparentemente menor, es crucial para que la API acepte las peticiones.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Aprobación humana por Gmail y publicación en YouTube</h3>
+<p>Antes de publicar, el sistema envía un correo electrónico al creador utilizando el nodo de <strong>Gmail</strong> con la opción <strong>&#x27;send and wait for response&#x27;</strong> y tipo de respuesta <strong>&#x27;approval&#x27;</strong>. El correo incluye botones para aprobar o rechazar el short, y el flujo se pausa hasta recibir la respuesta. Esta aprobación manual es clave para asegurar que el canal sea monetizable y evitar la publicación de contenido no deseado o de baja calidad. El creador revisa el video y decide si se publica o no.</p>
+<p>Si se aprueba, el flujo sube el video a YouTube mediante la <strong>YouTube Data API v3</strong>. En el nodo de subida se añade <strong>&#x27;#shorts&#x27;</strong> tanto al título como a la descripción, se selecciona la región <strong>US</strong>, la categoría <strong>entretenimiento</strong> y la privacidad <strong>pública</strong>. Para autenticar ambas APIs (Gmail y YouTube), se utiliza un proyecto en <strong>Google Cloud Console</strong> donde se habilitan las APIs correspondientes, se configura la pantalla de consentimiento OAuth con audiencia externa, se añade el correo del canal como usuario de prueba y se crean credenciales de aplicación web con la URI de redirección que proporciona n8n. Es importante <strong>publicar la app</strong> para evitar que la autenticación caduque cada 7 días, y permitir ventanas emergentes en el navegador para el dominio de n8n durante el proceso de autenticación. El mismo ID de cliente y secreto se reutilizan para las credenciales de Gmail y YouTube en n8n.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Claude a través de Hostinger AI Router: configuración y ventajas</h3>
+<p>El modelo de lenguaje utilizado es <strong>Claude</strong>, pero no se accede directamente a la API de Anthropic, sino a través del <strong>AI Router de Hostinger</strong>. Para ello, en el nodo de OpenAI de n8n se cambia la URL base a <strong>&#x27;router.hostinger.com/v1&#x27;</strong> y se utiliza la clave API del AI Router de Hostinger. Esta integración permite consumir créditos de Hostinger sin necesidad de una cuenta separada de Claude, simplificando la facturación y la gestión de credenciales. El AI Router actúa como intermediario y facilita el acceso a modelos de lenguaje de forma unificada.</p>
+<p>El prompt que recibe Claude es fundamental para la calidad del resultado. Debe incluir la configuración del canal (nicho, tono, narrador) y la lista completa de títulos ya usados, con la instrucción de generar una idea nueva que no se acerque a ninguno. Además, se solicita exactamente 8 planos con una línea de narrador y un subtítulo corto en cada uno, y se especifica que la narración debe tener entre 90 y 110 palabras para ajustarse a los 30 segundos. El parser de salida estructurada garantiza que la respuesta tenga el formato JSON esperado, con campos como título, descripción, etiquetas y prompt de video, lo que permite a los nodos posteriores extraer la información sin errores.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Resultados reales: dos shorts generados y una inconsistencia menor</h3>
+<p>El sistema se probó con dos ejecuciones completas. En la primera, Claude generó un guion sobre la <strong>inundación de melaza en Boston en 1919</strong>. El video resultante, creado por Seedance 2.5, mostró una pared de melaza avanzando por una calle de Boston, cumpliendo con la indicación del prompt. La narración llenó los 30 segundos sin cortes, y los 8 planos se sucedieron según lo previsto. Este primer short demostró que la combinación de Claude y Seedance 2.5 puede producir contenido coherente y visualmente atractivo para el nicho de desastres históricos.</p>
+<p>En la segunda ejecución automática, el tema elegido fue <strong>&#x27;¿Qué pasaría si cavas un agujero a través de la Tierra y saltas?&#x27;</strong>, un escenario hipotético que encaja con el nicho del canal. El video generado también cumplió con los parámetros establecidos. Sin embargo, el creador notó una <strong>inconsistencia menor</strong>: la fuente de los subtítulos no era exactamente la misma que en el primer video, aunque el prompt pedía un estilo consistente. Es la única irregularidad señalada, y no afecta la funcionalidad general del sistema. Con estos resultados, la conclusión es que el sistema es viable para producir y publicar un short diario con mínima intervención manual, limitada a aprobar el correo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Costos, planes y consideraciones finales</h3>
+<p>El plan <strong>KVM2 de Hostinger</strong> (2 CPU, 8 GB de RAM) es suficiente para ejecutar n8n y el flujo completo. El video menciona un código de descuento, <strong>&#x27;Yuri&#x27;</strong>, que aplica un 10% adicional en cualquier plan VPS al momento del checkout. Aunque se hace referencia a una oferta de Black Friday, no se especifican precios concretos en el contenido. El uso de Claude a través del AI Router de Hostinger consume créditos de Hostinger, lo que evita gestionar una cuenta separada de Anthropic. La API de Higgsfield y el modelo Seedance 2.5 probablemente tengan costos asociados, pero no se detallan en el video; se recomienda consultar las tarifas actuales de Higgsfield para estimar el gasto mensual.</p>
+<p>La aprobación manual por Gmail se mantiene como un paso deliberado para garantizar la monetización y la calidad del contenido. El flujo espera 1 minuto entre consultas de estado del video, lo que introduce una latencia adicional pero asegura que no se sature la API. La autenticación de Google en modo prueba caduca cada 7 días, por lo que es imprescindible publicar la app en Google Cloud Console para evitar interrupciones. Con estas consideraciones, el sistema se presenta como una solución completa y accesible para creadores que quieran automatizar la producción de shorts sin renunciar al control editorial.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Duración del short: 30 segundos; resolución 1080p; relación de aspecto 9:16; narración de 90 a 110 palabras; exactamente 8 planos con línea de narrador y subtítulo corto.</li>
+<li>En n8n: activar &#x27;Always Output Data&#x27; en el nodo de lectura de la tabla y &#x27;Execute Once&#x27; en el nodo LLM para evitar ejecuciones múltiples.</li>
+<li>Para Claude vía Hostinger AI Router: URL base &#x27;router.hostinger.com/v1&#x27; y clave API del AI Router.</li>
+<li>Para Higgsfield: credencial &#x27;generic credential type&#x27; con &#x27;header off&#x27; y valor &#x27;key &#x27; + clave API.</li>
+<li>Publicar la app de Google Cloud para que la autenticación OAuth no caduque cada 7 días.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>n8n</strong> — Plataforma de automatización de flujos de trabajo sin código.</li>
+<li><a href="https://hostinger.com/youri" target="_blank" rel="noopener"><strong>Hostinger VPS</strong></a> — Servidor virtual privado para alojar n8n 24/7; plan KVM2 recomendado.</li>
+<li><strong>Claude (vía Hostinger AI Router)</strong> — Modelo de lenguaje que genera idea, guion y metadatos del short.</li>
+<li><strong>Seedance 2.5</strong> — Modelo de generación de video texto-a-video para el short vertical de 30 segundos.</li>
+<li><strong>Higgsfield API</strong> — Interfaz para enviar prompts a Seedance 2.5 y consultar el estado de generación.</li>
+<li><strong>Google Cloud Console</strong> — Plataforma para crear el proyecto, habilitar APIs y configurar credenciales OAuth.</li>
+<li><strong>YouTube Data API v3</strong> — API para subir el video a YouTube desde n8n.</li>
+<li><strong>Gmail API</strong> — API para enviar el correo de aprobación y recibir la respuesta.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-x-lGWmPfDAY.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
