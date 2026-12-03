@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude no rompió RSA: el paper de Anthropic que mejora ataques cuánticos a criptografía lattice pero sigue siendo teóricamente inútil — Frame &amp; Prompt</title>
+  <meta name="description" content="Los titulares alarmistas sobre una supuesta ruptura de RSA por parte de Claude son falsos: Anthropic publicó cuatro papers con 283 páginas y 81 teoremas verificados en Lean sobre criptografía lattice, donde Claude encontró un atajo para computadoras cuánticas que reduce la dificultad de ataque, pero">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Claude no rompió RSA: el paper de Anthropic que mejora ataques cuánticos a criptografía lattice pero sigue siendo teóricamente inútil">
+  <meta property="og:description" content="Los titulares alarmistas sobre una supuesta ruptura de RSA por parte de Claude son falsos: Anthropic publicó cuatro papers con 283 páginas y 81 teoremas verificados en Lean sobre criptografía lattice, donde Claude encontró un atajo para computadoras cuánticas que reduce la dificultad de ataque, pero">
+  <meta property="og:image" content="https://i.ytimg.com/vi/rQktQuQajV0/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-rQktQuQajV0.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude no rompió RSA: el paper de Anthropic que mejora ataques cuánticos a criptografía lattice pero sigue siendo teóricamente inútil">
+  <meta name="twitter:description" content="Los titulares alarmistas sobre una supuesta ruptura de RSA por parte de Claude son falsos: Anthropic publicó cuatro papers con 283 páginas y 81 teoremas verificados en Lean sobre criptografía lattice, donde Claude encontró un atajo para computadoras cuánticas que reduce la dificultad de ataque, pero">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/rQktQuQajV0/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-rQktQuQajV0.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Claude no rompió RSA: el paper de Anthropic que mejora ataques cuánticos a criptografía lattice pero sigue siendo teóricamente inútil</h1>
+        <div class="metadata">
+          <span>Por <strong>Two Minute Papers</strong></span>
+          <time datetime='2026-12-03T17:10:28.400872-05:00'>2026-12-03</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/rQktQuQajV0" title="Claude no rompió RSA: el paper de Anthropic que mejora ataques cuánticos a criptografía lattice pero sigue siendo teóricamente inútil" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=rQktQuQajV0" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Los titulares alarmistas sobre una supuesta ruptura de RSA por parte de Claude son falsos: Anthropic publicó cuatro papers con 283 páginas y 81 teoremas verificados en Lean sobre criptografía lattice, donde Claude encontró un atajo para computadoras cuánticas que reduce la dificultad de ataque, pero con un costo inicial galáctico (más de 2^1000 pasos cuánticos) y hardware inexistente. Los sistemas actuales no están en riesgo; el hallazgo es teórico, aunque relevante para el futuro de la criptografía post-cuántica.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Two Minute Papers</strong>: <a href="https://www.youtube.com/watch?v=rQktQuQajV0" target="_blank" rel="noopener">Claude’s New Discovery Is Not What You Think</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El rumor desmentido: Claude no hackeó RSA</h3>
+<p>En los últimos días circularon titulares que afirmaban que Claude, el modelo de lenguaje de Anthropic, había roto RSA de 48 bits. Nada más lejos de la realidad. Lo que Anthropic publicó fue un conjunto de cuatro papers centrados en criptografía lattice, un área de la criptografía post-cuántica que se basa en la dificultad de resolver problemas geométricos en redes de puntos de alta dimensión. No hubo ningún hackeo ni se comprometió ningún sistema desplegado. La confusión probablemente surgió de la combinación de dos elementos: por un lado, el uso de Claude como herramienta para encontrar un atajo teórico en un algoritmo cuántico; por otro, la verificación formal de los resultados mediante el lenguaje Lean, que aporta un rigor matemático incuestionable pero no implica aplicabilidad práctica inmediata.</p>
+<p>Para entender el contexto, imagina un grid de puntos en dos dimensiones. Encontrar un punto secreto en ese grid es relativamente fácil, pero a medida que añades dimensiones —hasta 500 o 1000— el problema se vuelve exponencialmente más difícil para un atacante. Esa es la base de la criptografía lattice, que se considera una de las candidatas más sólidas para resistir ataques de computadoras cuánticas. El paper de Anthropic no rompe ese esquema; más bien, describe un algoritmo cuántico con mejora quasi-polinomial para resolver problemas de lattice, pero con requisitos de hardware y costos computacionales que lo sitúan firmemente en el terreno de lo teórico.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El atajo de Claude: mejora teórica con costo galáctico</h3>
+<p>El hallazgo central es que Claude identificó que los grids utilizados en criptografía lattice no son completamente aleatorios, sino que contienen una estructura repetitiva. Un computador cuántico podría aprovechar esa estructura para tomar un atajo y reducir la dificultad del ataque. Sin embargo, el costo inicial de ese atajo es mayor que 2^1000 pasos cuánticos, una cifra que supera el número de átomos en el universo observable. Además, requeriría un computador cuántico tolerante a fallos con al menos miles de millones de qubits lógicos, algo que no existe ni se vislumbra en el horizonte cercano. El propio paper reconoce que, para tamaños prácticos, los ataques anteriores siguen siendo más rápidos y igualmente inviables.</p>
+<p>La mejora es quasi-polinomial, lo que significa que a medida que el tamaño de los bloques repetitivos en el lattice crece, el ataque de Claude se vuelve relativamente más eficiente que los ataques previos. Pero ese crecimiento también dispara los requisitos de hardware y el tiempo de ejecución, de modo que la ventaja solo se materializaría en escenarios con parámetros mucho mayores que los usados en la práctica. En otras palabras, el atajo es real en el papel, pero no cambia la evaluación de seguridad de los sistemas actuales. La conclusión es clara: los titulares alarmistas fueron exagerados y no hay motivo para entrar en pánico.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Verificación formal en Lean: el verdadero avance metodológico</h3>
+<p>Más allá del resultado criptográfico, el aspecto más innovador de este trabajo es el uso de Lean, un lenguaje de programación y asistente de pruebas que permite verificar formalmente teoremas matemáticos. Los 81 teoremas principales del paper fueron comprobados por computadora, lo que añade una capa de confianza enorme a los resultados. En un campo donde los errores sutiles pueden pasar desapercibidos durante años, la verificación formal es un avance metodológico significativo. Anthropic ha publicado el repositorio formal-math en GitHub, que contiene tanto los papers como las pruebas en Lean, lo que permite a otros investigadores reproducir y auditar el trabajo.</p>
+<p>Este enfoque no es nuevo, pero sí es poco común en criptografía teórica. La posibilidad de que una herramienta como Claude ayude a encontrar atajos y luego se verifiquen formalmente abre un camino interesante para la investigación asistida por IA. Sin embargo, también plantea preguntas sobre la interpretación de los resultados: un teorema verificado en Lean es correcto según las reglas del sistema, pero eso no garantiza que el modelo matemático subyacente se corresponda con el mundo real. En este caso, el modelo es el de la criptografía lattice, y las suposiciones sobre el hardware cuántico son las que limitan la aplicabilidad práctica.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Implicaciones para la seguridad actual y futura</h3>
+<p>La técnica conocida como &#x27;harvest now, decrypt later&#x27; —recopilar datos cifrados hoy para descifrarlos cuando exista un computador cuántico suficientemente potente— no es efectiva contra sistemas que implementan forward secrecy, como Signal. Estos sistemas cambian las claves por mensaje, obligando al atacante a repetir el ataque galáctico miles de veces, lo que multiplica un costo ya de por sí astronómico. Por tanto, la amenaza práctica sigue siendo remota. Los sistemas desplegados hoy no se ven afectados por este paper, y las recomendaciones de migración a criptografía post-cuántica siguen basadas en los mismos criterios que antes.</p>
+<p>El paper sí tiene relevancia para el futuro de la criptografía post-cuántica: identificar estructuras repetitivas en los lattices podría llevar a diseñar esquemas más robustos o a ajustar parámetros de seguridad. Pero eso requerirá años de investigación y, sobre todo, hardware cuántico que aún no existe. Mientras tanto, la lección es doble: por un lado, la importancia de verificar formalmente los resultados teóricos; por otro, la necesidad de desconfiar de los titulares que anuncian rupturas criptográficas sin contextualizar los costos y requisitos. Anthropic ha publicado los papers y el repositorio, y ha dejado claro que no hay ninguna amenaza inmediata.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>El ataque de Claude requiere más de 2^1000 pasos cuánticos, más que el número de átomos en el universo observable.</li>
+<li>Se necesitaría un computador cuántico tolerante a fallos con al menos miles de millones de qubits lógicos, inexistente hoy.</li>
+<li>La verificación formal en Lean de los 81 teoremas confirma la corrección matemática, pero no la aplicabilidad práctica.</li>
+<li>El forward secrecy, como en Signal, mitiga la técnica &#x27;harvest now, decrypt later&#x27; al cambiar claves por mensaje.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf" target="_blank" rel="noopener"><strong>Paper: Quasi-polynomial quantum algorithms for lattice problems</strong></a> — Documento principal que describe el hallazgo de Claude sobre criptografía lattice y su impacto en la seguridad post-cuántica.</li>
+<li><a href="https://github.com/anthropics/formal-math/tree/main/lattices" target="_blank" rel="noopener"><strong>Repositorio formal-math de Anthropic</strong></a> — Contiene los papers y las pruebas formales en Lean de los teoremas.</li>
+<li><a href="https://lambda.com/papers" target="_blank" rel="noopener"><strong>Lambda GPU Cloud</strong></a> — Servicio de GPUs en la nube para reproducir experimentos de investigación, entrenar modelos, hacer fine-tuning o inferencia.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-rQktQuQajV0.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

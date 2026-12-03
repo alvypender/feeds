@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gemini 4 Neon + Antigravity: el flujo definitivo para controlar cámara y física en vídeos IA mediante prototipos 3D — Frame &amp; Prompt</title>
+  <meta name="description" content="La generación de vídeo con IA ha alcanzado un punto en el que la calidad de imagen ya no es el cuello de botella: el verdadero desafío es controlar con precisión el movimiento de cámara y la física de la escena. Gemini 4 Neon, el nuevo modelo de Google integrado en Antigravity, resuelve ese problema">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Gemini 4 Neon + Antigravity: el flujo definitivo para controlar cámara y física en vídeos IA mediante prototipos 3D">
+  <meta property="og:description" content="La generación de vídeo con IA ha alcanzado un punto en el que la calidad de imagen ya no es el cuello de botella: el verdadero desafío es controlar con precisión el movimiento de cámara y la física de la escena. Gemini 4 Neon, el nuevo modelo de Google integrado en Antigravity, resuelve ese problema">
+  <meta property="og:image" content="https://i.ytimg.com/vi/IWJuRRzOphk/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-IWJuRRzOphk.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gemini 4 Neon + Antigravity: el flujo definitivo para controlar cámara y física en vídeos IA mediante prototipos 3D">
+  <meta name="twitter:description" content="La generación de vídeo con IA ha alcanzado un punto en el que la calidad de imagen ya no es el cuello de botella: el verdadero desafío es controlar con precisión el movimiento de cámara y la física de la escena. Gemini 4 Neon, el nuevo modelo de Google integrado en Antigravity, resuelve ese problema">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/IWJuRRzOphk/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-IWJuRRzOphk.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Gemini 4 Neon + Antigravity: el flujo definitivo para controlar cámara y física en vídeos IA mediante prototipos 3D</h1>
+        <div class="metadata">
+          <span>Por <strong>Xavier Mitjana</strong></span>
+          <time datetime='2026-12-03T17:10:38.400872-05:00'>2026-12-03</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/IWJuRRzOphk" title="Gemini 4 Neon + Antigravity: el flujo definitivo para controlar cámara y física en vídeos IA mediante prototipos 3D" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=IWJuRRzOphk" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">La generación de vídeo con IA ha alcanzado un punto en el que la calidad de imagen ya no es el cuello de botella: el verdadero desafío es controlar con precisión el movimiento de cámara y la física de la escena. Gemini 4 Neon, el nuevo modelo de Google integrado en Antigravity, resuelve ese problema al permitir construir prototipos 3D animados que luego sirven como referencia para modelos como Seedance 2.5. Con un prompt base que obliga al agente a autoverificar su trabajo y la función Swarm para repartir tareas, Xavier Mitjana demuestra en cuatro casos prácticos que es posible obtener planos cinematográficos realistas sin depender de la improvisación de la IA.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Xavier Mitjana</strong>: <a href="https://www.youtube.com/watch?v=IWJuRRzOphk" target="_blank" rel="noopener">Neon + el nuevo Antigravity: Google ha creado una BESTIA (y así se usa)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El problema del control: por qué el texto no basta para dirigir una escena</h3>
+<p>Los modelos de generación de vídeo han mejorado exponencialmente en fotorrealismo, pero siguen siendo impredecibles cuando se les pide un movimiento de cámara específico o una interacción física coherente. Describir con palabras un travelling que rodea a un sujeto mientras la cámara se eleva y luego se acerca es una tarea que, en la práctica, produce resultados aleatorios. La razón es simple: el modelo interpreta el lenguaje natural, pero no tiene un modelo mental tridimensional de la escena. Ahí es donde entra en juego la propuesta de Xavier Mitjana: usar un modelo de lenguaje con capacidad de razonamiento espacial para construir primero un prototipo 3D, animarlo y luego utilizar ese vídeo como referencia visual para el modelo de vídeo final.</p>
+<p>La clave está en Gemini 4 Neon, un modelo de Google disponible por defecto en Antigravity para usuarios de pago. Neon no es un generador de imágenes ni de vídeo, sino un agente capaz de escribir código y ejecutarlo en un navegador. Con las instrucciones adecuadas, puede construir escenas con la librería <strong>3JS</strong>, aplicar físicas simples y exportar animaciones en MP4. Ese archivo se convierte en la plantilla de movimiento que otros modelos como <strong>Seedance 2.5</strong>, <strong>Kling</strong> o <strong>Veo</strong> pueden seguir con una fidelidad sorprendente. El flujo completo se apoya en un entorno de trabajo con agentes, una serie de prompts estratégicos y, para escenas muy complejas, la conexión con <strong>Blender</strong> mediante el complemento MCP.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El prompt base que convierte a Neon en un director técnico autónomo</h3>
+<p>El primer paso es crear un proyecto en Antigravity asociado a una carpeta local y seleccionar Gemini 4 Neon con razonamiento alto. A partir de ahí, Mitjana recomienda usar un prompt base que se repetirá en cada nueva escena. Ese prompt debe indicar a Neon que construya las escenas con 3JS, utilizando formas simples en gris, sin textos ni logos, con animaciones de 8 segundos a 24 fps en formato 16:9, y que exporte a MP4 tras la aprobación del usuario. La instrucción más importante, sin embargo, es la que obliga al agente a autoverificar su trabajo: <em>«Antes de enseñarme cada animación, ábrela en el navegador y comprueba que se ve todo lo que te he pedido»</em>. Esta frase es la que marca la diferencia entre un agente que entrega un código a ciegas y uno que itera hasta que el resultado es correcto.</p>
+<p>Gracias a esa autoverificación, Neon resuelve el triple de tareas dentro de Antigravity que un agente básico. El modelo es capaz de abrir el navegador, ejecutar la animación, detectar errores y corregirlos sin intervención humana. Para movimientos de cámara complejos, basta con describir la escena y el recorrido en una sola instrucción; Neon dividirá el trabajo en pasos y revisará tramo a tramo. Si la cámara va a tirones o el final no convence, se le pueden pedir correcciones específicas en una sola instrucción, como suavizar la cámara, rodear un objeto o añadir un maniquí de referencia. En el caso del taxi, el prototipo 3D tomó unos 10 minutos de trabajo de Neon, un tiempo más que razonable si se compara con la iteración manual en un programa de animación tradicional.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Del prototipo al vídeo final: el puente hacia Seedance 2.5 y otros modelos</h3>
+<p>Una vez que el prototipo 3D está aprobado, el siguiente paso es convertirlo en un vídeo realista. Para ello, Mitjana pide a Neon que escriba el prompt para el modelo de vídeo, basándose en el prototipo. Ese prompt debe indicar que se utilice el vídeo como referencia para cámara y movimiento, y especificar qué elemento identifica cada bloque (por ejemplo, colores). En Artlist, se sube el MP4 del prototipo como vídeo de referencia y se pega el prompt generado por Neon, eligiendo 16:9 y 8 segundos de duración. Artlist es una plataforma que reúne más de 100 modelos de imagen y vídeo, música y voces, y ofrece un MCP para conectar con Claude o ChatGPT, lo que facilita la integración en el flujo de trabajo.</p>
+<p>El coste es un factor a tener en cuenta. En Artlist, el modo borrador a 480p para un vídeo de 8 segundos cuesta 1600 créditos, mientras que el render en alta calidad a 1080p cuesta unos 8000 créditos. Eso significa que se pueden probar cinco veces en modo borrador por el coste de una sola toma en alta calidad. La estrategia recomendada es, por tanto, iterar en 480p hasta que el movimiento de cámara sea el deseado y solo entonces renderizar en alta resolución. Seedance 2.5, el modelo utilizado en las pruebas, puede generar hasta 30 segundos de vídeo y usar hasta 50 referencias entre imágenes, vídeos y audios, lo que lo convierte en una herramienta muy versátil para este tipo de flujos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Caso 1: control de cámara en un plano de taxi</h3>
+<p>El primer experimento consistió en un plano de un taxi en movimiento. Neon construyó la escena en 3D y la animó; tras varias correcciones, logró un movimiento suave y preciso que Seedance 2.5 respetó al generar el vídeo final. La conclusión es clara: el prototipo 3D permite controlar exactamente el recorrido de cámara, algo que solo con texto es impredecible. Además, el prompt generado por Neon incluía instrucciones sobre qué elementos identificar con colores, lo que ayudó al modelo de vídeo a mantener la coherencia espacial. Este caso demuestra que incluso una escena relativamente sencilla se beneficia enormemente de una referencia visual de movimiento.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Caso 2: la hora exacta en un reloj y el poder de los detalles precisos</h3>
+<p>El segundo caso puso a prueba la capacidad de Neon para calcular ángulos con precisión. Se le pidió que construyera un reloj en 3D marcando las 7:43. Neon calculó el ángulo exacto de las agujas y lo representó en el prototipo. Luego, ese 3D se utilizó como referencia en modelos de imagen como <strong>GPT Image 2.5</strong>, <strong>Nano Banana 2</strong> y <strong>Seedream 5.5</strong>, y todos respetaron la hora indicada. La conclusión es que, para detalles exactos, definirlos en el prototipo 3D evita que los modelos de imagen inventen. Este tipo de precisión es especialmente valiosa en publicidad, donde un reloj que marca una hora incorrecta puede arruinar una campaña.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Caso 3: física realista con simulación de caída de estanterías</h3>
+<p>El tercer experimento llevó a Neon al terreno de la simulación física. Se le pidió que construyera una escena en la que varias estanterías caían en efecto dominó. Neon utilizó un motor de simulación física para calcular la caída y ajustó el ritmo para que cupiera en la duración deseada. Tras recalibrar hasta que las 12 estanterías cayeron correctamente, el prototipo se pasó a Seedance 2.5, que reprodujo la secuencia con un realismo notable. La conclusión es que la simulación física en 3D supera la capacidad de la IA de vídeo para inventar físicas coherentes. Este caso es especialmente relevante para escenas de acción o catástrofes, donde la credibilidad depende de que los objetos se comporten como en el mundo real.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Caso 4: escena compleja con Blender, Swarm y render 4K</h3>
+<p>El cuarto y último caso es el más ambicioso: una escena con caballos y un tren en movimiento. Para abordarla, Mitjana conectó Neon con Blender instalando el complemento MCP y pidió a Neon que usara la función <strong>Swarm</strong> para repartir tareas entre agentes: uno se encargó del terreno, otro del tren, otro de la cámara y otro de la revisión. Esta división del trabajo permitió construir y animar la escena con una eficiencia notable. Al corregir en Blender, se añadieron comprobaciones adicionales: que Neon calculara la velocidad de cámara fotograma a fotograma para evitar saltos y que sacara un fotograma cada medio segundo para verificar que la cámara no atravesaba ningún objeto. El resultado final, generado por Seedance 2.5 en 4K, fue un vídeo espectacular que respetó el movimiento y la composición. La conclusión es que, para escenas con múltiples elementos móviles, la combinación de Neon + Blender + Seedance permite un control cinematográfico preciso.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas auxiliares y consideraciones finales</h3>
+<p>Además de los modelos principales, el flujo se apoya en herramientas auxiliares como <strong>Tripo</strong>, <strong>Meshy</strong> y <strong>Rodin</strong>, disponibles en Artlist, que permiten generar modelos 3D a partir de texto o imagen. Estas herramientas pueden ser útiles para poblar las escenas con objetos más detallados cuando no se quiere modelar desde cero. Asimismo, la elección del modelo de imagen final (GPT Image 2.5, Nano Banana 2 o Seedream 5.5) dependerá del estilo deseado, pero todos ellos se benefician de la referencia 3D para mantener la coherencia espacial. En cuanto a los costes, Artlist ofrece una suscripción única que da acceso a más de 100 modelos, música y voces, con licencia comercial en los planes de pago. Gemini 4 Neon está disponible por defecto en Antigravity para usuarios con plan de pago, lo que lo convierte en una opción accesible para profesionales y entusiastas.</p>
+<p>El flujo completo que propone Mitjana no solo mejora la precisión, sino que también reduce el número de iteraciones necesarias. Al obligar a Neon a autoverificar su trabajo y al usar el modo borrador para probar el movimiento, se ahorran créditos y tiempo. La combinación de razonamiento espacial, simulación física y generación de vídeo con referencia visual representa un salto cualitativo en la forma de dirigir IA generativa. Ya no se trata de escribir un prompt y esperar suerte, sino de construir un plano virtual que el modelo de vídeo se limita a fotorealizar.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Prompt base clave: «Antes de enseñarme cada animación, ábrela en el navegador y comprueba que se ve todo lo que te he pedido».</li>
+<li>Coste en Artlist: 1600 créditos por 8 s en 480p (borrador) vs. 8000 créditos en 1080p; permite 5 pruebas por el precio de una toma final.</li>
+<li>Para detalles exactos (horas, ángulos), construye el objeto en 3D con Neon y úsalo como referencia en modelos de imagen.</li>
+<li>Para escenas complejas, conecta Neon con Blender vía MCP y usa Swarm para repartir tareas entre agentes.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Gemini 4 Neon</strong> — Modelo de IA de Google para razonamiento y generación de código; construye prototipos 3D con física y animación.</li>
+<li><strong>Antigravity</strong> — Entorno de Google para trabajar con agentes de IA; ejecuta Neon con navegador y reparto de tareas.</li>
+<li><strong>Seedance 2.5</strong> — Modelo de generación de vídeo a partir de texto y referencias visuales; convierte prototipos 3D en vídeos realistas.</li>
+<li><a href="https://artlist.io/artlist-70446/?artlist_aid=xavier-sp_4220&amp;utm_source=affiliate_p&amp;utm_medium=xavier-sp_4220&amp;utm_campaign=xavier-sp_4220" target="_blank" rel="noopener"><strong>Artlist</strong></a> — Plataforma con más de 100 modelos de imagen y vídeo, música y voces; incluye MCP para conectar con Claude o ChatGPT.</li>
+<li><strong>Blender</strong> — Programa gratuito de modelado, animación y render 3D; se conecta con Neon mediante complemento MCP.</li>
+<li><strong>3JS</strong> — Librería de JavaScript para crear gráficos 3D en el navegador; usada por Neon para construir prototipos.</li>
+<li><strong>GPT Image 2.5</strong> — Modelo de generación de imágenes; probado para convertir prototipos 3D en imágenes realistas.</li>
+<li><strong>Nano Banana 2</strong> — Modelo de generación de imágenes; probado para convertir prototipos 3D en imágenes realistas.</li>
+<li><strong>Seedream 5.5</strong> — Modelo de generación de imágenes; probado para convertir prototipos 3D en imágenes realistas.</li>
+<li><strong>Tripo</strong> — Herramienta de generación de modelos 3D a partir de texto o imagen, disponible en Artlist.</li>
+<li><strong>Meshy</strong> — Herramienta de generación de modelos 3D a partir de texto o imagen, disponible en Artlist.</li>
+<li><strong>Rodin</strong> — Herramienta de generación de modelos 3D a partir de texto o imagen, disponible en Artlist.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-IWJuRRzOphk.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
