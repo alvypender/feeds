@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kling Image 4.0 a prueba: 13 tests revelan su fuerza en texto y referencias múltiples, pero falla en párrafos pequeños y colores exactos — Frame &amp; Prompt</title>
+  <meta name="description" content="Kling Image 4.0 es el primer generador de imágenes que dibuja nativamente en 8K y soporta hasta 2000 caracteres de texto legible, pero no es perfecto. En 13 pruebas, brilló con texto grande, series de producto coherentes y hasta 10 imágenes de referencia integradas en una escena; sin embargo, falló ">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Kling Image 4.0 a prueba: 13 tests revelan su fuerza en texto y referencias múltiples, pero falla en párrafos pequeños y colores exactos">
+  <meta property="og:description" content="Kling Image 4.0 es el primer generador de imágenes que dibuja nativamente en 8K y soporta hasta 2000 caracteres de texto legible, pero no es perfecto. En 13 pruebas, brilló con texto grande, series de producto coherentes y hasta 10 imágenes de referencia integradas en una escena; sin embargo, falló ">
+  <meta property="og:image" content="https://i.ytimg.com/vi/p5bpItmezy8/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-p5bpItmezy8.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kling Image 4.0 a prueba: 13 tests revelan su fuerza en texto y referencias múltiples, pero falla en párrafos pequeños y colores exactos">
+  <meta name="twitter:description" content="Kling Image 4.0 es el primer generador de imágenes que dibuja nativamente en 8K y soporta hasta 2000 caracteres de texto legible, pero no es perfecto. En 13 pruebas, brilló con texto grande, series de producto coherentes y hasta 10 imágenes de referencia integradas en una escena; sin embargo, falló ">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/p5bpItmezy8/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-p5bpItmezy8.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Kling Image 4.0 a prueba: 13 tests revelan su fuerza en texto y referencias múltiples, pero falla en párrafos pequeños y colores exactos</h1>
+        <div class="metadata">
+          <span>Por <strong>Youri van Hofwegen</strong></span>
+          <time datetime='2026-12-04T17:04:24.526962-05:00'>2026-12-04</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/p5bpItmezy8" title="Kling Image 4.0 a prueba: 13 tests revelan su fuerza en texto y referencias múltiples, pero falla en párrafos pequeños y colores exactos" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=p5bpItmezy8" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Kling Image 4.0 es el primer generador de imágenes que dibuja nativamente en 8K y soporta hasta 2000 caracteres de texto legible, pero no es perfecto. En 13 pruebas, brilló con texto grande, series de producto coherentes y hasta 10 imágenes de referencia integradas en una escena; sin embargo, falló en párrafos pequeños, no respetó códigos hex exactos y a veces produjo texturas plásticas. Con un plan gratuito que permite generar en 2K, es una herramienta valiosa para anuncios, pósters y fotos de producto, aunque requiere edición posterior para detalles finos.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Youri van Hofwegen</strong>: <a href="https://www.youtube.com/watch?v=p5bpItmezy8" target="_blank" rel="noopener">I Tried Kling&#x27;s NEW AI Image Generator So You Don&#x27;t Have To</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Realismo y resolución: el salto a 8K impresiona, pero los detalles aún se escapan</h3>
+<p>La primera batería de pruebas se centró en el realismo y la capacidad de resolución. Kling Image 4.0 generó una fotografía de una sopladora de vidrio con un nivel de detalle notable: la piel, el sudor y la textura del material transmitían autenticidad. Sin embargo, la luz de la ventana no incidió en su rostro como se había solicitado, un recordatorio de que el modelo interpreta las instrucciones de iluminación de forma aproximada. En una foto grupal de cinco personas, mantuvo las descripciones individuales de cada sujeto y, sorprendentemente, las manos se veían normales, un punto débil habitual en otros generadores. El paisaje en 8K incluyó todos los elementos del prompt —casas, botes, redes, gaviotas y cabras—, demostrando que el salto de resolución no es un simple upscaling, sino un dibujo nativo que impresiona por su nitidez.</p>
+<p>A pesar de estos logros, el modelo puede fallar en detalles específicos cuando la escena se complica. La conclusión es que ofrece una calidad excelente para la mayoría de los usos, y que la resolución 8K es un diferencial real, pero no exime de revisar el resultado final.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Texto largo: de pósters de cine a tablas de salidas, con un límite en párrafos pequeños</h3>
+<p>El manejo de texto es uno de los puntos fuertes de Kling Image 4.0. En la prueba de un póster de película, generó correctamente cinco líneas de texto, incluyendo títulos y créditos, sin errores ortográficos. Más impresionante aún fue un tablero de salidas con 18 filas y casi 1000 caracteres: el modelo reprodujo cada fila con claridad, algo que muy pocos generadores logran. La prueba más exigente fue una página de revista con aproximadamente 1500 caracteres; el texto grande salió bien, pero algunos párrafos pequeños no se renderizaron correctamente, apareciendo como manchas o caracteres ilegibles.</p>
+<p>La recomendación práctica es clara: para textos menores a 1500 caracteres, el modelo funciona bien, pero si se necesitan párrafos pequeños, es mejor generar la imagen sin ese texto y añadirlo después en un editor. Además, para evitar que el modelo añada carteles o etiquetas no deseados, conviene encerrar el texto entre comillas y añadir la frase &#x27;only the text above appears in the image&#x27;.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Series Mode: coherencia de producto para campañas publicitarias</h3>
+<p>El modo Series permite generar hasta 10 imágenes coherentes de un mismo producto. En la prueba con una zapatilla, Kling Image 4.0 mantuvo el diseño del logo triangular naranja y el talón con la inscripción &#x27;ROR&#x27; en las seis imágenes generadas, aunque ignoró el patrón de la suela solicitado. Esta capacidad es especialmente útil para conjuntos de anuncios que requieren múltiples ángulos y contextos del mismo producto sin perder sus características distintivas.</p>
+<p>Para aprovechar esta función, se debe describir el producto una vez con todos sus detalles al inicio del prompt y luego enumerar las tomas deseadas. El modelo mantendrá la coherencia, aunque no es infalible en todos los atributos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Control de color: la referencia visual supera a los códigos hex</h3>
+<p>El control de color se evaluó de tres formas. Primero, con una descripción textual del look, como &#x27;faded 1970s Kodachrome film with magenta shadows, creamy yellow highlights, and soft grain&#x27;, el modelo logró el efecto deseado. Segundo, con códigos hex, se acercó pero no fue exacto; los colores resultantes variaban ligeramente de los solicitados. Tercero, al subir una imagen de referencia y pedir que solo copiara el color y la iluminación, el resultado fue perfecto: copió el look sin incluir elementos no deseados.</p>
+<p>La conclusión es que, para igualar un estilo visual con precisión, lo más efectivo es usar una imagen de referencia en lugar de códigos hex o descripciones ambiguas. Si se requiere un color exacto, será necesario corregirlo en edición.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Múltiples referencias: de 2 a 10 imágenes integradas con alta fidelidad</h3>
+<p>La capacidad de aceptar hasta 10 imágenes de referencia en un solo prompt es, quizás, la característica más impresionante de Kling Image 4.0. Con dos referencias (una persona y un telescopio), mantuvo la identidad y el objeto, aunque falló en la dirección de la mirada. Con cinco referencias, colocó a cada personaje y objeto correctamente en la escena. Con diez referencias en una escena compleja, integró todos los elementos con alta fidelidad, siempre que se asignara un rol claro a cada una mediante etiquetas como @image1, @image2, etc.</p>
+<p>Para evitar elementos no deseados, como un segundo perro, es útil incluir una línea explícita como &#x27;Biscuit is the only dog in the scene&#x27;. Esta función abre posibilidades creativas para composiciones detalladas y narrativas visuales complejas.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Veredicto: una herramienta potente con límites claros y un plan gratuito atractivo</h3>
+<p>Kling Image 4.0 se posiciona como un generador de imágenes versátil y potente. Sus puntos fuertes son el texto grande, la coherencia de producto en modo Series, la integración de múltiples referencias y la resolución nativa en 8K. Sus limitaciones incluyen el fallo en párrafos de texto pequeño, la imprecisión en códigos hex y la ocasional textura plástica en algunas imágenes. El plan gratuito permite generar en 2K, lo que es ideal para probar la mayoría de los prompts antes de pagar; los planes de pago comienzan en menos de $10 al mes e incluyen 4K y 8K.</p>
+<p>En definitiva, es una herramienta valiosa para anuncios, pósters y fotos de producto, especialmente por su capacidad para manejar texto y referencias múltiples, pero requiere edición posterior para detalles finos. La recomendación es aprovechar el plan gratuito para experimentar y, si el flujo de trabajo lo justifica, actualizar a los planes superiores para obtener la máxima resolución.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Para texto en la imagen: encierra el texto entre comillas y añade &#x27;only the text above appears in the image&#x27; para evitar carteles no deseados.</li>
+<li>Para coherencia de producto: usa el modo Series, describe el producto una vez con todos sus detalles y luego enumera las tomas.</li>
+<li>Para imitar un estilo de color: sube una imagen de referencia y pide que solo copie el color y la iluminación; es más efectivo que los códigos hex.</li>
+<li>Para múltiples referencias: asigna un rol específico a cada imagen con @image1, @image2, etc., y menciona cada una solo donde sea necesario.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://youricreates.com/kling-4" target="_blank" rel="noopener"><strong>Kling Image 4.0</strong></a> — Generador de imágenes por IA con realismo, texto largo, series de producto, control de color y composición con múltiples referencias.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-p5bpItmezy8.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
