@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Magi-2 vs Seedance 2.5: consistencia de 10 personajes con una diferencia de costo de 7x — Frame &amp; Prompt</title>
+  <meta name="description" content="La prueba de AI Video School con una escena de 10 personajes de referencia deja un veredicto incómodo: Seedance 2.5 gana en fotorrealismo y fidelidad de rasgos, pero cuesta $18.77 por generación frente a los $2.72 de Magi-2. Ambos mantienen la consistencia, así que la decisión real es cuánto vale el">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Magi-2 vs Seedance 2.5: consistencia de 10 personajes con una diferencia de costo de 7x">
+  <meta property="og:description" content="La prueba de AI Video School con una escena de 10 personajes de referencia deja un veredicto incómodo: Seedance 2.5 gana en fotorrealismo y fidelidad de rasgos, pero cuesta $18.77 por generación frente a los $2.72 de Magi-2. Ambos mantienen la consistencia, así que la decisión real es cuánto vale el">
+  <meta property="og:image" content="https://i.ytimg.com/vi/kDEqpaJes7A/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-kDEqpaJes7A.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Magi-2 vs Seedance 2.5: consistencia de 10 personajes con una diferencia de costo de 7x">
+  <meta name="twitter:description" content="La prueba de AI Video School con una escena de 10 personajes de referencia deja un veredicto incómodo: Seedance 2.5 gana en fotorrealismo y fidelidad de rasgos, pero cuesta $18.77 por generación frente a los $2.72 de Magi-2. Ambos mantienen la consistencia, así que la decisión real es cuánto vale el">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/kDEqpaJes7A/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-kDEqpaJes7A.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Magi-2 vs Seedance 2.5: consistencia de 10 personajes con una diferencia de costo de 7x</h1>
+        <div class="metadata">
+          <span>Por <strong>AI Video School</strong></span>
+          <time datetime='2026-12-04T17:02:42.251893-05:00'>2026-12-04</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/kDEqpaJes7A" title="Magi-2 vs Seedance 2.5: consistencia de 10 personajes con una diferencia de costo de 7x" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=kDEqpaJes7A" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">La prueba de AI Video School con una escena de 10 personajes de referencia deja un veredicto incómodo: Seedance 2.5 gana en fotorrealismo y fidelidad de rasgos, pero cuesta $18.77 por generación frente a los $2.72 de Magi-2. Ambos mantienen la consistencia, así que la decisión real es cuánto vale el detalle: siete veces el precio para quien necesite texturas y reflejos de nivel comercial, o el estilo más artístico de Magi-2 para producción masiva.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>AI Video School</strong> (Short): <a href="https://www.youtube.com/shorts/kDEqpaJes7A" target="_blank" rel="noopener">10 Character References: Magi-2 vs Seedance 2.5 (with cost difference)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El experimento: diez referencias en un mismo plano</h3>
+<p>La prueba de AI Video School no se anda con configuraciones abstractas: toma una escena concreta —un hombre caminando por un lobby— y la genera con <strong>diez referencias de personajes simultáneas</strong> en ambos modelos. Ese es el escenario que separa a los motores de generación de video con consistencia de personajes de los que solo funcionan con un protagonista aislado. Mantener diez identidades estables en un mismo plano exige que el modelo no mezcle rasgos, no degrade caras secundarias y no pierda la coherencia espacial entre los sujetos.</p>
+<p>El ejercicio se ejecutó con el mismo material de entrada para los dos sistemas, de modo que la comparación fuera visual y directa. No se trata de una métrica automática de similitud facial, sino de una inspección del resultado generado: cómo interpreta cada modelo las referencias, cuánto respeta los rasgos sutiles y qué tan creíble resulta la escena terminada. Esa metodología cualitativa es la habitual en la evaluación de video generativo, donde las métricas objetivas todavía no capturan bien la fidelidad de identidad en movimiento.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Magi-2: consistencia sólida a precio de producción masiva</h3>
+<p>Magi-2 entrega la escena por <strong>$2.72 por generación</strong>, un costo que lo posiciona como la opción económica de la comparativa. En el resultado visual, el modelo mantiene una consistencia razonable de los diez personajes de referencia, pero lo hace con una interpretación estilizada: la imagen tiende a un acabado más artístico, con texturas y reflejos menos pegados a la realidad fotográfica. Para quien produce contenido de forma recurrente, ese precio cambia por completo la economía del flujo de trabajo.</p>
+<p>La lectura práctica es que Magi-2 no falla en lo esencial —las identidades se sostienen—, sino que ofrece una estética distinta. En proyectos donde el volumen manda, donde se generan decenas de variaciones para elegir una, o donde el estilo estilizado encaja con la marca, ese ahorro de casi siete veces permite iterar sin que el presupuesto se convierta en el cuello de botella. La contrapartida es que los rasgos sutiles y el detalle fino quedan por debajo de lo que logra el competidor.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Seedance 2.5: fotorrealismo y fidelidad de rasgos por $18.77</h3>
+<p>Seedance 2.5 produce la misma escena con un salto visible en <strong>fotorrealismo y detalle</strong>: mejor tratamiento de texturas, reflejos más creíbles y una fidelidad superior en los rasgos sutiles de los personajes de referencia. La consistencia también se mantiene, pero la diferencia está en la calidad de la interpretación visual, no en la capacidad de sostener las diez identidades. Es el modelo que elige quien necesita que el plano final resista una mirada cercana o una pantalla grande.</p>
+<p>El precio de esa calidad es <strong>$18.77 por generación</strong>, aproximadamente siete veces el costo de Magi-2. Ese multiplicador obliga a planificar: no es un modelo para tirar cien variaciones a ver qué sale, sino para producir tomas definitivas con un brief cuidado. En términos de relación costo-beneficio, Seedance 2.5 se justifica cuando el resultado se usa en publicidad, cine o contenido premium donde el detalle es parte de la propuesta de valor; fuera de esos casos, el sobrecosto es difícil de amortizar.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Cómo elegir según presupuesto y exigencia visual</h3>
+<p>La conclusión implícita de la comparativa es que <strong>ambos modelos son viables</strong> y la decisión depende de dos variables: el presupuesto por generación y el nivel de exigencia visual del proyecto. Si el objetivo es explorar, iterar o producir volumen con una estética estilizada, Magi-2 ofrece consistencia de diez personajes a $2.72 y deja margen para repetir la toma varias veces. Si el plano es final y el fotorrealismo es un requisito, Seedance 2.5 entrega el detalle que justifica sus $18.77.</p>
+<p>Un enfoque híbrido también tiene sentido: usar Magi-2 para el bloqueo de la escena, la composición y las pruebas de consistencia, y reservar Seedance 2.5 para la generación definitiva. La prueba de AI Video School deja claro que la consistencia de personajes ya no es el diferenciador —ambos la logran con diez referencias—, sino la calidad de imagen y el costo por intento. Esa es la variable que conviene poner sobre la mesa antes de contratar cualquiera de los dos motores.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Regla de decisión: si el plano se va a repetir más de 6 veces, Magi-2 iguala el costo de una sola generación de Seedance 2.5.</li>
+<li>Ambos modelos sostienen 10 referencias de personajes en una misma escena; la diferencia está en el acabado, no en la consistencia.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Magi-2</strong> — Modelo de generación de video con consistencia de personajes a bajo costo ($2.72 por generación).</li>
+<li><strong>Seedance 2.5</strong> — Modelo de generación de video con alta fidelidad visual y consistencia de personajes ($18.77 por generación).</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-kDEqpaJes7A.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

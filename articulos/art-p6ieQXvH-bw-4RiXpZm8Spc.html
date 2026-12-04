@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude + Blender sin abrir Blender: previz 3D y control de cámara real con iPhone para videos IA — Frame &amp; Prompt</title>
+  <meta name="description" content="Dos flujos complementarios están redefiniendo la producción de video con IA: CyberJungle enseña a generar previz 3D en Blender mediante Claude, sin abrir el programa, para bloquear cámara y timing antes de gastar créditos; Dan Kieft lleva el control de cámara al mundo real usando el iPhone como cáma">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Claude + Blender sin abrir Blender: previz 3D y control de cámara real con iPhone para videos IA">
+  <meta property="og:description" content="Dos flujos complementarios están redefiniendo la producción de video con IA: CyberJungle enseña a generar previz 3D en Blender mediante Claude, sin abrir el programa, para bloquear cámara y timing antes de gastar créditos; Dan Kieft lleva el control de cámara al mundo real usando el iPhone como cáma">
+  <meta property="og:image" content="https://i.ytimg.com/vi/p6ieQXvH-bw/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-p6ieQXvH-bw-4RiXpZm8Spc.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude + Blender sin abrir Blender: previz 3D y control de cámara real con iPhone para videos IA">
+  <meta name="twitter:description" content="Dos flujos complementarios están redefiniendo la producción de video con IA: CyberJungle enseña a generar previz 3D en Blender mediante Claude, sin abrir el programa, para bloquear cámara y timing antes de gastar créditos; Dan Kieft lleva el control de cámara al mundo real usando el iPhone como cáma">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/p6ieQXvH-bw/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-p6ieQXvH-bw-4RiXpZm8Spc.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Claude + Blender sin abrir Blender: previz 3D y control de cámara real con iPhone para videos IA</h1>
+        <div class="metadata">
+          <span>Por <strong>Dan Kieft + CyberJungle</strong></span>
+          <time datetime='2026-12-04T17:02:52.251893-05:00'>2026-12-04</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/p6ieQXvH-bw" title="Claude + Blender sin abrir Blender: previz 3D y control de cámara real con iPhone para videos IA" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=p6ieQXvH-bw" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Dos flujos complementarios están redefiniendo la producción de video con IA: CyberJungle enseña a generar previz 3D en Blender mediante Claude, sin abrir el programa, para bloquear cámara y timing antes de gastar créditos; Dan Kieft lleva el control de cámara al mundo real usando el iPhone como cámara virtual en Blender vía MCP y exporta el movimiento a Higgsfield. Ambos reducen costes y evitan el movimiento robótico, pero sirven para tomas distintas: el primero para escenas complejas de acción, el segundo para planos inmersivos con pulso humano.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Dan Kieft</strong>: <a href="https://www.youtube.com/watch?v=p6ieQXvH-bw" target="_blank" rel="noopener">Claude + Blender Got Even Better for Making AI Videos (NEW Method)</a> · <strong>CyberJungle</strong>: <a href="https://www.youtube.com/watch?v=4RiXpZm8Spc" target="_blank" rel="noopener">How To Make 3D Previz For AI Videos With Claude (Never Open Blender)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El problema del movimiento perfecto: por qué la IA necesita previz y cámara real</h3>
+<p>Los modelos de video generativo tienden a producir movimientos de cámara demasiado suaves, casi coreografiados, que delatan su origen sintético. Para combatir esa sensación de &#x27;video IA&#x27;, dos creadores han desarrollado métodos que incorporan decisiones humanas antes de la generación final. CyberJungle apuesta por la previsualización 3D: construir una escena de bloques simple en Blender, renderizarla como referencia y usarla para guiar al modelo de video. Dan Kieft va un paso más allá y convierte el iPhone en una cámara virtual dentro de Blender, grabando movimientos humanos reales que luego se exportan como referencia. Ambos coinciden en que la cámara es lo que la IA no puede inventar de forma fiable, y en que invertir tiempo en planificarla ahorra créditos y reintentos.</p>
+<p>La diferencia clave está en el tipo de toma. El previz 3D de CyberJungle permite planos complejos con vehículos, peleas y múltiples personajes, donde la cámara se mueve de forma controlada y repetible. El método de Kieft, en cambio, brilla en tomas subjetivas o de seguimiento con movimiento humano, como caminar por una escena o girar la cabeza con naturalidad. Ambos flujos desembocan en Higgsfield, la plataforma que aloja los modelos Seedance 2.5 y MAGI-2, y ambos comparten una filosofía: probar en modo borrador antes de pagar por la calidad final.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Previz 3D con Claude: reglas de bloques para que la IA entienda la escena</h3>
+<p>El método de CyberJungle se basa en un archivo de habilidades (skill file) que se carga en Claude y le permite generar escenas en Blender sin que el usuario abra el programa. La primera regla es la simplicidad: cada personaje se representa con dos cajas, una para el cuerpo y otra más pequeña para la cabeza. Nunca se añaden brazos, porque el modelo de video tendería a copiarlos rígidamente. La cabeza lleva un gorro de color: naranja para pelo, blanco para casco, y su tamaño relativo indica la edad (cabeza grande para un niño, pequeña para un adulto). Además, el cuerpo se codifica por colores según la cara: rojo al frente, verde a los lados, negro atrás, de modo que el modelo sepa hacia dónde mira el personaje en cada fotograma sin necesidad de rostro.</p>
+<p>Los objetos también siguen una lógica de bloques. Se usa una forma simple colocada donde irían las manos, como un maletín a la altura de la cadera o un paquete frente al pecho, y cada objeto recibe un color plano y llamativo (amarillo, magenta, azul) para poder nombrarlo en el prompt. Para vehículos, se añade un color distintivo en la parte delantera (por ejemplo, amarillo al frente y rojo atrás) para que el modelo identifique qué extremo lidera. El realismo visual no proviene de los bloques, sino de las hojas de referencia: una por personaje principal, una por vehículo y una por escenario, con dos ángulos si es necesario. Estas hojas se suben a Higgsfield junto con el render de bloques.</p>
+<p>La escala es otro factor crítico. En el prompt se indican dimensiones reales: cada hombre mide 1.75 m, el techo 12 m de ancho, etc. También se respetan tamaños y velocidades reales: un corredor cubre aproximadamente 5 m/s, un coche de persecución entre 15 y 20 m/s. Un bloque que se mueve demasiado rápido produce personas distorsionadas en la generación. Para las peleas, solo se mueven los cuerpos; el detalle, los golpes y el temblor de cámara provienen del prompt, no de la animación de bloques.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El prompt de siete partes: la plantilla que evita que la IA ignore la cámara</h3>
+<p>CyberJungle estructura el prompt de previz en siete partes. La primera es la línea de rollo: &#x27;Genera una nueva película cuya cámara y movimiento sigan exactamente el video&#x27;. Nunca debe empezar con &#x27;edita&#x27;, &#x27;cambia&#x27; o &#x27;rehaz&#x27;, porque eso convertiría el trabajo en un restyle del render gris. La segunda es el mapa de reparto, que traduce cada bloque a su referencia: &#x27;el bloque con cabeza naranja es el joven Ronin, como en la imagen 1&#x27;. La tercera indica la escala con dimensiones reales. La cuarta es una línea de cámara corta que nombra el movimiento una sola vez, por ejemplo: &#x27;la cámara rodea a los luchadores media vuelta, siguiendo el video 1 exactamente&#x27;. La quinta es la línea de tiempo, con los mismos segundos que los bloques: de 0 a 3 se acercan, a los 3 los sables se encuentran, de 3 a 6 el maestro retrocede. La sexta describe aspecto y sonido: noche, lluvia intensa, luz de farol, acero contra acero. La séptima es la línea de conservación: &#x27;brazos y manos naturales, rostros reales, nada en la escena es una caja&#x27;.</p>
+<p>Esta plantilla se complementa con reglas prácticas. Cada impacto debe caer en un segundo entero, y la línea de tiempo del prompt usa los mismos números para que el sonido coincida. Una idea de cámara por plano: no pedir tres movimientos en un solo shot, porque el modelo no ejecutará bien ninguno. Los renders de bloques se revisan como si fueran &#x27;dailies&#x27; y se dan notas en lenguaje natural antes de gastar créditos. Si aparecen cajas o superficies grises en el clip final, falta un bloque en el mapa de reparto o el prompt empieza con &#x27;edita&#x27; o &#x27;rehaz&#x27;; la solución es mapear todos los bloques y añadir &#x27;nada en la escena es una caja&#x27;. Si se ignora el movimiento de cámara, hay demasiadas imágenes de referencia tirando de la composición; se escribe &#x27;siguiendo el video 1 exactamente&#x27; en la línea de cámara y se eliminan referencias extra. Si el rostro deriva, faltan hojas de referencia o un fotograma inicial compite con ellas; se usa una hoja por héroe y en MAGI-2 nunca se mezcla fotograma inicial con referencias.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Costes y modelos: Seedance 2.5 frente a MAGI-2 en Higgsfield</h3>
+<p>El flujo de CyberJungle desemboca en Higgsfield, donde conviven Seedance 2.5 y MAGI-2. Seedance 2.5 cuesta 128 créditos por un plano de 8 segundos en 1080p, pero ofrece un modo borrador por 24 créditos que permite verificar tres cosas antes de pagar la versión final: si la cámara coincide, si los personajes son correctos y si los impactos caen a tiempo. Ese borrador se puede finalizar a 1080p dentro de un plazo de 7 días. MAGI-2, en cambio, cuesta 20 créditos por un plano de 8 segundos y ya entrega 1080p, aunque es más lento. La elección entre ambos depende del tipo de acción: Seedance acepta más referencias y es ideal para la pasada principal; MAGI-2 ofrece mejor física y sonido en acción compleja, por lo que se usa como segunda opinión. En cualquier caso, se elige el que siga más fielmente los bloques.</p>
+<p>El render de bloques en Blender no consume créditos, lo que convierte al previz en una herramienta de ahorro. Un ejemplo concreto: un plano de 15 segundos sin cortes desde el asiento trasero de un coche de rally en el desierto, animando solo la cabeza del cámara (mirada a la izquierda a los 3 s, atrás a los 6 s, derecha a los 10 s), costó 45 créditos en modo borrador. Un error detectado (faltaba un personaje en el sidecar) se corrigió por 24 créditos en lugar de 128. La conclusión es que el método ahorra reintentos, no segundos: es rentable para cámaras en movimiento, peleas, vehículos y cualquier plano que normalmente requeriría más de dos reintentos, pero no vale la pena para planos estáticos o tomas simples a mano, donde un prompt solo es más barato.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">iPhone como cámara virtual en Blender: el flujo de Dan Kieft</h3>
+<p>Dan Kieft propone un enfoque complementario: en lugar de animar la cámara con keyframes, graba el movimiento con su iPhone dentro de Blender. Para ello utiliza el plugin de Higgsfield para Blender y el protocolo MCP, que permite a Claude construir una escena low-poly a partir de un prompt. El proceso comienza dedicando 20-30 minutos a pensar y refinar la descripción, porque una mala idea desperdicia el tiempo de generación del plugin, que puede tardar entre 20 y 30 minutos según la potencia del PC. Kieft recomienda dictar la idea en bruto con Whisper Flow y luego pasarla por Claude o Codex para obtener un prompt mejorado. La escena debe describirse en bloques simples (cuerpo bloque, cabeza bloque, sin brazos), porque demasiado detalle hace que el modelo de video intente replicar la textura blocky en lugar de rellenar los detalles. También pide explícitamente un solo keyframe en el primer frame para poder actuar él mismo el movimiento de cámara; con múltiples keyframes, Blender anima por su cuenta y se pierde el control.</p>
+<p>Una vez generada la escena, Kieft conecta su iPhone como cámara virtual. El plugin muestra un código QR que se escanea con el móvil, y a partir de ahí el teléfono controla la cámara de Blender. En los ajustes del móvil, cambia de modo drone a modo walking para lograr un movimiento más natural, mantiene el shading en solid y la calidad en auto para que el control en tiempo real sea fluido. El menú de cámara incluye un &#x27;reset pose&#x27; que devuelve al frame inicial, útil porque los controles son finicky y conviene repetir la toma. El joystick permite desplazarse por la escena, aunque va muy rápido y hay que usarlo con cuidado. Se puede ajustar el framing (21:9, 16:9, 9:16, 3:2) y la suavidad del zoom, que recomienda en 2 segundos. La focal length se cambia de 50mm a 300mm para hacer zoom in/out sobre un sujeto concreto. El modo gyro, activado desde el icono superior derecho y permitiendo el acceso a la cámara del móvil, hace que al moverse físicamente la cámara de Blender le siga, generando un movimiento humano real.</p>
+<p>Para exportar la referencia, en Output se selecciona Media Type = Video, se elige una carpeta localizable (Descargas), se acepta y se pulsa Render Animation. Ese clip se sube a Higgsfield como referencia de cámara, junto con assets de personajes y localizaciones y el prompt descriptivo. Kieft probó dos modelos: Seedance 2.5 y Magi 2. Este último es mucho más barato aunque más lento, y con las referencias bien emparejadas da muy buenos resultados. Su consejo es emparejar todas las referencias y ajustes antes de generar para no repetir generaciones costosas. Si la primera grabación no queda bien, se vuelve a reset pose y se repite; la técnica requiere práctica.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Pruebas reales: del avión nocturno al dinosaurio en Nueva York</h3>
+<p>Kieft demuestra la técnica con varias escenas. En una de ellas, un avión en POV nocturno, construye una escena low-poly con pasajeros y graba con el móvil un movimiento que mira al pasajero que ronca, luego a la mujer confundida y finalmente por encima del hombro. Concluye que la técnica funciona pero requiere práctica con los controles. En otra escena, Nueva York con taxis, un coche chocando y dinosaurios, prueba el modo gyro caminando físicamente por la escena y graba un plano que sigue el crash, mira a los dinosaurios y luego al dinosaurio volador. Valora el resultado como &#x27;bastante bueno&#x27; y lo aceptaría. También prueba el zoom por focal length de 50mm a 300mm sobre un personaje al otro lado de la calle: funciona, pero el resultado es lento y algo tembloroso.</p>
+<p>La comparación directa es reveladora: un clip generado sin referencia de cámara se siente &#x27;AI&#x27;, con un movimiento demasiado perfecto, forzado o robótico; el segundo, grabado con la técnica de Blender + iPhone, se percibe más natural porque incorpora movimiento humano real. La conclusión general es que la mezcla de cámara real en entorno IA permite tomas más íntimas e inmersivas, poniendo al espectador en la escena, algo que el movimiento generado automáticamente no logra. El wireframe o la vista superior son un extra estético que no aporta al flujo pero queda curioso en cámara.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Dos filosofías, un mismo objetivo: reducir el gasto de créditos y mejorar el realismo</h3>
+<p>Mientras CyberJungle prioriza la planificación meticulosa con bloques y prompts estructurados para escenas de acción complejas, Dan Kieft apuesta por la intuición del movimiento humano capturado con el iPhone para tomas subjetivas y de seguimiento. Ambos métodos comparten la misma meta: evitar el gasto innecesario de créditos y huir del movimiento robótico. El previz 3D de CyberJungle es más adecuado para planos que requieren coordinación de múltiples elementos, vehículos o peleas, y su coste inicial es cero en créditos (solo tiempo de render). El método de Kieft es más rápido de ejecutar para un plano único y aporta una cualidad orgánica difícil de lograr con keyframes, pero exige práctica con los controles y un iPhone disponible.</p>
+<p>En última instancia, ambos flujos pueden combinarse: usar el previz de bloques para bloquear la escena y la cámara, y luego grabar el movimiento con el iPhone para darle un toque humano antes de la generación final. La clave está en probar en modo borrador, revisar los renders como dailies y emparejar todas las referencias antes de pagar por la calidad final. Con estas técnicas, la IA deja de ser una caja negra que improvisa y se convierte en una herramienta dirigida por decisiones humanas.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Regla de bloques: personaje = dos cajas (cuerpo y cabeza más pequeña), sin brazos; colores por cara (rojo frente, verde lados, negro atrás) para indicar orientación.</li>
+<li>Prompt de previz en 7 partes: línea de rollo, mapa de reparto, escala, línea de cámara, línea de tiempo, aspecto y sonido, línea de conservación.</li>
+<li>Costes de referencia: Seedance 2.5 = 128 créditos por 8s en 1080p (24 en borrador); MAGI-2 = 20 créditos por 8s en 1080p.</li>
+<li>Velocidades reales: corredor ~5 m/s; coche de persecución 15-20 m/s; un bloque demasiado rápido distorsiona a las personas.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://higgsfield.ai/plugins/blender?fpr=dankieft&amp;fp_sid=blend" target="_blank" rel="noopener"><strong>Higgsfield (plugin Blender)</strong></a> — Conecta el iPhone como cámara virtual en Blender y aloja Seedance 2.5 y MAGI-2 para animar la referencia.</li>
+<li><strong>Blender</strong> — Software 3D gratuito para construir la escena low-poly y grabar el movimiento de cámara.</li>
+<li><strong>Claude</strong> — Modelo que genera escenas en Blender vía MCP y escribe los prompts de previz con la plantilla de siete partes.</li>
+<li><strong>Seedance 2.5</strong> — Modelo de video IA con modo borrador económico y finalización a 1080p en 7 días.</li>
+<li><strong>MAGI-2</strong> — Modelo de video IA más barato y lento, con buena física y sonido en acción compleja.</li>
+<li><strong>Whisper Flow</strong> — Dictado por voz para capturar la idea inicial de la escena.</li>
+<li><a href="https://drive.google.com/file/d/1si9RpQKilKPc8KDIo4IwBq7wTThphZk5/view?usp=drivesdk" target="_blank" rel="noopener"><strong>Skill file para Claude (CyberJungle)</strong></a> — Archivo descargable con las reglas de bloques y la plantilla de prompt para previz.</li>
+<li><a href="https://blender-iphone-site.vercel.app/" target="_blank" rel="noopener"><strong>Sitio de prompts de Dan Kieft</strong></a> — Página con los prompts exactos y assets usados en el video.</li>
+<li><a href="https://www.skool.com/nextgenai" target="_blank" rel="noopener"><strong>Comunidad Skool NextGenAI</strong></a> — Comunidad gratuita del creador con prompts y discusión sobre IA.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-p6ieQXvH-bw-4RiXpZm8Spc.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
