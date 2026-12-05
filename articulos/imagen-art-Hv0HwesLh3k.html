@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Higgsfield AI al completo: cómo crear un personaje consistente, videos realistas y anuncios con IA sin malgastar créditos — Frame &amp; Prompt</title>
+  <meta name="description" content="Higgsfield AI se consolida como una plataforma todo en uno para producción audiovisual con inteligencia artificial, y este tutorial de 16 minutos desvela el flujo completo: desde la creación de hojas de personaje con GPT Image 2.6 Sunburst hasta la clonación de voz con Seed Audio 1.0, pasando por la">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Higgsfield AI al completo: cómo crear un personaje consistente, videos realistas y anuncios con IA sin malgastar créditos">
+  <meta property="og:description" content="Higgsfield AI se consolida como una plataforma todo en uno para producción audiovisual con inteligencia artificial, y este tutorial de 16 minutos desvela el flujo completo: desde la creación de hojas de personaje con GPT Image 2.6 Sunburst hasta la clonación de voz con Seed Audio 1.0, pasando por la">
+  <meta property="og:image" content="https://i.ytimg.com/vi/Hv0HwesLh3k/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-Hv0HwesLh3k.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Higgsfield AI al completo: cómo crear un personaje consistente, videos realistas y anuncios con IA sin malgastar créditos">
+  <meta name="twitter:description" content="Higgsfield AI se consolida como una plataforma todo en uno para producción audiovisual con inteligencia artificial, y este tutorial de 16 minutos desvela el flujo completo: desde la creación de hojas de personaje con GPT Image 2.6 Sunburst hasta la clonación de voz con Seed Audio 1.0, pasando por la">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/Hv0HwesLh3k/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-Hv0HwesLh3k.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Higgsfield AI al completo: cómo crear un personaje consistente, videos realistas y anuncios con IA sin malgastar créditos</h1>
+        <div class="metadata">
+          <span>Por <strong>Youri van Hofwegen</strong></span>
+          <time datetime='2026-12-05T17:27:51.893396-05:00'>2026-12-05</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/Hv0HwesLh3k" title="Higgsfield AI al completo: cómo crear un personaje consistente, videos realistas y anuncios con IA sin malgastar créditos" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=Hv0HwesLh3k" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Higgsfield AI se consolida como una plataforma todo en uno para producción audiovisual con inteligencia artificial, y este tutorial de 16 minutos desvela el flujo completo: desde la creación de hojas de personaje con GPT Image 2.6 Sunburst hasta la clonación de voz con Seed Audio 1.0, pasando por la edición con Genjutsu y la automatización de anuncios con Supercomputer y Claude vía MCP. La clave para no fundir los créditos está en probar los videos en 720p y upscalear solo los definitivos, además de elegir modelos económicos como Nano Banana 2.1 para tomas únicas. El veredicto es claro: con el plan Plus de 1.200 créditos mensuales y una estrategia disciplinada, se pueden producir piezas de calidad profesional sin disparar el gasto.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Youri van Hofwegen</strong>: <a href="https://www.youtube.com/watch?v=Hv0HwesLh3k" target="_blank" rel="noopener">Give Me 16 Minutes, I&#x27;ll Make You Dangerously Good at Higgsfield AI</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El ecosistema Higgsfield: una navaja suiza para la creación audiovisual con IA</h3>
+<p>Higgsfield AI no es un generador más, sino una plataforma que integra múltiples modelos de imagen, video, audio y edición bajo un mismo techo. En el tutorial, Youri van Hofwegen muestra cómo navegar por sus herramientas principales: desde la generación de imágenes con <strong>GPT Image 2.6 Sunburst</strong> y alternativas económicas como <strong>Nano Banana 2.1</strong> y <strong>Seedream 5.5</strong>, hasta la creación de videos con <strong>Seedance 2.5</strong>, la clonación de voz con <strong>Seed Audio 1.0</strong>, la edición con <strong>Genjutsu</strong>, la generación automática de anuncios con <strong>Supercomputer</strong> y el control remoto desde <strong>Claude</strong> mediante el protocolo MCP. La promesa es ambiciosa: convertir una idea en un anuncio pulido sin salir de la interfaz, pero con un ojo puesto en el coste de cada operación.</p>
+<p>El plan Plus, con <strong>1.200 créditos mensuales</strong>, es el mínimo recomendado para acceder a Seedance 2.5, el modelo de video más avanzado. Los créditos no se acumulan, así que la gestión eficiente es parte esencial del aprendizaje. A lo largo del video, el autor desglosa los precios de cada acción: desde los 12 créditos que cuesta una imagen en máxima calidad con Sunburst hasta los 16 créditos por segundo de video en 1080p, pasando por los 105 créditos de un reemplazo de objeto con Genjutsu. Conocer estas tarifas permite planificar cada proyecto y evitar sorpresas.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Hojas de personaje: la base para una consistencia facial y de vestuario</h3>
+<p>El primer paso para lograr un personaje consistente en video es crear una <strong>hoja de personaje</strong> (character sheet) que capture múltiples ángulos y detalles. El autor utiliza <strong>GPT Image 2.6 Sunburst</strong> en máxima calidad y 4K, con relación de aspecto 16:9, y adjunta una foto original como referencia. La hoja resultante suele tener tres paneles: una vista frontal sin cabeza para mostrar el atuendo, un primer plano del rostro y una vista trasera. Este conjunto se guarda como un <strong>elemento</strong> dentro de Higgsfield (por ejemplo, &#x27;Nora&#x27;), de modo que en cualquier prompt posterior basta con escribir &#x27;@Nora&#x27; para invocar al personaje sin volver a subir archivos.</p>
+<p>La importancia de esta hoja radica en que una sola fotografía no proporciona suficiente información para que el modelo mantenga la coherencia en distintas escenas. Al incluir varias perspectivas, el sistema comprende la estructura facial, el peinado y la ropa desde diferentes ángulos, lo que reduce las variaciones no deseadas. Para objetos, el autor recomienda aplicar la misma lógica: generar una hoja con vistas frontal, trasera y en uso (por ejemplo, una cometa en vuelo) para evitar que cambie de forma entre planos. Esta práctica, aunque consume créditos iniciales, ahorra muchas generaciones fallidas después.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Estrategia de modelos: calidad frente a coste en la generación de imágenes</h3>
+<p>No todas las imágenes requieren la máxima calidad. El tutorial compara <strong>GPT Image 2.6 Sunburst</strong> en max 4K (12 créditos) con <strong>Nano Banana 2.1</strong> en 4K y calidad media (3 créditos). Para tomas de producto o imágenes sin texto, Nano Banana 2.1 ofrece una calidad cercana a Sunburst por una cuarta parte del coste, lo que la convierte en la opción ideal para pruebas y tomas únicas. Sin embargo, cuando la imagen incluye texto —como un póster—, Sunburst es superior porque garantiza que las letras se escriban correctamente y sin errores tipográficos.</p>
+<p>Para fondos transparentes, el autor recurre a <strong>Seedream 5.5</strong>, que permite ajustar la configuración de fondo a transparente. Esta función es útil para crear stickers o elementos aislados que luego se integrarán en otras composiciones. La lección es clara: elegir el modelo adecuado según la tarea evita gastar créditos innecesariamente y acelera el flujo de trabajo. En un proyecto típico, se pueden usar modelos económicos para explorar ideas y reservar los caros para las piezas finales que requieren máxima fidelidad.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Video con Seedance 2.5: probar en 720p y upscalear solo lo definitivo</h3>
+<p>La generación de video es la parte más costosa del proceso. <strong>Seedance 2.5</strong> cobra 7 créditos por segundo en 720p y 16 créditos por segundo en 1080p. Un video de 20 segundos en 720p cuesta 140 créditos, mientras que en 1080p ascendería a 320. Por eso, el autor recomienda probar siempre en 720p y, una vez conforme con el resultado, upscalear a 4K solo los videos que se vayan a conservar. Eso sí, advierte que upscalear desde resoluciones muy bajas puede provocar glitches, así que no aconseja probar por debajo de 720p.</p>
+<p>Para mantener la consistencia del personaje, se etiqueta el elemento (&#x27;@Nora&#x27;) en el prompt y se describe la escena en múltiples planos, procurando que la cámara se mantenga en el mismo lado de la acción para evitar saltos de dirección. Seedance 2.5 acepta hasta 30 segundos de audio de referencia en total, lo que permite integrar voces generadas con Seed Audio 1.0. En el ejemplo, el autor crea una muestra de voz describiendo edad, tono y estilo, y luego la adjunta como &#x27;@audio1&#x27; en la generación de video. El resultado es un lip-sync preciso y una voz consistente a lo largo de la escena.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Genjutsu: edición quirúrgica para cambiar el vestuario sin rehacer la escena</h3>
+<p>A veces no es necesario regenerar todo un video para modificar un detalle. <strong>Genjutsu</strong> permite el reemplazo de objetos (object swap) en videos existentes. El autor lo demuestra cambiando el vestuario de un personaje sin alterar el resto de la escena: proporciona el video original y una nueva hoja de personaje con la ropa deseada, y en el prompt especifica todo lo que debe permanecer igual (dragones, colores, props, establo). El coste de esta operación es de 105 créditos por un video de 15 segundos a 720p, lo que supone un ahorro considerable frente a regenerar la escena completa.</p>
+<p>Esta herramienta también puede emplearse para transferencia de movimiento, aunque en el tutorial se enfoca en el reemplazo de objetos. La clave está en ser muy explícito en el prompt sobre los elementos que no deben cambiar, para que el modelo no introduzca variaciones no deseadas. Genjutsu se convierte así en un aliado para ajustes finos y para aprovechar material ya generado, evitando gastos innecesarios de créditos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Supercomputer: de un brief a un anuncio completo con música y ritmo</h3>
+<p>La automatización alcanza su máxima expresión con <strong>Supercomputer</strong>, una herramienta de chat que orquesta múltiples modelos para crear proyectos completos. El autor describe el proceso para un anuncio de 30 segundos: proporciona cinco imágenes de marca y un brief en lenguaje natural, y solicita primero varias ideas para elegir. Una vez seleccionada una, pide que genere la música con <strong>ElevenLabs Music v2.5</strong> y que ajuste los cortes y animaciones al ritmo (BPM) de la canción. En el ejemplo, la música resultante tiene 125 BPM y los cortes se sincronizan a ese tempo, añadiendo efectos de sonido para dar cohesión.</p>
+<p>Supercomputer muestra el coste antes de renderizar, y aunque el modelo &#x27;Auto&#x27; es gratuito y elige la herramienta adecuada según la tarea, el modelo Claude Fable 5.2 tiene un coste elevado. Las generaciones gratuitas e ilimitadas no aplican aquí; todo consume créditos, pero la transparencia permite decidir con conocimiento. El resultado final es un anuncio con estilo consistente, texto preciso y calidad profesional, logrado con solo dos respuestas adicionales del autor tras el brief inicial. Es una demostración de cómo la IA puede encargarse de tareas repetitivas y creativas con mínima intervención humana.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Claude y el MCP: control total de Higgsfield desde el chat</h3>
+<p>Para los usuarios avanzados, Higgsfield ofrece un <strong>MCP (Model Context Protocol)</strong> que permite controlar la plataforma desde <strong>Claude</strong>. Tras configurarlo, el autor pide a Claude que genere un video de 24 segundos con múltiples personajes (un padre y una hija volando una cometa). Claude prepara las hojas de personaje, las muestras de voz y el prompt de seis planos, especificando modelos y parámetros: GPT Image 2.6 Sunburst en max 4K, Seed Audio 1.0 para las voces y Seedance 2.5 a 1080p. El autor solo aprueba cada generación, manteniendo la consistencia de todos los assets sin salir del chat.</p>
+<p>Este flujo es especialmente útil para proyectos complejos con varios personajes y objetos, ya que Claude puede encargarse de la lógica de generación y de mantener la coherencia entre elementos. Además, se le puede pedir que omita detalles no deseados, como nubes o animales, para que no aparezcan en la escena final. La integración con MCP convierte a Claude en un director de orquesta que utiliza las herramientas de Higgsfield de forma programática, ahorrando tiempo y reduciendo errores manuales.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Para ahorrar créditos: prueba siempre en 720p (7 créditos/s) y upscalea a 4K solo los videos definitivos; evita probar por debajo de 720p para no provocar glitches.</li>
+<li>Coste de referencia: GPT Image 2.6 Sunburst en max 4K cuesta 12 créditos; Nano Banana 2.1 en 4K cuesta 3 créditos (4 veces menos). Seedance 2.5: 7 créditos/s en 720p, 16 créditos/s en 1080p.</li>
+<li>Límite de audio en Seedance 2.5: hasta 30 segundos de audio de referencia en total; recorta las muestras de voz para no excederlo.</li>
+<li>Plan Plus: 1.200 créditos mensuales; los créditos no usados no se acumulan. Supercomputer muestra el coste antes de renderizar.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://youricreates.com/Higgsfield" target="_blank" rel="noopener"><strong>Higgsfield AI</strong></a> — Plataforma todo en uno para generación de imágenes, videos, audio y edición con IA.</li>
+<li><strong>GPT Image 2.6 Sunburst</strong> — Modelo de imagen de alta calidad para hojas de personaje y textos precisos.</li>
+<li><strong>Nano Banana 2.1</strong> — Modelo de imagen económico para pruebas y tomas únicas, con buena calidad a 4K.</li>
+<li><strong>Seedream 5.5</strong> — Modelo de imagen con soporte para fondos transparentes.</li>
+<li><strong>Seedance 2.5</strong> — Modelo de generación de video realista y consistente de personajes, con audio integrado.</li>
+<li><strong>Seed Audio 1.0</strong> — Modelo de texto a voz para crear muestras de voz consistentes y clonación.</li>
+<li><strong>Genjutsu</strong> — Herramienta de edición de video para transferencia de movimiento y reemplazo de objetos.</li>
+<li><strong>Supercomputer</strong> — Herramienta de chat que orquesta múltiples herramientas para crear proyectos completos.</li>
+<li><strong>Claude (con MCP)</strong> — Asistente de IA que, mediante el MCP de Higgsfield, puede generar imágenes, voces y videos desde el chat.</li>
+<li><strong>ElevenLabs Music v2.5</strong> — Modelo de generación de música utilizado por Supercomputer para bandas sonoras originales.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-Hv0HwesLh3k.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
