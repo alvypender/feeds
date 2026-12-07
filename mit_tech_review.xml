@@ -3,7 +3,129 @@
 <title>MIT Technology Review en español (Completo)</title>
 <link href="https://www.technologyreview.es/"/>
 <id>https://www.technologyreview.es/</id>
-<updated>2026-12-07T06:21:08+00:00</updated>
+<updated>2026-12-07T13:28:21+00:00</updated>
+<entry>
+  <title>Anthropic desató el pánico sobre el cifrado y destapó los fallos de comunicación de la IA</title>
+  <link href="https://www.technologyreview.es/article/anthropic-desato-el-panico-sobre-el-cifrado-y-destapo-los-fallos-de-comunicacion-de-la-ia"/>
+  <id>https://www.technologyreview.es/article/anthropic-desato-el-panico-sobre-el-cifrado-y-destapo-los-fallos-de-comunicacion-de-la-ia</id>
+  <published>2026-12-07T13:28:21+00:00</published>
+  <updated>2026-12-07T13:28:21+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2F80028128e0168bfb9f4552320138a9c7df083141.jpg?alt=media&amp;token=f43254d8-95dd-4bc9-812f-d5f1431d5ede"/>
+  <media:content url="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2F80028128e0168bfb9f4552320138a9c7df083141.jpg?alt=media&amp;token=f43254d8-95dd-4bc9-812f-d5f1431d5ede" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2F80028128e0168bfb9f4552320138a9c7df083141.jpg?alt=media&amp;token=f43254d8-95dd-4bc9-812f-d5f1431d5ede"/>
+  <webfeeds:featuredImage>https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2F80028128e0168bfb9f4552320138a9c7df083141.jpg?alt=media&amp;token=f43254d8-95dd-4bc9-812f-d5f1431d5ede</webfeeds:featuredImage>
+  <summary>Descubre cómo los rumores sobre Anthropic y el cifrado demostraron lo difícil que es comunicar los riesgos reales de la inteligencia artificial.</summary>
+  <content type="html">&lt;figure style="margin: 0 0 1.5em 0; text-align: center;"&gt;&lt;img src="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2F80028128e0168bfb9f4552320138a9c7df083141.jpg?alt=media&amp;token=f43254d8-95dd-4bc9-812f-d5f1431d5ede" alt="Anthropic desató el pánico sobre el cifrado y destapó los fallos de comunicación de la IA" style="max-width: 100%; height: auto; border-radius: 6px;"/ class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;
+&lt;p style="color: #64748b; font-size: 0.9em; font-weight: 500; margin-bottom: 1em;"&gt;Por James O&amp;#x27;Donnell&lt;/p&gt;
+&lt;p style="font-size: 1.15em; font-weight: 500; color: #334155; line-height: 1.5; margin-bottom: 1.5em;"&gt;&lt;em&gt;Descubre cómo los rumores sobre Anthropic y el cifrado demostraron lo difícil que es comunicar los riesgos reales de la inteligencia artificial.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Este artículo se publicó originalmente en The Algorithm, nuestro boletín semanal sobre IA. Para recibir artículos como este antes que nadie en tu bandeja de entrada, &lt;/em&gt;&lt;a href="https://forms.technologyreview.com/newsletters/ai-demystified-the-algorithm/"&gt;&lt;em&gt;suscríbete aquí&lt;/em&gt;&lt;/a&gt;&lt;em&gt;.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;La criptografía —que oculta datos confidenciales como información bancaria y secretos de Estado tras cálculos matemáticos sumamente complejos— es algo de lo que rara vez oyes hablar cuando funciona correctamente. Sin embargo, la semana pasada parecía que en el sector de la IA no se podía hablar de otra cosa. Una serie de avances impulsados por la IA ofreció un ensayo general del tipo de crisis sobre las que los líderes de la IA llevan tiempo advirtiéndonos. ¿Cómo de bien pueden comunicarse la industria y el Gobierno de EE. UU. con los ciudadanos cuando la IA amenaza con desbaratar algo de lo que todos dependemos?&lt;/p&gt;
+
+&lt;p&gt;Como ensayo general, fue un desastre. Y Vinod Vaikuntanathan, profesor de informática en el MIT, lo presenció desde primera fila. La saga comenzó cuando organizó una reunión a puerta cerrada en el MIT en noviembre, en la que destacados investigadores en criptografía analizaron un nuevo estudio remitido por Anthropic. El equipo de Anthropic, utilizando Claude, había descubierto una forma de vulnerar la modalidad más avanzada de criptografía que existe (llamada criptografía basada en retículos), pero requeriría un ordenador cuántico más grande de lo que nadie pudiera concebir, y mucho menos construir.&amp;nbsp;&lt;/p&gt;
+
+&lt;p&gt;Antes de que los resultados se hicieran públicos, Steve Weis, investigador de Anthropic, &lt;a href="https://x.com/sweis/status/2126956656768799014"&gt;publicó en X&lt;/a&gt;, sin dar explicaciones, sobre un grupo reunido para «planificar la resiliencia criptográfica». Comenzaron a circular rumores de que Anthropic había roto algunas formas de criptografía e, incluso de no ser así, algunos observadores especularon que ocurrirá muy pronto.&amp;nbsp;&lt;/p&gt;
+
+&lt;p&gt;Al día siguiente, Anthropic publicó el artículo y sus (&lt;a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"&gt;decepcionantes&lt;/a&gt;) resultados. Luego, el pasado jueves, tres agencias gubernamentales vinculadas a la ciberseguridad, entre ellas la NSA, &lt;a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"&gt;reiteraron las advertencias&lt;/a&gt; que ya habían hecho en el pasado: las empresas deberían migrar a tipos de cifrado más robustos que sigan siendo seguros incluso en un mundo con ordenadores cuánticos potentes e IA avanzada. El comunicado hacía referencia a los avances recientes, pero señalaba que no suponen un riesgo inmediato. No obstante, la NSA &lt;a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"&gt;recomendó&lt;/a&gt; una transición «inmediata» a un cifrado más sólido. Las principales empresas de IA también firmaron declaraciones en las que hacían la misma recomendación.&lt;/p&gt;
+
+&lt;p&gt;En respuesta, Elon Musk tuiteó que las criptomonedas de nadie estaban a salvo, lo cual no era cierto. Y Matthew Prince, CEO de la empresa de ciberseguridad Cloudflare, &lt;a href="https://x.com/eastdakota/status/2128381823898337691"&gt;publicó&lt;/a&gt;: «Esto ya no es un simulacro».&lt;/p&gt;
+
+&lt;p&gt;«Me estaba indignando bastante todo el pánico que la gente estaba sembrando sin la menor prueba», afirma Vaikuntanathan. «A algunas personas en las redes sociales les gusta mucho llamar la atención y propagar teorías de la conspiración».&amp;nbsp;&lt;/p&gt;
+
+&lt;p&gt;El problema, advirtió también Vaikuntanathan, es que este campo avanza ahora a un ritmo verdaderamente rápido. La IA está propiciando avances y, de hecho, podría encontrar fallos en sistemas criptográficos que antes se consideraban seguros. &lt;/p&gt;
+
+&lt;p&gt;Entre la avalancha de declaraciones que al mismo tiempo nos instaban a «&lt;a href="https://cloudsecurityalliance.org/pqc-cisos"&gt;mantener la calma&lt;/a&gt;» y aseguraban que «esto no es un simulacro», resulta sumamente difícil saber con qué información trabajaban tanto las empresas como los organismos gubernamentales. Prince, por ejemplo, al afirmar de forma vaga haber sido «informado» sobre nuevos hallazgos, podría no haberse estado refiriendo a los decepcionantes resultados de Anthropic, sino a otros más impresionantes logrados desde entonces.&amp;nbsp;&lt;/p&gt;
+
+&lt;p&gt;Durante el fin de semana, esto pareció confirmarse: OpenAI y Anthropic &lt;a href="https://openai.com/index/joint-statement-recent-advances-cryptography/"&gt;publicaron&lt;/a&gt; una entrada conjunta en sus respectivos blogs en la que afirmaban haber hallado «debilidades en parte de la criptografía que protege internet». OpenAI añadió, no obstante, que estas debilidades «se encuentran en las matemáticas subyacentes y siempre han existido» y «no suponen una amenaza inmediata para el público». Aun así, las compañías, junto con Cloudflare, anunciaron que adelantarían las fechas previstas para migrar a un cifrado más robusto, pasando de un plazo de varios años a tan pronto como principios de 2027.&lt;/p&gt;
+
+&lt;p&gt;Reuters informó el domingo de que la NSA está &lt;a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"&gt;sopesando imponer límites&lt;/a&gt; a la forma en que Anthropic, OpenAI y Google investigan en criptografía.&amp;nbsp;&lt;/p&gt;
+
+&lt;p&gt;Comunicar este tipo de cosas resulta difícil incluso en un buen día. Requiere un delicado baile entre las agencias gubernamentales y las empresas tecnológicas privadas. No todos los avances se prestan a una explicación sencilla, y puede haber motivos legítimos para no revelar al público ciertos descubrimientos. &lt;/p&gt;
+
+
+
+&lt;p&gt;Pero la ciberseguridad podría ser el primer ámbito en el que todos experimentemos una gran disrupción provocada por la IA. Y, como demostraron las elecciones de mitad de mandato, la IA es una industria que ya opera con apenas un resquicio de confianza pública.&amp;nbsp;&lt;/p&gt;
+
+&lt;p&gt;Las revelaciones criptográficas salieron a la luz la misma semana de la comparecencia de Jensen Huang ante el Congreso. Algunas de las figuras de Silicon Valley mejor posicionadas para ayudar a la opinión pública a comprender una potencial crisis criptográfica cerraban también filas en torno a Huang, incluso cuando emergían detalles muy inquietantes sobre su relación con Alice Huang —entre ellos, que su aventura continuó durante meses después de que se descubriera que la empresa de ella posiblemente contrabandeaba chips de Nvidia—. Justo cuando la sociedad necesitaba una señal de que se podía confiar en estos expertos ante el tipo de crisis de la IA sobre la que tanto tiempo se nos lleva advirtiendo, ocurrió todo lo contrario.&lt;/p&gt;
+
+&lt;p&gt;Es probable que sigan produciéndose avances en criptografía. Pero nuestra capacidad para distinguir los verdaderamente alarmantes de los inofensivos parece estar empeorando.&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>The Download: el director científico de OpenAI tiene un plan para ralentizar la IA</title>
+  <link href="https://www.technologyreview.es/article/the-download-openai-s-chief-scientist-has-an-ai-slowdown-plan"/>
+  <id>https://www.technologyreview.es/article/the-download-openai-s-chief-scientist-has-an-ai-slowdown-plan</id>
+  <published>2026-12-07T08:10:00+00:00</published>
+  <updated>2026-12-07T08:10:00+00:00</updated>
+  <link rel="enclosure" type="image/png" href="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/series%2Fthe-download%2Fthe-download-header.png?alt=media&amp;token=21d721ef-48b2-48f3-8a08-6f1784f34362"/>
+  <media:content url="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/series%2Fthe-download%2Fthe-download-header.png?alt=media&amp;token=21d721ef-48b2-48f3-8a08-6f1784f34362" medium="image" type="image/png"/>
+  <media:thumbnail url="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/series%2Fthe-download%2Fthe-download-header.png?alt=media&amp;token=21d721ef-48b2-48f3-8a08-6f1784f34362"/>
+  <webfeeds:featuredImage>https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/series%2Fthe-download%2Fthe-download-header.png?alt=media&amp;token=21d721ef-48b2-48f3-8a08-6f1784f34362</webfeeds:featuredImage>
+  <summary>Además: hackers vinculados a China habrían utilizado la IA para infiltrarse en agencias de EE. UU.</summary>
+  <content type="html">&lt;figure style="margin: 0 0 1.5em 0; text-align: center;"&gt;&lt;img src="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/series%2Fthe-download%2Fthe-download-header.png?alt=media&amp;token=21d721ef-48b2-48f3-8a08-6f1784f34362" alt="The Download: el director científico de OpenAI tiene un plan para ralentizar la IA" style="max-width: 100%; height: auto; border-radius: 6px;"/ class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;
+&lt;p style="color: #64748b; font-size: 0.9em; font-weight: 500; margin-bottom: 1em;"&gt;Por Thomas Macaulay&lt;/p&gt;
+&lt;p style="font-size: 1.15em; font-weight: 500; color: #334155; line-height: 1.5; margin-bottom: 1.5em;"&gt;&lt;em&gt;Además: hackers vinculados a China habrían utilizado la IA para infiltrarse en agencias de EE. UU.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Esta es la edición de hoy de &lt;/em&gt;&lt;a href="https://forms.technologyreview.com/newsletters/briefing-the-download/"&gt;&lt;em&gt;The Download&lt;/em&gt;&lt;/a&gt;,&lt;em&gt; nuestro boletín de lunes a viernes que ofrece una dosis diaria de lo que ocurre en el mundo de la tecnología.&lt;/em&gt;&lt;/p&gt;
+
+&lt;h3 class="wp-block-heading"&gt;El científico jefe de OpenAI: «Debemos establecer un punto de parada»&lt;strong&gt;&lt;/strong&gt;&lt;/h3&gt;
+
+&lt;p&gt;&lt;em&gt;—Will Douglas Heaven&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;Cada vez que hablo con el científico jefe de OpenAI, Jakub Pachocki, parece más preocupado por el futuro que la vez anterior.&lt;/p&gt;
+
+&lt;p&gt;«El escenario que más me preocupa es que entremos en una carrera armamentística en torno a la IA», me dijo la semana pasada. «Me preocupa que un desarrollo sin control pueda dar lugar a sistemas que sean, sencillamente, más inteligentes que las personas en términos generales y que estas no puedan controlar realmente».&lt;/p&gt;
+
+&lt;p&gt;Ahora, Pachocki quiere transmitir un mensaje: sin cooperación ni coordinación entre empresas, tanto a nivel nacional como internacional, podríamos dirigirnos hacia el desastre. Para evitarlo, tiene una nueva y ambiciosa idea para imponer una ralentización de la IA entre laboratorios rivales.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"&gt;Te contamos cómo funcionaría y por qué considera tan urgente fijar límites&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h3 class="wp-block-heading"&gt;¿Qué funciona, qué está cambiando y qué nos espera en 2027?&lt;strong&gt;&lt;/strong&gt;&lt;/h3&gt;
+
+&lt;p&gt;¿Cuáles fueron las historias más destacadas en IA y tecnología climática en 2026? ¿Y qué podemos esperar del próximo año? Exploraremos estas cuestiones este jueves en un evento exclusivo Roundtables de &lt;em&gt;MIT Technology Review&lt;/em&gt;.&lt;/p&gt;
+
+&lt;p&gt;Acompaña al editor ejecutivo Niall Firth en su conversación con la redactora de clima Casey Crownhart y la redactora de IA Grace Huckins en este encuentro exclusivo para suscriptores el jueves.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.technologyreview.com/supertopic/roundtables/"&gt;&lt;strong&gt;Conéctate en directo el 10 de diciembre a las 17:30 GMT / 12:30 EST / 9:30 PST.&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;¿Quieres unirte a la conversación?&lt;/em&gt; &lt;a href="https://www.technologyreview.com/subscribe"&gt;&lt;em&gt;Suscríbete a&lt;/em&gt; MIT Technology Review&lt;/a&gt; &lt;em&gt;para obtener acceso exclusivo a todas nuestras mesas redondas.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="has-medium-font-size"&gt;&lt;strong&gt;Los imprescindibles&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;He rastreado internet para traerte las historias sobre tecnología más divertidas/importantes/inquietantes/fascinantes de hoy.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;1 Hackers vinculados a China habrían utilizado IA para infiltrarse en agencias estadounidenses&lt;br&gt;&lt;/strong&gt;Funcionarios de EE. UU. afirman que vulneraron redes confidenciales de la CIA y el FBI. (&lt;a href="https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html"&gt;NYT&lt;/a&gt; $)&lt;br&gt;&lt;em&gt;+ Los ataques emplearon la herramienta de hackeo basada en IA Artex.&lt;/em&gt; (&lt;a href="https://www.reuters.com/legal/litigation/anthropic-openai-systems-vulnerable-chinese-state-hackers-ft-reports-2026-12-04/"&gt;Reuters&lt;/a&gt; $)&lt;br&gt;&lt;em&gt;+ El jefe del espionaje británico quiere líneas directas de crisis sobre IA con China.&lt;/em&gt; (&lt;a href="https://gizmodo.com/u-k-spy-chief-calls-for-ai-crisis-hotlines-with-china-2000849471"&gt;Gizmodo&lt;/a&gt;)&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;2 La NSA sopesa imponer restricciones a la investigación en cifrado de los laboratorios de IA&lt;br&gt;&lt;/strong&gt;Google, OpenAI y Anthropic ya han puesto en pausa sus trabajos. (&lt;a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"&gt;Reuters&lt;/a&gt; $)&lt;br&gt;&lt;em&gt;+ Los laboratorios de IA y la Casa Blanca intentan calmar los temores sobre el cifrado.&lt;/em&gt; (&lt;a href="https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears"&gt;Axios&lt;/a&gt;)&lt;br&gt;&lt;em&gt;+ Las publicaciones ambiguas de los líderes tecnológicos alimentaron el pánico.&lt;/em&gt; (&lt;a href="https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"&gt;Wired&lt;/a&gt; $)&lt;br&gt;&lt;em&gt;+ La alarma generada por Anthropic en torno al cifrado fue exagerada.&lt;/em&gt; (&lt;a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"&gt;MIT Technology Review&lt;/a&gt;)&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;3 China lanza un interceptor de misiles desde la órbita&lt;br&gt;&lt;/strong&gt;China podría haber tomado ventaja en la defensa antimisiles orbital. (&lt;a href="https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"&gt;Ars Technica&lt;/a&gt;)&lt;br&gt;&lt;em&gt;+ Y suscita dudas sobre los planes de EE. UU. para la Cúpula Dorada.&lt;/em&gt; (&lt;a href="https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space"&gt;Axios&lt;/a&gt;)&lt;br&gt;&lt;em&gt;+ La «diplomacia espacial» podría mitigar la rivalidad entre EE. UU. y China.&lt;/em&gt; (&lt;a href="https://www.scmp.com/tech/article/3376916/can-space-diplomacy-hold-us-and-china-race-back-moon"&gt;SCMP&lt;/a&gt;)&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;4 Un ciberataque frustra la mayor salida a bolsa de Japón de este año&lt;/strong&gt;&lt;br&gt;La firma de software WHI canceló su debut bursátil tras el hackeo. (&lt;a href="https://www.bloomberg.com/news/articles/2026-12-07/japan-s-biggest-ipo-of-year-shelved-because-of-data-leak"&gt;Bloomberg&lt;/a&gt; $)&lt;br&gt;&lt;em&gt;+ Se trata de la primera gran salida a bolsa descarrilada por una oleada de ciberataques potenciados por IA.&lt;/em&gt; (&lt;a href="https://www.ft.com/content/0e9a2473-a814-4c82-8099-1a7838484300?syn-25a6b1a6=1"&gt;FT&lt;/a&gt; $)&lt;br&gt;&lt;em&gt;+ Los hackers también paralizaron al mayor fabricante de baterías de Corea del Sur.&lt;/em&gt; (&lt;a href="https://www.wsj.com/business/lg-energy-solution-suspends-global-production-after-suspected-cyberattack-fa988b14"&gt;WSJ&lt;/a&gt; $)&lt;strong&gt;&lt;br&gt;&lt;br&gt;5 Trump quiere dividir la vacuna infantil triple vírica en tres inyecciones&lt;br&gt;&lt;/strong&gt;Afirma, sin pruebas, que las vacunas combinadas pueden ser letales. (&lt;a href="https://www.politico.com/news/2026/12/03/trump-officials-weigh-single-shot-alternatives-to-childhood-measles-mumps-and-rubella-vaccine-01192467"&gt;Politico&lt;/a&gt;)&lt;br&gt;&lt;em&gt;+ Administrarlas por separado podría dejar a más niños desprotegidos.&lt;/em&gt; (&lt;a href="https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/"&gt;Ars Technica&lt;/a&gt;)&lt;br&gt;&lt;em&gt;+ Moderna está evitando la palabra «vacuna».&lt;/em&gt; (&lt;a href="https://www.technologyreview.com/2026/04/10/1135631/whats-in-a-name-modernas-vaccine-vs-therapy-dilemma/"&gt;MIT Technology Review&lt;/a&gt;)&lt;strong&gt;&lt;br&gt;&lt;br&gt;6 OpenAI se atribuye otro gran avance matemático&lt;br&gt;&lt;/strong&gt;Su modelo de IA ha refutado la conjetura de Poincaré. (&lt;a href="https://www.nature.com/articles/d41586-026-03994-0"&gt;Nature&lt;/a&gt;)&lt;br&gt;&lt;em&gt;+ Los laboratorios de IA esperan pasar de las matemáticas a la medicina.&lt;/em&gt; (&lt;a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"&gt;MIT Technology Review&lt;/a&gt;)&lt;strong&gt;&lt;br&gt;&lt;br&gt;7 EE. UU. contempla un beneficio extraordinario de 300.000 millones de dólares gracias a la minería lunar&lt;br&gt;&lt;/strong&gt;Un informe gubernamental defiende la viabilidad económica de la minería en la Luna. (&lt;a href="https://www.404media.co/the-u-s-government-wants-to-mine-the-moon-and-make-300-billion/"&gt;404 Media&lt;/a&gt;)&lt;strong&gt;&lt;br&gt;&lt;br&gt;8 Científicos editan los azúcares de nuestras células para combatir enfermedades&lt;br&gt;&lt;/strong&gt;La técnica podría ayudar a tratar el cáncer y el alzhéimer. (&lt;a href="https://www.newscientist.com/article/2601219-we-can-now-hack-cells-secret-control-panel-to-fight-disease-in-a-whole-new-way/"&gt;New Scientist&lt;/a&gt; $)&lt;strong&gt;&lt;br&gt;&lt;br&gt;9 Washington redefine qué se considera un alimento ultraprocesado&lt;br&gt;&lt;/strong&gt;La nueva definición se centra en la nutrición, no en el procesamiento. (&lt;a href="https://www.economist.com/science-and-technology/2026/12/04/can-ultra-processed-foods-be-healthy"&gt;Economist&lt;/a&gt; $)&lt;br&gt;&lt;em&gt;+ RFK Jr. está reescribiendo las recomendaciones nutricionales de EE. UU.&lt;/em&gt; (&lt;a href="https://www.technologyreview.com/2026/01/08/1130905/americas-diet-guidelines-ignore-scientific-research-red-meat-beef-tallow/"&gt;MIT Technology Review&lt;/a&gt;)&lt;br&gt;&lt;br&gt;&lt;strong&gt;10 Un nuevo mapa revela que el espacio dista mucho de estar vacío&lt;br&gt;&lt;/strong&gt;Muestra que gran parte de la materia que hay entre las estrellas es inestable. (&lt;a href="https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/"&gt;Wired&lt;/a&gt; $)&lt;/p&gt;
+
+&lt;p class="has-medium-font-size"&gt;&lt;strong&gt;La frase del día&lt;/strong&gt;&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;&lt;strong&gt;«Es urgente de la misma forma en que el cambio climático es urgente».&lt;/strong&gt;&lt;/h2&gt;
+
+&lt;p&gt;—Bruce Schneier, criptógrafo, &lt;a href="https://www.npr.org/2026/12/06/nx-s1-6063651/worries-swirl-that-encryption-could-be-compromised-how-urgent-is-the-problem"&gt;explica a NPR&lt;/a&gt; que la IA no romperá el cifrado mañana, pero causará estragos en el futuro si no se toman medidas pronto.&lt;/p&gt;
+
+&lt;p class="has-medium-font-size"&gt;&lt;strong&gt;Una cosa más&lt;/strong&gt;&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img src="https://wp.technologyreview.com/wp-content/uploads/2024/06/MIT_Gamification_Badges-thumb.png?w=840" alt="" class="wp-image-1093394"/&gt;&lt;/figure&gt;
+
+&lt;h4 class="wp-block-heading"&gt;&lt;br&gt;Cómo la gamificación conquistó el mundo&lt;strong&gt;&lt;/strong&gt;&lt;/h4&gt;
+
+&lt;p&gt;Es una idea que se le pasa por la cabeza a cualquier jugador de videojuegos en algún momento: ¿y si ese extraño estado de hiperconcentración en el que entro en los mundos virtuales se pudiera aplicar de algún modo al real?&lt;/p&gt;
+
+&lt;p&gt;Para un puñado de consultores, gurús de las startups y diseñadores de videojuegos a finales de la década de 2000, este estado de «productividad dichosa» se convirtió en la clave para desbloquear nuestro verdadero potencial humano. Su visión dio lugar al fenómeno global de la gamificación, pero no estuvo a la altura de las expectativas.&lt;/p&gt;
+
+&lt;p&gt;En lugar de liberarnos, la gamificación se convirtió en una herramienta de coacción, distracción y control. &lt;a href="https://www.technologyreview.com/2024/06/13/1093375/gamification-behaviorism-npcs-video-games/"&gt;Descubre por qué caímos en la trampa —y cómo podemos recuperarnos&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;—Bryan Gardiner&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="has-medium-font-size"&gt;&lt;strong&gt;Aún podemos tener cosas buenas&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Un espacio de confort, diversión y distracción para alegrarte el día. (¿Tienes alguna idea?&lt;/em&gt; &lt;a href="mailto:thomas.macaulay@technologyreview.com"&gt;&lt;em&gt;Escríbeme&lt;/em&gt;&lt;/a&gt;&lt;em&gt;.)&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;+ Un creador musical ha esculpido una piedra para convertirla en &lt;a href="https://www.youtube.com/watch?v=yC1QtqEJNIQ"&gt;una guitarra de roca en el sentido más literal&lt;/a&gt;.&lt;br&gt;+ &lt;a href="https://www.legal-walls.net/"&gt;Legal Walls&lt;/a&gt; recopila en un mapa lugares de todo el mundo donde los artistas pueden pintar grafitis con total libertad.&lt;br&gt;+ Desde una polilla con bigote hasta un oso malayo adormilado, estas son &lt;a href="https://www.nature.com/immersive/d41586-026-03794-6/index.html"&gt;las mejores imágenes científicas de noviembre según Nature&lt;/a&gt;.&lt;br&gt;+ Los mejores conductores de tranvía de Europa &lt;a href="https://www.youtube.com/watch?v=t-NW4F9iE8M"&gt;compitieron rueda a rueda&lt;/a&gt; recientemente en insólitas pruebas de precisión, frenada y control del vehículo.&lt;/p&gt;</content>
+</entry>
 <entry>
   <title>Jakub Pachocki, científico jefe de OpenAI, plantea fijar límites para frenar la IA</title>
   <link href="https://www.technologyreview.es/article/jakub-pachocki-cientifico-jefe-de-openai-plantea-fijar-limites-para-frenar-la-ia"/>
@@ -512,151 +634,5 @@
 &lt;p&gt;Tras esa victoria, DeepMind cambió de rumbo y &lt;a href="https://www.technologyreview.com/2022/02/23/1045016/ai-deepmind-demis-hassabis-alphafold/"&gt;empezó a aplicar su tecnología al problema del plegamiento de proteínas&lt;/a&gt;. El resultado fue &lt;a href="https://www.technologyreview.com/2020/11/30/1012712/deepmind-protein-folding-ai-solved-biology-science-drugs-disease/"&gt;AlphaFold&lt;/a&gt; (y un Premio Nobel para Hassabis y su cocreador John Jumper). Fue un avance indiscutible. Desde entonces, AlphaFold se ha convertido en una &lt;a href="https://www.technologyreview.com/2025/11/24/1128322/whats-next-for-alphafold-a-conversation-with-a-google-deepmind-nobel-laureate/"&gt;herramienta cotidiana para científicos&lt;/a&gt; de todo el mundo. Pero, por sí sola, no ha ayudado a curar ninguna enfermedad.&lt;/p&gt;
 
 &lt;p&gt;«Hemos tenido un verano de sorpresas muy significativas, simplemente parecía el siguiente paso natural», afirmó Gower en la conferencia de la semana pasada al referirse a la hipótesis de Riemann. Pero la medicina no es el siguiente paso tras las matemáticas. Salvar esa distancia requerirá un trabajo lento y minucioso.&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>La inteligencia artificial amenaza la seguridad del cifrado RSA con un nuevo avance matemático</title>
-  <link href="https://www.technologyreview.es/article/la-inteligencia-artificial-amenaza-la-seguridad-del-cifrado-rsa-con-un-nuevo-avance-matematico"/>
-  <id>https://www.technologyreview.es/article/la-inteligencia-artificial-amenaza-la-seguridad-del-cifrado-rsa-con-un-nuevo-avance-matematico</id>
-  <published>2026-11-30T11:40:30+00:00</published>
-  <updated>2026-11-30T11:40:30+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2Fd02c0ed150b480671bf9bf68b95941304057ce6d.jpg?alt=media&amp;token=9feef381-6272-4d3e-ba26-7e3fe5994aaa"/>
-  <media:content url="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2Fd02c0ed150b480671bf9bf68b95941304057ce6d.jpg?alt=media&amp;token=9feef381-6272-4d3e-ba26-7e3fe5994aaa" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2Fd02c0ed150b480671bf9bf68b95941304057ce6d.jpg?alt=media&amp;token=9feef381-6272-4d3e-ba26-7e3fe5994aaa"/>
-  <webfeeds:featuredImage>https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2Fd02c0ed150b480671bf9bf68b95941304057ce6d.jpg?alt=media&amp;token=9feef381-6272-4d3e-ba26-7e3fe5994aaa</webfeeds:featuredImage>
-  <summary>Los avances de la IA en factorización matemática podrían poner en jaque el cifrado RSA. Descubre qué hay de cierto y cómo afectaría a tus datos.</summary>
-  <content type="html">&lt;figure style="margin: 0 0 1.5em 0; text-align: center;"&gt;&lt;img src="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2Fd02c0ed150b480671bf9bf68b95941304057ce6d.jpg?alt=media&amp;token=9feef381-6272-4d3e-ba26-7e3fe5994aaa" alt="La inteligencia artificial amenaza la seguridad del cifrado RSA con un nuevo avance matemático" style="max-width: 100%; height: auto; border-radius: 6px;"/ class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;
-&lt;p style="color: #64748b; font-size: 0.9em; font-weight: 500; margin-bottom: 1em;"&gt;Por Amit Katwala&lt;/p&gt;
-&lt;p style="font-size: 1.15em; font-weight: 500; color: #334155; line-height: 1.5; margin-bottom: 1.5em;"&gt;&lt;em&gt;Los avances de la IA en factorización matemática podrían poner en jaque el cifrado RSA. Descubre qué hay de cierto y cómo afectaría a tus datos.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;MIT Technology Review &lt;em&gt;explica:&lt;/em&gt; &lt;em&gt;Deja que nuestros redactores desentrañen el complejo y caótico mundo de la ciencia y la tecnología para ayudarte a entender lo que está por venir.&lt;/em&gt; &lt;a href="https://www.technologyreview.com/tag/tech-review-explains"&gt;&lt;em&gt;Puedes leer más artículos de la serie aquí&lt;/em&gt;&lt;/a&gt;&lt;em&gt;.&lt;/em&gt;&lt;/p&gt;
-
-&lt;p&gt;Se rumorea que un laboratorio puntero tiene en sus manos un avance matemático que hace que la factorización de grandes números sea mucho más fácil de lo que se pensaba. De ser cierto, esto podría tener enormes repercusiones para el cifrado, la seguridad de los datos y la geopolítica. La noticia desató una auténtica oleada de especulaciones en el mundo de la informática durante el fin de semana, suscitando comentarios de Elon Musk y advertencias de que los datos financieros podrían estar en peligro. Otros han pedido cautela ante la falta de pruebas.&lt;/p&gt;
-
-&lt;h3 class="wp-block-heading"&gt;¿Qué ha pasado? &lt;/h3&gt;
-
-&lt;p&gt;La semana pasada, el influyente científico de la computación y bloguero Scott Aaronson &lt;a href="https://scottaaronson.blog/?p=10379"&gt;publicó&lt;/a&gt; que estaba «prácticamente seguro» de que los laboratorios de IA de frontera Anthropic y OpenAI tenían una o más «bombas» que podrían ser relevantes para el criptoanálisis, el estudio del descifrado de códigos. Afirmó que su análisis se basaba en múltiples fuentes fiables.&lt;/p&gt;
-
-&lt;p&gt;La historia pronto cobró fuerza, amplificada por Elon Musk y otras figuras, y cristalizó en el rumor de que la IA había logrado un avance decisivo en el reto de descomponer números en sus factores primos más pequeños. Por ejemplo, los factores primos de 15 son 3 y 5.&amp;nbsp;&lt;/p&gt;
-
-&lt;p&gt;Esto resulta fácil con números pequeños, pero la dificultad aumenta con rapidez a medida que el número crece: con la tecnología actual y el mejor algoritmo disponible, factorizar los números de 617 dígitos utilizados en las claves RSA estándar llevaría más tiempo que la edad del universo. Eso podría estar a punto de cambiar.&lt;/p&gt;
-
-
-
-&lt;h3 class="wp-block-heading"&gt;¿Por qué es importante?&lt;/h3&gt;
-
-&lt;p&gt;La dificultad de factorizar números grandes es la clave del cifrado RSA, que sustenta la seguridad de numerosos sistemas online. Dicho de forma sencilla, funciona así: cada clave RSA parte de dos grandes números primos secretos que se multiplican entre sí para crear una clave pública. Esa clave pública se puede utilizar para bloquear mensajes, pero solo quien conozca los números primos originales puede desbloquearlos o crear firmas digitales válidas. Multiplicar dos números entre sí es fácil, pero hacer el camino inverso a partir del producto para encontrarlos resulta excepcionalmente difícil. Es esta asimetría la que protege gran parte de los datos online.&lt;/p&gt;
-
-&lt;p&gt;Los matemáticos distinguen entre los problemas que se pueden resolver en «tiempo polinómico» —lo que significa que su dificultad aumenta a un ritmo manejable y predecible— y los que no. Ya existe un algoritmo —el algoritmo de Shor— capaz de factorizar en tiempo polinómico, pero requiere un ordenador cuántico que aún no se ha construido.&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p&gt;Los expertos en seguridad llevan tiempo advirtiendo sobre el «Día Q» —un apocalipsis cuántico en el que el cifrado colapsa, los sistemas en línea se vuelven vulnerables y los secretos de Estado quedan expuestos en el dominio público. También han circulado rumores de que diversos actores estatales han estado acumulando datos cifrados con la esperanza de que un futuro ordenador cuántico pueda descifrarlos.&amp;nbsp;&lt;/p&gt;
-
-&lt;p&gt;Factorizar números grandes en tiempo polinómico significaría, en teoría, que el cifrado RSA podría romperse sin tener que esperar a que el hardware cuántico esté lo bastante avanzado. También se ha rumoreado que la criptografía de curva elíptica, otra forma de cifrado ampliamente utilizada, podría verse amenazada. En términos más generales, si la IA puede resolver un problema como la factorización en tiempo polinómico en lugar de en «tiempo exponencial», esto sugiere que muchos otros problemas matemáticos podrían resolverse con mucha más facilidad de lo que se creía.&lt;/p&gt;
-
-
-
-&lt;h3 class="wp-block-heading"&gt;¿Es esto creíble?&lt;/h3&gt;
-
-&lt;p&gt;Probablemente. En las últimas semanas se han producido asombrosos avances matemáticos en el campo de la IA. El más destacado es que la hipótesis de Riemann —posiblemente el problema sin resolver más importante de las matemáticas— fue resuelta por un matemático en plantilla de Anthropic, Levent Alpöge, en colaboración con Claude. Y los rumores no salieron de la nada: en septiembre, un ingeniero de Anthropic llamado Steve Weis utilizó Claude como apoyo para factorizar un número de 270 dígitos, aunque no lo logró descubriendo un nuevo algoritmo, sino empleando la IA para coordinar la capacidad de computación.&amp;nbsp;&lt;/p&gt;
-
-&lt;p&gt;A principios de este mes, investigadores de Google DeepMind informaron de que agentes de IA bajo supervisión humana habían detectado dos debilidades en sistemas RSA de 1.024 bits. Por tanto, está claro que se trata de un ámbito al que los laboratorios más punteros están destinando recursos.&amp;nbsp;&lt;/p&gt;
-
-&lt;p&gt;Lo que está ocurriendo también podría ser algo totalmente ajeno al cifrado RSA. Otro &lt;a href="https://x.com/andrENsobol/status/2127170381324890337"&gt;rumor&lt;/a&gt; sugiere que la criptografía basada en retículos, que se ha utilizado como sustituta de RSA en algunos sistemas de criptografía poscuántica, podría estar amenazada.&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;h3 class="wp-block-heading"&gt;¿Cómo de grave es esto?&lt;/h3&gt;
-
-&lt;p&gt;Es demasiado pronto para saberlo, pero hay varios motivos para no entrar en pánico. Aunque la IA haya descubierto un algoritmo capaz de resolver la factorización en tiempo polinómico —y ahora mismo no hay pruebas de ello más allá de meros rumores—, no significa necesariamente que dicho algoritmo vaya a ser capaz de factorizar números grandes con la suficiente rapidez como para resultar útil. Todavía podría requerir miles de años de computación en el mejor superordenador del mundo, algo que —sin ofender— nadie va a desplegar para hackear tus mensajes directos de Instagram.&amp;nbsp;&lt;/p&gt;
-
-&lt;p&gt;Es más, debido a la amenaza que plantea el algoritmo de Shor, gran parte del tráfico web actual ya ha migrado al intercambio de claves poscuántico, que no depende de la factorización. Las grandes plataformas de mensajería como iMessage y WhatsApp tampoco dependen de RSA.&amp;nbsp;&lt;/p&gt;
-
-&lt;p&gt;Es posible que la IA también facilite desentrañar las matemáticas que sustentan el cifrado poscuántico, pero todavía no hay pruebas concluyentes de ello. Por último, si los rumores son realmente ciertos, parece que los laboratorios punteros están actuando con relativa responsabilidad y no están haciendo público el algoritmo.&lt;/p&gt;
-
-
-
-&lt;h3 class="wp-block-heading"&gt;Pero, por otra parte…&lt;/h3&gt;
-
-&lt;p&gt;Esto podría ser solo el principio. Demostrar que la factorización se puede resolver en tiempo polinómico podría abrir la puerta a algoritmos de factorización más eficientes que puedan ejecutarse sin necesidad de una enorme potencia de cálculo. Los demás pilares de la criptografía podrían seguir el mismo camino.&amp;nbsp;&lt;/p&gt;
-
-&lt;p&gt;Los ciberataques y hackeos respaldados por Estados podrían resultar mucho más sencillos, y podríamos avanzar hacia un mundo postseguridad en el que sea difícil confiar en que los mensajes que recibes proceden de donde crees. Cualquier agencia de inteligencia que haya estado acumulando datos cifrados podría, de repente, ser capaz de leerlos, sin esperar a un ordenador cuántico.&amp;nbsp;&lt;/p&gt;
-
-&lt;p&gt;Muchos sistemas se han actualizado para dejar atrás RSA, lo que debería dar algo de margen, pero otros no se pueden modernizar con tanta facilidad: redes hospitalarias, infraestructuras críticas o el control del tráfico aéreo. Con todo, esto es sumamente especulativo—y los mismos sistemas de IA que están abriendo nuevos caminos en las matemáticas podrían ayudar a diseñar métodos aún más eficaces para proteger los datos.&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;h3 class="wp-block-heading"&gt;¿Qué pasará a continuación?&lt;/h3&gt;
-
-&lt;p&gt;Anthropic y OpenAI aún no se han pronunciado sobre los rumores ni han confirmado si son ciertos o falsos. Por lo general, otros rumores recientes sobre avances matemáticos han sido confirmados con rapidez por los implicados. El domingo, Steve Weis, el ingeniero de software de Anthropic que utilizó Claude para factorizar RSA-896, publicó el enlace a la web del recién formado Cryptography Incident Review Group, un grupo de 21 criptógrafos «cuyo objetivo es revisar y ayudar a gestionar los avances criptoanalíticos». En el sitio web hay un enlace a un próximo comunicado que todavía no se ha publicado. Más tarde, Weis aclaró que este grupo no tiene vínculos oficiales con Anthropic y que su publicación no pretendía ser un anuncio de nada.&amp;nbsp;&lt;/p&gt;
-
-&lt;p&gt;El lunes, Nadim Kobeissi, un criptógrafo afincado en París, afirmó haber visto una copia de un resultado criptoanalítico que Anthropic tiene previsto publicar en las próximas 24 horas. &lt;a href="https://x.com/kaepora/status/2127356379153211694"&gt;Publicó&lt;/a&gt; en X que era «muy significativo», pero que no tenía relación con RSA.&amp;nbsp;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>La inteligencia artificial genera hallazgos científicos que los investigadores intentan descifrar</title>
-  <link href="https://www.technologyreview.es/article/la-inteligencia-artificial-genera-hallazgos-cientificos-que-los-investigadores-intentan-descifrar"/>
-  <id>https://www.technologyreview.es/article/la-inteligencia-artificial-genera-hallazgos-cientificos-que-los-investigadores-intentan-descifrar</id>
-  <published>2026-11-30T05:00:00+00:00</published>
-  <updated>2026-11-30T05:00:00+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2Fa92c68c68181c170aa27b9845f4d50c51f190bf1.jpg?alt=media&amp;token=3391f431-55cf-470b-b674-93d852040ed9"/>
-  <media:content url="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2Fa92c68c68181c170aa27b9845f4d50c51f190bf1.jpg?alt=media&amp;token=3391f431-55cf-470b-b674-93d852040ed9" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2Fa92c68c68181c170aa27b9845f4d50c51f190bf1.jpg?alt=media&amp;token=3391f431-55cf-470b-b674-93d852040ed9"/>
-  <webfeeds:featuredImage>https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2Fa92c68c68181c170aa27b9845f4d50c51f190bf1.jpg?alt=media&amp;token=3391f431-55cf-470b-b674-93d852040ed9</webfeeds:featuredImage>
-  <summary>Descubre cómo la inteligencia artificial transforma la ciencia y por qué los físicos buscan herramientas para entender sus desconcertantes conclusiones.</summary>
-  <content type="html">&lt;figure style="margin: 0 0 1.5em 0; text-align: center;"&gt;&lt;img src="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2Fa92c68c68181c170aa27b9845f4d50c51f190bf1.jpg?alt=media&amp;token=3391f431-55cf-470b-b674-93d852040ed9" alt="La inteligencia artificial genera hallazgos científicos que los investigadores intentan descifrar" style="max-width: 100%; height: auto; border-radius: 6px;"/ class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;
-&lt;p style="color: #64748b; font-size: 0.9em; font-weight: 500; margin-bottom: 1em;"&gt;Por Grace Huckins&lt;/p&gt;
-&lt;p style="font-size: 1.15em; font-weight: 500; color: #334155; line-height: 1.5; margin-bottom: 1.5em;"&gt;&lt;em&gt;Descubre cómo la inteligencia artificial transforma la ciencia y por qué los físicos buscan herramientas para entender sus desconcertantes conclusiones.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;«¿Nos están fallando los datos?». Esa fue la pregunta que Grace Huckins, periodista especializada en IA, se propuso responder en su&lt;/em&gt; &lt;a href="https://ninedotsprize.org/extract-from-grace-huckins-winning-entry/"&gt;&lt;em&gt;galardonada propuesta de libro&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, en la que analizaba cómo la IA estaba transformando la ciencia de raíz. El libro resultante,&lt;/em&gt; &lt;a href="https://bookshop.org/p/books/the-prediction-revolution-ai-and-the-future-of-science/25b8bc35d61c1712?ean=9781009786706"&gt;The Prediction Revolution: AI and the Future of Science&lt;/a&gt; &lt;em&gt;sale a la venta el 3 de diciembre en Estados Unidos. En este extracto, Huckins analiza si alguna vez lograremos obtener nuevos conocimientos a partir de las redes neuronales o si seguirán siéndonos inescrutables para siempre.&amp;nbsp; — Mary Beth Griggs, editora de ciencia de&lt;/em&gt; MIT Technology Review&lt;/p&gt;
-
-&lt;p&gt;Descifrar qué ha aprendido una red neuronal entrenada sobre un sistema físico es un problema mayúsculo, y resolverlo supondría un gran paso adelante. Pero, incluso si logramos extraer leyes físicas fundamentales de las redes neuronales, puede que ese conocimiento no haga avanzar nuestra comprensión científica. ¿Qué ocurre si los métodos y las soluciones que aprenden las redes neuronales no tienen ningún sentido para nosotros?&lt;/p&gt;
-
-&lt;div class="wp-block-group"&gt;
-&lt;p&gt;Incluso los expertos más obstinadamente optimistas sobre el potencial de las redes neuronales para hacer avanzar la comprensión humana se toman en serio esta posibilidad. «Probablemente, en un futuro cercano habrá soluciones computacionales en física que los físicos ya no podrán entender», afirma Mario Krenn, que investiga el uso de la IA en la física en la Universidad de Tubinga. «Y el objetivo de la física es entenderlo todo a partir de los primeros principios. Por lo tanto, resulta absolutamente inaceptable».&amp;nbsp;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;div class="wp-block-group"&gt;
-&lt;p&gt;Krenn no es fatalista respecto a este escenario, al que denomina la «distopía de la ciencia futura». Estaremos bien, afirma, siempre que desarrollemos herramientas que nos ayuden a descomponer esas soluciones desconcertantes en partes manejables; herramientas que bien podrían basarse en la propia IA. En principio, esto no tendría por qué ser diferente de cómo los seres humanos nos enseñamos unos a otros. Un estudiante que nunca ha ido a clase de álgebra apenas tiene posibilidades de entender la solución de una ecuación lineal la primera vez que la ve, pero con la ayuda de un buen profesor de matemáticas, puede aprender a despejar la x en muy poco tiempo. Sin embargo, el profesor y el alumno cuentan con una ventaja en este caso: a pesar de sus diferentes edades y niveles de experiencia matemática, ambos son humanos. Las redes neuronales profundas, en cambio, podrían resolver problemas de formas que nos resulten totalmente ajenas.&amp;nbsp;&lt;/p&gt;
-&lt;/div&gt;
-
-
-
-&lt;div class="wp-block-group"&gt;
-&lt;p&gt;Visto desde este ángulo, el problema de aprender de las redes neuronales profundas se parece a la premisa de la novela corta de Ted Chiang «La historia de tu vida» y a su adaptación cinematográfica de 2016, &lt;em&gt;La llegada&lt;/em&gt;. Tanto la película como la novela corta se centran en una lingüista, Louise Banks, a quien el Gobierno de Estados Unidos recluta para averiguar cómo comunicarse con un grupo de extraterrestres que han llegado a la Tierra.&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;div class="wp-block-group"&gt;
-&lt;p&gt;El sistema de escritura alienígena no es comprensible para la mente humana. Pero, con el tiempo, a medida que trabaja con más y más de esas imágenes y continúa practicando su escritura, las cosas empiezan a cambiar: empieza a adoptar una perspectiva más alienígena.&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;p&gt;Aunque el sistema de escritura alienígena le resulta inicialmente impenetrable en aspectos fundamentales, Banks trabaja lo mejor que puede con las partes a las que tiene acceso, y es a través de esos primeros puntos de contacto como finalmente llega a comprender todo el sistema en sus propios términos. Una expansión radical de su comprensión comienza con pequeños pasos.&lt;/p&gt;
-
-&lt;div class="wp-block-group"&gt;
-&lt;p&gt;Quizá podríamos avanzar en la comprensión de las «perspectivas alienígenas» de las redes neuronales profundas más sofisticadas de un modo similar. Una de las defensoras más visibles de este tipo de enfoque es Been Kim, investigadora de Google DeepMind que lleva más de una década trabajando en interpretabilidad. Ya en 2018, Kim causó sensación en la Conference on Neural Information Processing Systems, la cita más destacada del calendario de cualquier investigador en redes neuronales, al echar un jarro de agua fría sobre el campo de la investigación en interpretabilidad.&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;div class="wp-block-group"&gt;
-&lt;p&gt;A través de minuciosas pruebas, Kim y sus colegas demostraron que algunas técnicas populares, que supuestamente identificaban qué partes de una entrada eran relevantes para las decisiones tomadas por una red neuronal, no aportaban ninguna información sobre cómo funcionaba realmente la red. El estudio ayudó a Kim a consolidar su reputación como investigadora creativa y rigurosa en el campo de la interpretabilidad, pero me contó que también desencadenó una «crisis existencial» que atravesó unos años después. «Pensé: “A ver, he dedicado toda mi vida investigadora a la interpretabilidad y nada funciona, incluido todo lo que yo he hecho, así que decidí que tal vez debería dedicarme a otra cosa”», comenta.&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;div class="wp-block-group"&gt;
-&lt;p&gt;Pero Kim no fue capaz de alejarse. Comprender qué han aprendido las redes neuronales y garantizar que los humanos puedan aprovechar ese conocimiento era sencillamente demasiado importante. «No dejaba de volver a esta idea: ¿y qué pasa con los humanos? ¿Quién va a pensar en los humanos? ¿Quién va a dar el siguiente paso por la humanidad?», afirma.&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;p&gt;Por ello, Kim reorientó su investigación: en lugar de intentar explicar cómo funciona una red neuronal en su totalidad, quiso buscar formas, por modestas que fuesen, de transferir al menos parte del conocimiento de la red a los humanos. A la hora de definir su nuevo enfoque, se inspiró en la pedagogía. Un buen docente no impone a ciegas su propio marco de pensamiento a sus alumnos para abordar un problema; más bien evalúa de forma realista lo que el estudiante ya sabe y analiza cuál es la mejor manera de hacer avanzar su conocimiento. El aprendizaje se produce en un espacio teórico conocido como la «zona de desarrollo próximo», donde los alumnos trabajan con ideas y destrezas que aún no dominan de manera autónoma, pero que pueden abordar con éxito gracias a la guía de un instructor. El objetivo actual de Kim es localizar esa zona de desarrollo próximo en la que los humanos podamos aprender de los sistemas de IA y concebir formas de llegar hasta ella. Si el ser humano no llega a comprender cómo funciona el sistema de IA en su totalidad, no pasa nada. La clave está, sencillamente, en aprender algo.&lt;/p&gt;
-
-
-
-&lt;p&gt;Para poner a prueba este enfoque, Kim asignó el papel de alumnos a algunos de los pesos pesados intelectuales más célebres de la humanidad: los grandes maestros de ajedrez. Su maestro fue AlphaZero, un sistema ajedrecístico diseñado por Google DeepMind que fue, durante un tiempo, el mejor sistema de ajedrez informático del mundo y sigue siendo mucho más fuerte que cualquier jugador humano. En lugar de intentar descifrar toda la estrategia de juego de AlphaZero y transmitírsela a los grandes maestros —una tarea que parece casi imposible, dada la fase tan incipiente en la que aún se encuentra la investigación sobre interpretabilidad—, Kim se propuso descubrir algunos conceptos que la red utilizaba para identificar jugadas prometedoras.&lt;br&gt;&lt;br&gt;Estos conceptos, codificados en los patrones de actividad neuronal de la red, debían cumplir varios criterios. Tenían que ser novedosos para los jugadores humanos, por lo que Kim se centró en conceptos más estrechamente asociados a las partidas de AlphaZero que a las partidas humanas. También tenían que ser fáciles de enseñar, así que Kim comprobó si se podían enseñar a una red de ajedrez menos sofisticada antes de mostrárselos a los jugadores humanos. De este modo, Kim seleccionó conceptos que no resultaban ni demasiado difíciles ni demasiado fáciles para los jugadores expertos: de lleno en su zona de desarrollo próximo.&lt;/p&gt;
-
-&lt;div class="wp-block-group"&gt;
-&lt;p&gt;Lo que Kim no hizo fue comprobar si los conceptos podían expresarse con palabras de manera directa. De hecho, no utilizó palabras en absoluto para enseñar a los jugadores humanos. En su lugar, examinó el interior de AlphaZero mientras jugaba para identificar secuencias de movimientos en las que la red parecía aplicar cada concepto y, a continuación, presentó a los jugadores la primera posición del tablero de cada secuencia a modo de problema. Tras ver algunos ejemplos de cómo AlphaZero resolvía los problemas asociados a un concepto concreto, los jugadores expertos parecieron mejorar a la hora de trabajar ellos mismos con dicho concepto: su rendimiento al resolver los problemas mejoró. Y, a juzgar por sus comentarios sobre los problemas, sí parecieron desarrollar cierta comprensión explícita de las ideas que subyacían a las jugadas de AlphaZero, aunque resulta difícil evaluar hasta qué punto era completa esa comprensión.&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;p&gt;El trabajo de Kim sugiere que aprender de una red neuronal profunda y sofisticada es posible, incluso si la red utiliza conceptos que no se pueden expresar fácilmente en el lenguaje humano. Pero una estrategia que funciona para el ajedrez podría no funcionar en otros campos. No existe un equivalente evidente de los problemas de ajedrez en la ciencia e, incluso si un científico lograra adquirir la capacidad de aplicar algún concepto intrincado de una red neuronal a problemas concretos, es poco probable que se diera por satisfecho si no pudiera explicar plenamente a sus colegas cómo resolvía dichos problemas.&lt;/p&gt;
-
-&lt;div class="wp-block-group"&gt;
-&lt;p&gt;Por tanto, no hay ninguna garantía de que los investigadores puedan aprender algo de las complejas redes neuronales científicas. Pero Kim está motivada para intentarlo. «Creo que hay una enorme urgencia», afirma. «Tengo hijos de cinco y dos años. Van a vivir en un mundo diferente. Quiero que sean expertos en algo y que sientan la satisfacción de comprender algo con tanta profundidad y [saber] que han logrado ese progreso. Quiero que conserven esa agencia».&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;p&gt;&lt;strong&gt;&lt;em&gt;Del libro&lt;/em&gt;&lt;/strong&gt; &lt;a href="https://bookshop.org/p/books/the-prediction-revolution-ai-and-the-future-of-science/25b8bc35d61c1712?ean=9781009786706"&gt;&lt;strong&gt;The Prediction Revolution: AI and the Future of Science&lt;/strong&gt;&lt;/a&gt; &lt;strong&gt;&lt;/strong&gt;&lt;strong&gt;&lt;em&gt;de Grace Huckins, que publicará Cambridge University Press el 3 de diciembre de 2026. Copyright © 2026 de Grace Huckins.&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
