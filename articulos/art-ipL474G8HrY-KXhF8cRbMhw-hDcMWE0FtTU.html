@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HappyWAN vs Seedance 2.5: tres pruebas independientes revelan que el nuevo modelo de Higgsfield genera clips de 45 segundos en 1080p y cuesta 2.5 veces menos, pero falla en audio y fluidez — Frame &amp; Prompt</title>
+  <meta name="description" content="HappyWAN, el modelo de video IA de Higgsfield (antes &#x27;Black Falcon&#x27;), supera a Seedance 2.5 en duración (45 segundos), resolución (1080p), detalle visual y costo (hasta 2.5 veces más barato), según tres análisis independientes. Sin embargo, arrastra problemas de fluidez por sus 24 fps, tiempos de ge">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="HappyWAN vs Seedance 2.5: tres pruebas independientes revelan que el nuevo modelo de Higgsfield genera clips de 45 segundos en 1080p y cuesta 2.5 veces menos, pero falla en audio y fluidez">
+  <meta property="og:description" content="HappyWAN, el modelo de video IA de Higgsfield (antes &#x27;Black Falcon&#x27;), supera a Seedance 2.5 en duración (45 segundos), resolución (1080p), detalle visual y costo (hasta 2.5 veces más barato), según tres análisis independientes. Sin embargo, arrastra problemas de fluidez por sus 24 fps, tiempos de ge">
+  <meta property="og:image" content="https://i.ytimg.com/vi/ipL474G8HrY/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-ipL474G8HrY-KXhF8cRbMhw-hDcMWE0FtTU.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HappyWAN vs Seedance 2.5: tres pruebas independientes revelan que el nuevo modelo de Higgsfield genera clips de 45 segundos en 1080p y cuesta 2.5 veces menos, pero falla en audio y fluidez">
+  <meta name="twitter:description" content="HappyWAN, el modelo de video IA de Higgsfield (antes &#x27;Black Falcon&#x27;), supera a Seedance 2.5 en duración (45 segundos), resolución (1080p), detalle visual y costo (hasta 2.5 veces más barato), según tres análisis independientes. Sin embargo, arrastra problemas de fluidez por sus 24 fps, tiempos de ge">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/ipL474G8HrY/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-ipL474G8HrY-KXhF8cRbMhw-hDcMWE0FtTU.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">HappyWAN vs Seedance 2.5: tres pruebas independientes revelan que el nuevo modelo de Higgsfield genera clips de 45 segundos en 1080p y cuesta 2.5 veces menos, pero falla en audio y fluidez</h1>
+        <div class="metadata">
+          <span>Por <strong>Dan Kieft + Tao Prompts + Rourke Heath</strong></span>
+          <time datetime='2026-12-07T17:02:21.861841-05:00'>2026-12-07</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/ipL474G8HrY" title="HappyWAN vs Seedance 2.5: tres pruebas independientes revelan que el nuevo modelo de Higgsfield genera clips de 45 segundos en 1080p y cuesta 2.5 veces menos, pero falla en audio y fluidez" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=ipL474G8HrY" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">HappyWAN, el modelo de video IA de Higgsfield (antes &#x27;Black Falcon&#x27;), supera a Seedance 2.5 en duración (45 segundos), resolución (1080p), detalle visual y costo (hasta 2.5 veces más barato), según tres análisis independientes. Sin embargo, arrastra problemas de fluidez por sus 24 fps, tiempos de generación de hasta 30 minutos y menor fidelidad en referencias de audio. Seedance 2.5 mantiene ventaja en coherencia de prompt y voz, pero su precio y limitaciones lo dejan en desventaja para la mayoría de proyectos.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Dan Kieft</strong>: <a href="https://www.youtube.com/watch?v=ipL474G8HrY" target="_blank" rel="noopener">HappyWan is 2.5x Cheaper Than Seedance 2.5 - Is It Better?</a> · <strong>Tao Prompts</strong>: <a href="https://www.youtube.com/watch?v=KXhF8cRbMhw" target="_blank" rel="noopener">This NEW AI Video Model Just Killed Seedance (HappyWAN Full Comparison)</a> · <strong>Rourke Heath</strong>: <a href="https://www.youtube.com/watch?v=hDcMWE0FtTU" target="_blank" rel="noopener">The AI Video Race Has a New Leader (HappyWan)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La irrupción de HappyWAN: un competidor que golpea donde más duele</h3>
+<p>La generación de video con inteligencia artificial vive una carrera frenética por conquistar la coherencia temporal, la calidad cinematográfica y, sobre todo, la economía de los creadores. En ese terreno, Seedance 2.5 se había consolidado como referencia por su rapidez y fidelidad en el seguimiento de instrucciones. Pero la llegada de <strong>HappyWAN</strong>, el nuevo modelo disponible en <strong>Higgsfield</strong> (conocido extraoficialmente como &#x27;Black Falcon&#x27;), ha sacudido el tablero. Tres creadores especializados —Dan Kieft, Tao Prompts y Rourke Heath— han sometido a ambos modelos a baterías de pruebas independientes, y sus veredictos, aunque con matices, coinciden en lo esencial: HappyWAN ofrece una relación calidad-precio difícil de igualar, con clips de hasta <strong>45 segundos en 1080p</strong> y un costo hasta <strong>2.5 veces menor</strong> que su rival.</p>
+<p>El modelo no solo promete más metraje por generación, sino que lo hace con una estética que varios de los analistas describen como más cinematográfica y natural, alejada del aspecto sintético que a menudo delata a la IA. No obstante, no es perfecto: sus <strong>24 fps</strong> nativos producen un movimiento entrecortado que requiere ajustes posteriores, y su tiempo de generación puede extenderse hasta <strong>30 minutos</strong> para un clip largo, frente a los 5-10 minutos de Seedance 2.5. Además, el audio generado, aunque sorprendentemente contextual en algunas pruebas, presenta fallos como ecos huecos o voces que no siguen las referencias. Con estas cartas sobre la mesa, la decisión entre uno y otro modelo dependerá del tipo de proyecto, el presupuesto y la paciencia del creador.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Duración, resolución y precio: la ventaja arrolladora de HappyWAN</h3>
+<p>El primer gran diferenciador es la capacidad de generar secuencias largas sin necesidad de empalmar clips. HappyWAN permite crear <strong>videos de hasta 45 segundos en una sola generación</strong>, mientras que Seedance 2.5 se limita a 30 segundos en la mayoría de los casos. Para Rourke Heath, esta característica es revolucionaria: le permitió producir un comercial completo de 45 segundos con música, edición y color grade en un solo prompt, un resultado que consideró &#x27;prácticamente usable&#x27;. Dan Kieft coincide en que, para micro dramas o anuncios cortos, un único prompt de 45 segundos puede ser suficiente para publicar directamente en redes sociales.</p>
+<p>La resolución también juega a favor de HappyWAN, que ofrece <strong>1080p nativo</strong> (con opciones de 720p y 480p para ahorrar créditos). En cuanto al costo, las cifras son contundentes: Tao Prompts calculó que una misma generación le costó <strong>187.5 créditos con HappyWAN frente a 480 créditos con Seedance 2.5</strong>, es decir, un 39% del precio. Dan Kieft estima que HappyWAN es <strong>2.5 veces más barato</strong> por segundo de video en 1080p; en el plan Ultra de Higgsfield (~$45/mes), un clip de 45 segundos sale por unos <strong>$8.43</strong>. Rourke Heath añade que el modelo es hasta 2.5 veces más económico y que, incluso, existe otro modelo en la plataforma, <strong>Maggie</strong>, aún más barato (hasta 6 veces menos que Seedance 2.5).</p>
+<p>Esta combinación de duración, resolución y precio convierte a HappyWAN en una opción especialmente atractiva para proyectos con presupuesto ajustado o para creadores que necesitan iterar rápidamente. Sin embargo, la economía no lo es todo: la calidad de la generación y la fidelidad a las instrucciones también pesan, y ahí es donde surgen los matices.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Cinematografía y detalle visual: el reino de HappyWAN</h3>
+<p>En las pruebas de cinematografía, los tres analistas coinciden en que HappyWAN produce imágenes con <strong>mayor detalle, texturas más ricas y una paleta de colores más flexible</strong>. Tao Prompts destaca que, al seguir una previsualización 3D, HappyWAN añade texturas realistas y mantiene una iluminación neutra, mientras que Seedance 2.5 suaviza las texturas y aplica un efecto de luz dorada que puede resultar artificial. Dan Kieft, por su parte, encontró que en escenas de acción HappyWAN logra composiciones y movimientos de cámara más cinematográficos, aunque en una prueba con un arma de fuego Seedance 2.5 fue más coherente en la física del objeto.</p>
+<p>El control de cámara es otro punto fuerte. Rourke Heath realizó una toma compleja con un coche en movimiento y quedó impresionado: &#x27;el control de cámara es fuera de serie&#x27;. También generó una secuencia de <strong>dron FPV de 45 segundos sin cortes</strong>, con la cámara pasando bajo un coche y siguiendo la acción, algo que describió como &#x27;una toma épica que nunca se podría obtener de otra manera&#x27;. En la prueba de previs (blockout 3D), HappyWAN siguió mejor el movimiento de cámara que Seedance 2.5, que se mostró decente pero menos espectacular.</p>
+<p>La consistencia en videos largos también favorece a HappyWAN. Tao Prompts comprobó que mantiene la coherencia visual a lo largo de 45 segundos, mientras que Seedance 2.5 tiende a duplicar objetos y, en ocasiones, cambia el idioma de los diálogos a chino sin que se le haya solicitado. Dan Kieft, en una prueba con más de 30 referencias (imágenes, videos y audios), encontró que HappyWAN mantuvo mejor la composición y los personajes, mientras que Seedance 2.5 pareció &#x27;photoshopear&#x27; al sujeto y falló en la cantidad de personajes. En escenas con multitudes, HappyWAN maneja mejor la complejidad.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Diálogo, voz y sonido: la asignatura pendiente de HappyWAN</h3>
+<p>Si hay un terreno donde Seedance 2.5 mantiene una ventaja clara es en la fidelidad de las referencias de audio y la coherencia de los diálogos. Dan Kieft realizó dos pruebas específicas: una sin referencia de audio y otra con ella. En la primera, HappyWAN mostró una actuación más expresiva y natural, con microexpresiones que transmitían más &#x27;alma&#x27;, aunque la calidad del audio era inferior. En la segunda, Seedance 2.5 fue <strong>más fiel a la voz de referencia</strong>, mientras que HappyWAN no siguió bien la voz. El veredicto de Kieft es que, si se prioriza la expresividad actoral, HappyWAN es preferible; si lo que importa es la fidelidad de la voz, Seedance 2.5 gana.</p>
+<p>Tao Prompts también detectó problemas en el audio de HappyWAN: en varias pruebas apareció un <strong>sonido de eco hueco</strong> que resultaba molesto y poco realista. Seedance 2.5, en cambio, produjo un audio más limpio en general, aunque con menor expresividad. Sin embargo, Rourke Heath encontró un aspecto sorprendente en HappyWAN: su <strong>diseño de sonido contextual</strong>. En un clip con música y diálogos, el modelo pausó la canción en momentos clave, añadió un filtro pasa-bajos cuando la escena lo requería y hizo un fade out al final. Heath lo describió como &#x27;conciencia situacional nunca antes vista&#x27;. No obstante, reconoce que el tiempo de espera y algunos fallos de continuidad (como un teléfono que cambia de manos) obligan a reintentar.</p>
+<p>En resumen, el audio de HappyWAN es una espada de doble filo: puede sorprender con decisiones contextuales acertadas, pero también fallar en la fidelidad de la voz y generar artefactos. Para proyectos donde la voz sea crítica (por ejemplo, doblaje o diálogos con referencia), Seedance 2.5 sigue siendo la opción más segura.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Coherencia de prompt y física: victorias repartidas</h3>
+<p>La capacidad de seguir instrucciones complejas es otro de los caballos de batalla. Dan Kieft diseñó una prueba con múltiples ángulos de cámara y referencias de voz. Seedance 2.5 siguió exactamente las instrucciones y mantuvo la coherencia facial, mientras que HappyWAN cambió la cara del personaje al hacer zoom out y no respetó la voz. En este caso, el ganador fue Seedance 2.5. Tao Prompts también observó que Seedance 2.5 a veces ignora instrucciones y ralentiza la acción cuando se usa una imagen de referencia, pero en otras pruebas siguió mejor el prompt que HappyWAN.</p>
+<p>La física es otro campo de batalla. Kieft realizó una prueba con vidrio, vino, una torre de Jenga y un huevo. HappyWAN mostró mejor dinámica en la torre de Jenga y en el vaso rompiéndose, mientras que Seedance 2.5 falló en la física del Jenga pero fue mejor en la caída del huevo. El analista se inclina ligeramente por HappyWAN, aunque no está 100% convencido. Tao Prompts, por su parte, encontró que HappyWAN genera escenas de acción con mejor física y sin el molesto sonido de eco, mientras que Seedance 2.5 produce escenas más estáticas y ralentiza la acción cuando se usa una referencia.</p>
+<p>En cuanto a la coherencia de prompt, Seedance 2.5 parece tener una ligera ventaja en la precisión para seguir instrucciones literales, pero HappyWAN compensa con una mayor riqueza visual y una mejor adaptación a referencias 3D. La recomendación de Kieft es clara: <strong>generar con ambos modelos y mezclar los mejores planos en edición</strong> para obtener un resultado superior.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Animación, VFX y casos de uso extremos: donde HappyWAN brilla</h3>
+<p>En el terreno de la animación, HappyWAN se lleva la palma. Dan Kieft comprobó que su estilo es más natural y menos &#x27;AI slop&#x27;, con mejor expresividad en microexpresiones. Tao Prompts destaca que produce líneas más nítidas y texturas detalladas, ideal para anime, mientras que Seedance 2.5 se ve borroso y con animación entrecortada en cartoons, aunque en un estilo simplificado puede ser preferido por algunos. Rourke Heath generó una escena de animación con estilo consistente y sin clips muertos, y quedó satisfecho con la estética mantenida durante toda la generación.</p>
+<p>Los efectos visuales (VFX) también favorecen a HappyWAN. Tao Prompts encontró que genera escenas más detalladas, con mejor física y sin el molesto eco, mientras que Seedance 2.5 produce escenas estáticas y ralentiza la acción. Rourke Heath realizó una prueba de VFX con un coche y movimientos de cámara precisos, y calificó el control de cámara como &#x27;fuera de serie&#x27;. Además, HappyWAN permite generar contenido explícito (gore) que otros modelos restringen, lo que puede ser útil para ciertos géneros.</p>
+<p>Otro caso de uso destacado es la capacidad de generar <strong>transiciones de bucle perfectas</strong>. Heath creó un video que comienza con él texteando, transiciona a una escena 3D, luego a fotorrealismo, orbita alrededor y termina en un loop perfecto. Lo describió como &#x27;la transición más impresionante que he visto con IA generativa&#x27;. También probó un POV en primera persona (como si alguien sostuviera una cámara selfie) y, aunque hubo un pequeño problema de continuidad, con reintentos se puede lograr un resultado utilizable. Estas capacidades abren un abanico de posibilidades narrativas que antes eran impensables con modelos de menor duración.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Trucos, limitaciones y veredicto final: cómo exprimir HappyWAN</h3>
+<p>Para sortear las limitaciones, los tres creadores comparten una serie de trucos. El más llamativo es el uso del <strong>mandarín para los prompts</strong>: Rourke Heath recomienda traducir el texto (puede usarse Claude u otro asistente) porque ocupa menos caracteres y permite añadir más detalle descriptivo, superando así el límite de longitud. Dan Kieft sugiere usar la función <strong>&#x27;FPS boost&#x27;</strong> en el modo edición para subir de 24 a 30 fps y evitar el movimiento entrecortado; no recomienda 60 fps porque simula cámara rápida. También aconseja aprovechar las hasta <strong>70 referencias</strong> (50 imágenes, 10 videos, 10 audios) para mantener la consistencia de personajes y escenarios, y evitar cambios bruscos de dirección en el prompt para no confundir al modelo.</p>
+<p>Tao Prompts añade que, para movimientos de cámara precisos, conviene usar previsualizaciones 3D simples y luego mapear texturas realistas con IA; ambos modelos siguen bien la referencia 3D. Al generar diálogos, es importante especificar el idioma para evitar que Seedance produzca chino inesperado. Para escenas de acción, hay que indicar explícitamente que la imagen de referencia es solo para el aspecto de los vehículos y no debe usarse como frame inicial, porque Seedance tiende a ralentizar y reutilizar la referencia. También recomienda evitar imágenes de referencia con mucho desenfoque, ya que los modelos suelen generar video en cámara lenta no deseado.</p>
+<p>El veredicto final de los tres analistas es convergente: HappyWAN es un competidor válido y, en la mayoría de los casos, superior por su relación calidad-precio, duración y capacidades cinematográficas. Seedance 2.5 mantiene ventajas en fidelidad de audio, coherencia de prompt y rapidez de generación. Dan Kieft concluye que usará ambos según la necesidad y, cuando sea posible, combinará lo mejor de cada uno en edición. Tao Prompts afirma que HappyWAN es superior en la mayoría de las categorías y solo destaca en Seedance 2.5 los planos cinematográficos y un caso subjetivo de estilo cartoon. Rourke Heath lo califica como una herramienta revolucionaria, aunque advierte del tiempo de espera de 30 minutos para clips largos y de la necesidad de reintentar para pulir resultados. La recomendación práctica es clara: para proyectos con presupuesto ajustado, secuencias largas o animación, HappyWAN es la opción; para diálogos con voz crítica o cuando la velocidad es esencial, Seedance 2.5 sigue siendo rey.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>HappyWAN: clips de hasta 45 segundos en 1080p (720p/480p para ahorrar créditos), 24 fps nativos (usar &#x27;FPS boost&#x27; a 30 fps para evitar movimiento entrecortado).</li>
+<li>Costo: hasta 2.5 veces más barato que Seedance 2.5; ejemplo: 187.5 créditos vs 480 créditos por una misma generación.</li>
+<li>Truco del mandarín: traducir el prompt a este idioma reduce caracteres y permite mayor detalle descriptivo.</li>
+<li>Referencias: HappyWAN acepta hasta 70 (50 imágenes, 10 videos, 10 audios) para consistencia de personajes y escenarios.</li>
+<li>Tiempo de generación: hasta 30 minutos para un clip de 45 segundos, frente a 5-10 minutos de Seedance 2.5.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://higgsfield.ai/ab/yqcvmm" target="_blank" rel="noopener"><strong>HappyWAN (WAN 4.0)</strong></a> — Modelo de generación de video IA con clips de 45 segundos, 1080p, múltiples referencias y diseño de sonido contextual.</li>
+<li><strong>Seedance 2.5</strong> — Modelo de video IA de ByteDance, rápido y fiel en referencias de audio, pero más caro y con clips de 30 segundos.</li>
+<li><a href="https://higgsfield.ai/ab/yqcvmm" target="_blank" rel="noopener"><strong>Higgsfield</strong></a> — Plataforma que ofrece HappyWAN y otros modelos de generación de video.</li>
+<li><strong>Blender</strong> — Software 3D usado para crear previsualizaciones (blockout) como referencia para la generación de video IA.</li>
+<li><a href="https://claude.ai" target="_blank" rel="noopener"><strong>Claude</strong></a> — Asistente de IA utilizado para traducir prompts al mandarín y otras tareas de apoyo.</li>
+<li><a href="https://higgsfield-ai.notion.site/Rourke-HappyWan-Prompts-42fea9455d11802b9988f6f138757ea9?source=copy_link" target="_blank" rel="noopener"><strong>Prompts de Rourke Heath</strong></a> — Documento con todos los prompts utilizados en sus pruebas para replicar los resultados.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-ipL474G8HrY-KXhF8cRbMhw-hDcMWE0FtTU.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
