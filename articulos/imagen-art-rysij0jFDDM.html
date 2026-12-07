@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>12 formas reales de usar Gemini 4 Neon en Google Antigravity: desde pinball físico hasta edición automática de video — Frame &amp; Prompt</title>
+  <meta name="description" content="Gemini 4 Neon, el modelo estrella de Google Antigravity, ya está dando resultados sorprendentes: usuarios controlan una máquina de pinball física, generan clones de GTA VI, animan imágenes con Three.js y editan video automáticamente. El veredicto es claro: la combinación de Neon como orquestador, el">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="12 formas reales de usar Gemini 4 Neon en Google Antigravity: desde pinball físico hasta edición automática de video">
+  <meta property="og:description" content="Gemini 4 Neon, el modelo estrella de Google Antigravity, ya está dando resultados sorprendentes: usuarios controlan una máquina de pinball física, generan clones de GTA VI, animan imágenes con Three.js y editan video automáticamente. El veredicto es claro: la combinación de Neon como orquestador, el">
+  <meta property="og:image" content="https://i.ytimg.com/vi/rysij0jFDDM/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-rysij0jFDDM.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="12 formas reales de usar Gemini 4 Neon en Google Antigravity: desde pinball físico hasta edición automática de video">
+  <meta name="twitter:description" content="Gemini 4 Neon, el modelo estrella de Google Antigravity, ya está dando resultados sorprendentes: usuarios controlan una máquina de pinball física, generan clones de GTA VI, animan imágenes con Three.js y editan video automáticamente. El veredicto es claro: la combinación de Neon como orquestador, el">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/rysij0jFDDM/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-rysij0jFDDM.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">12 formas reales de usar Gemini 4 Neon en Google Antigravity: desde pinball físico hasta edición automática de video</h1>
+        <div class="metadata">
+          <span>Por <strong>Paul J Lipsky</strong></span>
+          <time datetime='2026-12-07T17:03:09.306949-05:00'>2026-12-07</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/rysij0jFDDM" title="12 formas reales de usar Gemini 4 Neon en Google Antigravity: desde pinball físico hasta edición automática de video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=rysij0jFDDM" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Gemini 4 Neon, el modelo estrella de Google Antigravity, ya está dando resultados sorprendentes: usuarios controlan una máquina de pinball física, generan clones de GTA VI, animan imágenes con Three.js y editan video automáticamente. El veredicto es claro: la combinación de Neon como orquestador, el modo swarm y herramientas como Blender o Godot multiplica la productividad, aunque el consumo de cuota puede ser alto (hasta un 45% semanal en un proyecto ambicioso). Aquí están los 12 casos, las técnicas y los consejos para replicarlos.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Paul J Lipsky</strong>: <a href="https://www.youtube.com/watch?v=rysij0jFDDM" target="_blank" rel="noopener">People Are Doing Incredible Things with Antigravity + Neon (12 Real Examples)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Antigravity y Neon: el nuevo entorno que lo cambia todo</h3>
+<p>Google Antigravity es la aplicación de codificación con IA de Google que permite crear proyectos complejos usando lenguaje natural. En su núcleo está <strong>Gemini 4 Neon</strong>, un modelo que actúa como orquestador y generador principal, capaz de coordinar tareas, instalar herramientas externas y ejecutar código. A diferencia de otros asistentes, Antigravity no se limita a sugerir fragmentos: <em>toma el control del entorno</em>, descarga e instala software como Blender o Godot si es necesario, y encadena pasos hasta completar el objetivo.</p>
+<p>El ecosistema se completa con modelos auxiliares como <strong>Hydrogen</strong> (más ligero y económico) y <strong>Gemini Omni 1.2 Flash</strong> para generación de video, además de <strong>Nano Banana 2.1</strong> para imágenes. La clave está en la orquestación: Neon puede dividir un proyecto en subtareas y asignarlas a otros agentes o modelos, lo que permite desde crear un videojuego completo hasta editar un video con marcas de tiempo automáticas. Los costos se miden en cuotas de uso: por ejemplo, un clon de GTA VI consumió aproximadamente el <strong>45% de la cuota semanal</strong> de Google AI Ultra, mientras que un juego de papercraft rondó el <strong>10% del límite de 5 horas</strong>.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Los 12 ejemplos que demuestran el potencial de Neon</h3>
+<p>El primer caso es el <strong>control de una máquina de pinball física</strong>. Un usuario conectó una webcam para detectar la bola y activar los flippers mediante actuadores; Neon procesó la imagen, configuró zonas de detección y filtró luces parpadeantes para mayor precisión. Tras varias iteraciones, el sistema funcionó de forma fiable. El segundo es un <strong>video de dron de 30 segundos</strong> creado por Near Mayo 2096 con Blender y Gemini Omni 1.2 Flash: paisajes impresionantes, incluida una casa de té inspirada en El viaje de Chihiro, demuestran que Antigravity maneja herramientas complejas sin que el usuario las conozca.</p>
+<p>El tercer ejemplo es un <strong>clon de GTA VI</strong> creado por el usuario &#x27;a part potato 959&#x27;. Subió assets y Neon gestionó animaciones, efectos de sonido y lógica de juego; el resultado es impresionante para lo que es, aunque los gráficos no alcanzan el nivel del original. El cuarto es un <strong>juego original de papercraft con estaciones</strong>, de estilo relajante y hermoso, cuyo creador comparte el código fuente; consumió alrededor del 10% del límite de 5 horas. El quinto es un <strong>juego creado por el propio autor</strong> sin conocimientos técnicos previos: Antigravity instaló Blender y Godot automáticamente y generó un título visualmente atractivo y con buena jugabilidad.</p>
+<p>El sexto ejemplo es una <strong>animación de imagen estilo Studio Ghibli con Three.js</strong>. El primer intento produjo una escena 3D interactiva pero no exactamente lo pedido; el segundo, subiendo la imagen y pidiendo animarla con capas, logró una animación hermosa con parallax, efectos de agua, pájaros y cambios de iluminación. El séptimo son los <strong>motion graphics con Neon High</strong> que el autor usa en sus videos; recomienda dar referencias visuales y pedir menos texto para evitar saturación. El octavo es la <strong>publicación de un juego en Google AI Studio</strong>: se importa desde GitHub y se genera un enlace compartible en pocos pasos.</p>
+<p>El noveno ejemplo es el uso de <strong>Neon como orquestador con Hydrogen como ejecutor</strong>, una estrategia para dividir tareas grandes y ahorrar cuota. El décimo es el <strong>modo swarm</strong>, que permite que múltiples agentes trabajen en paralelo y coordinen en un tablero compartido, acelerando proyectos con tareas simultáneas. El undécimo es un <strong>modelo 3D de reloj mecánico en vista explosionada reensamblándose</strong>, creado con Blender y Antigravity, que demuestra la habilidad de Neon para modelado 3D. El duodécimo es la <strong>edición automática de videos con Barumi y Antigravity</strong>: el autor graba, pide a Antigravity que elimine silencios y errores, añada B-roll y motion graphics, y recibe un enlace para revisar con marcas de tiempo automáticas; según él, es el mejor método de edición que ha probado.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Técnicas de orquestación: cómo exprimir Neon sin agotar la cuota</h3>
+<p>La primera técnica es el <strong>modo orquestador</strong>. En Ajustes &gt; Modelos &gt; Configuración de orquestador, se selecciona Neon como orquestador y Hydrogen como ejecutor. Así, Neon planifica y divide el proyecto, mientras Hydrogen realiza las tareas más simples, lo que reduce el consumo de cuota. Esta configuración es ideal para proyectos con múltiples pasos, como un juego o una animación compleja, donde no todas las subtareas requieren la potencia de Neon.</p>
+<p>La segunda técnica es el <strong>modo swarm</strong>, que se activa escribiendo <code>@swarm</code>. En este modo, varios agentes trabajan en paralelo y se comunican en un tablero compartido. Es útil cuando el proyecto tiene partes independientes que pueden ejecutarse simultáneamente, como generar assets, escribir lógica y diseñar niveles. El autor lo emplea también para edición de video: tras grabar con Barumi, indica el nombre del video, activa swarm y pide que lo edite; el sistema devuelve un enlace para revisar y dar feedback con marcas de tiempo automáticas.</p>
+<p>Otra práctica clave es <strong>adjuntar referencias visuales</strong>. Al pedir motion graphics, el autor recomienda subir una captura o video del estilo deseado e indicar &#x27;usa este estilo&#x27;. También aconseja pedir explícitamente &#x27;menos texto, más imágenes y visuales&#x27; para evitar que los modelos saturen las animaciones con texto. Para animar una imagen con Three.js, el flujo es: subir la imagen y pedir &#x27;anima esta imagen usando Three.js. Usa la imagen exacta, solo superpón capas para darle vida y animación&#x27;. Este enfoque produjo el mejor resultado en el ejemplo de estilo Ghibli.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas externas que Antigravity integra sin fricción</h3>
+<p>Antigravity brilla al integrar software especializado. <strong>Blender</strong>, el suite libre de creación 3D, se instala y controla automáticamente para modelado, animación y renderizado; el ejemplo del reloj mecánico o el video de dron son prueba de ello. <strong>Godot</strong>, el motor de videojuegos open source, se utiliza para mejorar la calidad visual y la jugabilidad de los juegos creados; el autor lo indica explícitamente en sus prompts y Antigravity lo instala si no está presente.</p>
+<p><strong>Three.js</strong> es otra pieza clave: biblioteca JavaScript gratuita para gráficos y animaciones 3D en el navegador, sin necesidad de software pesado. Permite crear animaciones con parallax, efectos de agua y cambios de iluminación a partir de una imagen estática. Para generar la imagen base se usa <strong>Nano Banana 2.1</strong>, y para video, <strong>Gemini Omni 1.2 Flash</strong>. La publicación se hace en <strong>Google AI Studio</strong>, que permite importar desde GitHub y generar un enlace compartible; está incluido con la suscripción de Google AI.</p>
+<p>El flujo de edición de video se completa con <strong>Barumi</strong>, software de grabación de pantalla y cámara que se integra con Antigravity. El autor graba su material, luego pide la edición y recibe un enlace para revisar. Esta combinación elimina la necesidad de aprender herramientas complejas y acelera la producción de contenido.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Costos, cuotas y consideraciones prácticas</h3>
+<p>El consumo de cuota es un factor a tener en cuenta. El clon de GTA VI consumió aproximadamente el <strong>45% de la cuota semanal</strong> de Google AI Ultra, un recordatorio de que los proyectos ambiciosos pueden agotar rápidamente el límite. En contraste, el juego de papercraft consumió alrededor del <strong>10% del límite de 5 horas</strong>, lo que lo convierte en un ejemplo más eficiente. La estrategia de usar Neon como orquestador y Hydrogen como ejecutor ayuda a moderar el gasto, al igual que dividir el trabajo en tareas más pequeñas.</p>
+<p>Google AI Studio está incluido con la suscripción de Google AI, lo que facilita publicar y compartir los proyectos sin costos adicionales. El autor recomienda planificar el proyecto, identificar las tareas que requieren Neon y las que pueden delegarse, y activar swarm solo cuando haya paralelismo real. También sugiere iterar con referencias visuales claras para evitar reintentos costosos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Consejos prácticos para replicar estos resultados</h3>
+<p>Para crear un juego, indica explícitamente que use Blender y Godot; Antigravity los instalará automáticamente si no están presentes. Al pedir motion graphics, adjunta una captura o video de referencia del estilo deseado e indica &#x27;usa este estilo&#x27;. Solicita &#x27;menos texto, más imágenes y visuales&#x27; para evitar que los modelos saturen los motion graphics con texto. Para animar una imagen con Three.js, sube la imagen y pide: &#x27;anima esta imagen usando Three.js. Usa la imagen exacta, solo superpón capas para darle vida y animación&#x27;.</p>
+<p>Usa Neon como orquestador y un modelo más débil (como Hydrogen) como ejecutor para ahorrar cuota: en Ajustes &gt; Modelos &gt; Configuración de orquestador, selecciona Neon como orquestador y Hydrogen como ejecutor. Activa el modo swarm escribiendo <code>@swarm</code> para que múltiples agentes trabajen en paralelo y coordinen en un tablero compartido. Para publicar un juego, impórtalo desde GitHub a Google AI Studio y usa la opción &#x27;Publicar&#x27; para generar un enlace compartible. Para editar videos, graba con Barumi, luego en Antigravity indica el nombre del video, activa swarm y pide que lo edite; recibirás un enlace para revisar y dar feedback con marcas de tiempo automáticas.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Para ahorrar cuota: Neon como orquestador y Hydrogen como ejecutor en Ajustes &gt; Modelos &gt; Configuración de orquestador.</li>
+<li>Activa el modo swarm con @swarm para paralelizar tareas entre agentes.</li>
+<li>Al pedir animaciones con Three.js: sube la imagen y pide &#x27;anima esta imagen usando Three.js. Usa la imagen exacta, solo superpón capas para darle vida y animación&#x27;.</li>
+<li>Para publicar un juego: impórtalo desde GitHub a Google AI Studio y usa &#x27;Publicar&#x27; para obtener un enlace compartible.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Google Antigravity</strong> — Aplicación de codificación con IA de Google para crear proyectos con lenguaje natural.</li>
+<li><strong>Gemini 4 Neon</strong> — Modelo de IA orquestador y generador principal dentro de Antigravity.</li>
+<li><strong>Blender</strong> — Software libre de creación 3D para modelado, animación y renderizado.</li>
+<li><strong>Godot</strong> — Motor de videojuegos open source para mejorar calidad visual y jugabilidad.</li>
+<li><strong>Three.js</strong> — Biblioteca JavaScript gratuita para gráficos y animaciones 3D en el navegador.</li>
+<li><strong>Google AI Studio</strong> — Plataforma para publicar y compartir aplicaciones y juegos creados.</li>
+<li><strong>Nano Banana 2.1</strong> — Modelo de generación de imágenes para crear la imagen base en animaciones.</li>
+<li><strong>Gemini Omni 1.2 Flash</strong> — Modelo de generación de video de Google usado con Antigravity y Blender.</li>
+<li><strong>Barumi</strong> — Software de grabación de pantalla y cámara para edición automática de videos.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-rysij0jFDDM.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

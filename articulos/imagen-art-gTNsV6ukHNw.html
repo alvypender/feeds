@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qué genera la IA con solo un punto: 9 modelos de imagen revelan sus estilos por defecto y fallos inesperados — Frame &amp; Prompt</title>
+  <meta name="description" content="Un simple punto como prompt expone el ADN de cada generador de imágenes: Seedream 4.0 fue el único que dibujó un punto literal, mientras que la mayoría recurrió a paisajes, retratos y animales genéricos. Midjourney 8.2 deslumbró con un estilo onírico que se vuelve ilustración con --raw, HiDream y Re">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Qué genera la IA con solo un punto: 9 modelos de imagen revelan sus estilos por defecto y fallos inesperados">
+  <meta property="og:description" content="Un simple punto como prompt expone el ADN de cada generador de imágenes: Seedream 4.0 fue el único que dibujó un punto literal, mientras que la mayoría recurrió a paisajes, retratos y animales genéricos. Midjourney 8.2 deslumbró con un estilo onírico que se vuelve ilustración con --raw, HiDream y Re">
+  <meta property="og:image" content="https://i.ytimg.com/vi/gTNsV6ukHNw/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-gTNsV6ukHNw.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Qué genera la IA con solo un punto: 9 modelos de imagen revelan sus estilos por defecto y fallos inesperados">
+  <meta name="twitter:description" content="Un simple punto como prompt expone el ADN de cada generador de imágenes: Seedream 4.0 fue el único que dibujó un punto literal, mientras que la mayoría recurrió a paisajes, retratos y animales genéricos. Midjourney 8.2 deslumbró con un estilo onírico que se vuelve ilustración con --raw, HiDream y Re">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/gTNsV6ukHNw/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-gTNsV6ukHNw.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Qué genera la IA con solo un punto: 9 modelos de imagen revelan sus estilos por defecto y fallos inesperados</h1>
+        <div class="metadata">
+          <span>Por <strong>Thaeyne</strong></span>
+          <time datetime='2026-12-07T17:03:19.306949-05:00'>2026-12-07</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/gTNsV6ukHNw" title="Qué genera la IA con solo un punto: 9 modelos de imagen revelan sus estilos por defecto y fallos inesperados" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=gTNsV6ukHNw" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Un simple punto como prompt expone el ADN de cada generador de imágenes: Seedream 4.0 fue el único que dibujó un punto literal, mientras que la mayoría recurrió a paisajes, retratos y animales genéricos. Midjourney 8.2 deslumbró con un estilo onírico que se vuelve ilustración con --raw, HiDream y Recraft intentaron incluir texto con resultados absurdos —incluido un mensaje de error dibujado—, e Ideogram V3 se coronó como el favorito por su elegancia. La conclusión es clara: el estilo por defecto se impone incluso sin instrucciones.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Thaeyne</strong>: <a href="https://www.youtube.com/watch?v=gTNsV6ukHNw" target="_blank" rel="noopener">I gave 9 AI image generators nothing but a period</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El experimento mínimo: un punto para desnudar a nueve modelos</h3>
+<p>La prueba consistió en enviar el prompt más escueto posible —un único punto (&#x27;.&#x27;)— a nueve generadores de imágenes de última generación. Ocho de ellos se ejecutaron en la plataforma <strong>fal.ai</strong>, mientras que <strong>Midjourney 8.2</strong> se probó directamente en su interfaz. Para garantizar la reproducibilidad, se configuraron las semillas 1, 2 y 3 en todos los modelos que lo permitían; las excepciones fueron <em>Recraft V3</em> y <em>GPT Image 2</em>, que no ofrecen control de semilla. La resolución se fijó en 1024 x 1024 píxeles y la fecha de la prueba fue el 26 de noviembre de 2026.</p>
+<p>En total se generaron 48 imágenes: 8 modelos × 3 imágenes = 24, más Midjourney 8.2, que produjo 4 imágenes por semilla en dos modos (normal y --raw), es decir, 3 semillas × 4 imágenes × 2 modos = 24. Este volumen permitió observar patrones consistentes en cada modelo y detectar sus inclinaciones estéticas incluso cuando la instrucción era prácticamente inexistente.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Seedream 4.0: el único que obedeció al pie de la letra</h3>
+<p>Frente a la ambigüedad del punto, <strong>Seedream 4.0</strong> fue el único modelo que interpretó el prompt de forma literal. Sus dos primeras imágenes mostraron un punto negro sobre fondo blanco y un punto azul sobre un fondo blanco roto, respectivamente. La tercera, sin embargo, derivó hacia un prado dorado con montañas, como si el modelo hubiera agotado su repertorio de puntos y hubiera recurrido a un paisaje genérico. Este comportamiento revela una rigurosidad inicial que se diluye ante la falta de contexto, pero lo posiciona como el más fiel al texto en la primera iteración.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">FLUX.1 y la tentación del stock fotográfico</h3>
+<p>Las dos variantes de <strong>FLUX.1</strong> optaron por escenas costumbristas y retratos. La versión <em>[dev]</em> generó un cachorro en un camino de tierra, un anciano sentado frente a una pared de ladrillos y un grupo de oficinistas conversando, con una estética que recuerda a las fotos de banco de imágenes. La versión <em>[schnell]</em> fue un poco más ecléctica: una figura de robot plateado sobre un pedestal, un hombre barbudo con capucha azul y gafas de sol, y una pareja vestida de blanco riendo en un campo de trigo. En ambos casos, el modelo evitó cualquier referencia al punto y se refugió en lugares comunes de la fotografía comercial.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">HiDream y Recraft: cuando el texto se vuelve protagonista accidental</h3>
+<p><strong>HiDream-I1 Full</strong> comenzó con un anillo de oro con una piedra azul, pero las dos imágenes siguientes incluyeron texto ilegible: un reloj en un póster y una pantalla de aplicación falsa con botones como &#x27;No Pirinction&#x27;. Este intento de incorporar tipografía sugiere que el modelo asocia el punto con algún tipo de interfaz o señalización, aunque el resultado carece de sentido. <strong>Recraft V3</strong> fue aún más lejos: sus dos primeras imágenes fueron paisajes tranquilos (un lago y un camino rural), pero la tercera mostró a un hombre con mochila mirando su teléfono junto a un globo de texto que decía: <em>&#x27;spelling mistakes and all, an empty response is not applicable. Please provide a specific prompt for generation&#x27;</em>. Es decir, el modelo dibujó literalmente un mensaje de error, como si el punto hubiera activado un mecanismo de autodiagnóstico. Este fallo es especialmente revelador: Recraft V3 parece haber sido entrenado para responder con texto cuando el prompt es insuficiente, y en lugar de generar una imagen, optó por mostrar una advertencia legible.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Ideogram V3, GPT Image 2 y Qwen-Image: elegancia, previsibilidad y confusión</h3>
+<p><strong>Ideogram V3 (Turbo)</strong> produjo un conjunto de imágenes serenas y bien compuestas: un árbol solitario en la niebla, una pantera negra en la jungla y una manzana roja sobre una mesa de madera junto a una ventana. Fue el favorito del autor por su equilibrio estético y su capacidad de evocar atmósferas sin necesidad de instrucciones. <strong>GPT Image 2</strong> (en calidad baja) generó un retrato de una mujer joven sonriente con rasgos típicos de IA, y dos atardeceres en lagos de montaña casi idénticos con una cabaña, lo que sugiere una fuerte inclinación hacia la fotografía de paisaje genérica. <strong>Qwen-Image</strong>, por su parte, creó una pequeña plántula verde, un edificio antiguo con un árbol y una imagen extraña de una persona con una criatura oscura sobre la cabeza, sin límites claros entre ambos. Este último resultado fue el más desconcertante y el que peor valoración recibió, pareciendo propio de un modelo de 2022.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Midjourney 8.2: el sueño onírico y su reverso ilustrado</h3>
+<p>Midjourney 8.2 se probó con los parámetros <em>. --ar 1:1 --seed N --hd --v 8.2</em>, con la personalización desactivada para evitar influencias del historial del usuario. Sin el modo --raw, las 12 imágenes resultantes (3 semillas × 4 imágenes) fueron oníricas y artísticas, muchas con tonos naranjas o rojos: una figura en traje naranja en una playa neblinosa, un astronauta bajo un planeta anillado, un rostro con plumas y flores, una mujer leyendo en un bosque, una esfera de cristal flotando, una figura con osos polares, entre otras. El estilo es inconfundiblemente Midjourney: atmósferas densas, iluminación dramática y una libertad compositiva que roza lo surrealista.</p>
+<p>Al activar el parámetro <strong>--raw</strong>, las 12 imágenes se transformaron en ilustraciones de personas jóvenes con pelo corto: alguien con paraguas y sudadera naranja, alguien con un cuervo en el hombro, alguien con auriculares grandes y gafas redondas, etc. El modo --raw elimina la capa de ensueño y expone un estilo más plano y gráfico, casi de novela juvenil. Esta dualidad demuestra que el estilo por defecto de Midjourney no es único, sino que puede modularse con un solo flag, y que la ausencia de instrucciones no impide que el modelo despliegue su repertorio más característico.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Lecciones de un punto: el estilo por defecto manda</h3>
+<p>El experimento confirma que los generadores de imágenes tienen una personalidad estética fuertemente arraigada que se activa incluso cuando el prompt es un solo carácter. Solo Seedream 4.0 respetó la literalidad del punto; los demás recurrieron a paisajes, retratos, animales o texto. Midjourney fue el más artístico y onírico, y su modo --raw lo convirtió en ilustración. HiDream y Recraft intentaron incluir texto y produjeron los resultados más extraños, incluido un mensaje de error dibujado. Ideogram y Midjourney destacaron por sus estilos por defecto, mientras que Qwen-Image quedó en un nivel inferior, con una calidad que recuerda a generaciones anteriores.</p>
+<p>Para quienes deseen replicar el ejercicio, los consejos son claros: usar un prompt de un solo punto para explorar el estilo por defecto de un modelo, configurar semillas 1, 2 y 3 en los modelos que lo permitan, y en Midjourney desactivar la personalización y probar tanto el modo normal como --raw. Variaciones mínimas como un signo de interrogación o un emoji pueden seguir revelando comportamientos inesperados. En última instancia, este test de estrés mínimo demuestra que la IA generativa no es neutral: cada modelo tiene una visión del mundo que se impone incluso cuando no se le pide nada.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Prompt mínimo para revelar el estilo por defecto: &#x27;.&#x27; (un solo punto).</li>
+<li>Semillas recomendadas: 1, 2 y 3 (excepto en Recraft V3 y GPT Image 2, que no las admiten).</li>
+<li>Midjourney: usar --raw para transformar el estilo onírico en ilustración; desactivar la personalización.</li>
+<li>Resolución de referencia: 1024 x 1024 píxeles.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://fal.ai" target="_blank" rel="noopener"><strong>fal.ai</strong></a> — Plataforma para ejecutar ocho de los nueve modelos de imagen probados.</li>
+<li><a href="https://www.midjourney.com" target="_blank" rel="noopener"><strong>Midjourney 8.2</strong></a> — Generador de imágenes con modo --raw para un estilo más ilustrado.</li>
+<li><a href="https://www.heygen.com" target="_blank" rel="noopener"><strong>HeyGen</strong></a> — Creación de avatar de IA utilizado en el video.</li>
+<li><a href="https://try.elevenlabs.io/roop8ie4d4d2" target="_blank" rel="noopener"><strong>ElevenLabs</strong></a> — Generación de voz en off para la sección de Midjourney.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-gTNsV6ukHNw.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
