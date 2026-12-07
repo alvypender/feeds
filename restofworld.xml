@@ -3,7 +3,135 @@
 <title>Rest of World (Completo)</title>
 <link href="https://restofworld.org/"/>
 <id>https://restofworld.org/</id>
-<updated>2026-12-04T11:00:00+00:00</updated>
+<updated>2026-12-07T11:00:00+00:00</updated>
+<entry>
+  <title>The Gulf is putting AI models to the test on local customs and language</title>
+  <link href="https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/"/>
+  <id>https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/</id>
+  <published>2026-12-07T11:00:00+00:00</published>
+  <updated>2026-12-07T11:00:00+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://restofworld.org/wp-content/uploads/2026/10/AI-Arabic-Lnaguage.jpg"/>
+  <media:content url="https://restofworld.org/wp-content/uploads/2026/10/AI-Arabic-Lnaguage.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://restofworld.org/wp-content/uploads/2026/10/AI-Arabic-Lnaguage.jpg"/>
+  <webfeeds:featuredImage>https://restofworld.org/wp-content/uploads/2026/10/AI-Arabic-Lnaguage.jpg</webfeeds:featuredImage>
+  <summary>The UAE, Qatar, and Saudi Arabia have started setting exams for chatbots that work in Arabic, and the marks are shaping what the region builds next.</summary>
+  <content type="html">&lt;figure style="margin: 0 0 1.5em 0; text-align: center;"&gt;&lt;img src="https://restofworld.org/wp-content/uploads/2026/10/AI-Arabic-Lnaguage.jpg" alt="The Gulf is putting AI models to the test on local customs and language" style="max-width: 100%; height: auto; border-radius: 6px;"/ class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;
+&lt;p style="color: #64748b; font-size: 0.9em; font-weight: 500; margin-bottom: 1em;"&gt;By Indranil Ghosh&lt;/p&gt;
+&lt;p style="font-size: 1.15em; font-weight: 500; color: #334155; line-height: 1.5; margin-bottom: 1.5em;"&gt;&lt;em&gt;The UAE, Qatar, and Saudi Arabia have started setting exams for chatbots that work in Arabic, and the marks are shaping what the region builds next.&lt;/em&gt;&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;Ask an AI chatbot what a &lt;em&gt;majlis&lt;/em&gt; is, and it will tell you it is the room where Arab families receive guests. Ask it where a visitor should sit, and it may well flounder.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;To teach chatbots manners like these, the United Arab Emirates’ Technology Innovation Institute, a state-backed research lab in Abu Dhabi, &lt;a href="https://huggingface.co/blog/tiiuae/falcon-emirati"&gt;released a chatbot&lt;/a&gt; on October 6 built to speak Emirati Arabic and handle local customs. The lab made it after its test, published in January, found that even strong international chatbots such as Alibaba’s Qwen and Meta’s Llama struggled to completely understand how Emiratis speak and behave.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Gulf states have been building chatbots in Arabic since the UAE launched &lt;a href="https://wam.ae/en/details/1395303191029"&gt;Jais in 2023&lt;/a&gt;. The first tests used to rank them &lt;a href="https://arxiv.org/abs/2510.27543"&gt;were written mostly&lt;/a&gt; in formal Arabic, the language of newspapers and official speech. Over the past year, Gulf research institutes have begun writing tests on dialect and everyday behavior,&amp;nbsp; and are using the results to decide what to build next.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;“A conventional question might ask, ‘What is a majlis?’ and a model can produce a perfectly correct definition,” Hamdy Mubarak, an Arabic language technology expert researcher at the Qatar Computing Research Institute, who led data collection and quality for Qatar’s Fanar chatbot, told &lt;em&gt;Rest of World&lt;/em&gt;. “But that does not tell us whether it would give an appropriate answer if someone asked about visiting a majlis, receiving guests, choosing where to sit, offering or accepting coffee, or navigating the social expectations around the gathering.”&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Where a visitor sits in a majlis depends on &lt;a href="https://human.libretexts.org/Bookshelves/Languages/Arabic/Arabic_Level_Three/08%3A_Food_and_Meals_(part_two)/8.04%3A_Majlis"&gt;age and standing&lt;/a&gt;. The oldest or most important guest is &lt;a href="https://ich.unesco.org/en/decisions/10.COM/10.B.32"&gt;served coffee first&lt;/a&gt;. The host &lt;a href="https://abudhabiculture.ae/en/Heritage-Carousel/Gahwa-Arabic-coffee"&gt;keeps refilling it&lt;/a&gt; until the guest &lt;a href="https://ich.unesco.org/en/RL/01074"&gt;shakes the cup&lt;/a&gt; a little from side to side, courteously signaling they have had enough coffee.&lt;/p&gt;
+
+
+
+&lt;h2 id='ais-cultural-tests' class="wp-block-heading"&gt;AI’s cultural tests&lt;/h2&gt;
+
+
+&lt;figure class='pullquote--right-rail pullquote quote-treatment'&gt;&lt;blockquote&gt;&lt;p&gt;Even strong multilingual models showed substantial difficulty on the hardest Emirati questions.”&lt;cite&gt;Hakim Hacid, chief researcher, Technology Innovation Institute&lt;/cite&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;Globally, AI companies have been training their models on everyday customs and local cultures. Last year, OpenAI built a test for &lt;a href="https://openai.com/index/introducing-indqa/"&gt;Indian cultural knowledge&lt;/a&gt;, with 2,278 questions in 12 languages written by 261 local experts.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;About 80% of people worldwide do not speak English as their first language, and AI has to work across languages and cultures to be useful to everyone, OpenAI had said when it launched the test. India, with 22 official languages, is ChatGPT’s second-largest market, the company said.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;AI tests work like school exams, and the industry calls them benchmarks. A research institute, university, or company writes the questions, runs chatbots through them, and posts the scores on a public online ranking.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Without tests, there’s no way to tell whether a chatbot built for Arabic speakers works for them. The results so far show small local chatbots are ahead on dialect, while big U.S. and Chinese ones perform better on general Arabic. A test run by Abu Dhabi-based AI company Inception and the Mohamed bin Zayed University of Artificial Intelligence was set up to &lt;a href="https://huggingface.co/blog/leaderboard-3c3h-aragen"&gt;change its questions&lt;/a&gt; every three months and keep them hidden. Once questions are public, a chatbot can be trained on them, like a student who has seen the exam paper ahead of time. A high score may only show it has simply memorized the answers.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The Emirati test, called Alyah, gathered handwritten questions on greetings, manners, heritage, and poetry from Emirati speakers. Anyone can run it.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;“Dialect knowledge was much less mature than general Arabic ability,” Hakim Hacid, chief researcher at the Technology Innovation Institute, told &lt;em&gt;Rest of World&lt;/em&gt;. “We found that even strong multilingual models showed substantial difficulty on the hardest Emirati questions.”&lt;/p&gt;
+
+
+
+&lt;h2 id='arabic-models-built-for' class="wp-block-heading"&gt;Arabic models built for locals&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;A small Arabic chatbot from the institute &lt;a href="https://huggingface.co/blog/tiiuae/emirati-benchmarks"&gt;answered 82% of the questions&lt;/a&gt; correctly, and a small Saudi one, Allam, got 77% right. The systems from Alibaba and Meta, each about 10 times their size, scored 75% and 70%, respectively.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The same report found that local turns of phrase were the hardest questions for chatbots of every size. Chatbots trained mainly on Arabic handled the cultural questions better, while implicit meanings and rare expressions tripped up almost all of them.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;“MSA performance and dialect performance are not interchangeable measures,” Hacid said, using the shorthand for Modern Standard Arabic. “A model can look excellent on conventional Arabic benchmarks, largely written in Modern Standard Arabic, yet still misunderstand the language people actually use conversationally in the UAE, or elsewhere.”&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The institute’s new chatbot, Falcon-Emirati, scored almost 85% on the same test, the institute said. Researchers in Qatar found the same gap in their own chatbots and went looking for material from particular countries and dialects, and for everyday speech, Mubarak said.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;“There is a lot of data about major cities, public figures, news, religion, and formal institutions,” Mubarak said. “There is much less representative data about how ordinary people in different Arab communities actually speak, work, study, socialize, and deal with everyday problems.”&lt;/p&gt;
+
+
+
+&lt;h2 id='cultural-alignment' class="wp-block-heading"&gt;Cultural alignment&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The Qatar Computing Research Institute has also built a &lt;a href="https://arxiv.org/abs/2511.18852"&gt;filter called FanarGuard&lt;/a&gt; that marks a chatbot’s answers twice. One mark is for whether an answer is harmful, the other for whether it fits local norms.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;“Culture is inherently complex, and many existing approaches, including cultural alignment benchmarks, tend to reduce it to knowledge-oriented aspects, such as dialects, customs, and traditions,” Husrev Taha Sencar, one of the researchers behind FanarGuard, told &lt;em&gt;Rest of World&lt;/em&gt;. “However, we believe that when it comes to language generation, the more challenging aspect is capturing societal behaviors and preferences shaped by underlying norms and values.”&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;FanarGuard focuses on the areas where Western and regional thinking differ most, Sencar said. The team keeps refining and expanding it as its research goes on, he said.&lt;/p&gt;
+
+
+&lt;figure class='pullquote--right-rail pullquote quote-treatment'&gt;&lt;blockquote&gt;&lt;p&gt;We believe that when it comes to language generation, the more challenging aspect is capturing societal behaviors.&amp;#8221;&lt;cite&gt;Husrev Taha Sencar, one of the researchers behind FanarGuard&lt;/cite&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;Most of these rankings involve self-testing, since the labs that write the questions also build chatbots that take them. When the Technology Innovation Institute launched an Arabic chatbot in January, it said the model topped the &lt;a href="https://www.businesswire.com/news/home/20260105343577/en"&gt;oldest Arabic ranking&lt;/a&gt;, which the institute helped set up.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;“A university can build the instrument. It should not own the norm,” Wajdi Zaghouani, associate professor in residence at Northwestern University in Qatar, who studies Arabic language technology, told &lt;em&gt;Rest of World&lt;/em&gt;. “When the funder of the model also funds the benchmark that calls it culturally aligned, the score is not independent.”&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The institute publishes its questions and the code that marks them, so anyone can check a score, Hacid said. It &lt;a href="https://huggingface.co/blog/tiiuae/qimma-arabic-leaderboard"&gt;started another similar ranking&lt;/a&gt; of its own in April.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;“We don’t ask anyone to take our results on trust,” Hacid said. “We have never claimed that our benchmarks are universal or definitive.”&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Most of the money and the flagship chatbots are in the Gulf, and most public testing still leans on formal Arabic or Gulf dialects, Zaghouani said. There may be no single correct Arab answer, since a response that suits Qatar may not be the one expected in Morocco or Egypt, Mubarak said.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;“Two years in, Arabic AI is being measured more, and only partly better,” Zaghouani said. “We are better at ranking systems on school-exam Arabic. We are not yet good at saying whether a model can handle a Moroccan municipal complaint, a Levantine news comment, or a joke that depends on register shift.”&lt;/p&gt;</content>
+</entry>
 <entry>
   <title>If Character.AI is sold, who protects the private chats of its global users?</title>
   <link href="https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/"/>
@@ -1400,77 +1528,5 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;“High-tech companies really need to take a closer look at how they manage labor relations,” he said. “Discussions about strikes and the distribution of profits will become increasingly common. … Ultimately, determining the profit-sharing ratio requires negotiations and engagement between the parties.”&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>Startups recalibrate Chinese AI for the West</title>
-  <link href="https://restofworld.org/2026/western-startups-realigning-chinese-ai-models/"/>
-  <id>https://restofworld.org/2026/western-startups-realigning-chinese-ai-models/</id>
-  <published>2026-11-02T11:00:00+00:00</published>
-  <updated>2026-11-02T11:00:00+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://restofworld.org/wp-content/uploads/2026/10/illo_alignment_final.jpg"/>
-  <media:content url="https://restofworld.org/wp-content/uploads/2026/10/illo_alignment_final.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://restofworld.org/wp-content/uploads/2026/10/illo_alignment_final.jpg"/>
-  <webfeeds:featuredImage>https://restofworld.org/wp-content/uploads/2026/10/illo_alignment_final.jpg</webfeeds:featuredImage>
-  <summary>A growing number of startups are editing powerful Chinese open-weight models for Western businesses that are concerned about censorship and security.</summary>
-  <content type="html">&lt;figure style="margin: 0 0 1.5em 0; text-align: center;"&gt;&lt;img src="https://restofworld.org/wp-content/uploads/2026/10/illo_alignment_final.jpg" alt="Startups recalibrate Chinese AI for the West" style="max-width: 100%; height: auto; border-radius: 6px;"/ class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;
-&lt;p style="color: #64748b; font-size: 0.9em; font-weight: 500; margin-bottom: 1em;"&gt;By Rina Chandran and Viola Zhou&lt;/p&gt;
-&lt;p style="font-size: 1.15em; font-weight: 500; color: #334155; line-height: 1.5; margin-bottom: 1.5em;"&gt;&lt;em&gt;A growing number of startups are editing powerful Chinese open-weight models for Western businesses that are concerned about censorship and security.&lt;/em&gt;&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;The concept of machine unlearning — or removing data from an artificial intelligence system after it has been trained — was largely an academic pursuit when Ben Luria, an Israeli entrepreneur, co-founded his startup. Then, China’s DeepSeek launched its first open-weight large language model last year, and Luria immediately saw the business potential of realigning it to Western values.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;A slew of Chinese open-weight models from DeepSeek, Moonshot, Z.AI, &lt;span class='explainer-tag'&gt;&lt;mark class='term'&gt;&lt;a href='https://restofworld.org/tag/alibaba' aria-label='Click to learn more about Alibaba.'&gt;Alibaba&lt;span class='info-icon'&gt;i&lt;/span&gt;&lt;/a&gt;&lt;/mark&gt;&lt;span class='description'&gt;&lt;span class='explainer-title'&gt;&lt;a href='https://restofworld.org/tag/alibaba'&gt;Alibaba&lt;/a&gt;&lt;/span&gt;Alibaba, founded in 1999 by Chinese entrepreneur Jack Ma, is one of the most prominent global e-commerce companies that operates platforms like AliExpress, Taobao, and Tmall.&lt;span class='read-more'&gt;&lt;a href='https://restofworld.org/tag/alibaba'&gt;&lt;span&gt;READ MORE&lt;/span&gt;&lt;/a&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;, and &lt;span class='explainer-tag'&gt;&lt;mark class='term'&gt;&lt;a href='https://restofworld.org/tag/tencent' aria-label='Click to learn more about Tencent.'&gt;Tencent&lt;span class='info-icon'&gt;i&lt;/span&gt;&lt;/a&gt;&lt;/mark&gt;&lt;span class='description'&gt;&lt;span class='explainer-title'&gt;&lt;a href='https://restofworld.org/tag/tencent'&gt;Tencent&lt;/a&gt;&lt;/span&gt;Best known for its super-app WeChat, Tencent is a Chinese technology conglomerate and a major player in the video gaming industry.&lt;span class='read-more'&gt;&lt;a href='https://restofworld.org/tag/tencent'&gt;&lt;span&gt;READ MORE&lt;/span&gt;&lt;/a&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt; have won over users — including &lt;a href="https://restofworld.org/2026/when-americans-choose-chinese-ai/"&gt;American businesses&lt;/a&gt; and startups — with their lower costs, strong capabilities, and customization options. Others fear the models are too aligned with the Chinese Communist Party, and that they are not as safe as closed systems.&lt;/p&gt;
-
-
-&lt;figure class='pullquote--inline pullquote'&gt;&lt;blockquote&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;“We’re not making the model anti-Chinese. We are bringing it up to speed on safety and to the standard of mainstream Western AI.”&lt;/p&gt;&lt;p&gt;&lt;cite&gt;Ben Luria, co-founder of AI safety startup Hirundo&lt;/cite&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
-
-
-&lt;p class="wp-block-paragraph"&gt;“What we&amp;#8217;re trying to do is find a way to de-risk the adoption of open-weight models,” Luria, co-founder and chief executive of AI safety startup Hirundo, told &lt;em&gt;Rest of World&lt;/em&gt;. “What we do is like neurosurgery, an intervention that&amp;#8217;s surgical and very specific. It is to realign the values, geopolitical perceptions, censorship, and state-aligned bias and propaganda to what American and Western companies expect from models they deploy in their workflows.”&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Luria’s team edits the weights of open models to harden them and make them more secure against cyberattacks, increase their fairness, and reduce their dangerous knowledge of, for example, bio weapons, he said.&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Cybersecurity firm CrowdStrike’s &lt;a href="https://www.crowdstrike.com/en-us/blog/crowdstrike-researchers-identify-hidden-vulnerabilities-ai-coded-software/"&gt;analysis&lt;/a&gt; of DeepSeek’s R1 model last year showed that prompts containing topics the Chinese government considers politically sensitive were up to 50% more likely to receive code with “severe security vulnerabilities.” Another study found that Chinese models &lt;a href="https://www.boozallen.com/expertise/cybersecurity/whats-in-americas-code.html"&gt;produced less secure code&lt;/a&gt; when the user identified as a member of the U.S. government.&amp;nbsp;&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Hirundo’s own analysis of Alibaba’s Qwen models showed they do not acknowledge politically sensitive topics in China such as the violent crackdown on protests at Tiananmen Square in 1989 and Hong Kong in 2019, or the existence of forced labor camps in Xinjiang. They also don’t engage on prompts about Winnie the Pooh, possibly because dissidents have used the cartoon character to refer to Premier Xi Jinping.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Hirundo’s realignment ensures Chinese open models give “the balanced perspective” that OpenAI’s ChatGPT or Anthropic’s Claude give, Luria said.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;“We’re not making the model anti-Chinese,” he said. “We are bringing it up to speed on safety and to the standard of mainstream Western AI.”&lt;/p&gt;
-
-
-
-&lt;h2 id='more-palatable' class="wp-block-heading"&gt;&lt;strong&gt;“More palatable”&lt;/strong&gt;&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The top Chinese models lag behind the leading closed systems of U.S. frontier labs by just 3% on benchmark scores, and account for the biggest share of downloads on hosting platform Hugging Face as more developers use them. Companies including Airbnb, Uber, and legal AI firm Harvey have also built proprietary models on top of Chinese models, while Europe is developing its &lt;a href="https://openeurollm.eu/"&gt;OpenEuroLLM&lt;/a&gt; sovereign AI model on Qwen.&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Yet concerns remain. In October, the Trump administration barred civilian government agencies from using products or services from DeepSeek, citing &lt;a href="https://public-inspection.federalregister.gov/2026-21447.pdf"&gt;a potential threat&lt;/a&gt; to national security.&amp;nbsp;&lt;/p&gt;
-
-
-&lt;figure class='pullquote--inline pullquote quote-treatment'&gt;&lt;blockquote&gt;&lt;p&gt;If I were running a product in Taiwan, I would be more concerned. &amp;#8230; But if I&amp;#8217;m making a product that helps people make a website for their coffee shop, it doesn&amp;#8217;t matter.”&lt;cite&gt;Graham Webster, editor-in-chief of DigiChina Project at Stanford University&lt;/cite&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
-
-
-&lt;p class="wp-block-paragraph"&gt;Boston-based Lazarus AI, which deploys on-premise AI services for the U.S. government and highly regulated industries, realigned Alibaba’s Qwen models by removing their mandatory censorship. It identified the banned topics from &lt;a href="https://www.nytimes.com/2020/12/19/technology/china-coronavirus-censorship.html"&gt;leaked censorship guidelines&lt;/a&gt;, then generated prompts related to those topics, and used answers produced by Google’s Gemini Flash to realign the models.&lt;br&gt;&lt;br&gt;After the intervention, the models were able to give information that was not in the training materials, such as names of pro-democracy activists, suggesting the models had originally learned such knowledge and were suppressed from expressing it, Eric Hartford, former chief scientist at Lazarus AI, told &lt;em&gt;Rest of World&lt;/em&gt;.&lt;br&gt;&lt;br&gt;“In the United States, we have this fear of Chinese models potentially having dangerous behaviors baked into them,” he said. “My goal was to … present these models to enterprises and to highly regulated industries and to have [the models] be palatable for them.”&lt;br&gt;&lt;br&gt;The company’s ReAligned models, billed as “open-source frontier models without the propaganda,” have been deployed at about a dozen companies in the U.S., Hartford said. But other clients, including government agencies, are reluctant to adopt Chinese models even though they are &lt;a href="https://restofworld.org/2026/china-open-weight-models/"&gt;more capable&lt;/a&gt; than the open-weight models from OpenAI and Thinking Machines Lab, which they prefer, he said. &lt;/p&gt;
-
-
-
-&lt;h2 id='an-impossible-standard' class="wp-block-heading"&gt;&lt;strong&gt;“An impossible standard”&lt;/strong&gt;&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;While companies such as Hirundo and Lazarus say their method is effective, aligning a model to so-called Western values or making it universally safe “is an impossible standard,” Oriane Peter, a Ph.D. researcher in AI at King’s College London, told &lt;em&gt;Rest of World&lt;/em&gt;.&lt;br&gt;&lt;br&gt;Alignment is about “steering a model’s output toward a specific desired behavior within a well-defined cultural context and application,” she said.&lt;br&gt;&lt;br&gt;So anyone using a Chinese model outside China must realign it, “not because Western ideology is inherently safer, or more ethical, but because any model must be adapted to the &lt;a href="https://restofworld.org/2026/ai-safety-bias/"&gt;specific social context&lt;/a&gt; and environment in which it is meant to operate,” Peter said.&lt;br&gt;&lt;br&gt;As Chinese open-weight models are widely adopted, there are more tools that claim to uncensor them and remove their refusal mechanisms, a process called abliteration. But many of these tools are not effective, and the models can still retain some of the censorship and misinformation, Luria said.&lt;br&gt;&lt;br&gt;“It shows that the alignments are deeply embedded, and it&amp;#8217;s not that simple to get rid of them.”&lt;br&gt;&lt;br&gt;Worldwide, there is growing pushback against &lt;a href="https://restofworld.org/2026/ai-agriculture-local-data/"&gt;Western bias in AI systems&lt;/a&gt;, with even some Chinese and Russian models defaulting to &lt;a href="https://airi-institute.github.io/geopolitical_llm_bias/"&gt;American geopolitical narratives&lt;/a&gt; on historical events, according to researchers. Countries across &lt;a href="https://restofworld.org/2024/filipino-ai-chatbot-launches-2025-local-languages/"&gt;Asia&lt;/a&gt;, &lt;a href="https://restofworld.org/2025/chatgpt-latin-america-alternative-latamgpt/"&gt;Latin America&lt;/a&gt;, Africa, and the Middle East are developing sovereign AI models to better reflect their languages and culture.&lt;br&gt;&lt;br&gt;Silicon Valley’s centralized control over model alignment can lead to “a massive homogenization effect” in AI systems, said Peter. This has been linked to &lt;a href="https://www.newyorker.com/culture/infinite-scroll/ai-is-homogenizing-our-thoughts"&gt;cognitive homogenization&lt;/a&gt; and intellectual decline among users.&lt;br&gt;&lt;br&gt;Most users of Chinese models do not care about their alignment, Graham Webster, editor-in-chief of the DigiChina Project at Stanford University, said at a recent &lt;em&gt;Rest of World&lt;/em&gt; event.&lt;br&gt;&lt;br&gt;“If I were running a product in Taiwan, I would be more concerned because it would be throughput that is potentially relevant to the stuff that the Chinese government has enforced strict control over in the training data and the training,” he said. “But if I&amp;#8217;m making a product that helps people make a website for their coffee shop, it doesn&amp;#8217;t matter.”&lt;br&gt;&lt;br&gt;Stu Clott, a developer in San Diego, uses DeepSeek for writing, research, and coding tasks. He does not see the need for a realigned model, he told &lt;em&gt;Rest of World&lt;/em&gt;.&lt;br&gt;&lt;br&gt;“I have not had a single situation where censorship got in my way,” he said.&lt;/p&gt;</content>
 </entry>
 </feed>
