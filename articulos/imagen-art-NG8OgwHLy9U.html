@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Even G2: así integran Grok Bot y Muse en unas gafas sin cámara y permiten crear apps propias con Claude — Frame &amp; Prompt</title>
+  <meta name="description" content="Las Even G2 demuestran que unas gafas inteligentes sin cámara pueden ser herramientas de productividad serias: su pantalla HUD, el anillo R1 y la integración de agentes como Grok Bot y Muse permiten consultar datos, transcribir conversaciones y hasta crear aplicaciones personalizadas con Claude. El ">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Even G2: así integran Grok Bot y Muse en unas gafas sin cámara y permiten crear apps propias con Claude">
+  <meta property="og:description" content="Las Even G2 demuestran que unas gafas inteligentes sin cámara pueden ser herramientas de productividad serias: su pantalla HUD, el anillo R1 y la integración de agentes como Grok Bot y Muse permiten consultar datos, transcribir conversaciones y hasta crear aplicaciones personalizadas con Claude. El ">
+  <meta property="og:image" content="https://i.ytimg.com/vi/NG8OgwHLy9U/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-NG8OgwHLy9U.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Even G2: así integran Grok Bot y Muse en unas gafas sin cámara y permiten crear apps propias con Claude">
+  <meta name="twitter:description" content="Las Even G2 demuestran que unas gafas inteligentes sin cámara pueden ser herramientas de productividad serias: su pantalla HUD, el anillo R1 y la integración de agentes como Grok Bot y Muse permiten consultar datos, transcribir conversaciones y hasta crear aplicaciones personalizadas con Claude. El ">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/NG8OgwHLy9U/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-NG8OgwHLy9U.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Even G2: así integran Grok Bot y Muse en unas gafas sin cámara y permiten crear apps propias con Claude</h1>
+        <div class="metadata">
+          <span>Por <strong>Paul J Lipsky</strong></span>
+          <time datetime='2026-12-08T17:06:27.503089-05:00'>2026-12-08</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/NG8OgwHLy9U" title="Even G2: así integran Grok Bot y Muse en unas gafas sin cámara y permiten crear apps propias con Claude" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=NG8OgwHLy9U" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Las Even G2 demuestran que unas gafas inteligentes sin cámara pueden ser herramientas de productividad serias: su pantalla HUD, el anillo R1 y la integración de agentes como Grok Bot y Muse permiten consultar datos, transcribir conversaciones y hasta crear aplicaciones personalizadas con Claude. El veredicto es positivo por comodidad, privacidad y versatilidad, aunque dependen del teléfono y de un servidor siempre encendido para las apps propias.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Paul J Lipsky</strong>: <a href="https://www.youtube.com/watch?v=NG8OgwHLy9U" target="_blank" rel="noopener">How I Control Grok Bot and Muse From My AI Glasses (Even G2 Smart Display Glasses)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Unas gafas que priorizan la información discreta sobre la captura visual</h3>
+<p>Las Even G2 de Even Realities apuestan por una filosofía distinta a la de otras gafas inteligentes: en lugar de incorporar cámara para capturar el entorno, despliegan una pantalla HUD en cada lente que muestra texto e iconos en verde. Con solo <strong>36 gramos de peso</strong>, están diseñadas para llevarse durante horas sin fatiga visual ni molestias, algo que el autor comprobó tras <strong>ocho horas seguidas trabajando frente al ordenador</strong>. La ausencia de cámara no es un defecto menor: limita funciones de IA visual, pero refuerza la privacidad y evita la distracción de sacar el teléfono.</p>
+<p>El control se articula mediante el <strong>anillo R1</strong>, un touchpad que permite navegar por los menús con gestos discretos: un toque selecciona, doble toque retrocede, deslizar desplaza y mantener pulsado activa el asistente. El anillo no es imprescindible, pero mejora notablemente la experiencia y añade monitorización de ritmo cardíaco y sueño. Su batería dura aproximadamente <strong>cuatro días</strong>, mientras que las gafas alcanzan <strong>hasta dos días</strong> de uso y su estuche de carga proporciona siete recargas completas adicionales. Las lentes admiten prescripciones de <strong>-12 a +12 dioptrías</strong>, lo que las hace aptas para la mayoría de usuarios.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Even AI 2.0: consultas rápidas sin sacar el teléfono</h3>
+<p>El asistente integrado, <strong>Even AI 2.0</strong>, se activa manteniendo pulsado el anillo R1 o pronunciando «Hey Even». A partir de ahí, el usuario formula una pregunta en voz alta y la respuesta aparece en el HUD. En la prueba realizada, el autor preguntó por el precio de las acciones de Tesla y recibió la respuesta al instante, lo que ilustra su utilidad para consultas rápidas sin interrumpir una conversación o una tarea. Más allá de las preguntas, Even AI permite ajustar el brillo de las gafas o borrar notificaciones mediante comandos de voz, lo que reduce la dependencia del teléfono.</p>
+<p>La verdadera potencia llega con la integración de agentes externos. El usuario puede configurar <strong>Grok Bot</strong> o <strong>Muse</strong> como agente predeterminado en la app de Even Realities. A partir de ese momento, es posible enviar mensajes y recibir respuestas directamente en las gafas. En el caso de Grok Bot, el autor lo utilizó para recibir notificaciones de correo, redactar respuestas, enviar correos y hacer brainstorming para una app de Mac. Muse ofrece una experiencia similar para interacción por voz y texto. Ambos agentes convierten las gafas en un terminal de productividad que evita la distracción del móvil.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Conversate, base de conocimiento y asistencia en tiempo real</h3>
+<p>La función <strong>Conversate</strong> transcribe conversaciones en vivo y genera resúmenes. El autor la considera útil, pero subraya la necesidad de pedir permiso antes de usarla. Dentro de Conversate, las <strong>AI cues</strong> proporcionan información contextual durante la charla, mientras que las <strong>prep notes</strong> permiten cargar notas previas para mejorar las sugerencias. En la prueba, el autor sintió que estas funciones lo hacían parecer más preparado. Además, el <strong>modo Plus</strong> de Conversate ofrece mejores AI cues y resúmenes, aunque comparte una asignación mensual limitada con la base de conocimiento.</p>
+<p>La <strong>base de conocimiento</strong> permite subir documentos y conversaciones para que Even AI responda preguntas sobre los propios datos. El autor subió información de viaje y luego preguntó detalles como el número de vuelo; el sistema funcionó bien, pero requiere conexión a la nube y tiene un límite mensual. En el ámbito de la movilidad, <strong>Navigate</strong> ofrece direcciones de caminata y ciclismo en el HUD, y <strong>Translate</strong> proporciona subtítulos en tiempo real en más de <strong>35 idiomas</strong>, lo que resulta especialmente útil para viajar.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Crear una app propia en Even Hub con Claude y un servidor siempre encendido</h3>
+<p>Even Hub es la plataforma de aplicaciones de las gafas, donde la comunidad publica apps y los usuarios pueden crear las suyas. El autor, sin ser especialmente técnico, utilizó <strong>Claude</strong> para desarrollar una aplicación personalizada que muestra conversaciones con múltiples bots y permite enviar mensajes desde las gafas. El proceso consistió en describir la funcionalidad deseada a Claude y seguir sus instrucciones paso a paso. Claude generó el código y guió la configuración de un <strong>relé en un Mac Mini siempre encendido</strong>, que actúa como intermediario entre las gafas y los bots.</p>
+<p>El requisito del servidor permanente es la principal limitación de esta solución, pero el autor la encontró fácil de implementar y logró chatear con varios bots desde las gafas. Esta capacidad de extensión convierte a las Even G2 en una plataforma versátil, más allá de las funciones preinstaladas. La combinación de agentes externos, apps propias y un HUD discreto permite adaptar las gafas a flujos de trabajo específicos, algo que pocas gafas inteligentes ofrecen hoy.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Precios, accesorios y veredicto final</h3>
+<p>El precio de las Even G2 no se especifica directamente, pero se mencionan descuentos de hasta <strong>120 dólares</strong> en accesorios al comprar las gafas. El anillo R1 tiene un precio de lanzamiento de <strong>249 dólares</strong>, rebajado a <strong>179 dólares</strong> con la compra de las Even G2. Los accesorios Clip &amp; Pouch, originalmente a <strong>99 dólares</strong>, se ofrecen por <strong>49 dólares</strong> con la compra de las gafas. Durante el Black Friday, la oferta permite ahorrar hasta 120 dólares en accesorios al adquirir las Even G2.</p>
+<p>El veredicto general es positivo: las gafas son cómodas, ligeras y útiles para productividad y privacidad. La integración con agentes IA y la posibilidad de crear apps las hacen muy versátiles. Sin embargo, presentan limitaciones: dependen del teléfono, la pantalla es solo texto verde y gráficos simples, no tienen cámara (lo que limita la IA visual) y el anillo, aunque recomendable, es un extra. Para quienes buscan un asistente discreto y extensible, las Even G2 representan una opción sólida y bien pensada.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Activación de Even AI 2.0: mantener pulsado el anillo R1 o decir «Hey Even» y formular la pregunta en voz alta.</li>
+<li>Gestos del anillo R1: un toque selecciona, doble toque retrocede, deslizar desplaza y mantener pulsado activa el asistente.</li>
+<li>Para crear una app en Even Hub con Claude se necesita un servidor siempre encendido (por ejemplo, un Mac Mini) que actúe como relé.</li>
+<li>La base de conocimiento y el modo Plus de Conversate comparten una asignación mensual limitada y requieren procesamiento en la nube.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://evenrealities.bio/rew" target="_blank" rel="noopener"><strong>Even G2</strong></a> — Gafas inteligentes con pantalla HUD en cada lente, micrófonos, sin cámara ni altavoz; permiten visualizar notificaciones, respuestas de IA, direcciones y traducciones.</li>
+<li><a href="https://evenrealities.bio/rew" target="_blank" rel="noopener"><strong>Even R1 Ring</strong></a> — Anillo controlador con touchpad para navegar por los menús de las gafas de forma discreta; también monitoriza ritmo cardíaco y sueño.</li>
+<li><strong>Grok Bot</strong> — Agente de IA integrable en las gafas para enviar mensajes, recibir respuestas y ejecutar tareas como redactar correos o brainstorming.</li>
+<li><strong>Muse</strong> — Agente de IA similar a Grok Bot, integrable en las gafas para interacción por voz y texto.</li>
+<li><strong>Claude</strong> — Modelo de IA usado para generar código de una app personalizada para Even Hub que permite chatear con múltiples bots desde las gafas.</li>
+<li><strong>Even Hub</strong> — Plataforma de apps para las gafas Even G2 donde la comunidad publica aplicaciones y los usuarios pueden crear las suyas propias.</li>
+<li><strong>Even AI 2.0</strong> — Asistente integrado que responde preguntas, ajusta brillo, borra notificaciones y puede conectarse a agentes externos.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-NG8OgwHLy9U.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

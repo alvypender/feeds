@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nano Banana 3 llega a Gemini con edición por elementos y supera en detalle a Nano Banana Pro y 2.1 en pruebas ciegas — Frame &amp; Prompt</title>
+  <meta name="description" content="Google lanza Nano Banana 3, su modelo de imagen más avanzado, disponible desde hoy en Gemini, AI Studio y la API al mismo precio que Nano Banana 2.1. En pruebas ciegas, el nuevo modelo se impone por su nivel de detalle en texturas y realismo, y su edición por elementos permite modificar partes concr">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Nano Banana 3 llega a Gemini con edición por elementos y supera en detalle a Nano Banana Pro y 2.1 en pruebas ciegas">
+  <meta property="og:description" content="Google lanza Nano Banana 3, su modelo de imagen más avanzado, disponible desde hoy en Gemini, AI Studio y la API al mismo precio que Nano Banana 2.1. En pruebas ciegas, el nuevo modelo se impone por su nivel de detalle en texturas y realismo, y su edición por elementos permite modificar partes concr">
+  <meta property="og:image" content="https://i.ytimg.com/vi/DJL4sFZQNUg/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-DJL4sFZQNUg.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nano Banana 3 llega a Gemini con edición por elementos y supera en detalle a Nano Banana Pro y 2.1 en pruebas ciegas">
+  <meta name="twitter:description" content="Google lanza Nano Banana 3, su modelo de imagen más avanzado, disponible desde hoy en Gemini, AI Studio y la API al mismo precio que Nano Banana 2.1. En pruebas ciegas, el nuevo modelo se impone por su nivel de detalle en texturas y realismo, y su edición por elementos permite modificar partes concr">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/DJL4sFZQNUg/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-DJL4sFZQNUg.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Nano Banana 3 llega a Gemini con edición por elementos y supera en detalle a Nano Banana Pro y 2.1 en pruebas ciegas</h1>
+        <div class="metadata">
+          <span>Por <strong>Paul J Lipsky</strong></span>
+          <time datetime='2026-12-08T17:06:37.503089-05:00'>2026-12-08</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/DJL4sFZQNUg" title="Nano Banana 3 llega a Gemini con edición por elementos y supera en detalle a Nano Banana Pro y 2.1 en pruebas ciegas" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=DJL4sFZQNUg" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Google lanza Nano Banana 3, su modelo de imagen más avanzado, disponible desde hoy en Gemini, AI Studio y la API al mismo precio que Nano Banana 2.1. En pruebas ciegas, el nuevo modelo se impone por su nivel de detalle en texturas y realismo, y su edición por elementos permite modificar partes concretas de una imagen sin alterar rostros ni el resto de la escena. La nueva interfaz de Gemini añade plantillas de estilo y herramientas de selección que simplifican el flujo creativo.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Paul J Lipsky</strong>: <a href="https://www.youtube.com/watch?v=DJL4sFZQNUg" target="_blank" rel="noopener">Nano Banana 3 Is Here (Fully Tested)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Un lanzamiento silencioso pero contundente</h3>
+<p>Google ha liberado Nano Banana 3 sin grandes anuncios, pero con una disponibilidad inmediata que abarca tres frentes: la aplicación Gemini, Google AI Studio y la Gemini API. El movimiento es estratégico: el modelo llega al mismo precio que Nano Banana 2.1 en la API, lo que elimina la barrera económica para los desarrolladores que ya integraban la versión anterior. La noticia, sin embargo, no está en el precio sino en el salto cualitativo que el modelo demuestra en pruebas comparativas ciegas.</p>
+<p>El creador de contenido Paul J Lipsky, especializado en herramientas de IA generativa, ha sido uno de los primeros en probar el modelo a fondo. Su veredicto es claro: <strong>Nano Banana 3 se convierte en su nuevo modelo favorito para generación de imágenes</strong>, superando a Nano Banana Pro y a Nano Banana 2.1 en la mayoría de las categorías evaluadas. La metodología no fue una simple impresión subjetiva: construyó un sitio web con <em>Anti-Gravity</em> que presentaba imágenes generadas por los tres modelos sin etiquetas, y él mismo intentó identificar cuál correspondía a cada versión.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La nueva interfaz de Gemini: plantillas y edición quirúrgica</h3>
+<p>La experiencia de usuario en Gemini ha cambiado sustancialmente. Al pulsar en <strong>Create Image</strong>, el usuario se encuentra con una galería de plantillas de estilo predefinidas que aceleran la generación: <em>Bloom</em>, <em>Light Patterns</em>, <em>Mini Me</em>, <em>Direct Flash</em>, <em>Groovy Street Style Poster</em> y <em>Punk Comics</em>, entre otras. Estas plantillas no son meros filtros, sino configuraciones de estilo que orientan al modelo hacia estéticas concretas sin necesidad de escribir prompts complejos.</p>
+<p>Pero la verdadera revolución está en la edición por elementos. Al subir una imagen, el usuario puede hacer clic en <strong>Select</strong> y el modelo escanea y descompone la escena en elementos individuales: personas, objetos, fondos. A partir de ahí, se selecciona un elemento y se edita su descripción para cambiarlo sin afectar al resto. Por ejemplo, se puede modificar el color de un suéter y el resto de la imagen —incluidos los rostros— permanece intacto. Esta consistencia es notablemente superior a la de versiones anteriores, donde un cambio tendía a propagarse de forma impredecible.</p>
+<p>El flujo se completa con herramientas adicionales: la posibilidad de <strong>añadir nuevos elementos</strong> simplemente describiéndolos (por ejemplo, «un perro pequeño y lindo») sin necesidad de usar el verbo «añadir»; la herramienta de <strong>cambio de ángulo</strong>, que permite subir una imagen y solicitar una perspectiva alta o baja con resultados fotorrealistas; el <strong>selector de color</strong> para modificar tonalidades específicas; la herramienta de <strong>borrado</strong> para eliminar objetos no deseados; y la función <strong>Restyle</strong> para aplicar estilos artísticos predefinidos a imágenes existentes. En conjunto, Gemini deja de ser un simple generador y se acerca a un editor visual asistido por IA.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La prueba ciega: categorías, prompts y resultados</h3>
+<p>Para evaluar el modelo sin sesgos, Lipsky diseñó una prueba ciega con imágenes generadas por los tres modelos a través de la API. Las categorías cubrieron escenas complejas, arquitectura, infografías, retratos y showcases de fortalezas. En escenas, los prompts incluyeron un <em>mercado nocturno en Tokio</em> y una <em>cocina desordenada</em>; en arquitectura, un <em>diorama de estudio en un árbol</em>; en infografías, una <em>máquina de espresso</em>; en retratos, un <em>pescador portugués de 17 años en un muelle de madera</em> y <em>amigos en una cena en una azotea</em>; y en showcases, una <em>cámara vintage explotada</em>.</p>
+<p>El resultado fue consistente: en la mayoría de las pruebas, el autor identificó correctamente a Nano Banana 3 por su <strong>mayor nivel de detalle y nitidez</strong>. Las texturas de hierba, piedra, agua y coral mostraron una riqueza que sus predecesores no alcanzaban. En los retratos, el nuevo modelo generó detalles más nítidos, aunque en algunas tomas ese exceso de detalle fue percibido como menos natural que el resultado de Nano Banana Pro, que produjo imágenes más orgánicas. Esta es la única categoría donde el veredicto se matiza: <em>Nano Banana 3 no siempre gana en naturalidad, pero sí en definición</em>.</p>
+<p>La conclusión del experimento es que Nano Banana 3 representa un paso adelante en calidad de imagen, especialmente en detalles finos y texturas, y se convierte en la opción preferente para escenas complejas. La prueba también reveló que la primera salida no siempre es perfecta: el consejo práctico es <strong>generar dos o tres imágenes por prompt</strong> y seleccionar la mejor, una práctica que Lipsky recomienda independientemente del modelo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Edición selectiva: el factor diferencial frente a la competencia</h3>
+<p>Más allá de la calidad bruta de generación, Nano Banana 3 destaca en la edición selectiva. Al cambiar un solo elemento —por ejemplo, el color de un suéter—, el resto de la imagen permanece inalterado, incluidos los rostros y otros objetos. Esta capacidad de mantener la consistencia es crucial para flujos de trabajo profesionales, donde un cambio no deseado en una cara o en un fondo puede arruinar una composición.</p>
+<p>La comparación con Nano Banana Pro y 2.1 en este aspecto es favorable al nuevo modelo, que reduce las «fugas» de edición. El usuario puede seleccionar un elemento, modificar su descripción y confiar en que el resto de la escena se conservará. Esta precisión, combinada con las herramientas de cambio de ángulo y restyle, convierte a Gemini en una plataforma de edición cada vez más completa, aunque la interfaz aún requiere cierta curva de aprendizaje para aprovechar todas las funciones.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Precio, disponibilidad y veredicto final</h3>
+<p>Nano Banana 3 está disponible desde hoy en Gemini, Google AI Studio y la Gemini API. El dato económico es relevante: <strong>se lanza al mismo precio que Nano Banana 2.1 en la API</strong>, lo que significa que los desarrolladores no tendrán que asumir un coste adicional para acceder a la mejora. Esta política de precios sugiere que Google busca una adopción rápida y masiva del modelo, compitiendo directamente con otras APIs de generación de imágenes.</p>
+<p>El veredicto de Lipsky es que Nano Banana 3 es su nuevo modelo favorito para generación de imágenes. La balanza se inclina por su nivel de detalle en texturas y su capacidad de edición selectiva, aunque reconoce que en retratos Nano Banana Pro puede ofrecer resultados más naturales en algunas tomas. Para quienes trabajan con escenas complejas, arquitectura o infografías, el salto cualitativo es evidente. La recomendación práctica es probar el modelo en AI Studio, experimentar con las plantillas de estilo y, sobre todo, generar varias iteraciones por prompt para maximizar la calidad del resultado final.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Nano Banana 3 se lanza al mismo precio que Nano Banana 2.1 en la Gemini API.</li>
+<li>Para editar por elementos: sube la imagen, pulsa &#x27;Select&#x27;, elige el elemento y modifica su descripción; el resto de la imagen se conserva.</li>
+<li>Genera 2 o 3 imágenes por prompt: la primera salida no siempre es la mejor.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Nano Banana 3</strong> — Modelo de generación y edición de imágenes de Google, disponible en Gemini, AI Studio y API.</li>
+<li><strong>Gemini</strong> — Aplicación de Google con nueva interfaz de creación de imágenes, plantillas y edición por elementos.</li>
+<li><strong>Google AI Studio</strong> — Plataforma para probar y desarrollar con modelos de Google, incluido Nano Banana 3 vía API.</li>
+<li><strong>Gemini API</strong> — Interfaz de programación para acceder a Nano Banana 3 y otros modelos de Gemini.</li>
+<li><strong>Anti-Gravity</strong> — Herramienta usada por el autor para construir el sitio web de la prueba ciega comparativa.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-DJL4sFZQNUg.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
