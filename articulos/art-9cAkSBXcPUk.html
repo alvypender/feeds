@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qwen 4 35B-A3B: el modelo open source con licencia Apache 2.0 que corre en 24 GB de VRAM y compite con gigantes 3-4 veces más grandes — Frame &amp; Prompt</title>
+  <meta name="description" content="Qwen 4 35B-A3B es un modelo de mezcla de expertos de 35 mil millones de parámetros que, gracias a su innovador &#x27;Engram Embedding&#x27; y al offload a disco, cabe en GPUs de 24 GB e incluso en un MacBook Air de 32 GB. Compite con sistemas open weight 3-4 veces más grandes, destaca en codificación y diseño">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Qwen 4 35B-A3B: el modelo open source con licencia Apache 2.0 que corre en 24 GB de VRAM y compite con gigantes 3-4 veces más grandes">
+  <meta property="og:description" content="Qwen 4 35B-A3B es un modelo de mezcla de expertos de 35 mil millones de parámetros que, gracias a su innovador &#x27;Engram Embedding&#x27; y al offload a disco, cabe en GPUs de 24 GB e incluso en un MacBook Air de 32 GB. Compite con sistemas open weight 3-4 veces más grandes, destaca en codificación y diseño">
+  <meta property="og:image" content="https://i.ytimg.com/vi/9cAkSBXcPUk/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-9cAkSBXcPUk.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Qwen 4 35B-A3B: el modelo open source con licencia Apache 2.0 que corre en 24 GB de VRAM y compite con gigantes 3-4 veces más grandes">
+  <meta name="twitter:description" content="Qwen 4 35B-A3B es un modelo de mezcla de expertos de 35 mil millones de parámetros que, gracias a su innovador &#x27;Engram Embedding&#x27; y al offload a disco, cabe en GPUs de 24 GB e incluso en un MacBook Air de 32 GB. Compite con sistemas open weight 3-4 veces más grandes, destaca en codificación y diseño">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/9cAkSBXcPUk/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-9cAkSBXcPUk.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Qwen 4 35B-A3B: el modelo open source con licencia Apache 2.0 que corre en 24 GB de VRAM y compite con gigantes 3-4 veces más grandes</h1>
+        <div class="metadata">
+          <span>Por <strong>Two Minute Papers</strong></span>
+          <time datetime='2026-12-08T17:04:13.051724-05:00'>2026-12-08</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/9cAkSBXcPUk" title="Qwen 4 35B-A3B: el modelo open source con licencia Apache 2.0 que corre en 24 GB de VRAM y compite con gigantes 3-4 veces más grandes" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=9cAkSBXcPUk" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Qwen 4 35B-A3B es un modelo de mezcla de expertos de 35 mil millones de parámetros que, gracias a su innovador &#x27;Engram Embedding&#x27; y al offload a disco, cabe en GPUs de 24 GB e incluso en un MacBook Air de 32 GB. Compite con sistemas open weight 3-4 veces más grandes, destaca en codificación y diseño web, y muestra baja alucinación, pero no es un modelo de frontera: en pruebas complejas como la simulación OGC queda lejos de Gemini Hydrogen. Su licencia Apache 2.0 y su gratuidad lo convierten en una opción imbatible en relación calidad-precio para uso comercial y fine-tuning.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Two Minute Papers</strong>: <a href="https://www.youtube.com/watch?v=9cAkSBXcPUk" target="_blank" rel="noopener">This Free AI Just Made AI Subscriptions Look Ridiculous</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Un gigante que cabe en tu bolsillo: la arquitectura que rompe el molde</h3>
+<p>El lanzamiento de <strong>Qwen 4 35B-A3B</strong> ha sacudido el ecosistema de modelos abiertos. Se trata de un modelo de lenguaje de <strong>35 mil millones de parámetros</strong> que utiliza una arquitectura de <strong>mezcla de expertos (MoE)</strong>, lo que le permite activar solo una fracción de sus parámetros en cada inferencia y reducir así el coste computacional. Pero su verdadera innovación es el <strong>&#x27;Engram Embedding&#x27;</strong>, una tabla de búsqueda masiva que memoriza frases comunes y libera a las capas expertas de tener que aprenderlas, optimizando el uso de memoria.</p>
+<p>Gracias a esta técnica y a la posibilidad de hacer <strong>offload del Engram Embedding al disco</strong>, el modelo puede ejecutarse en <strong>GPUs de 24 GB de VRAM</strong>, un hardware relativamente asequible. Incluso se ha demostrado que funciona en un <strong>MacBook Air con 32 GB de memoria unificada</strong>, lo que democratiza el acceso a un modelo de gran tamaño sin necesidad de invertir en costosos clústeres. Esta eficiencia es la que le permite competir con sistemas open weight <strong>3-4 veces más grandes</strong>, según las pruebas comparativas.</p>
+<p>El modelo se distribuye bajo <strong>licencia Apache 2.0</strong>, una de las más permisivas del mercado, lo que autoriza su uso comercial, fine-tuning y distribución de versiones derivadas sin restricciones. Esto lo convierte en una alternativa atractiva frente a suscripciones de pago y modelos propietarios, ya que no hay cuotas por tokens ni costes recurrentes.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Rendimiento en codificación y diseño web: donde Qwen 4 brilla</h3>
+<p>Las pruebas realizadas por el autor de Two Minute Papers y por la comunidad coinciden en que Qwen 4 35B-A3B destaca en tareas de <strong>codificación y generación de código</strong>. En un experimento, el modelo resolvió con éxito un <strong>diseño web curvo complicado</strong>, un desafío que suele requerir modelos de mayor tamaño. También se mostró competente en la creación de pequeños videojuegos y visualizaciones, lo que lo posiciona como una herramienta valiosa para desarrolladores que buscan un asistente local sin depender de la nube.</p>
+<p>En cuanto a la <strong>tasa de alucinación</strong>, una prueba independiente lo situó entre los mejores, mostrando una baja tendencia a inventar información. Este es un punto crítico para aplicaciones profesionales, donde la fiabilidad es primordial. Sin embargo, el modelo tiene una limitación: tiende a <strong>&#x27;sobrepensar&#x27; (overthink)</strong> en algunas tareas, generando respuestas más largas de lo necesario o divagando. Los usuarios pueden mitigar esto ajustando la configuración de generación, por ejemplo, reduciendo la temperatura o limitando la longitud máxima de los tokens.</p>
+<p>A pesar de sus fortalezas, Qwen 4 no es un modelo de frontera. Al reproducir el legendario <strong>paper de simulación OGC</strong>, el modelo hizo un intento formidable pero no el mejor; comparado con <strong>Gemini Hydrogen</strong>, la diferencia fue enorme. Esto indica que, si bien es excelente en su categoría, no debe esperarse inteligencia de vanguardia para tareas de razonamiento complejo o investigación avanzada.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Cómo probarlo sin arruinarte: estrategias prácticas y costes</h3>
+<p>Antes de invertir en hardware costoso, la recomendación es <strong>probar Qwen 4 en la nube</strong> con un proveedor por unos pocos dólares. Servicios como <strong>Lambda GPU Cloud</strong> permiten alquilar GPUs NVIDIA para ejecutar el modelo de forma rápida y confiable, evaluar su comportamiento en tus tareas específicas y decidir si vale la pena adquirir una GPU de 24 GB o un equipo con memoria unificada. Esta aproximación evita gastos innecesarios y permite experimentar con el fine-tuning.</p>
+<p>Para quienes opten por hardware local, una <strong>GPU con 24 GB de VRAM</strong> es suficiente gracias al offload del Engram Embedding al disco. Alternativamente, un <strong>MacBook Air con 32 GB de memoria unificada</strong> ofrece un rendimiento aceptable, aunque inferior al de una GPU dedicada. El modelo es gratuito y de código abierto, por lo que no hay suscripciones ni cuotas de tokens; el único coste es el hardware o el alquiler de GPUs.</p>
+<p>La licencia Apache 2.0 permite usar Qwen 4 comercialmente, hacer fine-tuning y distribuir versiones propias sin restricciones. Esto lo hace ideal para empresas que quieran integrar un modelo de lenguaje en sus productos sin depender de terceros. Sin embargo, es importante ser consciente de sus limitaciones: no es un modelo de frontera y puede requerir ajustes en la configuración de generación para evitar el overthinking.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Veredicto: un campeón de la relación calidad-precio con techo claro</h3>
+<p>Qwen 4 35B-A3B se consolida como el <strong>mejor modelo en su categoría</strong> (alrededor de 35B parámetros) y compite dignamente con sistemas open weight 3-4 veces más grandes. Su combinación de eficiencia, licencia permisiva y bajo coste lo convierte en una opción imbatible para desarrolladores, investigadores y empresas que buscan un modelo local potente sin sacrificar el presupuesto. No obstante, no debe esperarse inteligencia de frontera: en tareas de razonamiento complejo o simulación avanzada, modelos como Gemini Hydrogen siguen marcando la diferencia.</p>
+<p>La advertencia final es clara: <strong>no compres hardware precipitadamente</strong>. Prueba primero el modelo en la nube, evalúa su rendimiento en tus casos de uso y luego decide. Con un coste de unos pocos dólares, puedes evitar una inversión equivocada y descubrir si Qwen 4 es la herramienta que necesitas. En un ecosistema donde las suscripciones de IA se acumulan, este modelo gratuito y capaz hace que esas suscripciones parezcan ridículas para muchas aplicaciones prácticas.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Qwen 4 35B-A3B: 35B parámetros MoE, licencia Apache 2.0, gratuito para uso comercial y fine-tuning.</li>
+<li>Requiere 24 GB de VRAM con offload del Engram Embedding al disco; también corre en MacBook Air de 32 GB.</li>
+<li>Tiende a &#x27;sobrepensar&#x27;: ajusta temperatura y max_tokens para respuestas más concisas.</li>
+<li>Pruébalo en la nube (ej. Lambda) por pocos dólares antes de comprar hardware.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener"><strong>Qwen4-35B-A3B</strong></a> — Modelo de lenguaje open source de 35B parámetros (MoE) para codificación y tareas generales.</li>
+<li><a href="https://lambda.com/papers" target="_blank" rel="noopener"><strong>Lambda GPU Cloud</strong></a> — Servicio de alquiler de GPUs NVIDIA para ejecutar y ajustar modelos de IA.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-9cAkSBXcPUk.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

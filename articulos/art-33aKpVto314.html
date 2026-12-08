@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude construye escenas de Blender con cajas de colores y Seedance 2.5 las convierte en video real: previz 3D sin abrir Blender — Frame &amp; Prompt</title>
+  <meta name="description" content="Una sola instrucción de texto basta para que Claude levante una escena de bloques en Blender y anime la cámara sin que el creador abra el programa. Cada personaje se reduce a dos cajas sin brazos, codificadas por color —rojo al frente, verde a los lados, negro en la espalda— para que la IA sepa haci">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Claude construye escenas de Blender con cajas de colores y Seedance 2.5 las convierte en video real: previz 3D sin abrir Blender">
+  <meta property="og:description" content="Una sola instrucción de texto basta para que Claude levante una escena de bloques en Blender y anime la cámara sin que el creador abra el programa. Cada personaje se reduce a dos cajas sin brazos, codificadas por color —rojo al frente, verde a los lados, negro en la espalda— para que la IA sepa haci">
+  <meta property="og:image" content="https://i.ytimg.com/vi/33aKpVto314/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-33aKpVto314.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude construye escenas de Blender con cajas de colores y Seedance 2.5 las convierte en video real: previz 3D sin abrir Blender">
+  <meta name="twitter:description" content="Una sola instrucción de texto basta para que Claude levante una escena de bloques en Blender y anime la cámara sin que el creador abra el programa. Cada personaje se reduce a dos cajas sin brazos, codificadas por color —rojo al frente, verde a los lados, negro en la espalda— para que la IA sepa haci">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/33aKpVto314/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-33aKpVto314.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Claude construye escenas de Blender con cajas de colores y Seedance 2.5 las convierte en video real: previz 3D sin abrir Blender</h1>
+        <div class="metadata">
+          <span>Por <strong>CyberJungle</strong></span>
+          <time datetime='2026-12-08T17:04:03.051724-05:00'>2026-12-08</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/33aKpVto314" title="Claude construye escenas de Blender con cajas de colores y Seedance 2.5 las convierte en video real: previz 3D sin abrir Blender" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=33aKpVto314" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Una sola instrucción de texto basta para que Claude levante una escena de bloques en Blender y anime la cámara sin que el creador abra el programa. Cada personaje se reduce a dos cajas sin brazos, codificadas por color —rojo al frente, verde a los lados, negro en la espalda— para que la IA sepa hacia dónde mira. Ese video de previz entra en Seedance 2.5 como referencia junto a un prompt que asigna cada bloque a su hoja de personaje. El resultado: once escenas en una tarde y una regla de oro, validar con borradores de 24 créditos antes de pagar los 128 de la versión final.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>CyberJungle</strong> (Short): <a href="https://www.youtube.com/shorts/33aKpVto314" target="_blank" rel="noopener">I Plan AI Video Shots With Boxes (Never Open Blender) #shorts</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Previsualización sin abrir Blender: el problema que resuelve el flujo</h3>
+<p>Planificar un plano de video con IA suele chocar con un muro práctico: la herramienta de generación necesita una referencia espacial clara, pero construirla a mano en un motor 3D consume horas que no siempre están disponibles. El flujo que muestra <strong>CyberJungle</strong> ataca justo ese cuello de botella. En lugar de modelar, iluminar y animar una escena completa, se le describe el plano a <strong>Claude</strong> en un único mensaje y el modelo construye automáticamente una escena de bloques en <strong>Blender</strong>, animando la cámara sin que el usuario tenga que abrir la interfaz del programa.</p>
+<p>La clave está en la abstracción: no se busca un render bonito, sino una <em>maqueta legible para una IA de video</em>. Por eso cada personaje se representa con solo dos cajas y sin brazos. Esa simplicidad reduce el ruido visual y hace que el modelo de generación identifique con claridad la posición, el volumen y el movimiento de cada figura dentro del encuadre. El previz deja de ser una pieza de presentación y se convierte en un <strong>lenguaje de instrucciones</strong>.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El código de colores que elimina la ambigüedad de orientación</h3>
+<p>El detalle más ingenioso del método es la codificación cromática de los cuerpos. Cada bloque lleva <strong>rojo en la parte frontal</strong>, <strong>verde en los laterales</strong> y <strong>negro en la espalda</strong>. Con esa convención, la IA de video siempre sabe hacia dónde mira el personaje, incluso cuando el encuadre es cenital o el movimiento de cámara es rápido. Es una solución barata a un problema caro: la desorientación del modelo suele traducirse en personajes que giran al revés o pierden la continuidad entre planos.</p>
+<p>A esa base se suma una <strong>hoja de referencia por personaje</strong>. Los bloques aportan el movimiento y la coreografía; las hojas aportan los rostros y la identidad visual. Esa división de responsabilidades evita pedirle a un solo elemento que resuelva dos cosas a la vez, y permite reutilizar el mismo esqueleto de bloques con distintos repartos de personajes sin rehacer la escena.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">De la maqueta al plano final: Seedance 2.5 y el prompt de reparto</h3>
+<p>El video de bloques renderizado en Blender se introduce en <strong>Seedance 2.5</strong> como <em>video de referencia</em>, acompañado de un prompt que mapea cada bloque con su hoja de personaje correspondiente, lo que el autor llama <strong>cast-map prompt</strong>. Ahí se cierra el círculo: la maqueta dicta la puesta en escena y el mapeo dicta quién es quién. El modelo recibe simultáneamente la geometría del movimiento y la identidad de cada figura, dos capas de información que de otro modo competirían en un mismo texto.</p>
+<p>El flujo completo cabe en menos de un minuto de video, pero su valor está en la iteración. Al separar la previz de la generación final, cualquier ajuste de cámara o bloque se hace sobre la maqueta, no sobre un plano fotorrealista ya pagado. Esa separación es la que hace económicamente viable el método.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La economía de créditos: borrador de 24 antes del final de 128</h3>
+<p>La recomendación práctica más contundente del creador es no lanzar la generación definitiva a ciegas. En Seedance 2.5, un <strong>borrador cuesta 24 créditos</strong> y la <strong>generación final en calidad completa, 128</strong>. La diferencia es de más de cinco veces, y por eso el flujo prescribe validar primero el plano con un borrador barato y pagar la calidad completa solo una vez confirmada la composición, el movimiento y el reparto de personajes.</p>
+<p>El resultado medible respalda la disciplina: <strong>once escenas en una sola tarde</strong>. Esa cifra no sale de generar once planos finales, sino de iterar sobre borradores económicos y reservar el gasto alto para los planos ya validados. Para quien produzca con presupuesto ajustado, la lección es directa: el coste real de un flujo de IA no está en el precio por generación, sino en cuántas generaciones se hacen antes de acertar.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Cómo adoptar el flujo sin fricción</h3>
+<p>El autor publica un <strong>skill file gratuito</strong> que enseña a Claude a construir estas escenas de bloques en Blender de forma automatizada, de modo que no hace falta escribir el script desde cero. Con ese archivo cargado, el punto de entrada es describir el plano completo en un solo mensaje: composición, número de personajes, dirección de la cámara y acción. Claude devuelve la escena montada y animada, lista para renderizar como video de referencia.</p>
+<p>A partir de ahí, el orden importa: renderizar la maqueta, redactar el cast-map prompt vinculando cada bloque a su hoja de personaje, subir ambos a Seedance 2.5, generar el borrador de 24 créditos, corregir lo que falle en la maqueta o en el mapeo y solo entonces lanzar la versión de 128. Es un pipeline de tres herramientas —<strong>Claude</strong>, <strong>Blender</strong> y <strong>Seedance 2.5</strong>— donde cada una hace lo que mejor sabe hacer y ninguna obliga a abrir un programa 3D para empezar.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Código de orientación: rojo = frente, verde = laterales, negro = espalda.</li>
+<li>Regla de gasto: borrador de 24 créditos primero; final de 128 créditos solo tras validar el plano.</li>
+<li>Cada personaje se modela con dos cajas y sin brazos para maximizar la legibilidad ante la IA de video.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Claude</strong> — Genera la escena de bloques en Blender y anima la cámara desde una instrucción en lenguaje natural.</li>
+<li><strong>Blender</strong> — Motor 3D donde se construye la maqueta de bloques y se renderiza el video de referencia.</li>
+<li><strong>Seedance 2.5</strong> — Convierte el video de previz en el plano final usando la maqueta como referencia y el cast-map prompt.</li>
+<li><a href="https://drive.google.com/file/d/1si9RpQKilKPc8KDIo4IwBq7wTThphZk5/view?usp=drivesdk" target="_blank" rel="noopener"><strong>Skill file de previz para Claude</strong></a> — Archivo gratuito que enseña a Claude a construir escenas de bloques en Blender de forma automatizada.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-33aKpVto314.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
