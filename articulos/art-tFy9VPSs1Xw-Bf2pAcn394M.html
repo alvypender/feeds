@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emma AI de Nuance Labs: el avatar conversacional que promete reaccionar en tiempo real y superar a los sistemas encadenados — Frame &amp; Prompt</title>
+  <meta name="description" content="Nuance Labs irrumpe con Emma, un avatar que mantiene videollamadas en el navegador sin registro y que, según la compañía, unifica escucha, generación de voz y animación facial en un solo modelo, logrando un 89% de coincidencia temporal con humanos frente al 35% de Persona Plex. Matt Wolfe lo probó y">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Emma AI de Nuance Labs: el avatar conversacional que promete reaccionar en tiempo real y superar a los sistemas encadenados">
+  <meta property="og:description" content="Nuance Labs irrumpe con Emma, un avatar que mantiene videollamadas en el navegador sin registro y que, según la compañía, unifica escucha, generación de voz y animación facial en un solo modelo, logrando un 89% de coincidencia temporal con humanos frente al 35% de Persona Plex. Matt Wolfe lo probó y">
+  <meta property="og:image" content="https://i.ytimg.com/vi/tFy9VPSs1Xw/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-tFy9VPSs1Xw-Bf2pAcn394M.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Emma AI de Nuance Labs: el avatar conversacional que promete reaccionar en tiempo real y superar a los sistemas encadenados">
+  <meta name="twitter:description" content="Nuance Labs irrumpe con Emma, un avatar que mantiene videollamadas en el navegador sin registro y que, según la compañía, unifica escucha, generación de voz y animación facial en un solo modelo, logrando un 89% de coincidencia temporal con humanos frente al 35% de Persona Plex. Matt Wolfe lo probó y">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/tFy9VPSs1Xw/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-tFy9VPSs1Xw-Bf2pAcn394M.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Emma AI de Nuance Labs: el avatar conversacional que promete reaccionar en tiempo real y superar a los sistemas encadenados</h1>
+        <div class="metadata">
+          <span>Por <strong>Matt Wolfe (mreflow)</strong></span>
+          <time datetime='2026-12-09T17:02:55.978935-05:00'>2026-12-09</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/tFy9VPSs1Xw" title="Emma AI de Nuance Labs: el avatar conversacional que promete reaccionar en tiempo real y superar a los sistemas encadenados" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=tFy9VPSs1Xw" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Nuance Labs irrumpe con Emma, un avatar que mantiene videollamadas en el navegador sin registro y que, según la compañía, unifica escucha, generación de voz y animación facial en un solo modelo, logrando un 89% de coincidencia temporal con humanos frente al 35% de Persona Plex. Matt Wolfe lo probó y quedó sorprendido por su naturalidad, aunque advierte que la métrica es interna. El lanzamiento coincide con un aluvión de avances sigilosos: FLUX 3.1 edita imágenes en 4 segundos, Zeta juega a GTA VI sin entrenamiento específico y Unitree logra un 99.8% de sincronía en robótica.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Matt Wolfe (mreflow)</strong> (Short): <a href="https://www.youtube.com/shorts/tFy9VPSs1Xw" target="_blank" rel="noopener">Honest review of the &quot;most realistic&quot; AI ever...</a> · <strong>Matt Wolfe (mreflow)</strong>: <a href="https://www.youtube.com/watch?v=Bf2pAcn394M" target="_blank" rel="noopener">Sneaky AI Breakthroughs Everybody Missed</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Emma AI: un solo modelo para escuchar, hablar y gesticular</h3>
+<p>La propuesta de Nuance Labs con Emma AI no es solo otro avatar conversacional. Mientras la mayoría de los sistemas encadenan módulos separados para reconocimiento de voz, generación de texto, síntesis de voz y animación facial, la compañía asegura que Emma funciona con <strong>un único modelo que integra todas esas tareas simultáneamente</strong>. Esta arquitectura unificada le permite reaccionar mientras el usuario todavía está hablando, en lugar de esperar a que termine para procesar la respuesta. El resultado, según la empresa, es una interacción mucho más fluida y natural.</p>
+<p>Matt Wolfe probó Emma en su navegador y destacó que <strong>no requiere crear una cuenta ni pagar nada</strong>. La plataforma ofrece dos avatares con personalidades distintas: Emma, aficionada a la comida, y Nora, amante de los animales. En su prueba con Nora, Wolfe mantuvo una videollamada y describió la experiencia como <em>sorprendentemente natural y engaging</em>, con una sensación de estar hablando con una persona real. La comparó con Dessa, a quien consideraba el AI con la voz más humana hasta ahora, y concluyó que Emma añade una cara igualmente realista.</p>
+<p>El dato que Nuance Labs usa para respaldar su afirmación es que su modelo logra un <strong>89% de coincidencia temporal con una persona real</strong>, frente al 35% del siguiente mejor sistema, Persona Plex. Sin embargo, Wolfe advierte que se trata de una <em>métrica interna de la compañía</em>, no de una evaluación independiente. Aun así, su impresión personal fue que la interacción se sentía más realista de lo que esperaba, lo que sugiere que el enfoque unificado tiene ventajas prácticas sobre los sistemas encadenados.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">FLUX 3.1: la edición ultrarrápida que roba protagonismo a la generación</h3>
+<p>En su repaso de avances que pasaron desapercibidos, Matt Wolfe probó el nuevo modelo de imagen <strong>FLUX 3.1 de Black Forest Labs</strong>. La generación tarda entre 4 y 5 segundos, pero lo que realmente le impresionó fue la velocidad de edición: con la herramienta de pincel, puede modificar partes específicas de una imagen en aproximadamente <strong>4 segundos</strong>, frente a los 15-16 segundos que tarda Nano Banana 2.1. Wolfe concluye que <em>la velocidad de edición es lo más valioso</em>, no tanto la generación rápida, porque permite iterar sobre una imagen existente casi en tiempo real.</p>
+<p>El modelo está disponible vía API con un precio de <strong>$0.015 por imagen en modo normal y $0.03 en modo calidad</strong>, y puede generar imágenes en 4K en menos de 15 segundos. Para Wolfe, esta combinación de velocidad y calidad lo convierte en una herramienta útil para flujos de trabajo creativos donde la edición rápida es crucial, aunque no lo probó en profundidad más allá de la demostración.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Simulon Spaces: filmarse dentro de un set 3D generado por IA</h3>
+<p>Otra de las herramientas que Wolfe exploró es <strong>Simulon Spaces</strong>, que convierte una imagen en un set 3D y permite filmarse dentro de él usando el iPhone. El proceso no es en tiempo real: tarda unos minutos en la nube. En su prueba, Wolfe usó una imagen propia y el proceso tardó aproximadamente <strong>28 minutos</strong>. La demo mostró que el entorno 3D se genera y se puede filmar dentro, pero aún tiene glitches. Wolfe concluye que es útil para <em>videos cortos sin locación</em>, aunque el primer video es gratis y luego se consumen créditos que se agotan rápido.</p>
+<p>A pesar de las limitaciones, la herramienta apunta a un futuro donde los creadores puedan generar escenarios virtuales sin necesidad de desplazarse. La calidad aún no es perfecta, pero la velocidad de iteración y la accesibilidad desde un dispositivo móvil la hacen digna de seguir.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Zeta: la IA que aprende a jugar GTA V y luego domina GTA VI sin entrenamiento</h3>
+<p>Wolfe destacó el caso de <strong>Zeta</strong>, una IA entrenada con aproximadamente <strong>4,000 horas de gameplay de GTA V</strong> que luego logró jugar a GTA VI sin entrenamiento adicional. El modelo requiere <strong>8 GPUs de centro de datos</strong> para funcionar, por lo que no se puede descargar aún; solo el código y grabaciones de gameplay están disponibles. Aunque Wolfe no lo probó directamente, la hazaña de transferencia de aprendizaje es notable: sugiere que los modelos pueden generalizar habilidades de un juego a otro con mínima adaptación.</p>
+<p>La implicación es que Zeta no solo memoriza secuencias, sino que desarrolla una comprensión visual y estratégica que se transfiere entre entornos similares. Esto abre la puerta a agentes autónomos capaces de operar en mundos virtuales complejos sin reentrenamiento exhaustivo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">LongCat Video Avatar 1.6: videos de más de 10 minutos sin deriva</h3>
+<p>El avatar de video <strong>LongCat Video Avatar 1.6</strong> de Meituan genera un video de una persona hablando a partir de una foto y un audio. Su principal ventaja es que puede producir <strong>videos de más de 10 minutos sin deriva</strong>, es decir, manteniendo la coherencia visual y el lip sync a lo largo del tiempo. Wolfe vio ejemplos y notó que el lip sync aún no es perfecto, pero en un blind test de Meituan quedó <strong>segundo, detrás de OmniHuman 2.0 pero por delante de HeyGen y Kling</strong>.</p>
+<p>El modelo es open source, pero su licencia es <em>solo para uso académico</em>. Requiere aproximadamente <strong>30 GB de VRAM y dos GPUs</strong> para funcionar, lo que lo hace accesible para investigadores pero no para producción comercial sin acuerdos adicionales. La capacidad de generar videos largos sin degradación es un avance significativo para aplicaciones educativas y de entretenimiento.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Tencent HY3D 3.6 y ABot-World: modelado 3D y mundos generativos</h3>
+<p>Tencent presentó <strong>HY3D 3.6</strong>, un generador de modelos 3D a partir de una imagen que puede producir hasta <strong>2 millones de caras</strong> (cuatro veces el default anterior). Exporta para impresión 3D y motores de juego, y su API cuesta aproximadamente <strong>$1 por modelo</strong>. Wolfe no lo probó, pero destacó su utilidad para personajes y props, no para medidas exactas.</p>
+<p>Por otro lado, <strong>ABot-World</strong> genera mundos 3D navegables con físicas persistentes, como el suelo quemado que permanece tras una explosión. Su demo en navegador requiere un número de teléfono chino, lo que limitó la prueba de Wolfe. La versión pequeña corre a <strong>~20 fps en una RTX 5090</strong>, lo que indica que aún está lejos de ser un producto final, pero la persistencia de efectos es un paso hacia entornos virtuales más realistas.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">VisionPsy2, LightNav 0.5 y Unitree: IA en el móvil y robótica de precisión</h3>
+<p>En el terreno de la eficiencia, <strong>VisionPsy2</strong> es un modelo pequeño de visión que corre en un móvil sin internet, usando poco más de <strong>1 GB de memoria en un Galaxy S26 Plus</strong>. Wolfe no lo probó, pero destacó que en pruebas propias iguala a modelos del doble de tamaño. Está disponible gratis en Hugging Face y GitHub, y es útil para apps de cámara o robots pequeños.</p>
+<p>Para la navegación robótica, <strong>LightNav 0.5</strong> permite a un robot navegar con instrucciones de texto y cámaras, sin mapa detallado, entrenado en <strong>más de 10,000 mundos virtuales generados por código</strong>. Wolfe no lo probó, pero la aproximación promete robots más autónomos en entornos desconocidos.</p>
+<p>Finalmente, <strong>Unitree Embodied Avatar V3</strong> es un robot humanoide que copia movimientos humanos en tiempo real con un <strong>99.8% de sincronía y 80 ms de retraso</strong>. Wolfe vio videos y concluyó que es útil para trabajo remoto y recolección de datos para autonomía. Aunque no hay precio ni fecha de lanzamiento, la precisión mostrada sugiere que la teleoperación está madurando rápidamente.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Emma AI: acceso gratuito en app.nuancelabs.ai, sin registro; dos avatares: Emma (comida) y Nora (animales).</li>
+<li>FLUX 3.1: API a $0.015/imagen normal y $0.03 calidad; edición con pincel en ~4 s.</li>
+<li>LongCat Video Avatar 1.6: licencia solo académica; requiere ~30 GB y dos GPUs; videos de +10 min sin deriva.</li>
+<li>Unitree Embodied Avatar V3: 99.8% de sincronía y 80 ms de retraso en copia de movimientos humanos.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://app.nuancelabs.ai/" target="_blank" rel="noopener"><strong>Emma AI (Nuance Labs)</strong></a> — Avatar conversacional en tiempo real accesible desde el navegador, sin cuenta.</li>
+<li><a href="https://bfl.ai/blog/flux-3-1" target="_blank" rel="noopener"><strong>FLUX 3.1</strong></a> — Modelo de generación y edición de imágenes ultrarrápido de Black Forest Labs.</li>
+<li><strong>Simulon Spaces</strong> — Convierte una imagen en un set 3D y permite filmarse dentro con el iPhone.</li>
+<li><a href="https://openmoss.ai/MOSS-ZETA/" target="_blank" rel="noopener"><strong>Zeta</strong></a> — IA que juega a GTA V y GTA VI mirando la pantalla; entrenada con 4,000 horas de gameplay.</li>
+<li><a href="https://meigen-ai.github.io/LongCat-Video-Avatar-1.6-Page/" target="_blank" rel="noopener"><strong>LongCat Video Avatar 1.6</strong></a> — Genera video de una persona hablando desde foto y audio; +10 min sin deriva.</li>
+<li><a href="https://www.tencent.com/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation/" target="_blank" rel="noopener"><strong>Tencent HY3D 3.6</strong></a> — Generador de modelos 3D desde imagen con hasta 2 millones de caras.</li>
+<li><a href="https://amap-cvlab.github.io/ABot-World/" target="_blank" rel="noopener"><strong>ABot-World</strong></a> — Genera mundos 3D navegables con físicas persistentes; demo en navegador.</li>
+<li><a href="https://research.nvidia.com/labs/sil/projects/m2r/" target="_blank" rel="noopener"><strong>NVIDIA M2R (Mesh to Remember)</strong></a> — Investigación para pintar video realista sobre un modelo 3D con consistencia espacial.</li>
+<li><a href="https://huggingface.co/blog/qvac/visionpsy2-blog" target="_blank" rel="noopener"><strong>VisionPsy2</strong></a> — Modelo pequeño de visión que corre en móvil sin internet; lee imágenes y documentos.</li>
+<li><a href="https://www.lightorigins.com/en/blog/lightnav-0.5" target="_blank" rel="noopener"><strong>LightNav 0.5</strong></a> — Navegación robótica con instrucciones de texto y cámaras, entrenada en +10,000 mundos virtuales.</li>
+<li><a href="https://twitter.com/UnitreeRobotics/status/2126265784045584442" target="_blank" rel="noopener"><strong>Unitree Embodied Avatar V3</strong></a> — Robot humanoide que copia movimientos humanos en tiempo real con 99.8% de sincronía.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-tFy9VPSs1Xw-Bf2pAcn394M.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

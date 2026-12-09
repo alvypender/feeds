@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matt Wolfe prueba FLUX 3.1, Simulon Spaces y avatares IA: los avances que no salieron en las noticias — Frame &amp; Prompt</title>
+  <meta name="description" content="Matt Wolfe recopila en un solo video los avances de IA que pasaron desapercibidos: FLUX 3.1 edita imágenes en 4 segundos, Simulon Spaces inserta personas en sets 3D generados, Zeta aprende a jugar GTA V y luego GTA VI sin reentrenamiento, y los avatares conversacionales de Nuance Labs reaccionan en ">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Matt Wolfe prueba FLUX 3.1, Simulon Spaces y avatares IA: los avances que no salieron en las noticias">
+  <meta property="og:description" content="Matt Wolfe recopila en un solo video los avances de IA que pasaron desapercibidos: FLUX 3.1 edita imágenes en 4 segundos, Simulon Spaces inserta personas en sets 3D generados, Zeta aprende a jugar GTA V y luego GTA VI sin reentrenamiento, y los avatares conversacionales de Nuance Labs reaccionan en ">
+  <meta property="og:image" content="https://i.ytimg.com/vi/Bf2pAcn394M/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-Bf2pAcn394M.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Matt Wolfe prueba FLUX 3.1, Simulon Spaces y avatares IA: los avances que no salieron en las noticias">
+  <meta name="twitter:description" content="Matt Wolfe recopila en un solo video los avances de IA que pasaron desapercibidos: FLUX 3.1 edita imágenes en 4 segundos, Simulon Spaces inserta personas en sets 3D generados, Zeta aprende a jugar GTA V y luego GTA VI sin reentrenamiento, y los avatares conversacionales de Nuance Labs reaccionan en ">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/Bf2pAcn394M/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-Bf2pAcn394M.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Matt Wolfe prueba FLUX 3.1, Simulon Spaces y avatares IA: los avances que no salieron en las noticias</h1>
+        <div class="metadata">
+          <span>Por <strong>Matt Wolfe (mreflow)</strong></span>
+          <time datetime='2026-12-09T17:03:05.978935-05:00'>2026-12-09</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/Bf2pAcn394M" title="Matt Wolfe prueba FLUX 3.1, Simulon Spaces y avatares IA: los avances que no salieron en las noticias" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=Bf2pAcn394M" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Matt Wolfe recopila en un solo video los avances de IA que pasaron desapercibidos: FLUX 3.1 edita imágenes en 4 segundos, Simulon Spaces inserta personas en sets 3D generados, Zeta aprende a jugar GTA V y luego GTA VI sin reentrenamiento, y los avatares conversacionales de Nuance Labs reaccionan en tiempo real. También analiza modelos 3D, robótica y visión móvil. La conclusión: la velocidad de edición y la naturalidad conversacional son los avances más prácticos, mientras que la robótica y los mundos generativos aún están en fase experimental.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Matt Wolfe (mreflow)</strong>: <a href="https://www.youtube.com/watch?v=Bf2pAcn394M" target="_blank" rel="noopener">Sneaky AI Breakthroughs Everybody Missed</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">FLUX 3.1: la edición ultrarrápida que compite con Nano Banana 2.1</h3>
+<p>Black Forest Labs lanzó FLUX 3.1, un modelo de generación y edición de imágenes que prioriza la velocidad. Matt Wolfe lo probó en su flujo de trabajo y encontró que la generación tarda entre 4 y 5 segundos, mientras que la edición con pincel se completa en aproximadamente 4 segundos. Para comparar, Nano Banana 2.1 tarda unos 15-16 segundos en la misma tarea. Esa diferencia de más de 10 segundos por operación se vuelve crítica cuando se trabaja en proyectos con decenas de imágenes.</p>
+<p>El modelo está disponible vía API con un costo de $0.015 por imagen en modo normal y $0.03 en modo calidad. Además, genera imágenes en 4K en menos de 15 segundos. Wolfe concluye que lo más valioso no es la generación rápida desde cero, sino la velocidad de edición: permite modificar partes específicas de una imagen con el pincel en segundos, lo que agiliza la iteración creativa. Para quienes editan imágenes con frecuencia, FLUX 3.1 se posiciona como una herramienta más eficiente que sus competidores.</p>
+<p>El modelo no está exento de limitaciones. Wolfe señala que, aunque la velocidad es sobresaliente, la calidad de la edición depende de la precisión del pincel y de la complejidad de la modificación. Para cambios muy detallados, aún requiere varios intentos. Sin embargo, para ajustes rápidos y correcciones, el ahorro de tiempo es significativo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Simulon Spaces: de una foto a un set 3D para filmarse dentro</h3>
+<p>Simulon Spaces es una herramienta que convierte una imagen en un set 3D y permite filmarse dentro de él con un iPhone. Wolfe la probó con una imagen propia y el proceso tardó aproximadamente 28 minutos en la nube. El primer video es gratis, pero luego se consumen créditos que se agotan rápido. La demo mostró que el entorno 3D se genera y se puede filmar dentro, aunque aún tiene glitches visuales.</p>
+<p>El flujo es sencillo: se sube una imagen, la herramienta la interpreta como un espacio tridimensional y el usuario puede grabarse actuando dentro de ese set. Wolfe destaca que es útil para videos cortos sin locación, especialmente para creadores que necesitan variedad de escenarios sin desplazarse. Sin embargo, el proceso no es en tiempo real: tarda varios minutos en la nube, lo que limita su uso para producciones que requieren inmediatez.</p>
+<p>A pesar de los glitches, la herramienta muestra el potencial de combinar generación 3D con captura de movimiento en un solo flujo. Wolfe concluye que, por ahora, es una solución práctica para videos de bajo presupuesto, pero que aún no reemplaza una locación real para producciones profesionales.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Zeta: la IA que aprende a jugar GTA V y luego GTA VI sin reentrenamiento</h3>
+<p>Zeta es un modelo de IA entrenado con aproximadamente 4,000 horas de gameplay de GTA V. Lo notable es que, sin entrenamiento adicional, logró jugar GTA VI. Wolfe no lo probó directamente, pero destaca que el modelo requiere 8 GPUs de centro de datos para funcionar, lo que lo hace inaccesible para usuarios comunes. Por ahora, solo se ha liberado el código y grabaciones de gameplay, no el modelo en sí.</p>
+<p>La hazaña técnica sugiere que Zeta ha aprendido representaciones generales de los juegos de mundo abierto, lo que le permite transferir habilidades de un título a otro. Wolfe señala que esto es un paso hacia agentes de IA capaces de adaptarse a entornos nuevos sin reentrenamiento. Sin embargo, la barrera de hardware limita su aplicación práctica fuera de laboratorios.</p>
+<p>El caso de Zeta también plantea preguntas sobre la generalización en IA: ¿hasta qué punto un modelo entrenado en un juego puede transferir su conocimiento a otro? Los resultados preliminares son prometedores, pero Wolfe advierte que aún se necesita más investigación para entender los límites de esta capacidad.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Avatares conversacionales: Nuance Labs y LongCat Video Avatar 1.6</h3>
+<p>Nuance Labs ofrece avatares conversacionales por videollamada que reaccionan al rostro del usuario en tiempo real. Wolfe probó una videollamada con Nora, uno de los avatares, y la conversación fue natural y con personalidad. El modelo unificado permite que el avatar reaccione mientras se habla, a diferencia de sistemas encadenados que separan la comprensión del lenguaje de la generación de respuestas. La compañía afirma que su avatar tiene timing humano en el 89% de las veces, frente al 35% del siguiente mejor sistema (Persona Plex). Se puede acceder gratis y sin cuenta en el navegador.</p>
+<p>Por otro lado, LongCat Video Avatar 1.6 genera un video de una persona hablando a partir de una foto y un audio. Wolfe vio ejemplos y destaca que puede generar videos de más de 10 minutos sin deriva, es decir, sin que la calidad se degrade con el tiempo. Sin embargo, el lip sync aún no es perfecto. En un blind test de Meituan, quedó segundo, detrás de OmniHuman 2.0 pero por delante de HeyGen y Kling. El modelo es open source, pero su licencia es solo para uso académico; requiere aproximadamente 30 GB de almacenamiento y dos GPUs para funcionar.</p>
+<p>La comparación entre ambos enfoques es reveladora: Nuance Labs apuesta por la interacción en tiempo real, mientras que LongCat se enfoca en la generación de video de alta duración. Wolfe concluye que ambos representan avances significativos en la naturalidad de los avatares, pero que aún hay margen de mejora en la sincronización labial y en la accesibilidad del hardware.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Modelos 3D y mundos generativos: Tencent HY3D 3.6, ABot-World y NVIDIA M2R</h3>
+<p>Tencent HY3D 3.6 es un generador de modelos 3D a partir de una imagen que puede producir hasta 2 millones de caras, cuatro veces el valor predeterminado anterior. Wolfe no lo probó, pero menciona que exporta para impresión 3D y motores de juego. Es útil para personajes y props, pero no para medidas exactas. La API es de pago, aproximadamente $1 por modelo.</p>
+<p>ABot-World genera mundos 3D navegables con físicas persistentes, como el suelo quemado que permanece tras una explosión. Wolfe no pudo probarlo porque la demo requiere un número de teléfono chino. La versión pequeña corre a unos 20 fps en una RTX 5090, lo que da una idea de los requisitos de hardware. A pesar de la barrera de acceso, el concepto de mundos con efectos persistentes es un avance hacia entornos virtuales más realistas.</p>
+<p>NVIDIA M2R (Mesh to Remember) es una investigación que pinta video realista sobre un modelo 3D y mantiene la consistencia espacial. Wolfe solo revisó el paper, ya que no hay código disponible. La promesa es generar videos que se adapten a una malla 3D subyacente, lo que facilitaría la creación de contenido con coherencia espacial. Sin embargo, al ser solo investigación, aún no es una herramienta práctica.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Visión móvil y robótica: VisionPsy2, LightNav 0.5 y Unitree Embodied Avatar V3</h3>
+<p>VisionPsy2 es un modelo pequeño de visión que corre en un móvil sin internet. Wolfe no lo probó, pero destaca que usa poco más de 1 GB de memoria en un Galaxy S26 Plus y que en pruebas propias iguala a modelos del doble de tamaño. Es útil para apps de cámara o robots pequeños que necesitan leer imágenes, documentos y gráficos sin conexión. Está disponible gratis en Hugging Face y GitHub.</p>
+<p>LightNav 0.5 es un sistema de navegación para robots basado en instrucciones de texto y cámaras, sin necesidad de un mapa detallado. Fue entrenado en más de 10,000 mundos virtuales generados por código. Wolfe no lo probó, pero señala que el robot puede navegar siguiendo órdenes como &#x27;ve a la cocina&#x27; utilizando solo su percepción visual. Esto es un paso hacia robots más autónomos en entornos desconocidos.</p>
+<p>Unitree Embodied Avatar V3 es un robot humanoide que copia movimientos humanos en tiempo real con un traje de sensores. Wolfe vio videos y destaca que logra un 99.8% de sincronía con solo 80 ms de retraso. Tiene modos de movimiento y estándar, y es útil para trabajo remoto y recolección de datos para entrenar autonomía. No se anunció precio ni fecha de lanzamiento. La combinación de estas tres tecnologías muestra que la IA está llegando tanto al bolsillo como al mundo físico.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>FLUX 3.1: edición en ~4 segundos; API cuesta $0.015 por imagen (normal) y $0.03 (calidad).</li>
+<li>Zeta: entrenada con 4,000 horas de GTA V; juega GTA VI sin reentrenamiento; requiere 8 GPUs.</li>
+<li>Nuance Labs: avatar con timing humano en 89% de las veces; gratis y sin cuenta en el navegador.</li>
+<li>LongCat Video Avatar 1.6: videos de más de 10 minutos sin deriva; requiere ~30 GB y dos GPUs; licencia solo académica.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://bfl.ai/blog/flux-3-1" target="_blank" rel="noopener"><strong>FLUX 3.1</strong></a> — Modelo de generación y edición de imágenes ultrarrápido de Black Forest Labs; edita en ~4 segundos.</li>
+<li><strong>Simulon Spaces</strong> — Convierte una imagen en un set 3D y permite filmarse dentro de él con el iPhone.</li>
+<li><strong>Zeta</strong> — IA que juega a GTA V y GTA VI mirando la pantalla y pulsando botones; entrenada con 4,000 horas de gameplay.</li>
+<li><a href="https://app.nuancelabs.ai/" target="_blank" rel="noopener"><strong>Nuance Labs (Emma/Nora)</strong></a> — Avatares conversacionales por videollamada que reaccionan a tu rostro en tiempo real.</li>
+<li><a href="https://meigen-ai.github.io/LongCat-Video-Avatar-1.6-Page/" target="_blank" rel="noopener"><strong>LongCat Video Avatar 1.6</strong></a> — Genera un video de una persona hablando a partir de una foto y un audio; soporta videos de más de 10 minutos.</li>
+<li><a href="https://www.tencent.com/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation/" target="_blank" rel="noopener"><strong>Tencent HY3D 3.6</strong></a> — Generador de modelos 3D a partir de una imagen, con hasta 2 millones de caras; exporta para impresión 3D y motores de juego.</li>
+<li><a href="https://amap-cvlab.github.io/ABot-World/" target="_blank" rel="noopener"><strong>ABot-World</strong></a> — Genera mundos 3D navegables con físicas persistentes; demo en navegador.</li>
+<li><a href="https://research.nvidia.com/labs/sil/projects/m2r/" target="_blank" rel="noopener"><strong>NVIDIA M2R (Mesh to Remember)</strong></a> — Investigación para pintar video realista sobre un modelo 3D y mantener consistencia espacial.</li>
+<li><a href="https://huggingface.co/blog/qvac/visionpsy2-blog" target="_blank" rel="noopener"><strong>VisionPsy2</strong></a> — Modelo pequeño de visión que corre en móvil sin internet; lee imágenes, documentos y gráficos.</li>
+<li><a href="https://www.lightorigins.com/en/blog/lightnav-0.5" target="_blank" rel="noopener"><strong>LightNav 0.5</strong></a> — Sistema de navegación para robots basado en instrucciones de texto y cámaras, entrenado en mundos virtuales.</li>
+<li><a href="https://twitter.com/UnitreeRobotics/status/2126265784045584442" target="_blank" rel="noopener"><strong>Unitree Embodied Avatar V3</strong></a> — Robot humanoide que copia movimientos humanos en tiempo real con traje de sensores.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-Bf2pAcn394M.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

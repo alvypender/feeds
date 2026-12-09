@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cómo crear un cortometraje ultrarrealista con IA y HappyWan: flujo completo, prompts y trucos de dirección — Frame &amp; Prompt</title>
+  <meta name="description" content="Kaye Creates demuestra que un corto de dinosaurios en Nueva York puede parecer rodado en la Gran Manzana sin salir de casa. Con HappyWan en Higgsfield, un puñado de prompts bien construidos y trucos de cámara en mano, logra escenas que engañan al ojo y, de paso, descubre que este modelo es más barat">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Cómo crear un cortometraje ultrarrealista con IA y HappyWan: flujo completo, prompts y trucos de dirección">
+  <meta property="og:description" content="Kaye Creates demuestra que un corto de dinosaurios en Nueva York puede parecer rodado en la Gran Manzana sin salir de casa. Con HappyWan en Higgsfield, un puñado de prompts bien construidos y trucos de cámara en mano, logra escenas que engañan al ojo y, de paso, descubre que este modelo es más barat">
+  <meta property="og:image" content="https://i.ytimg.com/vi/XRfKURAs0nw/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-XRfKURAs0nw.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cómo crear un cortometraje ultrarrealista con IA y HappyWan: flujo completo, prompts y trucos de dirección">
+  <meta name="twitter:description" content="Kaye Creates demuestra que un corto de dinosaurios en Nueva York puede parecer rodado en la Gran Manzana sin salir de casa. Con HappyWan en Higgsfield, un puñado de prompts bien construidos y trucos de cámara en mano, logra escenas que engañan al ojo y, de paso, descubre que este modelo es más barat">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/XRfKURAs0nw/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-XRfKURAs0nw.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Cómo crear un cortometraje ultrarrealista con IA y HappyWan: flujo completo, prompts y trucos de dirección</h1>
+        <div class="metadata">
+          <span>Por <strong>Kaye Creates</strong></span>
+          <time datetime='2026-12-09T17:03:35.978935-05:00'>2026-12-09</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/XRfKURAs0nw" title="Cómo crear un cortometraje ultrarrealista con IA y HappyWan: flujo completo, prompts y trucos de dirección" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=XRfKURAs0nw" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Kaye Creates demuestra que un corto de dinosaurios en Nueva York puede parecer rodado en la Gran Manzana sin salir de casa. Con HappyWan en Higgsfield, un puñado de prompts bien construidos y trucos de cámara en mano, logra escenas que engañan al ojo y, de paso, descubre que este modelo es más barato y versátil que Seedance. Aquí está el desglose completo, desde la creación de assets hasta el montaje final.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Kaye Creates</strong>: <a href="https://www.youtube.com/watch?v=XRfKURAs0nw" target="_blank" rel="noopener">How to Make Ultra-Realistic AI Short Film With HappyWan (Full Breakdown)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El desafío: recrear un viral con otra herramienta</h3>
+<p>Kaye Creates se propuso un experimento ambicioso: volver a crear su cortometraje viral de dinosaurios en Nueva York, que originalmente había realizado con Seedance y acumulado 2.5 millones de visitas en Instagram, pero esta vez utilizando <strong>HappyWan</strong> (también conocido como Wan) dentro de la plataforma <strong>Higgsfield</strong>. El objetivo no era solo comparar resultados estéticos, sino también analizar el costo en créditos y la facilidad de uso. La creadora anticipa que este modelo podría convertirse en su nueva herramienta principal debido a su realismo y economía.</p>
+<p>HappyWan es un modelo de generación de video que permite crear clips de hasta <strong>45 segundos en 1080p con sonido integrado</strong> en una sola generación, una característica que lo distingue de otras alternativas. A lo largo del video, Kaye muestra el proceso completo: desde la generación de imágenes de referencia hasta la edición final en <strong>Premiere Pro</strong> o <strong>CapCut</strong>, pasando por la dirección de escenas con prompts detallados y la corrección de tomas fallidas.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La regla de oro: nunca escribas prompts a mano</h3>
+<p>El primer consejo de la creadora es categórico: <strong>nunca escribir los prompts manualmente</strong>. En su lugar, utiliza <strong>Claude</strong> para generar descripciones detalladas a partir de una idea simple. Este enfoque ahorra tiempo y produce instrucciones más ricas en matices, lo que se traduce en mejores resultados visuales. Claude actúa como un asistente de dirección que traduce la visión creativa en lenguaje técnico para el modelo.</p>
+<p>Para el personaje principal, Kaye genera una <strong>hoja de personaje</strong> (character sheet) con fondo gris plano, que incluye un primer plano del rostro y el cuerpo completo. Este formato evita que el modelo de video se confunda con fondos complejos y garantiza coherencia en las facciones. Para ello emplea <strong>C Dream 5.5</strong>, un modelo de imagen disponible en Higgsfield.</p>
+<p>En el caso de los dinosaurios, en lugar de hojas de personaje, opta por generar una sola foto de cada uno como si fuera un fotógrafo de vida silvestre. Utiliza <strong>ChatGPT Image</strong> en formato 16:9 para obtener siete imágenes individuales, cada una con iluminación y ángulo realistas. Esta técnica facilita que el modelo de video interprete a los dinosaurios como criaturas únicas y no como variaciones de un mismo ser.</p>
+<p>Para las localizaciones, emplea <strong>Soul Cinema</strong>, el modelo de imagen más económico de la plataforma (aproximadamente <strong>0.125 créditos por imagen</strong>). Genera los fondos de Nueva York en formato 4:3 para obtener un look de película antigua, y lo hace con una iluminación consistente en todas las locaciones: misma hora del día, misma atmósfera. Así, al cortar entre escenas, parece un solo día de rodaje. Un detalle crucial: deja el escenario vacío, sin personas ni objetos donde ocurrirá la acción, para que el modelo de video tenga espacio para animar los elementos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Dirección de escenas: prompts que hablan como un equipo de rodaje</h3>
+<p>Cada escena parte de una pregunta cotidiana, como <em>¿qué hace un neoyorquino promedio?</em>, y añade un elemento imposible: un dinosaurio que actúa como animal común, sin que nadie se asuste. Kaye describe la escena al modelo como si se dirigiera a un equipo de rodaje: lugar, acción paso a paso, emociones, tamaño del dinosaurio, posición y movimiento de cámara, y sonido ambiente. Esta minuciosidad es la clave del realismo.</p>
+<p>Un truco recurrente es incluir siempre un <strong>operador de cámara humano</strong> en la descripción, por ejemplo: <em>“un operador agachado en la arena se sorprende, gira la cámara tarde y vuelve a mí”</em>. Esto genera un look de cámara en mano auténtico, con ligeros temblores y encuadres imperfectos. Además, activa el <strong>toggle de sonido</strong> en Higgsfield para obtener efectos diegéticos en cada acción, lo que multiplica la sensación de realismo.</p>
+<p>La creadora comparte varios correctivos específicos. En la escena de la playa, el primer intento falló porque el dinosaurio volador era demasiado grande y volaba directamente hacia su cara; tras corregir el prompt indicando <em>“mantenlo del tamaño de una gaviota grande, haz que pase de izquierda a derecha, tome el hot dog sin tocarme y siga volando sin girar”</em>, el segundo intento funcionó. En la escena del sube y baja, el truco fue indicar explícitamente que la tabla no se moviera: <em>“el sube y baja no se mueve en absoluto, la tabla se dobla bajo el animal y mi extremo nunca baja”</em>, para dar sensación de peso.</p>
+<p>Para la escala, Kaye da referencias dentro del encuadre, como <em>“su cabeza llega al piso 15 de la torre”</em>. También emplea tipos de plano clásicos: primer plano de dos caras con fondo desenfocado, plano sobre el hombro (over the shoulder) y cámara que sigue la acción desde un vehículo en movimiento. Cada movimiento de cámara tiene un propósito narrativo: por ejemplo, una grúa que se eleva para mostrar el atasco.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Ocultar al monstruo: el legado de Jurassic Park</h3>
+<p>Uno de los momentos más ingeniosos es la escena del T. rex en la cabina de fotos. Inspirada en <strong>Jurassic Park</strong>, Kaye muestra primero los efectos del monstruo en el entorno —botas entrando a la cabina, una garra gigante en el pavimento— y luego lo revela parcialmente. Para lograrlo, utiliza dos tomas en una sola generación con un corte duro (hard cut): una desde dentro de la torre y otra desde fuera, asegurando coherencia al haber generado la torre dos veces con la misma iluminación.</p>
+<p>Este enfoque no solo oculta al dinosaurio para generar suspenso, sino que también reduce la carga de renderizado y evita inconsistencias. La creadora recuerda que en la película de 1993 los dinosaurios aparecen solo unos 15 minutos de las 2 horas de metraje, y que antes de la llegada del T. rex se muestra el agua temblando en un vaso. Ese principio de sugerir antes que mostrar sigue vigente en la era de la IA.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Edición y montaje: el ritmo final</h3>
+<p>Con los siete clips generados, Kaye los importa a <strong>Premiere Pro</strong> (aunque menciona <strong>CapCut</strong> como alternativa válida) y los une con una pista de música que actúa como hilo conductor. El montaje se hace al ritmo de la música, cortando en los momentos de mayor energía para mantener la atención del espectador. La edición es sencilla pero efectiva: no hay efectos adicionales, pues el realismo ya está en los clips.</p>
+<p>La creadora destaca que la coherencia de iluminación y composición entre escenas es lo que hace que el conjunto parezca un solo día de rodaje. Por eso, al generar las localizaciones, mantuvo la misma atmósfera y hora del día en todas ellas. Este detalle, sumado a los movimientos de cámara en mano y al sonido diegético, eleva la producción a un nivel cinematográfico.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Costos y comparativa: HappyWan vs. Seedance</h3>
+<p>Uno de los aspectos más relevantes del video es el análisis de costos. HappyWan cuesta <strong>muchos menos créditos que Seedance</strong>, lo que permite realizar más pruebas y correcciones sin que el presupuesto se dispare. Aunque Kaye no revela la cifra total exacta —muestra un contador de créditos en vivo durante la creación de assets e invita a adivinar en los comentarios—, sí deja claro que la diferencia es significativa. Para ponerlo en perspectiva, recuerda que <strong>Jurassic Park (1993) necesitó más de 60 millones de dólares</strong> para poner dinosaurios en pantalla; hoy, con HappyWan, el costo es órdenes de magnitud menor.</p>
+<p>Soul Cinema, el modelo de imagen para localizaciones, es el más económico de la plataforma con 0.125 créditos por imagen, lo que permite generar múltiples fondos sin preocupación. En conjunto, la creadora concluye que HappyWan no solo es más barato, sino que ofrece un realismo sorprendente en movimientos de cámara y escenas de acción, por lo que planea cambiar a este modelo para sus futuros proyectos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Conclusión: un flujo de trabajo replicable</h3>
+<p>El video de Kaye Creates es, en esencia, un manual de dirección de cine con IA. La combinación de <strong>Claude para prompts</strong>, <strong>ChatGPT Image y C Dream 5.5 para assets</strong>, <strong>Soul Cinema para localizaciones</strong> y <strong>HappyWan para video</strong> conforma un pipeline accesible y económico. Los trucos —cámara en mano, sonido diegético, iluminación consistente, ocultación del monstruo— son transferibles a cualquier proyecto que busque realismo.</p>
+<p>La conclusión es clara: HappyWan se posiciona como una alternativa superior a Seedance en costo y calidad, y el flujo de trabajo puede replicarse para crear cortometrajes ultrarrealistas sin necesidad de un equipo de producción tradicional. La creadora invita a los espectadores a experimentar y a compartir sus propios resultados, consolidando una comunidad que aprende haciendo.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>HappyWan genera clips de hasta 45 segundos en 1080p con sonido en una sola generación.</li>
+<li>Soul Cinema cuesta aproximadamente 0.125 créditos por imagen, el modelo de imagen más económico de Higgsfield.</li>
+<li>Para dar sensación de peso, indica explícitamente que el objeto no se mueve (ej: &#x27;el sube y baja no se mueve en absoluto&#x27;).</li>
+<li>Incluye siempre un operador de cámara humano en el prompt para lograr un look de cámara en mano realista.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://higgsfield.ai/ab/gcshxq" target="_blank" rel="noopener"><strong>HappyWan (Wan)</strong></a> — Modelo de generación de video IA para clips realistas de hasta 45 segundos en 1080p con sonido.</li>
+<li><a href="https://higgsfield.ai/ab/dgterb" target="_blank" rel="noopener"><strong>Higgsfield</strong></a> — Plataforma que aloja HappyWan y otros modelos; incluye generación de imágenes con Soul Cinema y C Dream 5.5.</li>
+<li><strong>Claude</strong> — Asistente de IA usado para redactar los prompts detallados de personajes, localizaciones y escenas.</li>
+<li><strong>ChatGPT (Image)</strong> — Generador de imágenes usado para crear las fotos individuales de los siete dinosaurios en formato 16:9.</li>
+<li><strong>Soul Cinema</strong> — Modelo de generación de imágenes especializado en localizaciones cinematográficas, usado para los fondos de Nueva York.</li>
+<li><strong>C Dream 5.5</strong> — Modelo de generación de imágenes usado para crear la hoja de personaje de la creadora.</li>
+<li><strong>Seedance</strong> — Modelo de video IA mencionado como el usado originalmente para el reel viral; se compara con HappyWan en costo y resultados.</li>
+<li><strong>Premiere Pro</strong> — Software de edición usado para unir los siete clips y añadir la música.</li>
+<li><strong>CapCut</strong> — Alternativa de edición mencionada como válida para el montaje final.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-XRfKURAs0nw.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
