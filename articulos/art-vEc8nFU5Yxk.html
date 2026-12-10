@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude + Blender vs generación con IA vs código: el experimento que revela el mejor método para crear Shorts animados a diario — Frame &amp; Prompt</title>
+  <meta name="description" content="Tres flujos de trabajo compiten por el trono de los Shorts animados sin ser animador: scripts de Python para Blender con Claude Code, generación con IA (Seedance 2.5 + ElevenLabs) y animación programada en Three.js filmada con Playwright. La generación con IA gana para producción diaria por su look ">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Claude + Blender vs generación con IA vs código: el experimento que revela el mejor método para crear Shorts animados a diario">
+  <meta property="og:description" content="Tres flujos de trabajo compiten por el trono de los Shorts animados sin ser animador: scripts de Python para Blender con Claude Code, generación con IA (Seedance 2.5 + ElevenLabs) y animación programada en Three.js filmada con Playwright. La generación con IA gana para producción diaria por su look ">
+  <meta property="og:image" content="https://i.ytimg.com/vi/vEc8nFU5Yxk/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-vEc8nFU5Yxk.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude + Blender vs generación con IA vs código: el experimento que revela el mejor método para crear Shorts animados a diario">
+  <meta name="twitter:description" content="Tres flujos de trabajo compiten por el trono de los Shorts animados sin ser animador: scripts de Python para Blender con Claude Code, generación con IA (Seedance 2.5 + ElevenLabs) y animación programada en Three.js filmada con Playwright. La generación con IA gana para producción diaria por su look ">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/vEc8nFU5Yxk/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-vEc8nFU5Yxk.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Claude + Blender vs generación con IA vs código: el experimento que revela el mejor método para crear Shorts animados a diario</h1>
+        <div class="metadata">
+          <span>Por <strong>CyberJungle</strong></span>
+          <time datetime='2026-12-10T17:05:03.058426-05:00'>2026-12-10</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/vEc8nFU5Yxk" title="Claude + Blender vs generación con IA vs código: el experimento que revela el mejor método para crear Shorts animados a diario" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=vEc8nFU5Yxk" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Tres flujos de trabajo compiten por el trono de los Shorts animados sin ser animador: scripts de Python para Blender con Claude Code, generación con IA (Seedance 2.5 + ElevenLabs) y animación programada en Three.js filmada con Playwright. La generación con IA gana para producción diaria por su look y velocidad, el código es imbatible en costo (gratis) para estilos simples, y Blender ofrece 3D real pero exige horas de render. El veredicto depende del estilo y la paciencia.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>CyberJungle</strong>: <a href="https://www.youtube.com/watch?v=vEc8nFU5Yxk" target="_blank" rel="noopener">Claude + Blender = INSANE Animated Shorts (It&#x27;s Over!)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El reto: producir Shorts animados sin ser animador</h3>
+<p>La fiebre por los Shorts animados tiene un referente claro: canales como <strong>Zack D. Films</strong>, que según las cifras citadas acumuló <strong>2.2 mil millones de vistas en 30 días</strong>. Ese éxito ha disparado la pregunta de si es posible replicarlo sin ser animador. El creador de CyberJungle se propuso probar tres métodos distintos para generar un short animado con la ayuda de <strong>Claude</strong>, midiendo costo, tiempo, consistencia visual y capacidad de escalar a un canal diario.</p>
+<p>El experimento parte de una premisa: la animación tradicional requiere habilidades que muchos creadores no tienen, pero la combinación de modelos de lenguaje con herramientas de renderizado o generación puede cerrar esa brecha. Los tres caminos elegidos son: <strong>Blender</strong> programado con scripts de Python generados por Claude Code; <strong>generación con IA</strong> usando Seedance 2.5 y ElevenLabs; y <strong>código</strong> con HTML/Three.js filmado por Playwright. Cada uno promete un equilibrio distinto entre realismo, velocidad y costo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Método 1: Blender con Claude Code, 3D real a golpe de prompt</h3>
+<p>El primer método consiste en instalar <strong>Blender</strong> (gratuito), abrir <strong>Claude Code</strong> en una carpeta vacía y lanzar tres prompts: uno para construir la escena, otro para dar feedback y un último para el render final. La clave está en incluir en el prompt términos como <em>&#x27;in the background&#x27;</em> (sin ventana), <em>&#x27;Python script&#x27;</em> (control remoto) y <em>&#x27;low quality preview&#x27;</em> (respuesta en minutos). El script generado debe contener cuatro bloques: el modelo, las nubes, la luz y la trayectoria de cámara.</p>
+<p>El experimento concreto fue un bombardero <strong>B-2</strong> sobrevolando nubes al amanecer. El primer preview mostró la trayectoria correcta pero una imagen demasiado oscura, sin amanecer y con nubes como una neblina plana. El creador describió el problema en lenguaje natural y Claude ajustó las líneas del script y renderizó de nuevo. El resultado final es un <strong>3D real</strong>: nada cambia de forma ni parpadea, y la cámara va exactamente donde se indica.</p>
+<p>El talón de Aquiles es el tiempo de render. En un <strong>Mac Mini M4</strong>, cada fotograma tarda unos <strong>15 segundos</strong>; para un short de 50 segundos (1,500 fotogramas) eso supone <strong>6.5 horas</strong>. Con una <strong>RTX 4070</strong> (aproximadamente 4 veces más rápida) el tiempo baja a 1.5 horas; con una <strong>RTX 4090</strong> (12 veces más rápida) se reduce a unos <strong>30 minutos</strong>. En una computadora normal, el método equivale a un shot por noche, demasiado lento para un canal diario. La ventaja es que el look 3D real es gratis y la consistencia es total.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Método 2: generación con IA, el estilo Zack D en una tarde</h3>
+<p>El segundo método apuesta por la generación de video con IA. Todo se orquesta en un solo chat de Claude con el conector de <strong>ElevenLabs</strong>, siguiendo cinco pasos: historia, voz, hojas de personaje, clips y sonido. Se clonó la voz del creador y se generaron diálogos con personalidades distintas: Mary con entrega seca y sin impresión, Melville como profesor paciente que se queda sin paciencia. Para la consistencia visual se usan <strong>hojas de personaje</strong> (una por persona y una por lugar) y clips de <strong>Seedance 2.5</strong>.</p>
+<p>El primer short completo trató sobre el inventor del teléfono, Alexander Graham Bell. En la primera versión, Mary se convirtió en hombre a mitad del film y aparecían y desaparecían personas. El problema se resolvió con dos líneas de prompt: especificar <em>quién está en el plano y que nadie más aparece</em>, y dar a cada clip el clip anterior como contexto para que empiece donde terminó el anterior. El segundo short, sobre el agujero en las ventanas de avión, fue más rápido porque las hojas y los prompts ya estaban listos.</p>
+<p>La generación gana en look: da el estilo Zack D en minutos y permite un short diario. El costo es el talón de Aquiles: cada clip generado consume créditos y cada clip fallido cuesta de nuevo. Además, exige revisar cada clip por errores. El guion para <em>&#x27;narrated curiosity content&#x27;</em> debe abrir con una pregunta o una línea que suene incorrecta pero sea verdadera, luego una cadena de respuestas (esto, pero aquello, así que lo siguiente) y cerrar respondiendo a la apertura. El prompt recomendado es: <em>&#x27;Pick the first line that sounds wrong but is true and check every fact&#x27;</em>. La voz va primero porque es el reloj: una tabla indica a cada clip cuánto tiempo debe durar.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Método 3: código puro, gratis para siempre y escalable</h3>
+<p>El tercer método renuncia al 3D fotorrealista y apuesta por el código. Se abre <strong>Claude Code</strong>, un prompt crea la animación y la filma, luego se da feedback y se genera un nuevo episodio a partir de una sola frase. La animación es una página web con un control de tiempo (<em>time slider</em>); Claude mueve el slider un pequeño paso, toma una foto y repite 30 veces por segundo. Las fotos se convierten en video con <strong>ffmpeg</strong>.</p>
+<p>Las tres partes clave son: un archivo <strong>HTML</strong> que es la página web, <em>&#x27;seek&#x27;</em> que es el control de tiempo y el navegador oculto que actúa como cámara. Claude instala por sí solo las dos herramientas gratuitas necesarias (<strong>Playwright</strong> y ffmpeg). La primera versión fue muy pobre porque el prompt era corto; se mejoró pidiendo explícitamente capas, sombreado, personaje y cámara por nombre, porque el código da exactamente lo que se pide y nada más.</p>
+<p>Se produjeron dos episodios: uno sobre los colores del arcoíris y otro sobre por qué el cielo es azul, este último a partir de una sola frase. El método es gratis para siempre, perfecto para pixel art, diagramas y personajes simples, y permite producción en masa con una plantilla: cada nuevo episodio es solo texto nuevo. Herramientas adicionales como <strong>Python</strong> para gráficos y <strong>Remotion</strong> permiten crear una serie completa desde una plantilla. La limitación es clara: no da el look de un film de Zack D.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Comparación final: costo, tiempo, consistencia y look</h3>
+<p>Al comparar el mismo shot de tres formas, las diferencias son nítidas. En <strong>costo</strong>, Blender y código son gratis; la generación cuesta créditos por clip y por clip fallido. En <strong>tiempo</strong>, Blender requiere unas 6.5 horas de render en Mac para 50 segundos; la generación toma una tarde; el código, minutos. En <strong>consistencia</strong>, Blender y código no pueden cambiar el personaje (modelo real o dibujo real); la generación puede fallar, como cuando Mary se volvió hombre.</p>
+<p>En <strong>look</strong>, gana la generación (estilo Zack D en minutos); Blender puede alcanzarlo con buenos modelos y renders largos; el código se queda en lo simple. En <strong>producción en masa</strong>, la generación puede dar un short diario; el código también si el estilo es simple; Blender no, a menos que se tenga una computadora muy potente. El veredicto del creador es matizado: para un canal faceless que publica a diario, generar; si el show es simple y siempre igual, código (gratis para siempre); si se quiere look 3D real y se puede esperar, Blender.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Datos que explican la fiebre por los Shorts animados</h3>
+<p>El atractivo económico es evidente. Con <strong>2.2 mil millones de vistas en 30 días</strong>, un canal como Zack D. Films podría ingresar entre <strong>70,000 y 200,000 dólares al mes</strong> según tarifas públicas de Shorts (de 0.03 a 0.10 dólares por cada 1,000 vistas). Es una estimación, no un ingreso real confirmado, pero explica por qué tantos creadores buscan replicar el formato.</p>
+<p>El análisis técnico del canal revela patrones: en <strong>33,000 fotogramas medidos</strong>, la cámara se mueve en el <strong>83%</strong> de ellos y algo nuevo comienza cada segundo. Esa cadencia constante es lo que mantiene la atención. Los tres métodos probados buscan precisamente eso: movimiento continuo y novedad visual, pero con distintos costos y niveles de realismo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y recursos para replicar el experimento</h3>
+<p>El creador comparte un <strong>Google Doc con los 10 prompts</strong> utilizados y un <strong>archivo de habilidad (skill file)</strong> para Claude que ejecuta los prompts automáticamente. También ofrece un enlace de socio a <strong>ElevenLabs</strong> con <strong>10,000 créditos gratis</strong>. Para el método de código, las herramientas clave son <strong>Three.js</strong> (librería JavaScript para animaciones 3D en el navegador), <strong>Playwright</strong> (automatización de navegador que filma fotograma a fotograma) y <strong>ffmpeg</strong> (conversión a video).</p>
+<p>Para producción en masa, <strong>Remotion</strong> permite crear una serie completa desde una plantilla. <strong>Blender</strong> sigue siendo la opción gratuita para 3D real, y <strong>Seedance 2.5</strong> el modelo de generación de video que, junto a ElevenLabs, completa el flujo de generación. Con estos recursos, cualquier creador puede elegir el camino que mejor se adapte a su estilo y presupuesto.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Fórmula de render en Blender: 15 s/fotograma en Mac Mini M4 → 50 s de video (1,500 fotogramas) = 6.5 h. RTX 4070 ≈ 1.5 h; RTX 4090 ≈ 30 min.</li>
+<li>Prompt clave para guion de curiosidad: &#x27;Pick the first line that sounds wrong but is true and check every fact&#x27;.</li>
+<li>Para consistencia en generación: especificar quién está en el plano y que nadie más aparece; dar a cada clip el clip anterior como contexto.</li>
+<li>Para mejorar el look en código: pedir explícitamente capas, sombreado, personaje y cámara por nombre.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Claude Code</strong> — Escribe scripts de Python para Blender, genera animaciones HTML/Three.js y orquesta el flujo de generación con IA en un solo chat.</li>
+<li><strong>Blender</strong> — Programa 3D gratuito que renderiza cada fotograma a partir de scripts Python generados por Claude.</li>
+<li><a href="https://try.elevenlabs.io/x4zfo9qk8vk0" target="_blank" rel="noopener"><strong>ElevenLabs / ElevenCreative</strong></a> — Clonación de voz, narración y diálogos; también ofrece hojas de personaje y clips de Seedance 2.5.</li>
+<li><strong>Seedance 2.5</strong> — Modelo de generación de video IA usado para crear clips a partir de las hojas de personaje.</li>
+<li><strong>Three.js</strong> — Librería JavaScript para animaciones 3D en el navegador dentro del método de código.</li>
+<li><strong>Playwright</strong> — Automatización de navegador que filma la animación HTML fotograma a fotograma en un navegador oculto.</li>
+<li><strong>ffmpeg</strong> — Convierte los fotogramas capturados en un archivo de video.</li>
+<li><strong>Remotion</strong> — Framework para crear una serie completa de videos a partir de una plantilla en el método de código.</li>
+<li><a href="https://docs.google.com/document/d/1waNX-BIIP0i4l49Mq24ANYpDB60uIpI9-aajnPpUcls/edit?usp=sharing" target="_blank" rel="noopener"><strong>Google Doc con los 10 prompts</strong></a> — Documento gratuito con todos los prompts utilizados en el video para replicar los métodos.</li>
+<li><a href="https://drive.google.com/file/d/1HXDtdGPMcrMkFowCqjMAjesNazyQ4Qyi/view?usp=sharing" target="_blank" rel="noopener"><strong>Skill file para Claude</strong></a> — Archivo de habilidad gratuito que ejecuta los prompts automáticamente en Claude.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-vEc8nFU5Yxk.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

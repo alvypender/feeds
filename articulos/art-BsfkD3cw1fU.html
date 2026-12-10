@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NVIDIA NeDO: simulación de telas y materiales deformables 15 veces más rápida con una red neuronal mínima — Frame &amp; Prompt</title>
+  <meta name="description" content="NVIDIA y la Universidad de Dalian han presentado NeDO, un método que reemplaza únicamente el paso de optimización del solver físico por una red neuronal ligera, logrando más de 20 FPS en simulaciones de telas y materiales deformables. Entrenado en solo 98 minutos con una GPU de consumo y 15 prendas,">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="NVIDIA NeDO: simulación de telas y materiales deformables 15 veces más rápida con una red neuronal mínima">
+  <meta property="og:description" content="NVIDIA y la Universidad de Dalian han presentado NeDO, un método que reemplaza únicamente el paso de optimización del solver físico por una red neuronal ligera, logrando más de 20 FPS en simulaciones de telas y materiales deformables. Entrenado en solo 98 minutos con una GPU de consumo y 15 prendas,">
+  <meta property="og:image" content="https://i.ytimg.com/vi/BsfkD3cw1fU/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-BsfkD3cw1fU.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NVIDIA NeDO: simulación de telas y materiales deformables 15 veces más rápida con una red neuronal mínima">
+  <meta name="twitter:description" content="NVIDIA y la Universidad de Dalian han presentado NeDO, un método que reemplaza únicamente el paso de optimización del solver físico por una red neuronal ligera, logrando más de 20 FPS en simulaciones de telas y materiales deformables. Entrenado en solo 98 minutos con una GPU de consumo y 15 prendas,">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/BsfkD3cw1fU/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-BsfkD3cw1fU.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">NVIDIA NeDO: simulación de telas y materiales deformables 15 veces más rápida con una red neuronal mínima</h1>
+        <div class="metadata">
+          <span>Por <strong>Two Minute Papers</strong></span>
+          <time datetime='2026-12-10T17:05:13.058426-05:00'>2026-12-10</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/BsfkD3cw1fU" title="NVIDIA NeDO: simulación de telas y materiales deformables 15 veces más rápida con una red neuronal mínima" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=BsfkD3cw1fU" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">NVIDIA y la Universidad de Dalian han presentado NeDO, un método que reemplaza únicamente el paso de optimización del solver físico por una red neuronal ligera, logrando más de 20 FPS en simulaciones de telas y materiales deformables. Entrenado en solo 98 minutos con una GPU de consumo y 15 prendas, NeDO supera a ContourCraft (1 FPS) y Cloth Transformer (15 FPS) en calidad y estabilidad, y generaliza a plasticidad, fracturas y cuerpos elásticos sin reentrenamiento. El código y el modelo están disponibles gratuitamente, y en pocos días ya existen ports a WebGPU, Blender, Apple Silicon y AR móvil.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Two Minute Papers</strong>: <a href="https://www.youtube.com/watch?v=BsfkD3cw1fU" target="_blank" rel="noopener">NVIDIA&#x27;s AI Just Made Game Physics Insanely Fast</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El problema: simulaciones físicas que no llegan a tiempo real</h3>
+<p>La simulación de telas y materiales deformables en tiempo real es uno de los grandes cuellos de botella en videojuegos, animación y realidad virtual. Los solvers clásicos, basados en métodos numéricos iterativos, requieren resolver complejos sistemas de optimización en cada fotograma para calcular cómo se mueve cada vértice. El resultado es realista, pero computacionalmente caro: obtener más de 20 fotogramas por segundo (FPS) con varias capas de tela y colisiones estables suele ser misión imposible en hardware de consumo. Las aproximaciones con redes neuronales que sustituyen todo el simulador han fracasado a menudo: pierden precisión, generan artefactos como el clipping (atravesar el personaje) o desaparecen objetos, y no generalizan a situaciones no vistas durante el entrenamiento.</p>
+<p>NeDO (Neural Deformable Optimizer), desarrollado por NVIDIA y la Universidad de Dalian, propone un enfoque híbrido: mantener el bucle de simulación clásico y sustituir solo el paso de optimización —el momento en que se calcula cuánto mover cada punto— por una red neuronal extremadamente pequeña. Esta decisión de diseño es la clave de su éxito: el resto de pasos físicos, incluidas las comprobaciones de seguridad para evitar intersecciones, se conservan, lo que aporta estabilidad y evita los fallos catastróficos de otros métodos neuronales.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Cómo funciona NeDO: una red neuronal que solo lee gradientes y memoria corta</h3>
+<p>La red neuronal de NeDO no necesita conocer propiedades como la masa o la rigidez del material. Su entrada se limita a los gradientes de los vértices —flechas que indican la dirección de las fuerzas— y a una memoria corta de los últimos movimientos. Con esa información, aprende a predecir el paso de optimización de forma local, sin modelar la física global. Esta localidad es lo que le permite ser extremadamente ligera y, a la vez, generalizar a materiales y situaciones muy distintos de los vistos en entrenamiento.</p>
+<p>El entrenamiento se realizó con un conjunto de datos sorprendentemente pequeño: solo 15 prendas y 56 movimientos humanos, sin necesidad de un solver maestro que genere datos perfectos. Con una única GPU de consumo de generación anterior, el modelo se entrenó en 98 minutos. Esa eficiencia contrasta con otros enfoques que requieren clústeres y días de cómputo. El resultado es un modelo preentrenado que se libera gratuitamente junto con el código fuente, lo que ha democratizado su experimentación.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Rendimiento y comparativas: más de 20 FPS frente a 1 y 15 FPS</h3>
+<p>Las pruebas comparativas son contundentes. ContourCraft, un paper de hace dos años, inicialmente parece prometedor, pero a medida que avanza la simulación aparecen artefactos graves (clipping, comportamientos extraños) y solo alcanza 1 FPS, muy por debajo de los 20 FPS deseados. Cloth Transformer, un trabajo de este año, logra 15 FPS pero produce fallos catastróficos: la tela atraviesa al personaje o desaparece, lo que lo hace inutilizable en producción.</p>
+<p>NeDO, en cambio, promete más de 20 FPS y cumple. La simulación se ve realista y estable, sin artefactos visibles. En la prueba de estiramiento extremo, NeDO iguala casi perfectamente la simulación de referencia convergida, pero es 15 veces más rápida sin pérdida perceptible de calidad. Esa combinación de velocidad y fidelidad es lo que ha entusiasmado a la comunidad.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Generalización sorprendente: múltiples capas, plasticidad, fracturas y cuerpos elásticos</h3>
+<p>A pesar de haber sido entrenado solo con prendas simples, NeDO demuestra una capacidad de generalización notable. Simula prendas de varias capas (como pantalones sobre piernas) sin problemas, aunque no vio este tipo de datos en entrenamiento. También captura la plasticidad: al arrugar una hoja de papel, la deformación permanente queda reflejada con imperfecciones realistas. En el cambio topológico, aunque no se entrenó con datos de rotura, simula el desgarro de la tela de forma convincente. Incluso se anima con fracturas de materiales, un dominio no visto durante el entrenamiento.</p>
+<p>La prueba más exigente es la de cuerpos elásticos volumétricos: NeDO simula objetos 3D como una tetera que rebotan y recuperan su forma tras una deformación extrema. En la &#x27;prueba de tortura&#x27;, se deforma extremadamente una tetera elástica y se lanza el simulador; NeDO recupera la forma original sin explotar, mientras que la simulación de referencia converge con gran precisión. Estos resultados sugieren que el enfoque híbrido no solo acelera, sino que aporta una robustez inesperada.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Ecosistema y disponibilidad: ports a WebGPU, Blender, Apple Silicon y AR móvil</h3>
+<p>El lanzamiento de NeDO ha sido un catalizador para la comunidad. En pocos días han surgido ports a WebGPU, lo que permite ejecutar la simulación en el navegador (aunque con menor rendimiento que la versión nativa), y un add-on para Blender que integra NeDO en flujos de trabajo 3D. También se ha portado a Apple Silicon y a realidad aumentada móvil, lo que demuestra su versatilidad y ligereza. La demo interactiva oficial permite probar el simulador en el navegador de forma inmediata.</p>
+<p>El modelo preentrenado y el código fuente están disponibles gratuitamente, y el entrenamiento puede reproducirse en casa con una sola GPU de consumo en aproximadamente 98 minutos. Todo ello ha sido posible gracias al patrocinio de Lambda GPU Cloud, que proporciona GPUs NVIDIA para entrenamiento e inferencia, aunque no se detallan precios. La combinación de código abierto, bajo coste de entrenamiento y resultados superiores está acelerando la adopción de NeDO en la industria.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>NeDO reemplaza solo el paso de optimización del solver con una red neuronal; el resto del bucle físico se mantiene para evitar artefactos.</li>
+<li>Entrenamiento: 15 prendas, 56 movimientos humanos, 98 minutos en una GPU de consumo de generación anterior.</li>
+<li>Rendimiento: &gt;20 FPS (NeDO) vs 1 FPS (ContourCraft) y 15 FPS (Cloth Transformer).</li>
+<li>Generaliza a múltiples capas, plasticidad, fracturas y cuerpos elásticos sin reentrenamiento.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://zhoujingyu.com/nedo/" target="_blank" rel="noopener"><strong>NeDO (Neural Deformable Optimizer)</strong></a> — Método de simulación física neuronal que acelera telas y materiales deformables.</li>
+<li><a href="https://zhoujingyu.com/nedo/?fullscreen" target="_blank" rel="noopener"><strong>Demo interactiva de NeDO</strong></a> — Prueba el simulador en el navegador de forma interactiva.</li>
+<li><a href="https://github.com/scottstts/NeDO-Web-Sim" target="_blank" rel="noopener"><strong>NeDO-Web-Sim</strong></a> — Port de NeDO a WebGPU para ejecutar la simulación en el navegador.</li>
+<li><a href="https://github.com/Ni-zav/nedo-blender" target="_blank" rel="noopener"><strong>nedo-blender</strong></a> — Add-on de Blender que integra NeDO en el flujo de trabajo 3D.</li>
+<li><strong>ContourCraft</strong> — Técnica previa de simulación de telas usada como comparación; NeDO la supera.</li>
+<li><strong>Cloth Transformer</strong> — Técnica previa de simulación de telas usada como comparación; NeDO la supera.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-BsfkD3cw1fU.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
