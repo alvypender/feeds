@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Midjourney V9: gran salto en generación de texto y nuevas herramientas, pero no es una revolución generacional — Frame &amp; Prompt</title>
+  <meta name="description" content="Midjourney V9 llegó el 9 de diciembre de 2026 sin fase alpha y con mejoras sustanciales en la generación de texto: letreros, pósters y diagramas que V8.2 arruinaba ahora salen casi perfectos. También estrena editor de imágenes, tile direccional y upscaler 4K, y mantiene la compatibilidad con los sty">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Midjourney V9: gran salto en generación de texto y nuevas herramientas, pero no es una revolución generacional">
+  <meta property="og:description" content="Midjourney V9 llegó el 9 de diciembre de 2026 sin fase alpha y con mejoras sustanciales en la generación de texto: letreros, pósters y diagramas que V8.2 arruinaba ahora salen casi perfectos. También estrena editor de imágenes, tile direccional y upscaler 4K, y mantiene la compatibilidad con los sty">
+  <meta property="og:image" content="https://i.ytimg.com/vi/90wcQVwaB3k/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-90wcQVwaB3k.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Midjourney V9: gran salto en generación de texto y nuevas herramientas, pero no es una revolución generacional">
+  <meta name="twitter:description" content="Midjourney V9 llegó el 9 de diciembre de 2026 sin fase alpha y con mejoras sustanciales en la generación de texto: letreros, pósters y diagramas que V8.2 arruinaba ahora salen casi perfectos. También estrena editor de imágenes, tile direccional y upscaler 4K, y mantiene la compatibilidad con los sty">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/90wcQVwaB3k/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-90wcQVwaB3k.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Midjourney V9: gran salto en generación de texto y nuevas herramientas, pero no es una revolución generacional</h1>
+        <div class="metadata">
+          <span>Por <strong>Thaeyne</strong></span>
+          <time datetime='2026-12-10T17:06:29.565756-05:00'>2026-12-10</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/90wcQVwaB3k" title="Midjourney V9: gran salto en generación de texto y nuevas herramientas, pero no es una revolución generacional" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=90wcQVwaB3k" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Midjourney V9 llegó el 9 de diciembre de 2026 sin fase alpha y con mejoras sustanciales en la generación de texto: letreros, pósters y diagramas que V8.2 arruinaba ahora salen casi perfectos. También estrena editor de imágenes, tile direccional y upscaler 4K, y mantiene la compatibilidad con los style codes de versiones anteriores. Sin embargo, el salto de calidad general es moderado: el detalle fino y el estilo por defecto apenas cambian, y el modo Thinking no marca una diferencia clara. Vale la pena por el texto y las herramientas, no por una revolución visual.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Thaeyne</strong>: <a href="https://www.youtube.com/watch?v=90wcQVwaB3k" target="_blank" rel="noopener">Midjourney V9: is it worth it? My honest first test</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Un lanzamiento exprés que pilla a todos con el pie cambiado</h3>
+<p>Midjourney V9 aterrizó el <strong>9 de diciembre de 2026</strong> como versión por defecto para todos los usuarios, sin pasar por la habitual fase alpha. La ronda de calificación había sido apenas cinco días antes, el 4 de diciembre, lo que confirma el ritmo acelerado que el equipo de David Holz ha imprimido al desarrollo desde la primavera. Para ponerlo en contexto: V8 se lanzó en alpha el 17 de marzo, V8.1 en junio y V8.2 en julio. V9 rompe ese patrón de betas públicas y se presenta directamente como una actualización estable, algo que la creadora del canal Thaeyne, que probó la versión el mismo día de su lanzamiento, interpreta como una señal de confianza en la madurez del modelo.</p>
+<p>Para facilitar las pruebas, Midjourney regaló <strong>30 minutos de generación rápida</strong> a quienes quisieran experimentar con V9. La autora, suscriptora del plan estándar de <strong>30 dólares al mes</strong>, aprovechó esa ventana para ejecutar una batería comparativa contra V8.2 que abarca texto, detalle, previsualización en vivo, modo Thinking, upscaler 4K, edición y compatibilidad de style codes. Sus conclusiones, lejos del hype habitual, dibujan una versión sólida pero no disruptiva.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Texto: de garabatos ilegibles a letreros casi profesionales</h3>
+<p>La mejora más evidente de V9 está en la generación de texto dentro de la imagen. En la prueba del letrero de panadería, V8.2 acertó las cuatro señales y V9 también, pero la diferencia se disparó en escenarios más complejos. En un póster de viaje, V8.2 falló estrepitosamente: una versión escribió <em>«yo ne only find once»</em> y otra apretujó <em>«only in»</em> hasta hacerlo ilegible. V9, en cambio, acertó la frase en las cuatro imágenes generadas, con solo una que juntó dos palabras. Es un salto cualitativo que convierte a V9 en una herramienta viable para diseñar carteles, portadas y materiales promocionales sin recurrir a posprocesado.</p>
+<p>La cosa se complica cuando el texto es largo. En la tarjeta de receta, V8.2 cometió pequeños errores, mientras que V9 acertó una tarjeta completa pero en las otras tres añadió líneas sin sentido bajo el paso tres. El patrón se repite en el diagrama del ciclo del agua: V8.2 deletreó mal <em>«precipitation»</em> o lo omitió en todas las versiones, mientras que V9 acertó <em>«evaporation»</em>, <em>«condensation»</em> y <em>«precipitation»</em> en dos de cada cuatro intentos. La conclusión es clara: V9 es mucho más fiable para rótulos y pósters, pero aún pierde el hilo en textos extensos o con muchas líneas, donde la coherencia semántica sigue siendo frágil.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Detalle, previsualización y modo Thinking: mejoras marginales</h3>
+<p>En la prueba de detalle con un banco de relojero, V9 y V8.2 mostraron un nivel de precisión similar, como si fueran semillas distintas del mismo estilo. No hay un salto evidente en la nitidez de texturas finas ni en la complejidad de las escenas. La previsualización en vivo, una de las novedades más publicitadas, tampoco es fiable para composición exacta: muestra el estilo general pero no respeta la semilla y el resultado final puede diferir notablemente. Es útil para hacerse una idea, pero no para confiar en ella como si fuera el render definitivo.</p>
+<p>El modo Thinking, activable desde el botón de ajustes junto al prompt, está pensado para prompts complejos. Sin embargo, en la prueba del rincón de lectura en un árbol hueco, V9 con y sin Thinking produjo resultados similares; Thinking cambió el estilo pero no mejoró de forma notable la precisión. La autora lo describe como una herramienta que puede servir para explorar variaciones, pero que no justifica por sí sola el cambio de versión. En la misma línea, el nuevo upscaler 4K sustituye al antiguo 2K y ofrece mayor resolución final, un avance útil para impresión pero que no transforma la calidad intrínseca de la imagen.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Editor, tile direccional y style codes: las herramientas que sí marcan diferencia</h3>
+<p>V9 incorpora un editor de imágenes que permite modificar una generación existente describiendo el cambio en una caja de texto. En la prueba, cambiar la estación exterior a verano mantuvo el gato, el cojín y los libros en su sitio, lo que demuestra que el modelo respeta los elementos no mencionados. Es una función práctica para ajustes rápidos sin salir de la interfaz. También se añade el tile direccional X e Y, que permite crear patrones que se repiten en una sola dirección (horizontal o vertical). En la prueba con un patrón de olas art déco, ambas opciones funcionaron correctamente, lo que amplía las posibilidades de diseño de superficies y fondos.</p>
+<p>Para los usuarios avanzados, la noticia clave es que los <strong>style codes de V8.2 siguen funcionando en V9</strong>. Aunque la imagen resultante sea diferente, el estilo se mantiene, lo que permite conservar bibliotecas de estilos creadas durante la versión anterior. Eso sí, hay un cambio de comportamiento que exige adaptación: los style codes ahora aparecen como un botón de estilos y persisten después de limpiar el prompt, por lo que si se quiere cambiar de estilo hay que borrarlo manualmente. La personalización también tiene su propio botón en la barra de prompt, lo que facilita activarla o desactivarla sin bucear en menús. Los style codes semanales que la creadora publica en Patreon siguen siendo compatibles, un alivio para quienes dependen de ellos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Veredicto: vale la pena por el texto y las herramientas, no por el salto visual</h3>
+<p>La conclusión general es que V9 es una versión decente, con una mejora enorme en la generación de texto y un puñado de herramientas útiles como el editor, el tile direccional y el upscaler 4K. Pero no es un salto tan grande como supusieron V4 o V5 en su momento. El estilo por defecto es similar al de V8.2, y aunque los style codes permiten cambiar completamente el look, quienes esperaban una revolución estética se quedarán con las ganas. Para quienes trabajan con texto en imágenes —pósters, letreros, diagramas—, V9 justifica la actualización. Para el resto, es una actualización incremental que conviene probar durante los 30 minutos gratuitos antes de decidir si merece la pena el plan de 30 dólares al mes.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Los style codes de V8.2 funcionan en V9, pero el botón de estilo persiste tras limpiar el prompt: bórralo manualmente para cambiar de look.</li>
+<li>El modo Thinking se activa desde el botón de ajustes junto al prompt; en pruebas no mostró una diferencia significativa frente al modo normal.</li>
+<li>El upscaler 4K sustituye al antiguo 2K y ofrece mayor resolución final para impresión.</li>
+<li>La previsualización en vivo no respeta la semilla: úsala solo como referencia de estilo, no para composición exacta.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://www.midjourney.com" target="_blank" rel="noopener"><strong>Midjourney V9</strong></a> — Generación de imágenes con mejoras en texto, detalle, previsualización en vivo, modo Thinking, upscaler 4K y edición.</li>
+<li><a href="https://www.midjourney.com" target="_blank" rel="noopener"><strong>Midjourney V8.2</strong></a> — Versión anterior usada para comparación.</li>
+<li><a href="https://app.heygen.com/invite/ce7411c8" target="_blank" rel="noopener"><strong>HeyGen</strong></a> — Creación de avatar de IA para el video.</li>
+<li><a href="https://try.elevenlabs.io/roop8ie4d4d2" target="_blank" rel="noopener"><strong>ElevenLabs</strong></a> — Generación de voz en off y música para el video.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-90wcQVwaB3k.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
