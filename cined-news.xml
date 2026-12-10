@@ -3,7 +3,507 @@
 <title>News | CineD – Completo</title>
 <link href="https://www.cined.com/news/"/>
 <id>https://www.cined.com/news/</id>
-<updated>2026-12-09T14:25:15+00:00</updated>
+<updated>2026-12-10T12:57:49+00:00</updated>
+<entry>
+  <title>SmallHD PageOS 6.4.2 Released – EL Zone F-Log2 C Support for GFX ETERNA 55, Camera-Specific Clipping, File-Based License Activation</title>
+  <link href="https://www.cined.com/smallhd-pageos-6-4-2-released-el-zone-f-log2-c-support-for-gfx-eterna-55-camera-specific-clipping-file-based-license-activation/"/>
+  <id>https://www.cined.com/smallhd-pageos-6-4-2-released-el-zone-f-log2-c-support-for-gfx-eterna-55-camera-specific-clipping-file-based-license-activation/</id>
+  <published>2026-12-10T12:57:49+00:00</published>
+  <updated>2026-12-10T12:57:49+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/smallhd-pageos-6-4-2-el-zone-featured.jpg"/>
+  <media:content url="https://www.cined.com/content/uploads/2026/12/smallhd-pageos-6-4-2-el-zone-featured.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/smallhd-pageos-6-4-2-el-zone-featured.jpg"/>
+  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/smallhd-pageos-6-4-2-el-zone-featured.jpg</webfeeds:featuredImage>
+  <summary>SmallHD has released PageOS 6.4.2 for its current monitors. The update brings EL Zone support for F-Log2 C, the log format of the FUJIFILM GFX ETERNA 55, and makes the EL Zone false color tool aware of each camera model’s clipping point. Paid licenses, such as Camera Control, are</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/smallhd-pageos-6-4-2-el-zone-featured.jpg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
+&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;SmallHD has released PageOS 6.4.2 for its current monitors. The update brings EL Zone support for F-Log2 C, the log format of the FUJIFILM GFX ETERNA 55, and makes the EL Zone false color tool aware of each camera model&amp;#8217;s clipping point. Paid licenses, such as Camera Control, are now activated by file transfer instead of a typed license key, and the release also fixes a range of bugs.&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;SmallHD did not announce PageOS 6.4.2 with a press release. The update appears on the company&amp;#8217;s &lt;a href="https://downloads.smallhd.com/firmware/smallhdos/6.4.2" target="_blank" rel="noopener"&gt;firmware download page&lt;/a&gt;, which lists November 17, 2026, as its release date. It follows PageOS 6.4.0 from September 30, which added Camera Control support for the Sony FX3 and a battery percentage display for monitors that use compatible batteries and plates. Both versions are free downloads for supported SmallHD monitors.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img fetchpriority="high" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/smallhd-on-camera-monitor-camera-control.jpg" alt="SmallHD on-camera monitor with PageOS on a camera rig outdoors" class="wp-image-452778" srcset="https://www.cined.com/content/uploads/2026/12/smallhd-on-camera-monitor-camera-control.jpg 1920w, https://www.cined.com/content/uploads/2026/12/smallhd-on-camera-monitor-camera-control-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/smallhd-on-camera-monitor-camera-control-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/smallhd-on-camera-monitor-camera-control-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/smallhd-on-camera-monitor-camera-control-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/smallhd-on-camera-monitor-camera-control-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/smallhd-on-camera-monitor-camera-control-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/smallhd-on-camera-monitor-camera-control-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/smallhd-on-camera-monitor-camera-control-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;A SmallHD on-camera monitor running PageOS. Image credit: SmallHD&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;EL Zone now reads F-Log2 C&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;EL Zone is the stop-based false color system developed by cinematographer Ed Lachman, ASC. Instead of IRE values, it shows exposure in stops above and below middle gray, so it works more like a light meter on the monitor. SmallHD added EL Zone to its monitors with &lt;a href="https://www.cined.com/smallhd-pageos-5-now-out-of-beta-available-as-a-free-download/" target="_blank" rel="noopener"&gt;PageOS 5&lt;/a&gt;, and the tool works only with log signals, because it must know the camera&amp;#8217;s curve to place middle gray correctly.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;With PageOS 6.4.2, F-Log2 C is now one of those curves. FUJIFILM &lt;a href="https://www.fujifilm-x.com/global/stories/gfx-eterna-55-development-stories-3-color-science/" target="_blank" rel="noopener"&gt;developed F-Log2 C specifically for the GFX ETERNA 55&lt;/a&gt;. It shares its tone curve with F-Log2 but uses a different gamut, F-Gamut C. For GFX ETERNA 55 users, this means that EL Zone on a SmallHD monitor can now read the camera&amp;#8217;s dedicated log format directly.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Atomos added the same capability for its monitor-recorders in August, with an F-Log2 C option and an ETERNA-specific EL Zone table in &lt;a href="https://www.cined.com/atomos-adds-el-zone-and-flog2-c-support-for-the-fujifilm-gfx-eterna-55/" target="_blank" rel="noopener"&gt;AtomOS 12.7.3&lt;/a&gt;. SmallHD users now get comparable support about three months later.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/fujifilm-gfx-eterna-55-vf-gfxc2-firmware-1-20-featured.jpg" alt="FUJIFILM GFX ETERNA 55 cinema camera with VF-GFXC2 viewfinder" class="wp-image-452386" srcset="https://www.cined.com/content/uploads/2026/12/fujifilm-gfx-eterna-55-vf-gfxc2-firmware-1-20-featured.jpg 1920w, https://www.cined.com/content/uploads/2026/12/fujifilm-gfx-eterna-55-vf-gfxc2-firmware-1-20-featured-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/fujifilm-gfx-eterna-55-vf-gfxc2-firmware-1-20-featured-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/fujifilm-gfx-eterna-55-vf-gfxc2-firmware-1-20-featured-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/fujifilm-gfx-eterna-55-vf-gfxc2-firmware-1-20-featured-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/fujifilm-gfx-eterna-55-vf-gfxc2-firmware-1-20-featured-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/fujifilm-gfx-eterna-55-vf-gfxc2-firmware-1-20-featured-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/fujifilm-gfx-eterna-55-vf-gfxc2-firmware-1-20-featured-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/fujifilm-gfx-eterna-55-vf-gfxc2-firmware-1-20-featured-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The FUJIFILM GFX ETERNA 55, here with the VF-GFXC2 viewfinder. Image credit: FUJIFILM&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;FUJIFILM also keeps adding to the camera itself. &lt;a href="https://www.cined.com/fujifilm-gfx-eterna-55-firmware-1-20-released-eterna-proremote-app-vf-gfxc2-viewfinder-support-and-mxf-playback/" target="_blank" rel="noopener"&gt;Firmware 1.20 for the GFX ETERNA 55&lt;/a&gt; arrived earlier this week with support for the ETERNA ProRemote app, the VF-GFXC2 viewfinder and in-camera MXF playback.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Camera-specific clipping in EL Zone&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The second EL Zone change applies to all supported cameras. PageOS 6.4.2 adds support for camera model-specific clipping. Every camera clips at a different number of stops above middle gray, depending on its sensor and log curve. A generic scale can only estimate where that point is. With the clipping point of the actual camera model, the top of the scale should match where that camera&amp;#8217;s highlights really clip. SmallHD&amp;#8217;s release notes do not list which camera models have their own clipping values.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Licenses activated by file transfer&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;SmallHD sells several PageOS functions as paid licenses, for example Camera Control for &lt;a href="https://www.cined.com/smallhd-pageos-update-adds-fleet-control-portrait-mode-and-canon-camera-control/" target="_blank" rel="noopener"&gt;Canon Cinema EOS cameras&lt;/a&gt;, and third parties also sell licenses for SmallHD monitors, such as the &lt;a href="https://www.cined.com/arri-hi-5-lens-data-overlay-license-for-smallhd-monitors-announced/" target="_blank" rel="noopener"&gt;ARRI Hi-5 lens data overlay&lt;/a&gt;. Until now, you had to type each license key into the monitor by hand. With PageOS 6.4.2, licenses are activated by file transfer instead. There is one limitation: the Fleet Control app does not support license activation by file transfer yet.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Other changes and bug fixes&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;PageOS 6.4.2 also shows battery level and voltage in the Dashboard and brings general user interface improvements. According to SmallHD, the release fixes these bugs:&lt;/p&gt;
+
+
+
+&lt;ul class="wp-block-list"&gt;
+&lt;li&gt;An issue that affected Monitor Activation on firmware version 6.3.5&lt;/li&gt;
+
+&lt;li&gt;An issue that prevented VISION 17 updates from completing&lt;/li&gt;
+
+&lt;li&gt;User interface elements that were clipped in Portrait mode&lt;/li&gt;
+
+&lt;li&gt;Ultra 10 dials that became unresponsive on some units&lt;/li&gt;
+
+&lt;li&gt;Calibration reliability of the Horizon Level Tool&lt;/li&gt;
+
+&lt;li&gt;Flickering in the Pages menu&lt;/li&gt;
+
+&lt;li&gt;Zebra pattern visibility when two Zebra Tool ranges overlap&lt;/li&gt;
+&lt;/ul&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;One known issue remains: on a small percentage of Quantum 32 units, the waveform shows &amp;#8220;sparkly artifacts.&amp;#8221; SmallHD also recommends connecting external recorders directly to the camera, not downstream of the monitor.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Which monitors get PageOS 6.4.2?&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;SmallHD keeps a &lt;a href="https://support.cs.inc/s/article/SmallHD-Monitors-Currently-Supported-In-The-Latest-PageOS-Firmware" target="_blank" rel="noopener"&gt;list of monitors supported by the latest PageOS firmware&lt;/a&gt;. PageOS 6.4.2 does not support the 703 Bolt, 703 UltraBright SK RX, Cine 7 TX, RX and SK RX, 1303 HDR Bolt Sidekick, 1703 P3X Bolt Sidekick, Focus Pro and Focus Pro OLED, the Focus 5 and Focus 7 models, 2403 HDR and 2403 HB, 1703 HDR, 1703 Studio, 1303 Studio, and the 500 and 700 Series. It is also not for the RED DSMC3 Touch (which has its own firmware tab), the Action 5, or legacy monitors such as the DP1, DP4, DP6, AC7 and DP7-PRO. If your monitor runs firmware below 3.6.5, SmallHD recommends the upgrade path 3.6.5, 4.8.7, 5.5.6 and then 6.0.0.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Do you use EL Zone on set, and will camera-specific clipping change how much you trust the top of the scale? GFX ETERNA 55 shooters, how do you monitor F-Log2 C today? Don&amp;#8217;t hesitate to let us know in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>SmallRig x CineD OrBrella Update: Final Sample Testing Completed, All Functions Working</title>
+  <link href="https://www.cined.com/smallrig-x-cined-orbrella-update-final-sample-testing-completed-all-functions-working/"/>
+  <id>https://www.cined.com/smallrig-x-cined-orbrella-update-final-sample-testing-completed-all-functions-working/</id>
+  <published>2026-12-10T11:47:45+00:00</published>
+  <updated>2026-12-10T11:47:45+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-folded-units-featured-1.jpg"/>
+  <media:content url="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-folded-units-featured-1.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-folded-units-featured-1.jpg"/>
+  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-folded-units-featured-1.jpg</webfeeds:featuredImage>
+  <summary>Today, I have good news from the factory! The final round of sample testing for our SmallRig x CineD OrBrella FM 60B is complete, and all functions are performing as they should. SmallRig also sent me a set of photos from the production floor, so in this update, I want to show yo</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-folded-units-featured-1.jpg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
+&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;Today, I have good news from the factory! The final round of sample testing for our SmallRig x CineD OrBrella FM 60B is complete, and all functions are performing as they should. SmallRig also sent me a set of photos from the production floor, so in this update, I want to show you how the light comes together, and where we stand on the way to the first shipments.&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Can&amp;#8217;t believe it is already three months since IBC 2026, where all 200 early-bird units went in three days, and the light won a Future Best of Show Award&amp;#8230; If you are new to the story, our &lt;a href="https://www.cined.com/smallrig-x-cined-orbrella-light-introduced-60w-umbrella-style-light-that-deploys-in-five-seconds/" target="_blank" rel="noopener"&gt;launch article&lt;/a&gt; explains how the idea came about, and the &lt;a href="https://www.cined.com/smallrig-x-cined-orbrella-crowdfunding-now-live-60w-bi-color-soft-light-foldable-15-second-setup/" target="_blank" rel="noopener"&gt;crowdfunding article&lt;/a&gt; covers the full feature set. We also talked about it at length on &lt;a href="https://www.cined.com/the-cined-x-smallrig-orbrella-light-sony-dp7-and-dp5-announced-ibc-2026-outlook-focus-check-ep133/" target="_blank" rel="noopener"&gt;Focus Check ep133&lt;/a&gt;. The crowdfunding campaign closed on November 8, 2026, with more than 755 creators on board. To each of you: thank you for believing in this light.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;From parts to a working light&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;When you design a product, you see renders, prototypes, and spreadsheets for a long time. Then one day, you get photos of boxes full of your LED strips, and it suddenly feels very real. The OrBrella uses eight LED strips that sit on the ribs of the umbrella and fire inward at the white fabric. In the photos below, you can see these strips stacked and ready for assembly, together with the central hubs that hold the structure together.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-strips-1.jpg" alt="LED strips for the SmallRig x CineD OrBrella FM 60B before assembly" class="wp-image-452900" srcset="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-strips-1.jpg 1920w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-strips-1-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-strips-1-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-strips-1-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-strips-1-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-strips-1-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-strips-1-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-strips-1-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-strips-1-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;OrBrella LED strips before assembly. Image credit: SmallRig&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Each strip connects through USB-C and can be pulled off and flipped to face forward. This is how one fixture gives you both a soft, bounced source and a harder, direct light. For me, this is still the part I am proudest of, because it means one light in the bag instead of two.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-hubs-1.jpg" alt="Central hub assemblies of the SmallRig x CineD OrBrella on the production line" class="wp-image-452904" srcset="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-hubs-1.jpg 1920w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-hubs-1-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-hubs-1-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-hubs-1-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-hubs-1-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-hubs-1-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-hubs-1-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-hubs-1-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-led-hubs-1-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Hub assemblies on the line. Image credit: SmallRig&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-assembly-line-1.jpg" alt="Workers assembling SmallRig x CineD OrBrella FM 60B parts" class="wp-image-452908" srcset="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-assembly-line-1.jpg 1920w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-assembly-line-1-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-assembly-line-1-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-assembly-line-1-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-assembly-line-1-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-assembly-line-1-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-assembly-line-1-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-assembly-line-1-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-assembly-line-1-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Assembly of the OrBrella. Image credit: SmallRig&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The black outer shells carry the SmallRig x CineD logo. Inside, the white fabric is the surface the strips bounce off, so the source and the diffusion are one object.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-branded-softbox-assembly-1.jpg" alt="SmallRig x CineD OrBrella outer shell with co-branded logo" class="wp-image-452912" srcset="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-branded-softbox-assembly-1.jpg 1920w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-branded-softbox-assembly-1-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-branded-softbox-assembly-1-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-branded-softbox-assembly-1-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-branded-softbox-assembly-1-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-branded-softbox-assembly-1-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-branded-softbox-assembly-1-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-branded-softbox-assembly-1-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-branded-softbox-assembly-1-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The co-branded outer shell. Image credit: SmallRig&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-diffusion-assembly-1.jpg" alt="A worker fitting parts inside the SmallRig x CineD OrBrella" class="wp-image-452916" srcset="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-diffusion-assembly-1.jpg 1920w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-diffusion-assembly-1-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-diffusion-assembly-1-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-diffusion-assembly-1-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-diffusion-assembly-1-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-diffusion-assembly-1-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-diffusion-assembly-1-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-diffusion-assembly-1-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-diffusion-assembly-1-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Work inside the umbrella. Image credit: SmallRig&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;What was tested?&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The sample testing covers the light head and the separate control box that powers it. In the photos, the control box runs from a V-mount battery while the team checks the light output. The box also takes USB-C PD power, and we state that it needs at least 65W for full output. With a weaker source, for example, a 45W power bank, the light scales its brightness down to match.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-light-test-1.jpg" alt="SmallRig x CineD OrBrella FM 60B lit up during sample testing" class="wp-image-452920" srcset="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-light-test-1.jpg 1920w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-light-test-1-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-light-test-1-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-light-test-1-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-light-test-1-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-light-test-1-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-light-test-1-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-light-test-1-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-light-test-1-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;An OrBrella sample during testing. Image credit: SmallRig&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-v-mount-1.jpg" alt="SmallRig x CineD OrBrella control box on a V-mount battery during testing" class="wp-image-452924" srcset="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-v-mount-1.jpg 1920w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-v-mount-1-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-v-mount-1-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-v-mount-1-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-v-mount-1-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-v-mount-1-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-v-mount-1-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-v-mount-1-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-v-mount-1-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The control box on a V-mount battery. Image credit: SmallRig&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;In our test, when connected to mains, the light ran for eight hours at full output, with no overheating and no drop in power. The cooling fan sits in the control box, not in the head, and the fan noise level is about 27dB at 1m / 3.3ft. On a 99Wh V-mount battery, you get about 1.5 hours at full power. For me, as a documentary shooter who often records interviews in quiet rooms, this fan figure matters.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-test-1.jpg" alt="Testing the SmallRig x CineD OrBrella control box at the factory" class="wp-image-452928" srcset="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-test-1.jpg 1920w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-test-1-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-test-1-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-test-1-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-test-1-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-test-1-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-test-1-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-test-1-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-control-box-test-1-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Control box check at the factory. Image credit: SmallRig&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;As a reminder of the main specs: the OrBrella FM 60B is a 60W bi-color light with a range of 2,700 to 6,500K plus green/magenta correction. It lists a CRI of 97 and a TLCI of 98+. Folded, it is 34cm / 13.4in long and weighs about 1.3kg / 2.87lb. You control it on the box or with the SmallRig app, and one phone can control up to 16 lights through mesh networking.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-lit-sample-1.jpg" alt="SmallRig x CineD OrBrella sample switched on" class="wp-image-452932" srcset="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-lit-sample-1.jpg 1920w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-lit-sample-1-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-lit-sample-1-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-lit-sample-1-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-lit-sample-1-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-lit-sample-1-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-lit-sample-1-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-lit-sample-1-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-lit-sample-1-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;An OrBrella sample switched on. Image credit: SmallRig&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;The updated shipping schedule&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;On December 1, we had to move the first shipment date from January 20, 2027, to March 20, 2027. I am sorry for the longer wait. The full milestone plan can be found on the &lt;a href="https://geni.us/ORBRELLA-CINED-CF" target="_blank" rel="noopener"&gt;campaign page&lt;/a&gt;, and it promises photo and video updates for each step.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Trial production was set for November 25, 2026, and product testing and material preparation for December 3, 2026. The sample testing that is now complete matches this second step. Next come certification and shipping documents (January 8, 2027), final assembly (January 15, 2027), and a 100% quality inspection of all units (January 20, 2027). Shipping from regional warehouses in the destination markets is then planned for March 20, 2027.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-head-bases-cables-1.jpg" alt="SmallRig x CineD OrBrella parts with attached cables before assembly" class="wp-image-452936" srcset="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-head-bases-cables-1.jpg 1920w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-head-bases-cables-1-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-head-bases-cables-1-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-head-bases-cables-1-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-head-bases-cables-1-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-head-bases-cables-1-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-head-bases-cables-1-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-head-bases-cables-1-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-head-bases-cables-1-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Parts with their attached cables. Image credit: SmallRig&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Early-bird backers ship first, and all other orders ship in the order of payment. The campaign price was $169.99 / €178.90. After the campaign, the price is $80 higher, at $249.99, because the cost of components went up. We will inform you in a separate article when orders for the OrBrella will be open again.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-hub-close-up-1.jpg" alt="Close-up of the SmallRig x CineD OrBrella central hub" class="wp-image-452940" srcset="https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-hub-close-up-1.jpg 1920w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-hub-close-up-1-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-hub-close-up-1-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-hub-close-up-1-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-hub-close-up-1-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-hub-close-up-1-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-hub-close-up-1-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-hub-close-up-1-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-hub-close-up-1-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The central hub, close up. Image credit: SmallRig&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Before I close, a big thank you to the SmallRig team for the photos and the hard work on the line, to Stefan Karle of DoPchoice for his guidance during the development, and to every one of you who backed the OrBrella. I will keep you posted as the next milestones arrive.&lt;/p&gt;
+
+
+&lt;!-- wp:embed/video --&gt;
+&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;div class="wp-block-embed__wrapper"&gt;
+&lt;iframe title="NEW! Portable Soft LED Light | SmallRig x CineD OrBrella FM 60B" width="500" height="281" src="https://www.youtube-nocookie.com/embed/_1jdlXkrWgc?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;
+&lt;/div&gt;&lt;/figure&gt;
+&lt;!-- /wp:embed/video --&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Will you consider buying our OrBrella light, or Bought one already? Please share your thoughts with us in the comment section below!&lt;/strong&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>MEIKE 35mm f/1.2 MIX Announced – Fast APS-C Autofocus Prime for Sony E, Nikon Z and FUJIFILM X</title>
+  <link href="https://www.cined.com/meike-35mm-f-1-2-mix-announced-fast-aps-c-autofocus-prime-for-sony-e-nikon-z-and-fujifilm-x/"/>
+  <id>https://www.cined.com/meike-35mm-f-1-2-mix-announced-fast-aps-c-autofocus-prime-for-sony-e-nikon-z-and-fujifilm-x/</id>
+  <published>2026-12-10T10:41:21+00:00</published>
+  <updated>2026-12-10T10:41:21+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-black-silver-featured.jpg"/>
+  <media:content url="https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-black-silver-featured.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-black-silver-featured.jpg"/>
+  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-black-silver-featured.jpg</webfeeds:featuredImage>
+  <summary>MEIKE has just launched the 35mm f/1.2 MIX, a fast autofocus prime for APS-C cameras in Sony E, Nikon Z and FUJIFILM X mount. It gives you a normal field of view of about 53mm in full-frame terms, has a de-clickable aperture ring, a customizable Fn button and 11 aperture blades, </summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-black-silver-featured.jpg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
+&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;MEIKE has just launched the 35mm f/1.2 MIX, a fast autofocus prime for APS-C cameras in Sony E, Nikon Z and FUJIFILM X mount. It gives you a normal field of view of about 53mm in full-frame terms, has a de-clickable aperture ring, a customizable Fn button and 11 aperture blades, and it costs $449 in all three mounts. On paper, this is one of the more video-friendly budget primes I have seen for APS-C in a while.&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The new lens is the second APS-C model in MEIKE&amp;#8217;s MIX line, after the 58mm f/1.2 MIX that the company released in October 2026 at the same $449. The rest of the MIX family are full-frame primes, the 24mm f/1.4 MIX and the 85mm f/1.4 MIX. Most of you probably know MEIKE for its affordable cine primes and drop-in filter adapters, but the company has quietly built up a sizable catalog of autofocus glass for mirrorless cameras. When we covered the &lt;a href="https://www.cined.com/meike-55mm-f-1-4-lens-for-nikon-z-fujifilm-x-and-sony-e-mount-aps-c-mirrorless-cameras-announced/" target="_blank" rel="noopener"&gt;MEIKE 55mm f/1.4 for APS-C&lt;/a&gt; in 2024, our main complaint was that its aperture ring could not be de-clicked. The 35mm f/1.2 MIX fixes exactly that, which tells me MEIKE does listen to filmmakers.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Why does this matter? A fast 35mm on APS-C is the classic one-lens kit for documentary, interviews and run-and-gun B-roll. With cameras like the &lt;a href="https://www.cined.com/fujifilm-x-t6-first-look-and-sample-footage/" target="_blank" rel="noopener"&gt;FUJIFILM X-T6&lt;/a&gt; and the &lt;a href="https://www.cined.com/nikon-z70-announced-41mp-aps-c-sensor-internal-8k-60p-12-bit-raw-and-7-5-stop-ibis/" target="_blank" rel="noopener"&gt;Nikon Z70&lt;/a&gt;, APS-C has become much more interesting for video again this year, but affordable f/1.2 autofocus options for these systems are still few and far between.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black.jpg" class="wp-image-452845" alt="MEIKE 35mm f/1.2 MIX in black for Sony E mount" srcset="https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black.jpg 1920w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;MEIKE 35mm f/1.2 MIX. Image credit: MEIKE&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Optical design&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The MEIKE 35mm f/1.2 MIX uses 15 elements in 11 groups. According to MEIKE, these include one aspherical element, one ED (extra-low dispersion) element and two high-refractive-index elements. In MEIKE&amp;#8217;s lens diagram, the front element is one of the high-index elements, and the ED and aspherical elements sit in the rear group. The company says the ED element reduces chromatic aberration and the high-index glass keeps the weight down for such a fast aperture.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The aperture goes from f/1.2 to f/16, with 11 blades. Minimum focus distance is 0.39m / 15.4in, and MEIKE gives no maximum magnification figure. On APS-C, the angle of view is 43.8° diagonal, 37.1° horizontal and 25.3° vertical.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;MEIKE claims that the lens can resolve 40MP sensors and 8K video, and it publishes MTF charts for f/1.2 and f/8. At f/1.2, the 30 lp/mm curves drop toward the edge of the frame, while at f/8 they are almost flat. That is pretty much what I would expect from an f/1.2 design at this price, but these are the manufacturer&amp;#8217;s own charts, and I would like to see real footage before drawing any conclusions.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Controls: this is where it gets interesting for video&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;For filmmakers, the barrel is the most interesting part. There is an AF/MF switch, a customizable Fn button and an aperture ring with an &amp;#8220;A&amp;#8221; position, so the camera can control the iris. A lock button holds the ring either in &amp;#8220;A&amp;#8221; or in the manual range, and a separate click switch turns the aperture clicks on and off. That means you can pull the iris smoothly during a take, something I still miss on far too many photo lenses.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fn-button-af-mf-switch-aperture-lock.jpg" class="wp-image-452849" alt="Fn button, AF/MF switch and aperture lock on the MEIKE 35mm f/1.2 MIX" srcset="https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fn-button-af-mf-switch-aperture-lock.jpg 1920w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fn-button-af-mf-switch-aperture-lock-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fn-button-af-mf-switch-aperture-lock-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fn-button-af-mf-switch-aperture-lock-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fn-button-af-mf-switch-aperture-lock-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fn-button-af-mf-switch-aperture-lock-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fn-button-af-mf-switch-aperture-lock-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fn-button-af-mf-switch-aperture-lock-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fn-button-af-mf-switch-aperture-lock-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Fn button, AF/MF switch and aperture lock. Image credit: MEIKE&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;One detail caught my eye: in MEIKE&amp;#8217;s product photos, the FUJIFILM X version has a different switch, labeled &amp;#8220;AF-L&amp;#8221; and &amp;#8220;AF-ON&amp;#8221;. MEIKE does not explain this on its product page. My guess is that it sets what the button on the barrel does, but that is just my guess, and I hope MEIKE clarifies it soon.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;MEIKE only describes the autofocus motor as an &amp;#8220;upgraded&amp;#8221; quiet motor for photo and video and does not name the motor type. There are also no figures for focus breathing. (MEIKE, if you are reading this: a breathing test or a short video sample would tell filmmakers more than any spec sheet.) The product page does not mention a USB-C port either, although MEIKE&amp;#8217;s website has a firmware download section for its autofocus lenses.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fujifilm-x-silver.jpg" class="wp-image-452853" alt="MEIKE 35mm f/1.2 MIX for FUJIFILM X in silver" srcset="https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fujifilm-x-silver.jpg 1920w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fujifilm-x-silver-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fujifilm-x-silver-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fujifilm-x-silver-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fujifilm-x-silver-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fujifilm-x-silver-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fujifilm-x-silver-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fujifilm-x-silver-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-fujifilm-x-silver-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;MEIKE 35mm f/1.2 MIX for FUJIFILM X in silver. Image credit: MEIKE&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Size, weight and colors&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;All three versions are 76mm / 2.99in in diameter and take 62mm filters. The Sony E and FUJIFILM X versions are 90mm / 3.54in long, and the Nikon Z version is 92mm / 3.62in long. MEIKE lists these weights:&lt;/p&gt;
+
+
+
+&lt;ul class="wp-block-list"&gt;
+&lt;li&gt;Sony E: approx. 417g / 14.7oz&lt;/li&gt;
+
+&lt;li&gt;Nikon Z: approx. 422g / 14.9oz&lt;/li&gt;
+
+&lt;li&gt;FUJIFILM X: approx. 414g / 14.6oz&lt;/li&gt;
+&lt;/ul&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;That is not exactly small for an APS-C prime, but f/1.2 autofocus glass never is. On a compact body, the setup will be front-heavy, so keep that in mind if you plan to fly it on a small gimbal. The product photos show the lens with a round bayonet hood.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The colors depend on the mount. The Sony E version comes in black, white or a two-tone black-and-white finish, while the Nikon Z and FUJIFILM X versions come in black or silver. I suspect the silver version is aimed squarely at FUJIFILM shooters with silver bodies.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black-black-and-white-white.jpg" class="wp-image-452857" alt="MEIKE 35mm f/1.2 MIX for Sony E in black, black-and-white and white" srcset="https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black-black-and-white-white.jpg 1920w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black-black-and-white-white-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black-black-and-white-white-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black-black-and-white-white-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black-black-and-white-white-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black-black-and-white-white-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black-black-and-white-white-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black-black-and-white-white-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-sony-e-black-black-and-white-white-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The Sony E version in black, black-and-white and white. Image credit: MEIKE&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Who is it for?&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;At $449, the 35mm f/1.2 MIX is aimed at APS-C shooters who want a fast normal prime with autofocus but do not want to pay for native f/1.2 glass. With the de-click switch, the AF/MF switch and the Fn button, it ticks more boxes for video than most third-party lenses in this price range, at least on paper. What I really want to know is how quiet and reliable the autofocus is on each system, how much the lens breathes, and how soft the edges are wide open. Those are the questions we will try to answer if we get one in for testing.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-nikon-z-with-hood.jpg" class="wp-image-452861" alt="MEIKE 35mm f/1.2 MIX for Nikon Z with lens hood" srcset="https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-nikon-z-with-hood.jpg 1920w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-nikon-z-with-hood-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-nikon-z-with-hood-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-nikon-z-with-hood-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-nikon-z-with-hood-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-nikon-z-with-hood-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-nikon-z-with-hood-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-nikon-z-with-hood-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-nikon-z-with-hood-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;MEIKE 35mm f/1.2 MIX for Nikon Z, with and without its lens hood. Image credit: MEIKE&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Price and availability&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The MEIKE 35mm f/1.2 MIX costs $449 in all three mounts and colors. You can order it now from the MEIKE online store in &lt;a href="https://meikeglobal.com/products/3512e" target="_blank" rel="noopener"&gt;Sony E mount&lt;/a&gt;, &lt;a href="https://meikeglobal.com/products/3512z" target="_blank" rel="noopener"&gt;Nikon Z mount&lt;/a&gt; and &lt;a href="https://meikeglobal.com/products/3512x" target="_blank" rel="noopener"&gt;FUJIFILM X mount&lt;/a&gt;. At the time of writing, B&amp;amp;H and CVP did not list the lens yet.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Would a fast autofocus 35mm with a de-clickable aperture fit into your APS-C video kit? Have you used any of MEIKE&amp;#8217;s autofocus lenses before? Let me know what you think in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>European Film Awards 2027 – Fatherland Leads With 11 Nominations and Joins the LUX Audience Award Shortlist</title>
+  <link href="https://www.cined.com/european-film-awards-2027-nominations-fatherland-lux-audience-award/"/>
+  <id>https://www.cined.com/european-film-awards-2027-nominations-fatherland-lux-audience-award/</id>
+  <published>2026-12-10T08:40:59+00:00</published>
+  <updated>2026-12-10T08:40:59+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-nominations-featured-16x9-1.jpg"/>
+  <media:content url="https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-nominations-featured-16x9-1.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-nominations-featured-16x9-1.jpg"/>
+  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-nominations-featured-16x9-1.jpg</webfeeds:featuredImage>
+  <summary>Paweł Pawlikowski’s Fatherland leads the nominations for the 39th European Film Awards with 11 nods, including European Cinematographer for Łukasz Żal, who shot the black-and-white film on the ARRI ALEXA 35. La Bola Negra follows with ten nominations and Fjord with five. On Novem</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-nominations-featured-16x9-1.jpg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
+&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;Paweł Pawlikowski&amp;#8217;s Fatherland leads the nominations for the 39th European Film Awards with 11 nods, including European Cinematographer for Łukasz Żal, who shot the black-and-white film on the ARRI ALEXA 35. La Bola Negra follows with ten nominations and Fjord with five. On November 25, Fatherland also became one of five finalists for the 2027 LUX Audience Award. The winners will be announced in Athens on January 16, 2027.&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The European Film Academy announced the nominations on November 14 in front of a live audience at the Pavlos Zannas Theatre in Thessaloniki, as part of the Thessaloniki International Film Festival. The nominations come from the votes of 5,700 Academy members, who now vote for the winners. Fatherland already has one major cinematography prize: on the same day, Żal received the Golden Frog at ToruńCAMERIMAGE, &lt;a href="https://www.cined.com/camerimage-2026-winners-golden-frog-for-lukasz-zal-and-fatherland-shot-in-black-and-white-on-arri-alexa-35/" target="_blank" rel="noopener"&gt;as we reported&lt;/a&gt;. We also looked at &lt;a href="https://www.cined.com/camerimage-2026-the-cameras-and-lenses-behind-the-15-golden-frog-contenders/" target="_blank" rel="noopener"&gt;the cameras and lenses behind all 15 Golden Frog contenders&lt;/a&gt; before the festival, and several of those films return in the European Film Awards list.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" class="wp-image-449525" src="https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-fjord-cristian-mungiu.jpg" alt="A man and a woman stand face to face in a hallway in Fjord" srcset="https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-fjord-cristian-mungiu.jpg 1920w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-fjord-cristian-mungiu-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-fjord-cristian-mungiu-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-fjord-cristian-mungiu-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-fjord-cristian-mungiu-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-fjord-cristian-mungiu-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-fjord-cristian-mungiu-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-fjord-cristian-mungiu-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-fjord-cristian-mungiu-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption&gt;Fjord by Cristian Mungiu, shot by Tudor Vladimir Panduru, has five nominations. Image credit: Mobra Films / Tudor Vladimir Panduru (via European Film Academy)&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Three films lead the field&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Fatherland has nominations in European Film, Director, Screenwriter (Pawlikowski and Henk Handloegten), Actress (Sandra Hüller), Actor (Hanns Zischler), Casting Director, Cinematographer, Editor, Make-up &amp;amp; Hair Artist, Production Designer and Sound. The film follows Thomas Mann and his daughter Erika on a road trip in the summer of 1949, from Frankfurt in the US zone to Weimar in the Soviet zone, after 16 years of exile.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;La Bola Negra by Javier Calvo and Javier Ambrossi has ten nominations, with nods in all the same craft categories as Fatherland and in European Costume Designer. Cristian Mungiu&amp;#8217;s Fjord, which won the Palme d&amp;#8217;Or in Cannes, has five: European Film, Director, Screenwriter, Actress (Renate Reinsve) and Actor (Sebastian Stan). Sandra Hüller has two nominations in the actress category, for Fatherland and for Rose.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The European Film category has 15 nominees from 19 countries. It includes five fiction films, five documentaries and five animated features, and six of the 15 films are directed or co-directed by women. Two other Camerimage winners are on the list: Woman Unknown (Silver Frog) is a European Film nominee, and Andrey Zvyagintsev&amp;#8217;s Minotaur (Bronze Frog) has nominations for European Director and Screenwriter.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;European Cinematographer: three ARRI productions&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The three nominees for European Cinematographer are Łukasz Żal for Fatherland, Gris Jordana for La Bola Negra and Frank van den Eeden for Coward. According to &lt;a href="https://www.arri.com/news-en/arri-cameras-dominate-at-cannes-2026" target="_blank" rel="noopener"&gt;ARRI&amp;#8217;s summary of the Cannes 2026 selection&lt;/a&gt;, all three films were shot on ARRI cameras, but not all of them digitally:&lt;/p&gt;
+
+
+
+&lt;ul class="wp-block-list"&gt;
+&lt;li&gt;Fatherland (Łukasz Żal): ARRI ALEXA 35, black and white&lt;/li&gt;
+
+&lt;li&gt;La Bola Negra (Gris Jordana): ARRICAM ST, 35mm film in 3-perf&lt;/li&gt;
+
+&lt;li&gt;Coward (Frank van den Eeden): ARRI ALEXA 35&lt;/li&gt;
+&lt;/ul&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;La Bola Negra is the only one of the three that was shot on motion picture film. This matches a wider trend in 2026, with &lt;a href="https://www.cined.com/kodak-reports-growth-in-motion-picture-film-the-odyssey-returns-to-imax-70mm-in-december/" target="_blank" rel="noopener"&gt;Kodak reporting growth in its motion picture film business&lt;/a&gt;. Fjord, which is not in the cinematography category, was also shot on the ALEXA 35, with ARRI Master Anamorphic lenses, according to the same ARRI summary.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" class="wp-image-449529" src="https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-la-bola-negra-gris-jordana.jpg" alt="A young man with curly hair plays a trumpet in a tiled room in La Bola Negra" srcset="https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-la-bola-negra-gris-jordana.jpg 1920w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-la-bola-negra-gris-jordana-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-la-bola-negra-gris-jordana-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-la-bola-negra-gris-jordana-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-la-bola-negra-gris-jordana-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-la-bola-negra-gris-jordana-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-la-bola-negra-gris-jordana-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-la-bola-negra-gris-jordana-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-la-bola-negra-gris-jordana-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption&gt;La Bola Negra, shot by Gris Jordana on 35mm film with an ARRICAM ST. Image credit: Suma Content (via European Film Academy)&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Coward is Lukas Dhont&amp;#8217;s First World War drama, produced by his brother Michiel Dhont. Besides European Cinematographer, it is nominated for European Make-up &amp;amp; Hair Artist.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" class="wp-image-449533" src="https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-coward-frank-van-den-eeden.jpg" alt="A group of young soldiers shout and cheer in Coward" srcset="https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-coward-frank-van-den-eeden.jpg 1920w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-coward-frank-van-den-eeden-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-coward-frank-van-den-eeden-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-coward-frank-van-den-eeden-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-coward-frank-van-den-eeden-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-coward-frank-van-den-eeden-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-coward-frank-van-den-eeden-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-coward-frank-van-den-eeden-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-coward-frank-van-den-eeden-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption&gt;Coward, shot by Frank van den Eeden on the ARRI ALEXA 35. Image credit: The Reunion / Aline Boyen (via European Film Academy)&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Other craft categories&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The craft nominations show how far Fatherland and La Bola Negra are ahead of the rest of the field. These are the other nominees:&lt;/p&gt;
+
+
+
+&lt;ul class="wp-block-list"&gt;
+&lt;li&gt;European Editor: Alberto Gutiérrez for La Bola Negra, Gesa Jäger for Yellow Letters, Paweł Pawlikowski and Piotr Wójcik for Fatherland&lt;/li&gt;
+
+&lt;li&gt;European Production Designer: Roger Bellés for La Bola Negra, Olivier Meidinger for Rose, Katarzyna Sobańska and Marcel Sławiński for Fatherland&lt;/li&gt;
+
+&lt;li&gt;European Sound: Robert Farr, Lars Ginzel and Benjamin Hörbe for Naza; Lars Ginzel and Tarn Willers for Fatherland; Rodrigo Madrigal, Anna Harrington, Alejandro López and Mayte Cazorla for La Bola Negra&lt;/li&gt;
+
+&lt;li&gt;European Composer: Volker Bertelmann for Bunker, Tara Nome Doyle for Rose, Alberto Iglesias for Bitter Christmas&lt;/li&gt;
+
+&lt;li&gt;European Costume Designer: Doris Bartelt for Rose, Ana López Cobos for La Bola Negra, Rebecca Richmond and Jūlija Volkinšteine for Woman Unknown&lt;/li&gt;
+
+&lt;li&gt;European Make-up &amp;amp; Hair Artist: Pablo Morillas and Marilo Osuna for La Bola Negra, Evalotte Oosterop and Pierre Olivier Persin for Coward, Waldemar Pokromski for Fatherland&lt;/li&gt;
+
+&lt;li&gt;European Casting Director: Nina Haun, Magdalena Szwarcbart and Karen Lindsay Stewart for Fatherland; Eva Leira and Yolanda Serrano for La Bola Negra; Jessica Ronane for Elsinore&lt;/li&gt;
+&lt;/ul&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Lars Ginzel has two nominations in the sound category, for Naza and for Fatherland. The &lt;a href="https://www.europeanfilmawards.eu/nominations-european-film-awards-2027/" target="_blank" rel="noopener"&gt;full list of nominations&lt;/a&gt;, including European Discovery – Prix FIPRESCI, is on the Academy&amp;#8217;s website.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;LUX Audience Award shortlist&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;On November 25, the European Parliament announced the &lt;a href="https://www.europeanfilmawards.eu/2027-lux-audience-award-nomiantions/" target="_blank" rel="noopener"&gt;five finalists for the 2027 LUX Audience Award&lt;/a&gt; in Strasbourg. The award is presented by the European Parliament and the European Film Academy, in partnership with the European Commission and Europa Cinemas, and 2027 is its 20th edition. A panel of film professionals from EU member states chose these films:&lt;/p&gt;
+
+
+
+&lt;ul class="wp-block-list"&gt;
+&lt;li&gt;All of a Sudden, directed by Ryusuke Hamaguchi (France, Japan, Germany, Belgium)&lt;/li&gt;
+
+&lt;li&gt;A Year of School, directed by Laura Samani (Italy, France)&lt;/li&gt;
+
+&lt;li&gt;Calle Málaga, directed by Maryam Touzani (Morocco, France, Spain, Germany, Belgium)&lt;/li&gt;
+
+&lt;li&gt;Fatherland, directed by Paweł Pawlikowski (Poland, Germany, Italy, France)&lt;/li&gt;
+
+&lt;li&gt;How to Divorce During the War, directed by Andrius Blaževičius (Lithuania, Luxembourg, Ireland, Czechia)&lt;/li&gt;
+&lt;/ul&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Citizens across the EU and Members of the European Parliament choose the winner together. The European Parliament organizes free screenings and debates, and the online rating platform is open until April 2027. The winner will then be announced at a ceremony in the European Parliament in Strasbourg.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Lifetime Achievement for the Dardenne brothers&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The European Film Academy will give its European Lifetime Achievement Award to Jean-Pierre and Luc Dardenne, the Belgian directors, screenwriters and producers. Their films include Rosetta (1999) and The Child (2005), which both won the Palme d&amp;#8217;Or, and Young Mothers, which won the Best Screenplay award in Cannes in 2025. The brothers will be honorary guests at the ceremony, according to the &lt;a href="https://www.europeanfilmawards.eu/european-film-academy-honours-dardenne-brothers/" target="_blank" rel="noopener"&gt;Academy&amp;#8217;s announcement&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" class="wp-image-449545" src="https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-dardenne-brothers-lifetime-achievement.jpg" alt="Jean-Pierre and Luc Dardenne stand in front of a stone wall" srcset="https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-dardenne-brothers-lifetime-achievement.jpg 1920w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-dardenne-brothers-lifetime-achievement-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-dardenne-brothers-lifetime-achievement-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-dardenne-brothers-lifetime-achievement-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-dardenne-brothers-lifetime-achievement-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-dardenne-brothers-lifetime-achievement-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-dardenne-brothers-lifetime-achievement-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-dardenne-brothers-lifetime-achievement-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-dardenne-brothers-lifetime-achievement-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption&gt;Jean-Pierre and Luc Dardenne receive the European Lifetime Achievement Award. Image credit: Christine Plenus (via European Film Academy)&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Ceremony date and livestream&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The 39th European Film Awards ceremony takes place on January 16, 2027, at the Stavros Niarchos Foundation Cultural Center in Athens, Greece. The European Film Academy organizes it together with the Hellenic Film and Audiovisual Center (EKKOMED). The ceremony streams live on the &lt;a href="https://www.europeanfilmawards.eu/" target="_blank" rel="noopener"&gt;European Film Awards website&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Will Łukasz Żal add the European Cinematographer award to his Golden Frog, or does the 35mm work on La Bola Negra have the edge? Which of the nominated films have you already seen? Don&amp;#8217;t hesitate to let us know in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
   <title>FrameRate Video Platform Adds Transfer – 4K Hosting, Frame-Accurate Review and Free Vimeo Migrator</title>
   <link href="https://www.cined.com/framerate-video-platform-adds-transfer-4k-hosting-frame-accurate-review-and-free-vimeo-migrator/"/>
@@ -1521,455 +2021,5 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;The Globes have no award for the cinematographers, but this list shows two things: film is not a niche format in the big categories any more, and on the digital side, the ALEXA 35 is hard to beat. Which of these nominees do you think has the strongest images, and would you like to shoot a feature on 35mm or 65mm if you had the budget? Let me know what you think in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>SmallRig Cage Kit for FUJIFILM X-T6 Introduced – Three-Point Lock, HawkLock NATO Rails, Arca-Type Base</title>
-  <link href="https://www.cined.com/smallrig-cage-kit-for-fujifilm-x-t6-introduced-three-point-lock-hawklock-nato-rails-arca-type-base/"/>
-  <id>https://www.cined.com/smallrig-cage-kit-for-fujifilm-x-t6-introduced-three-point-lock-hawklock-nato-rails-arca-type-base/</id>
-  <published>2026-12-07T12:02:51+00:00</published>
-  <updated>2026-12-07T12:02:51+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/smallrig-cage-kit-fujifilm-x-t6-top-handle-featured.jpg"/>
-  <media:content url="https://www.cined.com/content/uploads/2026/12/smallrig-cage-kit-fujifilm-x-t6-top-handle-featured.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/smallrig-cage-kit-fujifilm-x-t6-top-handle-featured.jpg"/>
-  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/smallrig-cage-kit-fujifilm-x-t6-top-handle-featured.jpg</webfeeds:featuredImage>
-  <summary>Only days after FUJIFILM announced the X-T6, SmallRig has a cage for it ready for pre-order. The new cage fits the camera with a three-point lock, adds HawkLock NATO rails on the top and side, and has an Arca-type plate built into the base. It comes in three versions, from the ba</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/smallrig-cage-kit-fujifilm-x-t6-top-handle-featured.jpg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
-&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;Only days after FUJIFILM announced the X-T6, SmallRig has a cage for it ready for pre-order. The new cage fits the camera with a three-point lock, adds HawkLock NATO rails on the top and side, and has an Arca-type plate built into the base. It comes in three versions, from the bare cage to a kit with top and side handles.&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The &lt;a href="https://www.cined.com/fujifilm-x-t6-announced-40-2mp-x-trans-cmos-6-hr-8k-30p-8-stop-ibis-and-new-forte-chrome-film-simulation/" target="_blank" rel="noopener"&gt;FUJIFILM X-T6&lt;/a&gt; is a photo-first APS-C camera with classic top-plate dials, but it also records 8K/30p in 10-bit 4:2:2 with F-Log2 and outputs RAW video over HDMI. In our &lt;a href="https://www.cined.com/fujifilm-x-t6-first-look-and-sample-footage/" target="_blank" rel="noopener"&gt;first look with sample footage&lt;/a&gt;, the camera made a good impression as a compact hybrid tool. We also talked in detail about it on our &lt;a href="https://www.cined.com/fujifilm-x-t6-upgrade-or-wait-and-david-finchers-ai-close-ups-focus-check-ep145/" target="_blank" rel="noreferrer noopener"&gt;latest Focus Check podcast episode&lt;/a&gt;. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Anyone who wants to add a monitor, a wireless receiver or an SSD to it will need mounting points, and the X-T6 body offers few of them. That is where the new SmallRig FUJIFILM X-T6 cage comes in.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;SmallRig sells the cage alone, as a Basic Cage Kit with a top handle and HDMI cable clamp, and as an Advanced Cage Kit. All three are listed as pre-order items on the SmallRig website.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-6796.jpg" alt="SmallRig Cage for FUJIFILM X-T6 (6796) on the camera" class="wp-image-452195" srcset="https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-6796.jpg 1920w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-6796-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-6796-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-6796-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-6796-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-6796-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-6796-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-6796-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-6796-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;SmallRig Cage for FUJIFILM X-T6 (6796). Image credit: SmallRig&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Three-point lock without losing the strap lugs&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The cage attaches with a 1/4&amp;#8243;-20 screw in the camera&amp;#8217;s tripod thread and two locating blocks on the sides that sit in the strap eyelets. According to SmallRig, this three-point system stops the cage from twisting on the body. The original strap rings can stay on the camera, and a strap slot in the cage frame lets you attach a strap to the cage itself. Silicone padding on the inside protects the camera&amp;#8217;s finish, and a magnetic wrench is stored in the base for tool-free mounting.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The right side has a textured silicone grip that SmallRig says matches the camera body. The cage also comes with a red screw-in shutter button. The CNC-machined cutouts leave the dials, buttons, the flip screen, the card slot and the battery door accessible. A channel in the base lets a dummy battery cable pass through, so you can power the camera externally with the cage in place.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-handheld-red-shutter-button.jpg" alt="FUJIFILM X-T6 in the SmallRig cage held in two hands, with the red shutter button" class="wp-image-452199" srcset="https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-handheld-red-shutter-button.jpg 1920w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-handheld-red-shutter-button-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-handheld-red-shutter-button-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-handheld-red-shutter-button-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-handheld-red-shutter-button-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-handheld-red-shutter-button-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-handheld-red-shutter-button-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-handheld-red-shutter-button-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-handheld-red-shutter-button-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The cage keeps the top-plate dials accessible. Image credit: SmallRig&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;HawkLock rails and mounting points&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;For accessories, the cage has integrated HawkLock H21 quick-release NATO rails on the top and on the side, a cold shoe mount, 1/4&amp;#8243;-20 threaded holes, ARRI 3/8&amp;#8243;-16 locating holes and a QD socket for a strap. SmallRig lists monitors, microphones, LED lights, wireless transmitters, SSDs and side handles as typical add-ons. The HawkLock rail is the same system that we have seen on other recent SmallRig cages, such as the &lt;a href="https://www.cined.com/smallrig-cage-and-l-shaped-plate-for-sigma-fp2-introduced-wooden-grip-hawklock-nato-rail-arca-swiss-base/" target="_blank" rel="noopener"&gt;cage for the Sigma FP2&lt;/a&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The base has an integrated H38 Arca-type quick-release plate. According to SmallRig, it fits Arca-type tripod heads and DJI RS-series gimbals directly, so you can move from handheld to tripod or gimbal work without a separate plate.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-silicone-grip.jpg" alt="Hand holding the FUJIFILM X-T6 by the silicone grip of the SmallRig cage" class="wp-image-452203" srcset="https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-silicone-grip.jpg 1920w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-silicone-grip-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-silicone-grip-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-silicone-grip-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-silicone-grip-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-silicone-grip-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-silicone-grip-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-silicone-grip-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-fujifilm-x-t6-silicone-grip-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The silicone grip on the right side of the cage. Image credit: SmallRig&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Which version for which shooter?&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;SmallRig positions the Full Cage as a base for photographers and hybrid shooters who want to build their own rig. It weighs 188g / 6.6oz and is made of aluminum alloy and silicone. In the box are the cage and the shutter button.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The Basic Cage Kit is the video-ready option. It adds a top handle for low-angle and run-and-gun work and an HDMI cable clamp that takes the strain off the camera&amp;#8217;s HDMI port when you use an external monitor or recorder. SmallRig lists the same 188g weight for this kit as for the cage, which is most likely the weight of the cage alone, without the handle and clamp.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/smallrig-cage-kit-fujifilm-x-t6-6797-top-handle.jpg" alt="SmallRig Cage Kit for FUJIFILM X-T6 (6797) with top handle and HDMI cable clamp" class="wp-image-452207" srcset="https://www.cined.com/content/uploads/2026/12/smallrig-cage-kit-fujifilm-x-t6-6797-top-handle.jpg 1920w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-kit-fujifilm-x-t6-6797-top-handle-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-kit-fujifilm-x-t6-6797-top-handle-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-kit-fujifilm-x-t6-6797-top-handle-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-kit-fujifilm-x-t6-6797-top-handle-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-kit-fujifilm-x-t6-6797-top-handle-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-kit-fujifilm-x-t6-6797-top-handle-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-kit-fujifilm-x-t6-6797-top-handle-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/smallrig-cage-kit-fujifilm-x-t6-6797-top-handle-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;SmallRig Cage Kit for FUJIFILM X-T6 (6797) with top handle and HDMI cable clamp. Image credit: SmallRig&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;SmallRig does not list the contents of the Advanced Cage Kit in text form. The product image shows the cage with the top handle and HDMI cable clamp, plus a side handle that attaches to the side NATO rail. We will update this article when SmallRig publishes the full package list.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/smallrig-advanced-cage-kit-fujifilm-x-t6-side-handle.jpg" alt="SmallRig Advanced Cage Kit for FUJIFILM X-T6 with top handle, HDMI clamp and side handle" class="wp-image-452211" srcset="https://www.cined.com/content/uploads/2026/12/smallrig-advanced-cage-kit-fujifilm-x-t6-side-handle.jpg 1920w, https://www.cined.com/content/uploads/2026/12/smallrig-advanced-cage-kit-fujifilm-x-t6-side-handle-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/smallrig-advanced-cage-kit-fujifilm-x-t6-side-handle-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/smallrig-advanced-cage-kit-fujifilm-x-t6-side-handle-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/smallrig-advanced-cage-kit-fujifilm-x-t6-side-handle-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/smallrig-advanced-cage-kit-fujifilm-x-t6-side-handle-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/smallrig-advanced-cage-kit-fujifilm-x-t6-side-handle-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/smallrig-advanced-cage-kit-fujifilm-x-t6-side-handle-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/smallrig-advanced-cage-kit-fujifilm-x-t6-side-handle-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;SmallRig Advanced Cage Kit for FUJIFILM X-T6, as shown by SmallRig. Image credit: SmallRig&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Price and availability&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The SmallRig Cage for FUJIFILM X-T6 costs $69.99, and the Basic Cage Kit (6797) costs $99.99. The Advanced Cage Kit is listed at $198.99 during the pre-order period, down from a regular price of $208.99. All three versions are available for pre-order from the &lt;a href="https://www.smallrig.com/camera-cage-kit-for-fujifilm-x-t6.html" target="_blank" rel="noopener"&gt;SmallRig website&lt;/a&gt;, with a 2-year warranty. SmallRig has not given a shipping date yet. FUJIFILM plans to ship the X-T6 in late December 2026. At the time of writing, B&amp;amp;H and CVP did not list the cage.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Will you rig up the X-T6 for video, or keep it as a compact stills camera with a grip? And would you go for the bare cage or one of the kits? Don&amp;#8217;t hesitate to let us know in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>INT DCP Baker v2 Released – Direct EXT3 Writing, Four Drives at Once, Intel Mac Support</title>
-  <link href="https://www.cined.com/int-dcp-baker-v2-released-direct-ext3-writing-four-drives-at-once-intel-mac-support/"/>
-  <id>https://www.cined.com/int-dcp-baker-v2-released-direct-ext3-writing-four-drives-at-once-intel-mac-support/</id>
-  <published>2026-12-07T11:06:27+00:00</published>
-  <updated>2026-12-07T11:06:27+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-featured.jpg"/>
-  <media:content url="https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-featured.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-featured.jpg"/>
-  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-featured.jpg</webfeeds:featuredImage>
-  <summary>Back in August, we looked at INT DCP Baker, a small Mac app from Tokyo that builds EXT3 and EXT2 cinema delivery drives without a Linux machine. Version 2 is now out, and it is a much bigger step than the version number suggests: a new architecture built on the developer’s own li</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-featured.jpg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
-&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;Back in August, we looked at INT DCP Baker, a small Mac app from Tokyo that builds EXT3 and EXT2 cinema delivery drives without a Linux machine. Version 2 is now out, and it is a much bigger step than the version number suggests: a new architecture built on the developer&amp;#8217;s own lightweight Linux VM, direct writing to physical drives with no intermediate disk image, up to four targets at once, appending DCPs to existing drives, and copying DCPs back off EXT media. It now also runs on Intel Macs, and v1 owners upgrade for free.&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The developer, Interceptor Inc., contacted us after our &lt;a href="https://www.cined.com/your-mac-can-finally-make-dcp-delivery-drives-int-dcp-baker-costs-just-20/" target="_blank" rel="noreferrer noopener"&gt;first article on INT DCP Baker v1&lt;/a&gt; to tell us about the update. The current release is v2.0.3, available as separate Apple silicon and Intel editions with the same features, and it requires macOS 15 Sequoia or later. That is a notable change from v1, which needed an Apple silicon Mac on macOS 26. The price stays at USD 20 as a one-time purchase, with a seven-day trial from first launch.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;A new engine under the hood&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;INT DCP Baker v1 relied on Apple&amp;#8217;s open-source container tool to create the EXT file system, which is also why it was limited to Apple silicon and macOS 26. According to Interceptor, v2 has a &amp;#8220;completely redesigned architecture based on our own lightweight Linux VM&amp;#8221;, and the product page lists a bundled Linux runtime (the corresponding open-source code is available for download from the developer). My guess is that moving away from Apple&amp;#8217;s container framework is exactly what opened the door to Intel Macs and macOS 15, but Interceptor has not spelled that out.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;As with v1, no extra EXT file system driver needs to be installed in macOS. What is new is a helper service that runs in the background, which has to be enabled in System Settings under Login Items &amp;amp; Extensions. Writing to media also requires an account that can complete macOS administrator authorization.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Direct BAKE: no more intermediate disk image&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The biggest practical change is how the drive gets written. In v1, PREP first built a complete disk image, and BAKE then wrote that image to the drive as RAW data. In my original article, I pointed out that this meant extra working storage on top of the DCP itself and more time for every delivery. Version 2 drops that step. The app now formats the selected drive directly as EXT3 or EXT2 (EXT3 is the recommended default), copies the DCP onto it, and runs an independent VERIFY pass, followed by a finalization step. Interceptor says this &amp;#8220;significantly reduces processing time and eliminates the need for temporary disk image storage&amp;#8221;.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-direct-bake-copying-dcp.jpg" alt="INT DCP Baker v2 copying a DCP directly to an EXT3 drive" class="wp-image-451144" srcset="https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-direct-bake-copying-dcp.jpg 1920w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-direct-bake-copying-dcp-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-direct-bake-copying-dcp-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-direct-bake-copying-dcp-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-direct-bake-copying-dcp-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-direct-bake-copying-dcp-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-direct-bake-copying-dcp-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-direct-bake-copying-dcp-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-direct-bake-copying-dcp-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;INT DCP Baker v2 writing a DCP directly to an EXT3 drive with an MBR/Linux partition. Image credit: Interceptor&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The verification logic has changed too. During COPY, the app calculates SHA-256 hashes from the data it writes. VERIFY then reads the files back from the target drive and compares them against those hashes. The partition layout is an MBR Linux partition, created automatically. Each target gets a BAKE Report with the result and the measured FORMAT, COPY, VERIFY and total times, which is useful as a delivery record if a venue ever questions a drive. An optional volume label is available, limited to 16 bytes in UTF-8.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The workflow keeps the two-step logic from v1. In PREP, you add one or more DCP folders and the target drives, and a BAKE Summary shows the DCP size, drive capacity and file system to be created. BAKE then shows a final &amp;#8220;Erase Delivery Media and BAKE&amp;#8221; confirmation before anything is formatted. DCP folders can now come from any volume the Mac can read, including APFS, HFS+, exFAT, FAT32 and NTFS, and a new column-view source browser with favorites and a Go to Folder shortcut arrived in v2.0.2.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Up to four delivery drives in one job&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;INT DCP Baker v2 can write to up to four target drives in one job, either sequentially (one after the other, top to bottom) or in parallel. Each target gets its own card with its progress, timings and report, and each one can be cancelled on its own. For anyone who has had to make several identical drives for a distributor or a festival, this is the feature that saves real time.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-parallel-bake-two-drives.jpg" alt="INT DCP Baker v2 writing to two EXT3 drives in parallel" class="wp-image-451148" srcset="https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-parallel-bake-two-drives.jpg 1920w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-parallel-bake-two-drives-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-parallel-bake-two-drives-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-parallel-bake-two-drives-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-parallel-bake-two-drives-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-parallel-bake-two-drives-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-parallel-bake-two-drives-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-parallel-bake-two-drives-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-parallel-bake-two-drives-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Parallel BAKE to two drives, with separate progress for each target. Image credit: Interceptor&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;There is one limitation. Parallel writing only works when the source is a DCP folder on Mac-readable storage. If the source is itself an EXT2 or EXT3 drive, multiple targets are written sequentially only.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Appending a DCP to an existing drive&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The new APPEND mode adds a DCP to an existing EXT2 or EXT3 delivery drive without reformatting it, and without overwriting or replacing any files on it. This is handy when a trailer or a second version has to go onto a drive that already carries the feature. APPEND works with one DCP and one target per operation, keeps the drive&amp;#8217;s existing file system and volume label, and the source has to be on a separate physical drive. The app refuses to add a DCP whose folder name (including a case-only match) or DCP identifier (UUID) already exists on the drive.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-append-dcp-existing-drive.jpg" alt="INT DCP Baker v2 APPEND mode adding a DCP to an existing EXT3 drive" class="wp-image-451152" srcset="https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-append-dcp-existing-drive.jpg 1920w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-append-dcp-existing-drive-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-append-dcp-existing-drive-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-append-dcp-existing-drive-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-append-dcp-existing-drive-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-append-dcp-existing-drive-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-append-dcp-existing-drive-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-append-dcp-existing-drive-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-append-dcp-existing-drive-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;APPEND adds a DCP to an existing EXT3 drive without formatting it. Image credit: Interceptor&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Interceptor is careful here, and rightly so. VERIFY only checks the newly added DCP, not the content that was already on the drive, and the user guide recommends backing up any data you need before appending.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Reading EXT drives on the Mac&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;In my v1 article, I noted that INT DCP Baker did not help you open a returned delivery drive to check what was on it. Version 2 now partly solves that. You can add a physical EXT2 or EXT3 drive as a source, which is accessed read-only, and either use its DCPs as the source for new delivery drives or COPY them to a folder on the Mac or other storage. The copy is again checked with an independent SHA-256 read-back, and since v2.0.3, the COPY Report is a text file with the processing times and VERIFY results.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-ext-media-as-source.jpg" alt="INT DCP Baker v2 selecting EXT2 and EXT3 drives as read-only DCP sources" class="wp-image-451156" srcset="https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-ext-media-as-source.jpg 1920w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-ext-media-as-source-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-ext-media-as-source-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-ext-media-as-source-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-ext-media-as-source-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-ext-media-as-source-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-ext-media-as-source-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-ext-media-as-source-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-ext-media-as-source-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;EXT2 and EXT3 drives can now be added as read-only DCP sources. Image credit: Interceptor&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;This is not general EXT read and write support for macOS, and macOS may still show its &amp;#8220;The disk you attached was not readable by this computer&amp;#8221; warning (choose Ignore, not Initialize). But for archiving a returned drive or duplicating an existing delivery, it covers the main use cases.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;What v2.0.3 changes&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Version 2.0.0 came out in early November, followed by three updates within a month. The new v2.0.3 fixes an issue where administrator authentication could fail during APPEND on some Intel Macs, improves the handling of cancelled authentication and the error messages after failed APPEND operations, improves DCP source recognition and the protection of existing DCPs during APPEND, and improves COPY from EXT media.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The same boundaries as before apply. INT DCP Baker does not create DCPs, and its VERIFY step checks that the data was written correctly. It does not validate DCP standards compliance, CPLs, KDMs or playback compatibility, so a test on the actual cinema server (or at least a validator such as DCP-o-matic&amp;#8217;s) is still part of a responsible delivery.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Price and availability&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;INT DCP Baker v2.0.3 is available now from the &lt;a href="https://www.interceptor-inc.com/en/int-dcp-baker-2/" target="_blank" rel="noreferrer noopener"&gt;Interceptor Inc. website&lt;/a&gt; for USD 20 as a one-time purchase, with no subscription. A seven-day trial with all features starts at first launch. One license activates up to two Macs, activation needs an internet connection once, and existing v1 license keys work with v2 at no extra cost. The interface is available in Japanese, English, Simplified Chinese and Traditional Chinese, and the full &lt;a href="https://www.interceptor-inc.com/int-dcp-baker/v2/2.0.3/INT_DCP_Baker_v2_User_Guide_EN.html" target="_blank" rel="noreferrer noopener"&gt;v2 user guide&lt;/a&gt; is online.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;For USD 20, INT DCP Baker v2 now does most of what used to need a Linux box, and it writes four drives at once while doing it. Do you make your own DCP delivery drives, or do you leave that to a facility? Don&amp;#8217;t hesitate to let us know in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>Hedge Canopy Released in Early Access – Find Footage by Describing the Shot, Even on Disconnected Drives</title>
-  <link href="https://www.cined.com/hedge-canopy-released-in-early-access-find-footage-by-describing-the-shot-even-on-disconnected-drives/"/>
-  <id>https://www.cined.com/hedge-canopy-released-in-early-access-find-footage-by-describing-the-shot-even-on-disconnected-drives/</id>
-  <published>2026-12-07T10:02:00+00:00</published>
-  <updated>2026-12-07T10:02:00+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/hedge-canopy-early-access-featured.jpg"/>
-  <media:content url="https://www.cined.com/content/uploads/2026/12/hedge-canopy-early-access-featured.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/hedge-canopy-early-access-featured.jpg"/>
-  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/hedge-canopy-early-access-featured.jpg</webfeeds:featuredImage>
-  <summary>Hedge has just released Canopy, a new footage finder for macOS and Windows. You describe the shot you remember, and Canopy searches your analyzed footage across HDDs, SSDs, NAS storage and LucidLink, even when the drive in question sits unplugged on a shelf. The AI analysis runs </summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/hedge-canopy-early-access-featured.jpg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
-&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;Hedge has just released Canopy, a new footage finder for macOS and Windows. You describe the shot you remember, and Canopy searches your analyzed footage across HDDs, SSDs, NAS storage and LucidLink, even when the drive in question sits unplugged on a shelf. The AI analysis runs locally, and the software is sold as a perpetual license. Here is what I found out about it.&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;So here it is: a new app from the company behind OffShoot and EditReady, and this time it is not about getting media off the card but about finding it again years later. Canopy builds a catalog of thumbnails, metadata and &amp;#8220;visual understanding&amp;#8221; of every disk or folder you add. Once that catalog exists, you can search it with plain language (&amp;#8220;people surfing&amp;#8221;, &amp;#8220;night street with neon lights&amp;#8221;), filter by camera or frame rate, and see which drive holds each copy of a clip. Canopy 27.1 is the first release, and Hedge labels it Early Access.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Hedge itself names the gap it wants to fill. According to the company&amp;#8217;s release blog, many users asked for something like Kyno, which, in Hedge&amp;#8217;s words, &amp;#8220;has barely changed&amp;#8221; since Signiant &lt;a href="https://www.cined.com/kyno-owner-lesspain-software-acquired-by-signiant/" target="_blank" rel="noreferrer noopener"&gt;bought it in 2021&lt;/a&gt;. A fast, local media browser that is not tied to one NLE is still something many editors and DITs look for, so the timing makes sense.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Describe the shot, then narrow it down&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The main feature is what Hedge calls Contextual Search. You type a description, and Canopy returns clips that match it. You do not need to tag anything first, as the search looks at the image content. For that, Canopy needs its optional Vision Model, a download of about 2GB. According to Hedge&amp;#8217;s documentation, both analysis and search then run on your own computer, so no footage goes to an online service.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;After the description, you add filters. Type &amp;#8220;@&amp;#8221; in the search bar, pick a metadata field such as camera model or frame rate, and select a value. Every filter narrows the result further. In Hedge&amp;#8217;s own example, a search for &amp;#8220;people surfing&amp;#8221; is narrowed down to ARRI ALEXA 35 footage at 50fps. Filename and keyword searches work without the Vision Model, too.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Hedge is honest about the limits here, which I appreciate. The documentation states that Contextual Search &amp;#8220;may not recognize every shot&amp;#8221;, and Canopy does not create keywords on its own. Keywords are what you add yourself.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/hedge-canopy-contextual-search-arri-alexa-35-filters.jpg" alt="Hedge Canopy Contextual Search for people surfing with camera and frame rate filters" class="wp-image-451165" srcset="https://www.cined.com/content/uploads/2026/12/hedge-canopy-contextual-search-arri-alexa-35-filters.jpg 1920w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-contextual-search-arri-alexa-35-filters-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-contextual-search-arri-alexa-35-filters-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-contextual-search-arri-alexa-35-filters-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-contextual-search-arri-alexa-35-filters-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-contextual-search-arri-alexa-35-filters-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-contextual-search-arri-alexa-35-filters-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-contextual-search-arri-alexa-35-filters-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-contextual-search-arri-alexa-35-filters-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Image credit: Hedge&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Leave the drives on the shelf&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;This is the part that I find most practical for anyone with a stack of shuttle drives and backup disks. Canopy calls every source a location: a whole disk or a single folder on an HDD, an SSD, NAS storage connected over SMB, or LucidLink. Canopy indexes the files where they are, without moving or renaming them.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Once a location has been processed, you can disconnect it. Its thumbnails, metadata and search data stay in the Canopy catalog, so you can still browse and search the footage. The analysis for Contextual Search can even continue while a location is offline. When you need the original files, Canopy tells you which drive to connect.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;There are a few things to know:&lt;/p&gt;
-
-
-
-&lt;ul class="wp-block-list"&gt;
-&lt;li&gt;Canopy does not watch locations for new files. After you add footage to a drive, you have to choose &amp;#8220;Scan for Changes&amp;#8221; by hand.&lt;/li&gt;
-
-
-
-&lt;li&gt;Wait until the processing of a drive has finished before you unplug it.&lt;/li&gt;
-
-
-
-&lt;li&gt;There is no shared catalog for several users yet. To give others an overview, you export a report (more on that below).&lt;/li&gt;
-&lt;/ul&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The missing shared catalog is a limit for post houses where several editors work from the same storage. (Hedge, if you are reading this, a shared catalog on a NAS would be my first wish for the next release.)&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;One clip, several copies&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Most of us keep the same clip in three places: the edit RAID, a travel drive and a backup. When you select a clip, the Locations section of Canopy&amp;#8217;s Inspector lists every location that holds a copy and shows which of them are connected. You can jump to the copy you need, or open it in Finder or Explorer. In my opinion, this is a small feature with a large effect on time, because it removes the &amp;#8220;plug in drive after drive&amp;#8221; routine.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/hedge-canopy-inspector-clip-locations.jpg" alt="The Hedge Canopy Inspector shows every location that holds a copy of a clip" class="wp-image-451169" srcset="https://www.cined.com/content/uploads/2026/12/hedge-canopy-inspector-clip-locations.jpg 1920w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-inspector-clip-locations-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-inspector-clip-locations-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-inspector-clip-locations-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-inspector-clip-locations-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-inspector-clip-locations-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-inspector-clip-locations-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-inspector-clip-locations-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-inspector-clip-locations-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Image credit: Hedge&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Collections, metadata and PDF reports&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Collections bring clips from different locations together under Quick Access, without moving the files. You can also add your own keywords and correct production details such as scene and take. All of this stays inside Canopy, and the original media is not changed. Canopy reads the metadata of the supported RAW and video formats, and it makes Rec.709 thumbnails when the source format carries the necessary color space information.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;From any selection or Collection, Canopy can export a PDF report with thumbnails, metadata and space for a logo, a description and notes. Hedge sees this as a breakdown of the clips used in an edit or as a list of camera originals. For us, it is the kind of document that a producer or a client can read without access to your storage.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/hedge-canopy-pdf-clip-report.jpg" alt="A PDF clip report exported from Hedge Canopy" class="wp-image-451173" srcset="https://www.cined.com/content/uploads/2026/12/hedge-canopy-pdf-clip-report.jpg 1920w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-pdf-clip-report-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-pdf-clip-report-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-pdf-clip-report-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-pdf-clip-report-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-pdf-clip-report-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-pdf-clip-report-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-pdf-clip-report-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/hedge-canopy-pdf-clip-report-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Image credit: Hedge&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Back into the edit&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Getting clips out of Canopy is simple: connect the drive Canopy names and drag your selection into your NLE or another app. On macOS, you can also send clips directly to &lt;a href="https://hedge.co/products/editready" target="_blank" rel="noreferrer noopener"&gt;EditReady&lt;/a&gt; to prepare them for the edit. Hedge calls this a starting point for more connections between its apps. We covered the most recent round of updates to OffShoot, Canister, EditReady and Mimiq &lt;a href="https://www.cined.com/hedge-releases-major-updates-across-offshoot-canister-editready-and-mimiq/" target="_blank" rel="noreferrer noopener"&gt;here&lt;/a&gt;. My guess is that a direct link from OffShoot offloads to a Canopy catalog is the next step, but that is speculation on my part.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Price and availability&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Canopy is available now in Early Access for macOS and Windows as a download from the &lt;a href="https://hedge.co/products/canopy" target="_blank" rel="noreferrer noopener"&gt;Hedge website&lt;/a&gt;. A fully functional 10-day trial is free. The perpetual license costs $179 per activation and includes one year of updates and day-one support for new macOS and Windows versions. After that year, the license renews at $119 per year, but you can stop the renewal at any time and keep the version you have. For shorter jobs, Hedge offers a project license at $29 per month, which you can stop and start again. Activations can move between Macs and PCs, and after the first activation, the app works offline.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Hedge sells Canopy through its own store. For a perpetual license that keeps working after the update year, the price looks fair to me, but Early Access also means you buy into a first release that is still taking shape.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Do you have a shelf of old drives with footage you can no longer find, and would a local, offline search like Canopy change how you archive? Or do you trust your folder structure? Let me know in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>Canon EOS R6 Mark III, EOS R6 V and EOS R50 V Firmware Updates – Card Recording Fix and DM-E10D Microphone Support</title>
-  <link href="https://www.cined.com/canon-eos-r6-mark-iii-r6-v-r50-v-firmware-update-card-recording-fix-dm-e10d-microphone/"/>
-  <id>https://www.cined.com/canon-eos-r6-mark-iii-r6-v-r50-v-firmware-update-card-recording-fix-dm-e10d-microphone/</id>
-  <published>2026-12-07T09:16:02+00:00</published>
-  <updated>2026-12-07T09:16:02+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/canon-eos-r6-mark-iii-r6-v-r50-v-dm-e10d-firmware-featured.jpg"/>
-  <media:content url="https://www.cined.com/content/uploads/2026/12/canon-eos-r6-mark-iii-r6-v-r50-v-dm-e10d-firmware-featured.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/canon-eos-r6-mark-iii-r6-v-r50-v-dm-e10d-firmware-featured.jpg"/>
-  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/canon-eos-r6-mark-iii-r6-v-r50-v-dm-e10d-firmware-featured.jpg</webfeeds:featuredImage>
-  <summary>Canon has released firmware 1.1.2 for the EOS R6 Mark III and the EOS R6 V, plus firmware 1.2.1 for the EOS R50 V. For the two full-frame cameras, the update fixes an issue where image recording to the card may not complete, and all three cameras get improved compatibility with C</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/canon-eos-r6-mark-iii-r6-v-r50-v-dm-e10d-firmware-featured.jpg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
-&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;Canon has released firmware 1.1.2 for the EOS R6 Mark III and the EOS R6 V, plus firmware 1.2.1 for the EOS R50 V. For the two full-frame cameras, the update fixes an issue where image recording to the card may not complete, and all three cameras get improved compatibility with Canon&amp;#8217;s new DM-E10D microphone. It is a small update, but if you shoot on an R6 Mark III or R6 V, the card fix alone is a good reason to install it.&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;These are not feature updates, so don&amp;#8217;t expect new codecs or frame rates this time. Both full-frame bodies are still fairly new: we covered the &lt;a href="https://www.cined.com/canon-eos-r6-mark-iii-announced-a-new-beefed-up-hybrid-workhorse/" target="_blank" rel="noopener"&gt;EOS R6 Mark III announcement&lt;/a&gt; and later the &lt;a href="https://www.cined.com/canon-eos-r6-v-unveiled-7k-full-frame-video-hybrid-with-ibis-active-cooling-and-no-evf/" target="_blank" rel="noopener"&gt;EOS R6 V, Canon’s 7K video hybrid without an EVF&lt;/a&gt;, which shares its sensor with the R6 Mark III. The &lt;a href="https://www.cined.com/canon-eos-r50-v-announced-with-rf-s-14-30mm-f4-6-3-is-stm-pz-lens/" target="_blank" rel="noopener"&gt;EOS R50 V&lt;/a&gt; is Canon’s APS-C vlogging and video camera, and it last got a firmware update in the &lt;a href="https://www.cined.com/canon-firmware-update-for-eos-r1-r100-r5-mark-ii-r3-r10-r50v-r8-r6-mark-ii-and-powershot-v1-released/" target="_blank" rel="noopener"&gt;big Canon firmware round from May 2026&lt;/a&gt;. What links the three updates now is a new accessory: the DM-E10D, a compact digital microphone for the Multi-function shoe.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1079" src="https://www.cined.com/content/uploads/2025/11/7084C002-r6-markiii-body-primary-01.jpg" alt="Canon EOS R6 Mark III body, front view" class="wp-image-402517" srcset="https://www.cined.com/content/uploads/2025/11/7084C002-r6-markiii-body-primary-01.jpg 1920w, https://www.cined.com/content/uploads/2025/11/7084C002-r6-markiii-body-primary-01-300x169.jpg 300w, https://www.cined.com/content/uploads/2025/11/7084C002-r6-markiii-body-primary-01-900x506.jpg 900w, https://www.cined.com/content/uploads/2025/11/7084C002-r6-markiii-body-primary-01-768x432.jpg 768w, https://www.cined.com/content/uploads/2025/11/7084C002-r6-markiii-body-primary-01-1536x863.jpg 1536w, https://www.cined.com/content/uploads/2025/11/7084C002-r6-markiii-body-primary-01-340x190.jpg 340w, https://www.cined.com/content/uploads/2025/11/7084C002-r6-markiii-body-primary-01-460x259.jpg 460w, https://www.cined.com/content/uploads/2025/11/7084C002-r6-markiii-body-primary-01-409x230.jpg 409w, https://www.cined.com/content/uploads/2025/11/7084C002-r6-markiii-body-primary-01-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Canon EOS R6 Mark III. Image credit: Canon&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;What the updates change&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;According to Canon’s firmware notices for the &lt;a href="https://www.usa.canon.com/support/canon-product-advisories/Firmware-Notice-EOS-R6-Mark-III-Firmware-Update-Version-1-1-2" target="_blank" rel="noopener"&gt;EOS R6 Mark III&lt;/a&gt; and the &lt;a href="https://www.usa.canon.com/support/canon-product-advisories/Firmware-Notice-EOS-R6-V-Firmware-Update-Version-1-1-2" target="_blank" rel="noopener"&gt;EOS R6 V&lt;/a&gt;, version 1.1.2 brings two changes for each camera. It fixes an issue where image recording to the card may not complete, and it improves compatibility with the Canon DM-E10D microphone. Canon does not explain under which conditions the recording problem occurs, or whether it affects stills, video or both. The notices don’t say more than that one line.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The &lt;a href="https://www.usa.canon.com/support/canon-product-advisories/Firmware-Notice-EOS-R50-V-Firmware-Version-1-2-1" target="_blank" rel="noopener"&gt;EOS R50 V firmware 1.2.1&lt;/a&gt; is even shorter. It only improves compatibility with the DM-E10D microphone, with no bug fixes listed. So if you don’t plan to buy the new mic, there is no urgent reason to update the R50 V (although I usually recommend staying on the latest firmware anyway).&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/05/Canon-EOS-R6-V-6.jpeg" alt="Canon EOS R6 V body, front view" class="wp-image-425414" srcset="https://www.cined.com/content/uploads/2026/05/Canon-EOS-R6-V-6.jpeg 1920w, https://www.cined.com/content/uploads/2026/05/Canon-EOS-R6-V-6-300x169.jpeg 300w, https://www.cined.com/content/uploads/2026/05/Canon-EOS-R6-V-6-900x506.jpeg 900w, https://www.cined.com/content/uploads/2026/05/Canon-EOS-R6-V-6-768x432.jpeg 768w, https://www.cined.com/content/uploads/2026/05/Canon-EOS-R6-V-6-1536x864.jpeg 1536w, https://www.cined.com/content/uploads/2026/05/Canon-EOS-R6-V-6-340x190.jpeg 340w, https://www.cined.com/content/uploads/2026/05/Canon-EOS-R6-V-6-460x259.jpeg 460w, https://www.cined.com/content/uploads/2026/05/Canon-EOS-R6-V-6-409x230.jpeg 409w, https://www.cined.com/content/uploads/2026/05/Canon-EOS-R6-V-6-1600x900.jpeg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Canon EOS R6 V. Image credit: Canon&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Wait, wasn’t 1.1.2 already out?&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Here it gets a little confusing. Canon Australia’s &lt;a href="https://www.canon.com.au/support/support-news/firmware-updates/eos-r6-mark-iii-firmware-version-1-1-2" target="_blank" rel="noopener"&gt;notice for the EOS R6 Mark III firmware 1.1.2&lt;/a&gt; says that it was first posted on October 13, 2026, and updated on December 1, 2026. The same applies to the EOS R6 V notice there. Canon USA’s download page now lists the 1.1.2 files with a December 1 date. My reading is that version 1.1.2 with the card recording fix first appeared in October, and Canon has now added the DM-E10D compatibility to the notice, but this is my guess. Canon does not say if the December files differ from the October ones.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Canon’s notices also state that if your camera already runs version 1.1.2, you don’t need to update. If you installed 1.1.2 in October and you plan to use the DM-E10D, I would check with Canon support first (and Canon, a clear sentence on this in the release notes would help everyone).&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;What is the DM-E10D?&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The &lt;a href="https://www.canon-europe.com/microphones/dm-e10d/" target="_blank" rel="noopener"&gt;Canon DM-E10D&lt;/a&gt; is a small supercardioid microphone that attaches to the Multi-function shoe. It gets power and sends digital audio through the shoe, so there are no cables and no batteries. Canon positions it for vlogging, talking to camera, product reviews and tutorials, and it names the EOS R50 V and the PowerShot V1 as ideal cameras for it.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone-on-eos-r50-v.jpg" alt="Canon DM-E10D microphone mounted on a Canon EOS R50 V held in two hands" class="wp-image-451312" srcset="https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone-on-eos-r50-v.jpg 1920w, https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone-on-eos-r50-v-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone-on-eos-r50-v-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone-on-eos-r50-v-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone-on-eos-r50-v-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone-on-eos-r50-v-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone-on-eos-r50-v-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone-on-eos-r50-v-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone-on-eos-r50-v-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The Canon DM-E10D on the Multi-function shoe of an EOS R50 V. Image credit: Canon&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;In Canon’s specifications, the DM-E10D is a back-electret condenser mono microphone with a supercardioid pickup pattern. It records at 48kHz in 24-bit or 16-bit, depending on the camera. It has an attenuator, a wind filter and a MENU button that opens the microphone settings on the camera screen. It weighs approximately 59g (2.1oz) and measures 36.8 x 61.0 x 53.7mm (1.45 x 2.40 x 2.11in). On compatible cameras, Canon says it also enables 4-channel audio recording. One small detail: Canon’s product page gives a frequency response of 60Hz to 20kHz, but the detailed specification table lists 60Hz to 10,000Hz, so we will wait for Canon to clarify that.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone.jpg" alt="Canon DM-E10D supercardioid camera microphone with MENU button" class="wp-image-451316" srcset="https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone.jpg 1920w, https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/canon-dm-e10d-microphone-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The Canon DM-E10D with its MENU button and Multi-function foot. Image credit: Canon&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;A supercardioid shoe mic is no replacement for a proper boom or a lavalier, of course. But for solo shooters who run a camera like the R50 V or the R6 V as a compact video setup, a cable-free mic that is always on the camera is very practical. That is probably why Canon made sure the R6 V and R6 Mark III work well with it too.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;How to update&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;You can download the firmware from the support page of your camera, for example the &lt;a href="https://www.usa.canon.com/support/p/eos-r6-mark-iii" target="_blank" rel="noopener"&gt;EOS R6 Mark III support page at Canon USA&lt;/a&gt;, or from your regional Canon site. Canon recommends that only the firmware file is on the memory card when you run the update. The download also contains the update instructions as a PDF, so read those before you start.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2025/03/Rf50v1430_3.jpg" alt="Canon EOS R50 V with RF-S 14-30mm lens on a wooden table" class="wp-image-376178" srcset="https://www.cined.com/content/uploads/2025/03/Rf50v1430_3.jpg 1920w, https://www.cined.com/content/uploads/2025/03/Rf50v1430_3-300x169.jpg 300w, https://www.cined.com/content/uploads/2025/03/Rf50v1430_3-900x506.jpg 900w, https://www.cined.com/content/uploads/2025/03/Rf50v1430_3-768x432.jpg 768w, https://www.cined.com/content/uploads/2025/03/Rf50v1430_3-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2025/03/Rf50v1430_3-340x190.jpg 340w, https://www.cined.com/content/uploads/2025/03/Rf50v1430_3-460x259.jpg 460w, https://www.cined.com/content/uploads/2025/03/Rf50v1430_3-409x230.jpg 409w, https://www.cined.com/content/uploads/2025/03/Rf50v1430_3-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Canon EOS R50 V. Image credit: Canon&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Price and availability&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The firmware updates are free. At the time of writing, the EOS R6 Mark III body costs &lt;a href="https://www.bhphotovideo.com/c/product/1928858-REG/canon_eos_r6_mark_iii.html/BI/7953/KBID/8488/" target="_blank" rel="noopener"&gt;$2,599&lt;/a&gt; at B&amp;amp;H (holiday price, regularly $2,799) and &lt;a href="https://cvp.com/product/canon-eos-r6-mark-iii-body-only?aff_id=101" target="_blank" rel="noopener"&gt;€2,749.35 / £2,499&lt;/a&gt; at CVP, where Canon’s cashback of up to €200 / £200 also applies. The EOS R6 V body is &lt;a href="https://www.bhphotovideo.com/c/product/1970465-REG/canon_7250c002_eos_r6_v_mirrorless.html/BI/7953/KBID/8488/" target="_blank" rel="noopener"&gt;$2,499&lt;/a&gt; at B&amp;amp;H and &lt;a href="https://cvp.com/product/canon-eos-r6-v-body?aff_id=101" target="_blank" rel="noopener"&gt;€2,659.16 / £2,199&lt;/a&gt; at CVP. The EOS R50 V body is &lt;a href="https://www.bhphotovideo.com/c/product/1886961-REG/canon_6895c002_eos_r50_v_mirrorless.html/BI/7953/KBID/8488/" target="_blank" rel="noopener"&gt;$519&lt;/a&gt; at B&amp;amp;H (holiday price, regularly $719) and &lt;a href="https://cvp.com/product/canon-eos-r50-v-body?aff_id=101" target="_blank" rel="noopener"&gt;€712.63 / £468.96&lt;/a&gt; at CVP.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The DM-E10D microphone is available for preorder at B&amp;amp;H for &lt;a href="https://www.bhphotovideo.com/c/product/2011950-REG/canon_7568c002_dm_e10d_compact_supercardioid_microphone.html/BI/7953/KBID/8488/" target="_blank" rel="noopener"&gt;$209.99&lt;/a&gt;, and CVP lists it for &lt;a href="https://cvp.com/product/canon-dm-e10d-microphone?aff_id=101" target="_blank" rel="noopener"&gt;€276.92 / £229&lt;/a&gt; on backorder.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Do you own an EOS R6 Mark III or R6 V, and did you ever run into the card recording issue? And would you use a shoe-mounted mic like the DM-E10D, or do you prefer a wireless lav? Let me know what you think in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

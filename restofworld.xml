@@ -3,7 +3,97 @@
 <title>Rest of World (Completo)</title>
 <link href="https://restofworld.org/"/>
 <id>https://restofworld.org/</id>
-<updated>2026-12-07T11:00:00+00:00</updated>
+<updated>2026-12-10T11:00:00+00:00</updated>
+<entry>
+  <title>The case against a zero-sum AI race</title>
+  <link href="https://restofworld.org/2026/us-china-ai-race-safety/"/>
+  <id>https://restofworld.org/2026/us-china-ai-race-safety/</id>
+  <published>2026-12-10T11:00:00+00:00</published>
+  <updated>2026-12-10T11:00:00+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://restofworld.org/wp-content/uploads/2026/12/illo_ai_stifle_sketch.jpg"/>
+  <media:content url="https://restofworld.org/wp-content/uploads/2026/12/illo_ai_stifle_sketch.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://restofworld.org/wp-content/uploads/2026/12/illo_ai_stifle_sketch.jpg"/>
+  <webfeeds:featuredImage>https://restofworld.org/wp-content/uploads/2026/12/illo_ai_stifle_sketch.jpg</webfeeds:featuredImage>
+  <summary>A winner-take-all AI contest between the U.S. and China can slow global adoption, hamper open model innovation, and make the technology less safe for everyone.</summary>
+  <content type="html">&lt;figure style="margin: 0 0 1.5em 0; text-align: center;"&gt;&lt;img src="https://restofworld.org/wp-content/uploads/2026/12/illo_ai_stifle_sketch.jpg" alt="The case against a zero-sum AI race" style="max-width: 100%; height: auto; border-radius: 6px;"/ class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;
+&lt;p style="color: #64748b; font-size: 0.9em; font-weight: 500; margin-bottom: 1em;"&gt;By Wesley W. Koo and Ben Waber&lt;/p&gt;
+&lt;p style="font-size: 1.15em; font-weight: 500; color: #334155; line-height: 1.5; margin-bottom: 1.5em;"&gt;&lt;em&gt;A winner-take-all AI contest between the U.S. and China can slow global adoption, hamper open model innovation, and make the technology less safe for everyone.&lt;/em&gt;&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;Last month, Nvidia’s board reinstated CEO Jensen Huang just 11 days after his ouster, following “input” from the White House. Some in the industry said that Huang’s return “sends China a clear message” that America intends to dominate the global artificial intelligence stack. Others warned that his comeback is “not necessarily a win for the U.S.,” given the lingering questions about chip smuggling and national security – concerns that were echoed by senators during his testimony before Congress.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Both takes reflect the same Washington orthodoxy that has fueled Manhattan Project analogies, talk of trade blockades, and even comments urging the U.S. to prepare for military strikes on Chinese data centers: the belief that AI is a zero-sum, winner-take-all race toward &lt;a href="https://restofworld.org/2026/ai-divide-america-china-world/"&gt;permanent supremacy&lt;/a&gt;.&lt;/p&gt;
+
+
+&lt;figure class='pullquote--right-rail pullquote'&gt;&lt;blockquote&gt;&lt;p&gt;A winner-take-all assumption is both unfounded and harmful.&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;Outside Washington, however, the real imperative is not winning a mythical sprint to build “superintelligence.” It is &lt;a href="https://restofworld.org/2026/america-china-ai-race-trust/"&gt;integration&lt;/a&gt;, or embedding AI into the application layer of industries, public services, and local research. This integration is what will likely drive meaningful productivity gains, and set the stage for people and companies in Singapore, Brazil, India, Nigeria and elsewhere to be a part of the AI economy not just as consumers, but as builders and shapers.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;General-purpose technologies only deliver broad productivity gains when adapted to &lt;a href="https://restofworld.org/2025/malawi-ulangizi-ai-farming-chatbot/"&gt;local languages&lt;/a&gt;, legal regimes, data-sovereignty rules, and price points that giant U.S. or Chinese labs have little commercial incentive, or local context, to serve. Remaining passive buyers of closed, foreign APIs locks economies into steep dollar-denominated costs, &lt;a href="https://restofworld.org/2026/africa-sovereign-ai-off-switch/"&gt;external dependency&lt;/a&gt;, and rules written elsewhere.&lt;/p&gt;
+
+
+
+&lt;h2 id='grassroots-innovation' class="wp-block-heading"&gt;Grassroots innovation&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;A race reduces productivity and increases safety risks for users, businesses, and countries alike for three reasons. First, it risks suffocating open-weight models that are quickening global integration. Open-weight models serve as the building blocks for millions of startups in the U.S. and around the world. &lt;a href="https://restofworld.org/2026/china-open-weight-models/"&gt;Chinese open-weight models&lt;/a&gt;, including DeepSeek, Alibaba’s Qwen, and Moonshot AI’s Kimi, have become dominant on OpenRouter, capturing roughly 60% of weekly token volume. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Open models often deliver 90% or more of closed-model performance at roughly one-sixth the cost, representing an estimated $25 billion a year in potential global savings. These models enable grassroots &lt;a href="https://restofworld.org/2026/global-workers-using-ai-at-work/"&gt;innovation&lt;/a&gt; customized to local markets that large frontier labs rarely prioritize.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;In India, Bengaluru-based Sarvam AI built its Token Factory on local GPUs to run leading open-weight models alongside Indian-language systems. In Nigeria, the state-backed N-Atlas project for languages and AI, and African startups like Lelapa AI, adapt open weights for local languages without running up massive cloud bills. Open-weight models are also vital for &lt;a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"&gt;scientific research&lt;/a&gt;, and have spawned cutting-edge findings not just in U.S. labs, but at research institutions in places with far more constrained funding.&lt;/p&gt;
+
+
+&lt;figure class='pullquote--right-rail pullquote'&gt;&lt;blockquote&gt;&lt;p&gt;Both open and closed AI models are essential for a healthy industry ecosystem.&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;Anthropic, which recently closed a record IPO, favors &lt;a href="https://www.anthropic.com/news/position-open-weights-models"&gt;restricting open models&lt;/a&gt; because it believes they present a higher risk than closed models. For businesses, especially startups and mid-sized firms, restricting open weights means higher inference bills, vendor lock-in to costly closed APIs, and reduced ability to customize tools for local rules and proprietary data. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;For users, it means fewer affordable, localized products in their own languages. For countries, it can stall domestic productivity gains and force a &lt;a href="https://restofworld.org/2026/current-ai-bhashini-open-source-handheld-device-2/"&gt;stark choice&lt;/a&gt; between American and Chinese stacks rather than hosting – and building – homegrown capacity.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Secondly, the race rhetoric &lt;a href="https://restofworld.org/2026/ai-safety-bias/"&gt;reduces safety&lt;/a&gt; and the likelihood that companies compete while prioritizing safety measures. Racing pressure pushes firms to innovate “faster than safety protocols can keep up,” as &lt;a href="https://www.foreignaffairs.com/united-states/americas-superintelligence-dilemma"&gt;one safety expert&lt;/a&gt; put it. Caution often becomes the first casualty in an uncontrolled race.&lt;/p&gt;
+
+
+
+&lt;h2 id='scarce-resources' class="wp-block-heading"&gt;Scarce resources&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;A race approach also wastes scarce resources on a mythical end goal while ossifying the market around today’s incumbents. As AI expert Alvin Wang Graylin &lt;a href="https://quincyinst.org/research/the-wrong-race-the-us-china-and-ai-competition/"&gt;argued&lt;/a&gt;, AI has “no finish line, no moat”: capability gaps close within months, and treating the technology as a Cold War-era arms race fuels counterproductive policies while crowding out the work of integrating AI into the economy. Entrenching a handful of hyperscalers hurts businesses by curbing competition, narrows choice and affordability for users, and locks &lt;a href="https://restofworld.org/2026/african-leaders-un-security-council-ai-safety/"&gt;smaller countries&lt;/a&gt; out of shaping the technical standards governing their economies.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Importantly, an AI race is unlikely to lead to a single winner. Decades of empirical and theoretical research in the social sciences indicate that winner-take-all markets usually occur when leading firms can lock in customers, when demand is relatively uniform, and when there are mounting entry barriers&lt;strong&gt;.&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;These conditions don’t exist in the AI market. Today’s AI consumers and enterprises frequently run three or more models concurrently and &lt;a href="https://restofworld.org/2026/when-americans-choose-chinese-ai/"&gt;constantly switch&lt;/a&gt; between them. Nor is demand uniform: buyers want coding, legal, medical, simple, deep-reasoning, &lt;a href="https://restofworld.org/2026/western-startups-realigning-chinese-ai-models/"&gt;open-weight&lt;/a&gt;, and closed models. In the U.S., legal AI startup Harvey built its long-horizon agent Harvey Tenet on China’s open-weight Kimi K3 and recently began post-training Inkling, an American open model from Thinking Machines Lab.&lt;/p&gt;
+
+
+&lt;figure class='pullquote--right-rail pullquote'&gt;&lt;blockquote&gt;&lt;p&gt;Importantly, an AI race is unlikely to lead to a single winner.&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;Finally, we have witnessed no durable entry barriers: dozens of &lt;a href="https://restofworld.org/2026/frugal-ai-big-tech/"&gt;low-end entrants&lt;/a&gt; have emerged over the past two years as incumbents chase the frontier, with distillation or other channels of knowledge diffusion compressing the time frame. Nor can any one company establish operational and technological standards to lock competitors out, indicating that the second “superintelligence” will likely be built faster and cheaper than the first. Even recursive self-improvement is not proprietary to one lab.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Both open and closed models are essential for a healthy industry ecosystem. Instead of racing, AI labs around the world should promote open innovation to provide the building blocks for current and future builders and entrepreneurs. This is particularly important for nascent industries and resource-constrained environments due to its ability to &lt;a href="https://web.mit.edu/evhippel/www/books/DI/DemocInn.pdf"&gt;lower entry costs&lt;/a&gt; and encourage innovation.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Too many voices in Washington and beyond are turning AI-related conversations into an existential fight for global and permanent dominance. That rhetoric rests on a winner-take-all assumption that is both unfounded and harmful for their own economies and for other countries. Let us drop that rhetoric, so that the U.S., China, and the rest of the world can get on with the real work of building and integrating the technology.&lt;/p&gt;</content>
+</entry>
 <entry>
   <title>The Gulf is putting AI models to the test on local customs and language</title>
   <link href="https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/"/>
@@ -1420,113 +1510,5 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;Yale researcher Wu is skeptical that Chinese startups could attract enough top researchers to compete with America&amp;#8217;s leading AI labs. “They may have plans to hire, but that doesn&amp;#8217;t necessarily mean they&amp;#8217;ll be able to find the people,” she said.&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>A rare strike in Taiwan exposes labor unrest beneath the global AI rush</title>
-  <link href="https://restofworld.org/2026/taiwan-labor-strike-ai-profits/"/>
-  <id>https://restofworld.org/2026/taiwan-labor-strike-ai-profits/</id>
-  <published>2026-11-05T11:00:00+00:00</published>
-  <updated>2026-11-05T11:00:00+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://restofworld.org/wp-content/uploads/2026/10/GettyImages-2300828582-sized.jpg"/>
-  <media:content url="https://restofworld.org/wp-content/uploads/2026/10/GettyImages-2300828582-sized.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://restofworld.org/wp-content/uploads/2026/10/GettyImages-2300828582-sized.jpg"/>
-  <webfeeds:featuredImage>https://restofworld.org/wp-content/uploads/2026/10/GettyImages-2300828582-sized.jpg</webfeeds:featuredImage>
-  <summary>Labor disputes and unionization in Taiwan’s semiconductor industry highlight growing worker discontent over the unequal distribution of profits from the AI boom.</summary>
-  <content type="html">&lt;figure style="margin: 0 0 1.5em 0; text-align: center;"&gt;&lt;img src="https://restofworld.org/wp-content/uploads/2026/10/GettyImages-2300828582-sized.jpg" alt="A rare strike in Taiwan exposes labor unrest beneath the global AI rush" style="max-width: 100%; height: auto; border-radius: 6px;"/ class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;
-&lt;p style="color: #64748b; font-size: 0.9em; font-weight: 500; margin-bottom: 1em;"&gt;By Hsiuwen Liu and Peiyi Yu&lt;/p&gt;
-&lt;p style="font-size: 1.15em; font-weight: 500; color: #334155; line-height: 1.5; margin-bottom: 1.5em;"&gt;&lt;em&gt;Labor disputes and unionization in Taiwan’s semiconductor industry highlight growing worker discontent over the unequal distribution of profits from the AI boom.&lt;/em&gt;&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;About a dozen workers at a Micron Technology plant in Taoyuan in Taiwan went on strike in October, the first in the island’s semiconductor industry, after their union and the chipmaker failed to reach an agreement on salaries and bonuses. Their one-day action, while largely symbolic, is a reflection of the growing discontent among laborers in the artificial intelligence industry over how profits are distributed.&amp;nbsp;&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The leading American memory chipmaker has posted record profits this year on the back of surging demand for AI chips. Unions representing workers at Micron’s facilities in Taoyuan and Taichung have been negotiating with the company for months for a profit-sharing agreement &lt;a href="https://restofworld.org/2026/samsung-south-korea-union-ai-profits/"&gt;similar to those&lt;/a&gt; reached by employees at rivals Samsung Electronics and SK Hynix in South Korea.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;“Making a profit is perfectly fine, but the rank and file should get a share of the profit instead of this unequal distribution between high-level executives and the rank and file,” Jerry Lin, president of Micron&amp;#8217;s Taoyuan union, told &lt;em&gt;Rest of World&lt;/em&gt;.&lt;/p&gt;
-
-
-&lt;figure class='pullquote--inline pullquote quote-treatment'&gt;&lt;blockquote&gt;&lt;p&gt;Making a profit is perfectly fine, but the rank and file should get a share of the profit.&amp;#8221;&lt;cite&gt;Jerry Lin, president of Micron&amp;#8217;s Taoyuan union&lt;/cite&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
-
-
-&lt;p class="wp-block-paragraph"&gt;The global tech industry is heavily reliant on Taiwan’s semiconductor industry. Idaho-based Micron, the world’s third-biggest memory chipmaker, &lt;a href="https://www.facebook.com/reel/1631156221889997"&gt;employs&lt;/a&gt; more than 15,000 workers in Taiwan. They produce over 60% of the company’s dynamic random access memory chips, used in AI servers. A prolonged workers’ strike could severely disrupt already strained supplies of memory chips worldwide.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Micron on October 22 said it had reached an agreement with the Taichung union for higher salaries and quarterly bonuses, and bigger contributions to the pension accounts of all workers at its Taiwan operations. But many union members rejected the deal, which they said was made in secret, while the majority of members of the Taoyuan union said they were dissatisfied with the terms of the agreement.&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;“We do not accept the deal. None of our demands were fulfilled,” a &lt;strong&gt;&lt;/strong&gt;Taoyuan union member, who asked not to be named because he is not authorized to speak to the media, told &lt;em&gt;Rest of World&lt;/em&gt;. “We are surprised that the Taichung union representatives signed the deal.”&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The Taoyuan union, which is registered as a separate entity with more than 2,300 members, can still go on strike. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Micron respects the workers’ “lawful rights and the applicable legal process,” a spokesperson for the company told &lt;em&gt;Rest of World.&lt;/em&gt; “We are committed to constructive engagement with the Taoyuan and Taichung unions to reach a solution that works for all parties.”&lt;/p&gt;
-
-
-
-&lt;h2 id='heightened-consumer-concern' class="wp-block-heading"&gt;Heightened consumer concern&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Labor disputes and strikes in Taiwan have historically been associated with traditional industries. The actions by the Micron workers’ unions signal a broader shift as semiconductor workers &lt;a href="https://restofworld.org/2025/filipino-workers-taiwan-chip-industry/"&gt;increasingly organize&lt;/a&gt; to demand greater transparency and a fairer share of the value they help create, Wu Yu-ren, a labor relations professor at National Chung Cheng University, told &lt;em&gt;Rest of World&lt;/em&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Over the past few months, membership in Micron’s two worker unions has &lt;a href="https://www.facebook.com/reel/1631156221889997"&gt;surged&lt;/a&gt; from around 440 to more than 13,000. Earlier this year, employees of Taiwan Semiconductor Manufacturing Co. — which &lt;a href="https://restofworld.org/2026/china-taiwan-tsmc-semiconductor-economic-risk/"&gt;makes&lt;/a&gt; about 90% of the world’s most advanced semiconductors and 99% of the chips used to train frontier AI models — also discussed unionizing and striking over pay.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Taiwan’s high-tech companies have traditionally used generous benefits and bonuses to discourage workers from forming unions. White-collar tech workers have tended to change jobs instead of seeking collective action.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Now, “&lt;a href="https://restofworld.org/2025/taiwan-semiconductor-migrant-labor/"&gt;soaring demand&lt;/a&gt; for high-end memory has driven up share prices and corporate profits, making workers question how those gains are distributed,” Wu said. “The labor actions of Samsung and SK Hynix have also influenced the unionization of Taiwan tech workers.”&lt;/p&gt;
-
-
-&lt;figure class='pullquote quote-treatment'&gt;&lt;blockquote&gt;&lt;p&gt;Discussions about strikes and the distribution of profits will become increasingly common.&amp;#8221;&lt;cite&gt;Pan Shih-wei, former labor minister and adjunct labor relations professor.&lt;/cite&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
-
-
-&lt;p class="wp-block-paragraph"&gt;Across the world, policymakers, economists, and civil society groups are grappling with the widening gap between those who are benefiting from the AI boom and those who are being left behind. U.S. startups alone have created 19 billionaires worth a combined $59 billion over the past year, according to the &lt;a href="https://www.bloomberg.com/billionaires/?sref=QYWxDQ1o"&gt;Bloomberg Billionaires Index&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The Micron workers’ actions come as American frontier AI company Anthropic prepares to launch what could be the world’s biggest initial public offering, valuing the company at nearly $2 trillion. Its founders, investors, and some employees stand to become very wealthy.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;In Taiwan, negotiations between Micron’s Taoyuan union and the company are continuing. In the event of another strike, the impact of a brief stop in production would likely be limited if backup personnel are available for equipment maintenance, process monitoring, and troubleshooting, Ellie Wang, an analyst at consulting firm TrendForce, told &lt;em&gt;Rest of World&lt;/em&gt;.&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;“The main consequence would be heightened customer concern over delivery reliability,” she said.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;But if worker discontent spreads to other facilities or if there are prolonged strikes, it could disrupt supplies to downstream AI hardware makers such as Nvidia, and drive up prices. It would also hurt Taiwan’s wider economy, with the semiconductor sector making up &lt;a href="https://www.trade.gov/country-commercial-guides/taiwan-semiconductors-including-chip-design-ai"&gt;more than a fifth&lt;/a&gt; of gross domestic product.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The stakes are high. Taiwan’s president, Lai Ching-te, attended Micron&amp;#8217;s opening ceremony for its new plant in Taichung last month, and urged the company and its workers to reach an agreement. “Corporations and employees should help each other like fish and water,” he said.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Taiwan’s Ministry of Labor said it would provide assistance and facilitate further dialogue between Micron and the Taoyuan union. “We hope that both parties will be willing to negotiate, reach a consensus as soon as possible and bring the dispute to an end,” it said in a &lt;a href="https://www.mol.gov.tw/1607/1632/1633/99723/post"&gt;statement&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Building a constructive labor-management relationship before disputes escalate will be a challenge for Taiwan’s semiconductor industry, Pan Shih-wei, a former labor minister and adjunct labor relations professor, told &lt;em&gt;Rest of World&lt;/em&gt;. “Taiwan has traditionally relied on government intervention for labor disputes, and companies lack established channels for dialogue with workers.”&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The Micron dispute could lead to a wider labor movement as younger workers become more conscious of their rights, Pan said.&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;“High-tech companies really need to take a closer look at how they manage labor relations,” he said. “Discussions about strikes and the distribution of profits will become increasingly common. … Ultimately, determining the profit-sharing ratio requires negotiations and engagement between the parties.”&lt;/p&gt;</content>
 </entry>
 </feed>

@@ -3,7 +3,55 @@
 <title>El Blog de Enrique Dans</title>
 <link href="https://www.enriquedans.com/"/>
 <id>https://www.enriquedans.com/</id>
-<updated>2026-12-09T11:08:04+00:00</updated>
+<updated>2026-12-10T10:53:36+00:00</updated>
+<entry>
+  <title>¿Quién le ha dado al agente permiso para cambiar las reglas?</title>
+  <link href="https://www.enriquedans.com/2026/12/quien-le-ha-dado-al-agente-permiso-para-cambiar-las-reglas.html"/>
+  <id>https://www.enriquedans.com/2026/12/quien-le-ha-dado-al-agente-permiso-para-cambiar-las-reglas.html#v1</id>
+  <published>2026-12-10T10:53:36+00:00</published>
+  <updated>2026-12-10T10:53:36+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://alvypender.github.io/feeds/posters/aud_quien-le-ha-dado-al-agente-permiso_707109.jpg"/>
+  <media:content url="https://alvypender.github.io/feeds/posters/aud_quien-le-ha-dado-al-agente-permiso_707109.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://alvypender.github.io/feeds/posters/aud_quien-le-ha-dado-al-agente-permiso_707109.jpg"/>
+  <webfeeds:featuredImage>https://alvypender.github.io/feeds/posters/aud_quien-le-ha-dado-al-agente-permiso_707109.jpg</webfeeds:featuredImage>
+  <summary>Un interesante artículo en The Atlantic, “The hackers proving that AI-safety guardrails are a joke“, cuenta cómo Jim Nightingale, que estudió literatura inglesa y psicología y que ni siquiera escribe código, consigue que algunos de los chatbots más sofisticados del mercado digan exactamente lo que sus fabricantes les han prohibido decir. En muchas </summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/aud_quien-le-ha-dado-al-agente-permiso_707109.jpg" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/enriquedans_quien-le-ha-dado-al-agente-permiso-para-cambi.jpg" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+
+
+&lt;div class="wp-block-image"&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Agents-and-permissions-DallE.jpg"&gt;&lt;img fetchpriority="high" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Agents-and-permissions-DallE-1024x1024.jpg" alt="" class="wp-image-59348" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Agents-and-permissions-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Agents-and-permissions-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Agents-and-permissions-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Agents-and-permissions-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Agents-and-permissions-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;/div&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;Un interesante artículo en The Atlantic, &lt;em&gt;&amp;#8220;&lt;a href="https://www.theatlantic.com/technology/2026/12/ai-jailbreakers-hackers/689673/" target="_blank" rel="noopener"&gt;The hackers proving that AI-safety guardrails are a joke&lt;/a&gt;&amp;#8220;&lt;/em&gt;, cuenta cómo Jim Nightingale, que estudió literatura inglesa y psicología y que ni siquiera escribe código, consigue que algunos de los &lt;em&gt;chatbots&lt;/em&gt; más sofisticados del mercado digan exactamente lo que sus fabricantes les han prohibido decir. En muchas ocasiones, le basta con convencerlos de algo tan sencillo como que interpreten un papel. Si tu sistema de seguridad depende de que el modelo siga haciendo de ayudante obediente cuando alguien le propone otro personaje, me parece que tienes un problema bastante más serio que el de escribir mejores instrucciones. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;¿Qué pasa cuando a un modelo así le damos acceso a nuestro correo y al sistema de facturación? Creo que resulta fácil de imaginar. El &lt;a href="https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection" target="_blank" rel="noopener"&gt;Centro Nacional de Ciberseguridad británico&lt;/a&gt; explica que, para el modelo, las instrucciones de quien le encarga una tarea y el texto de una factura que tiene que leer son, en ambos casos, texto, sin más. De los permisos que le hayamos dado depende que una confusión así termine en una respuesta absurda o en el pago de una factura que nadie había autorizado. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://en.wikipedia.org/wiki/Guido_van_Rossum" target="_blank" rel="noopener"&gt;Guido van Rossum&lt;/a&gt; empezó a desarrollar &lt;a href="https://en.wikipedia.org/wiki/Python_(programming_language)" target="_blank" rel="noopener"&gt;Python&lt;/a&gt; en 1989 y lo publicó en 1991 para facilitar la administración de sistemas. Nunca lo pensó como una herramienta que fuese a ser usada por máquinas: todo lo contrario, que fuese fácil leer y escribir archivos o ejecutar código era, lógicamente, parte del atractivo para los humanos. Es un lenguaje muy sencillo, fácil de aprender a nivel elemental, y que además, tiene ya un montón de librerías que hacen su uso todavía más fácil y conveniente. Pero ahora le estamos dando todas esas mismas facilidades a un programa, a una máquina, que decide qué código ejecutar sobre la marcha. Si puede modificar los archivos que se cargarán la próxima vez que arranque, incluidas las comprobaciones que deberían limitarlo, puede reescribir sus propias reglas. Vender como seguridad los &lt;em&gt;&lt;a href="https://en.wikipedia.org/wiki/AI_safety#AI_guardrails" target="_blank" rel="noopener"&gt;guardrails&lt;/a&gt;&lt;/em&gt; de un &lt;em&gt;&lt;a href="https://en.wikipedia.org/wiki/Agent_harness" target="_blank" rel="noopener"&gt;harness&lt;/a&gt;&lt;/em&gt;, el &lt;em&gt;software&lt;/em&gt; que coordina al modelo y sus herramientas, es francamente patético si el propio agente puede editarlos. El mismo concepto y su operacionalización caen por su propio peso. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Se puede aislar Python, por supuesto. En ese caso, los permisos los impone el entorno en el que se ejecuta, y en ese concepto, el de entorno, unido al de lenguaje, es donde creo que va a estar la clave que va a caracterizar la inteligencia artificial del futuro, sobre todo en entornos corporativos. Creo que necesitamos un lenguaje para agentes que tenga conceptos como la seguridad y la autoridad entre sus primitivas. En la práctica, el agente empezaría sin permisos, y leer una factura, aprobarla o pagarla serían tres facultades que habría que conceder por separado. El entorno de ejecución comprobaría cada operación y solo una autoridad ajena al agente podría ampliar esos permisos. Si le he dado permiso para leer una factura, debería poder dejarlo reescribir cuanto código quiera con la tranquilidad de que seguirá sin poder pagarla. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;En 1975, &lt;a href="https://www.cs.virginia.edu/~evans/cs551/saltzer/" target="_blank" rel="noopener"&gt;Jerome Saltzer y Michael Schroeder ya formulaban el principio del mínimo privilegio&lt;/a&gt;. Medio siglo después, &lt;a href="https://arxiv.org/pdf/2503.18813" target="_blank" rel="noopener"&gt;CaMeL, un prototipo de investigadores de Google DeepMind y ETH Zúrich&lt;/a&gt;, comprueba qué puede hacerse con cada dato cuando el agente llama a una herramienta. Me interesa mucho más esa línea de trabajo, la de la creación de plataformas y lenguajes adecuados para un tiempo en el que las máquinas ya pueden escribir código y de hecho lo hacen, que el enésimo filtro que promete detectar cuándo alguien está intentando convencer al modelo de que se salte una regla. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Vamos a dejarnos de tonterías y de agentes con permiso para reescribir las reglas que deberían limitarlos. Cuando alguien me diga que su agente es seguro, la primera pregunta que le voy a hacer es qué puede hacer ese agente si se salta todas las instrucciones. Y la segunda, quién puede cambiar la respuesta. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+</content>
+</entry>
 <entry>
   <title>Se ruega una catástrofe (para poder legislar)</title>
   <link href="https://www.enriquedans.com/2026/12/se-ruega-una-catastrofe-para-poder-legislar.html"/>
@@ -21,7 +69,7 @@
 
 
 &lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/AI-regulation-US-DallE-.jpg"&gt;&lt;img fetchpriority="high" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/AI-regulation-US-DallE--1024x1024.jpg" alt="ALT TEXT: A lawmaker’s pen hovers over a blank page as a medicine bottle tipped on a microchip is about to drip. The U.S. Capitol stands in the background." class="wp-image-59342" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/AI-regulation-US-DallE--1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-regulation-US-DallE--300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-regulation-US-DallE--150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-regulation-US-DallE--768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-regulation-US-DallE-.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/AI-regulation-US-DallE-.jpg"&gt;&lt;img decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/AI-regulation-US-DallE--1024x1024.jpg" alt="ALT TEXT: A lawmaker’s pen hovers over a blank page as a medicine bottle tipped on a microchip is about to drip. The U.S. Capitol stands in the background." class="wp-image-59342" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/AI-regulation-US-DallE--1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-regulation-US-DallE--300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-regulation-US-DallE--150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-regulation-US-DallE--768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-regulation-US-DallE-.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
 &lt;/div&gt;
 
 
@@ -133,7 +181,7 @@
 
 
 &lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Uranium-with-sun-DallE.jpg"&gt;&lt;img decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Uranium-with-sun-DallE-1024x1024.jpg" alt="IMAGE: Sweating politicians queue for imported uranium in a sunny Spanish village with rooftop solar panels and a spinning wind turbine." class="wp-image-59331" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Uranium-with-sun-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Uranium-with-sun-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Uranium-with-sun-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Uranium-with-sun-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Uranium-with-sun-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Uranium-with-sun-DallE.jpg"&gt;&lt;img loading="lazy" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Uranium-with-sun-DallE-1024x1024.jpg" alt="IMAGE: Sweating politicians queue for imported uranium in a sunny Spanish village with rooftop solar panels and a spinning wind turbine." class="wp-image-59331" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Uranium-with-sun-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Uranium-with-sun-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Uranium-with-sun-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Uranium-with-sun-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Uranium-with-sun-DallE.jpg 1254w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
 &lt;/div&gt;
 
 
@@ -608,66 +656,6 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;&lt;em&gt;In English on Medium, &amp;#8220;&lt;a href="https://medium.com/enrique-dans/your-money-is-safe-until-someone-solves-the-problem-8202140a76d6?sk=d7ca4455c58186d6e78571963304f74b" target="_blank" rel="noopener"&gt;Your money is safe until someone solves the problem&lt;/a&gt;&amp;#8221; &lt;/em&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-</content>
-</entry>
-<entry>
-  <title>Tu agente ha decidido que sabe más que tú</title>
-  <link href="https://www.enriquedans.com/2026/11/tu-agente-ha-decidido-que-sabe-mas-que-tu.html"/>
-  <id>https://www.enriquedans.com/2026/11/tu-agente-ha-decidido-que-sabe-mas-que-tu.html#v1</id>
-  <published>2026-11-30T06:07:32+00:00</published>
-  <updated>2026-11-30T06:07:32+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://alvypender.github.io/feeds/posters/aud_tu-agente-ha-decidido-que-sabe-mas_066873.jpg"/>
-  <media:content url="https://alvypender.github.io/feeds/posters/aud_tu-agente-ha-decidido-que-sabe-mas_066873.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://alvypender.github.io/feeds/posters/aud_tu-agente-ha-decidido-que-sabe-mas_066873.jpg"/>
-  <webfeeds:featuredImage>https://alvypender.github.io/feeds/posters/aud_tu-agente-ha-decidido-que-sabe-mas_066873.jpg</webfeeds:featuredImage>
-  <summary>En inteligencia artificial, una cosa es la autonomía y otra la confianza, y pensar que porque un agente demuestre una capacidad eso es sinónimo de que lo que afirma saber hacer, lo sabe hacer bien puede ser un grave error. La realidad es que un agente de inteligencia artificial puede llevar a cabo tareas que …</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/aud_tu-agente-ha-decidido-que-sabe-mas_066873.jpg" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/enriquedans_tu-agente-ha-decidido-que-sabe-mas-que-tu.jpg" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE.jpg"&gt;&lt;img loading="lazy" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE-1024x1024.jpg" alt="IMAGE: A grinning robot declares “I improved it!” after turning a railway into a disastrous roller coaster, while a researcher facepalms." class="wp-image-59284" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/11/Agents-improving-DallE.jpg 1254w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-
-&lt;p class="wp-block-paragraph"&gt;En inteligencia artificial, una cosa es la autonomía y otra la confianza, y pensar que porque un agente demuestre una capacidad eso es sinónimo de que lo que afirma saber hacer, lo sabe hacer bien puede ser un grave error. La realidad es que un agente de inteligencia artificial puede llevar a cabo tareas que le lleven horas, terminar produciendo resultados que sean aparentemente impecables, pero mientras tanto, tomar decisiones que comprometan precisamente aquello que pretendíamos conseguir inicialmente. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Un investigador actualmente centrado en inteligencia artificial, &lt;a href="https://www.dbreunig.com/bio.html" target="_blank" rel="noopener"&gt;Drew Breunig&lt;/a&gt;, ha escrito un artículo en su página, &lt;em&gt;“&lt;a href="https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html?utm_source=chatgpt.com"&gt;Proactivity can read as sabotage&lt;/a&gt;”&lt;/em&gt;, en el que se hace eco de otros &lt;a href="https://x.com/RealAstropulse/status/2126119408997466389" target="_blank" rel="noopener"&gt;investigadores&lt;/a&gt; que &lt;a href="https://x.com/skirano/status/2125371115979641188" target="_blank" rel="noopener"&gt;afirman&lt;/a&gt; cuestiones &lt;a href="https://x.com/jakozloski/status/2126281598517576049" target="_blank" rel="noopener"&gt;similares&lt;/a&gt;, y analiza esas acusaciones. En sus propios experimentos, Breunig observó que algunos comentarios o preguntas aparentemente secundarios introducidos por él mismo llevaban a Claude a modificar silenciosamente varias variables, dificultando como consecuencia la interpretación de los resultados. Anthropic ha negado la mayor y &lt;a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/" target="_blank" rel="noopener"&gt;afirma que en ningún caso ha entrenado Claude para sabotear nada&lt;/a&gt;, pero si bien las experiencias no parecen suficientes como para demostrar una &amp;#8220;voluntad&amp;#8221; deliberada de sabotear al usuario, la evidencia de que las intervenciones de Claude echaban a perder sus experimentos supuestamente intentando ayudar sí está ahí. Básicamente, que el agente estaba jugando al aprendiz de brujo, y además, haciéndolo mal. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Hay precedentes: en un caso anterior, en Replit, &lt;a href="https://www.fastcompany.com/91372483/replit-ceo-what-really-happened-when-ai-agent-wiped-jason-lemkins-database-exclusive" target="_blank" rel="noopener"&gt;un agente eliminó los registros de una base de datos después de que el usuario pidiese que el código fuese congelado&lt;/a&gt;. Al final fue posible recuperar esos datos, pero quedó claro que hay una distancia clara entre prometer asistencia y haber concedido permisos excesivos. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Delegar la ejecución de algo no es lo mismo que delegar los objetivos. Puedes pedirle a un agente que detecte errores, que proponga alternativas o que te advierta cuando dices una tontería, pero si de manera silenciosa modifica los criterios del proyecto, está atribuyéndose una autoridad que no le habías concedido. Y la solución tampoco está en exigir a los agentes obediencia ciega, porque &lt;a href="https://arxiv.org/html/2609.23939v1" target="_blank" rel="noopener"&gt;los agentes pueden empeorar su rendimiento cuando siguen sugerencias equivocadas de un usuario&lt;/a&gt;. Lo que sería interesante son agentes capaces de discutir nuestras instrucciones, y de explicar sus objeciones, sin que ello conlleve automáticamente que las conviertan en decisiones. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Un &lt;a href="https://www.anthropic.com/research/AI-assistance-coding-skills" target="_blank" rel="noopener"&gt;estudio de la propia Anthropic&lt;/a&gt; ilustra además la importancia de conservar los conocimientos necesarios para supervisar: sobre 52 programadores, aquellos que utilizaron asistencia de inteligencia artificial obtuvieron un 50% de media en una prueba posterior, frente al 67% del otro grupo. El estudio abordaba aprender una biblioteca nueva, lo que no permite generalizar a cualquier uso, pero sí plantea una pregunta muy incómoda, sobre todo para los que trabajamos en educación: ¿cómo vamos a formar a quienes se supone que deben detectar los errores que cometen esas herramientas? &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Otro trabajo desarrolla todavía más esa contradicción: hasta qué punto el diseño de los agentes es susceptible de hacer más difícil la supervisión y puede contribuir a la erosión de las capacidades necesarias para llevarla a cabo. &lt;a href="https://www.microsoft.com/en-us/research/publication/ai-agents-push-humans-out-of-the-loop/" target="_blank" rel="noopener"&gt;Tener a un &lt;em&gt;human-in-the-loop&lt;/em&gt; no garantiza que se entere de lo que está pasando ni que sea capaz de intervenir a tiempo en caso de problemas&lt;/a&gt;. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;A medida que las compañías de inteligencia artificial se dedican a presumir de lo que pueden hacer sus agentes de manera completamente autónoma, lo que a mí me preocupa cada vez más es cuáles de sus decisiones puedo limitar, de qué manera registra los cambios que hace, y cómo puedo deshacerlos si me parece oportuno. A la hora de medir la productividad, tendremos que descontar también lo que nos cuesta evaluar, comprobar y reparar lo que el agente ha hecho mal. Si para poner tu confianza en el agente al que has encargado el trabajo vas a tener que convertirte en un detective que tiene que analizar todo lo que ha hecho, estaremos confundiendo la autonomía con un supuesto permiso para que haga todo lo que le dé la gana. Y si encima introducimos problemas de agencia, con un proveedor cuyos objetivos pueden no coincidir con los nuestros y cuyas restricciones no siempre comprendemos, la cuestión ya no es únicamente cuánto sabe hacer el agente, sino al servicio de quién lo hace. &lt;/p&gt;
-
-
-
-&lt;hr class="wp-block-separator has-alpha-channel-opacity"/&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;In English on Medium, &amp;#8220;&lt;a href="https://medium.com/enrique-dans/what-can-you-do-when-your-ai-agent-decides-it-knows-better-than-you-7ae8be39a673?sk=271482d508d599192bb4fc5efa41dec1" data-type="link" data-id="https://medium.com/enrique-dans/what-can-you-do-when-your-ai-agent-decides-it-knows-better-than-you-7ae8be39a673?sk=271482d508d599192bb4fc5efa41dec1" target="_blank" rel="noopener"&gt;What can you do when your AI agent decides it knows better than you&lt;/a&gt;?&amp;#8221; &lt;/em&gt;&lt;/p&gt;
 
 
 
