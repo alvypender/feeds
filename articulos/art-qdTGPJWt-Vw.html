@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HappyWan en Higgsfield: cómo transformar una calle común en una escena de película con física realista y consistencia facial — Frame &amp; Prompt</title>
+  <meta name="description" content="HappyWan, el modelo de IA generativa disponible en Higgsfield, convierte un video de una calle ordinaria en una escena cinematográfica con movimiento de cámara suave, física realista y consistencia facial perfecta. El creador Kaye Creates demuestra que es posible generar hasta 45 segundos de video e">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="HappyWan en Higgsfield: cómo transformar una calle común en una escena de película con física realista y consistencia facial">
+  <meta property="og:description" content="HappyWan, el modelo de IA generativa disponible en Higgsfield, convierte un video de una calle ordinaria en una escena cinematográfica con movimiento de cámara suave, física realista y consistencia facial perfecta. El creador Kaye Creates demuestra que es posible generar hasta 45 segundos de video e">
+  <meta property="og:image" content="https://i.ytimg.com/vi/qdTGPJWt-Vw/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-qdTGPJWt-Vw.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HappyWan en Higgsfield: cómo transformar una calle común en una escena de película con física realista y consistencia facial">
+  <meta name="twitter:description" content="HappyWan, el modelo de IA generativa disponible en Higgsfield, convierte un video de una calle ordinaria en una escena cinematográfica con movimiento de cámara suave, física realista y consistencia facial perfecta. El creador Kaye Creates demuestra que es posible generar hasta 45 segundos de video e">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/qdTGPJWt-Vw/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-qdTGPJWt-Vw.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">HappyWan en Higgsfield: cómo transformar una calle común en una escena de película con física realista y consistencia facial</h1>
+        <div class="metadata">
+          <span>Por <strong>Kaye Creates</strong></span>
+          <time datetime='2026-12-11T17:01:43.074537-05:00'>2026-12-11</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/qdTGPJWt-Vw" title="HappyWan en Higgsfield: cómo transformar una calle común en una escena de película con física realista y consistencia facial" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=qdTGPJWt-Vw" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">HappyWan, el modelo de IA generativa disponible en Higgsfield, convierte un video de una calle ordinaria en una escena cinematográfica con movimiento de cámara suave, física realista y consistencia facial perfecta. El creador Kaye Creates demuestra que es posible generar hasta 45 segundos de video en una sola ejecución con un renderizado en menos de 11 segundos, sin deformaciones en los rostros ni pérdida de impulso en los objetos. La herramienta se posiciona como una opción accesible para efectos visuales de nivel profesional.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Kaye Creates</strong> (Short): <a href="https://www.youtube.com/shorts/qdTGPJWt-Vw" target="_blank" rel="noopener">I turned a boring street into a movie with HappyWan</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El experimento: de una calle cualquiera a un set de cine</h3>
+<p>El punto de partida es tan simple como cotidiano: <strong>una calle ordinaria del vecindario</strong>, filmada sin pretensiones. Kaye Creates toma ese metraje y lo introduce en <strong>HappyWan</strong>, el modelo de IA generativa alojado en la plataforma <strong>Higgsfield</strong>. A partir de ahí, la herramienta reconstruye el entorno y lo eleva a una estética cinematográfica, añadiendo un <strong>movimiento de cámara suave</strong> que recorre la escena con intención narrativa. El resultado no es un simple filtro: es una reinterpretación completa del espacio que conserva la esencia del lugar pero lo dota de una atmósfera de producción audiovisual.</p>
+<p>La demostración, publicada como short, condensa el proceso en pocos segundos, pero deja entrever un flujo de trabajo accesible: seleccionar el clip de entrada, aplicar HappyWan dentro de Higgsfield y ajustar los parámetros para que el movimiento de cámara y la física de los objetos respondan a las expectativas. El creador no detalla cada control de la interfaz, pero sí enfatiza que el modelo mantiene la <strong>consistencia facial</strong> y la <strong>física realista</strong> incluso en escenas con efectos visuales intensos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Física realista y rostros sin deformaciones: las claves técnicas</h3>
+<p>Uno de los aspectos más destacados es el comportamiento de los objetos en movimiento. Según se observa en la prueba, cuando un objeto es lanzado, <strong>mantiene su impulso real</strong>, sin trayectorias antinaturales ni flotaciones sospechosas. Esto sugiere que HappyWan no se limita a estilizar la imagen, sino que modela la dinámica de la escena con un grado de coherencia física que resulta crucial para que el espectador acepte el artificio cinematográfico.</p>
+<p>El otro pilar es la <strong>consistencia facial</strong>. En escenas con muchos efectos visuales, es habitual que los rostros se deformen o pierdan definición entre fotogramas. El video muestra lo contrario: los detalles faciales permanecen nítidos y enfocados, sin <em>morphing</em> ni artefactos visibles. Esa estabilidad es especialmente valiosa para quien busque aplicar la herramienta en proyectos con personajes, ya que permite mantener la identidad del sujeto a lo largo de toda la transformación del entorno.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Rendimiento y acceso: 45 segundos por generación y menos de 11 segundos de renderizado</h3>
+<p>En términos de rendimiento, HappyWan establece dos cifras que marcan su atractivo: puede generar <strong>hasta 45 segundos de video en una sola ejecución</strong> y completa el renderizado en <strong>menos de 11 segundos</strong>. Para un creador independiente o un estudio pequeño, esto significa reducir drásticamente los tiempos de iteración y poder probar variaciones sin esperas prolongadas. La combinación de duración y velocidad lo posiciona como una alternativa eficiente frente a otros modelos que fragmentan la generación en clips más cortos.</p>
+<p>El acceso a la herramienta se realiza a través de <strong>Higgsfield</strong>, la plataforma que integra HappyWan junto a otras utilidades de IA para creación audiovisual. El enlace proporcionado en la descripción del video (<em>https://higgsfield.ai/ab/posfvw</em>) dirige a la página de acceso. Aunque no se detallan planes de precios en la fuente, la propuesta apunta a democratizar efectos visuales que antes requerían equipos y software especializados. Para obtener los prompts exactos utilizados por el creador, el video sugiere comentar la palabra «VFX», lo que indica que la comunidad comparte configuraciones y recetas para replicar el resultado.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>HappyWan genera hasta 45 segundos de video en una sola ejecución con renderizado en menos de 11 segundos.</li>
+<li>Para replicar el experimento, se recomienda enfatizar en el prompt la consistencia facial, la física realista y un movimiento de cámara suave y cinematográfico.</li>
+<li>El acceso a HappyWan se realiza a través de Higgsfield: https://higgsfield.ai/ab/posfvw</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://higgsfield.ai/ab/posfvw" target="_blank" rel="noopener"><strong>HappyWan</strong></a> — Modelo de IA generativa para transformar videos con efectos visuales cinematográficos, manteniendo la consistencia del sujeto y la física realista.</li>
+<li><a href="https://higgsfield.ai/ab/posfvw" target="_blank" rel="noopener"><strong>Higgsfield</strong></a> — Plataforma que ofrece acceso a HappyWan y otras herramientas de IA para creación de contenido audiovisual.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-qdTGPJWt-Vw.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
