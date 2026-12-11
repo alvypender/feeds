@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flova 1.5 en modo Agente crea dos capítulos de anime con continuidad narrativa y de personajes — Frame &amp; Prompt</title>
+  <meta name="description" content="Flova 1.5 en modo Agente ha demostrado que puede dirigir una serie de anime con coherencia: planifica guion y storyboard, mantiene un archivo de canon compartido entre chats, detecta sus propios errores y los convierte en giros argumentales. En menos de dos horas, Wide Silvente montó dos episodios c">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Flova 1.5 en modo Agente crea dos capítulos de anime con continuidad narrativa y de personajes">
+  <meta property="og:description" content="Flova 1.5 en modo Agente ha demostrado que puede dirigir una serie de anime con coherencia: planifica guion y storyboard, mantiene un archivo de canon compartido entre chats, detecta sus propios errores y los convierte en giros argumentales. En menos de dos horas, Wide Silvente montó dos episodios c">
+  <meta property="og:image" content="https://i.ytimg.com/vi/10pyApT3V5c/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-10pyApT3V5c.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Flova 1.5 en modo Agente crea dos capítulos de anime con continuidad narrativa y de personajes">
+  <meta name="twitter:description" content="Flova 1.5 en modo Agente ha demostrado que puede dirigir una serie de anime con coherencia: planifica guion y storyboard, mantiene un archivo de canon compartido entre chats, detecta sus propios errores y los convierte en giros argumentales. En menos de dos horas, Wide Silvente montó dos episodios c">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/10pyApT3V5c/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-10pyApT3V5c.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Flova 1.5 en modo Agente crea dos capítulos de anime con continuidad narrativa y de personajes</h1>
+        <div class="metadata">
+          <span>Por <strong>Wide Silvente</strong></span>
+          <time datetime='2026-12-11T17:03:03.554411-05:00'>2026-12-11</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/10pyApT3V5c" title="Flova 1.5 en modo Agente crea dos capítulos de anime con continuidad narrativa y de personajes" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=10pyApT3V5c" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Flova 1.5 en modo Agente ha demostrado que puede dirigir una serie de anime con coherencia: planifica guion y storyboard, mantiene un archivo de canon compartido entre chats, detecta sus propios errores y los convierte en giros argumentales. En menos de dos horas, Wide Silvente montó dos episodios con el mismo protagonista, un coliseo recurrente y una espada mal generada que terminó siendo las dagas gemelas del capítulo 2. La conclusión es clara: la IA acelera el trabajo técnico, pero el criterio y la dirección siguen siendo humanos.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Wide Silvente</strong>: <a href="https://www.youtube.com/watch?v=10pyApT3V5c" target="_blank" rel="noopener">¿Puede una IA dirigir un anime? Lo probé con dos capítulos</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El reto: dirigir anime con un agente que recuerde el canon</h3>
+<p>La premisa de partida no era generar clips sueltos, sino comprobar si una IA podía asumir el rol de director de una serie. Para ello, Wide Silvente utilizó <strong>Flova 1.5 en modo Agente</strong>, una plataforma que no se limita a producir vídeo, sino que planifica el guion, diseña el storyboard, genera los clips, los monta en una línea de tiempo y conserva el contexto entre conversaciones. El experimento consistió en crear dos capítulos de anime con el mismo protagonista y continuidad narrativa, algo que hasta ahora fallaba en la mayoría de herramientas de generación.</p>
+<p>El primer paso fue definir la serie con un párrafo inicial que el agente pudiera usar como semilla: género, premisa, estilo visual y arco del protagonista. A partir de ahí, Flova generó automáticamente un guion y un storyboard con seis planos por episodio, cada uno con duración, tipo de cámara, acción y sonido. El agente no solo escribía: también proponía cómo rodar cada escena y advertía del coste en créditos antes de ejecutar cualquier generación, lo que permitía aprobar o rechazar cada paso manualmente.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Estilo visual y fichas de personaje: las reglas que el agente no puede romper</h3>
+<p>Para que el anime tuviera una identidad reconocible, se definió el estilo visual con referencias concretas: <em>estilo manga coreano, sombras duras, contraluz azul eléctrico, tinta negra y violeta</em>. Esa descripción se convirtió en una especificación que el agente aplicó a todos los planos. Además, se crearon fichas de personaje con estados de inicio y final, y un fotograma de estilo que marcaba la estética global. Ese fotograma servía como ancla para reconocer al protagonista entre capítulos, incluso cuando cambiaba de vestuario o de escenario.</p>
+<p>El agente almacenó toda esta información en un archivo de canon dentro del proyecto. Cualquier chat nuevo que se abriera dentro de ese proyecto leería automáticamente ese archivo, manteniendo la coherencia sin necesidad de repetir las instrucciones. Para verificar que el agente recordaba el canon, se abrió un chat nuevo y se le preguntó: <em>«¿Qué sabes ya de esta serie?»</em>. El agente respondió con el nombre del protagonista, Kael, y con el final del capítulo 1, sin que se le hubiera dado ninguna explicación previa. Esa prueba demostró que la memoria del proyecto funcionaba, aunque con matices que se analizan más adelante.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Errores que se convierten en historia: la espada que se partió en dos dagas</h3>
+<p>Durante la generación del primer capítulo, el agente detectó por su cuenta una errata en el texto de una habilidad y una música que se cortaba antes de tiempo. Al pedirle que lo arreglara, analizó el plano y confirmó varias inconsistencias: el abrigo del personaje era distinto, el arma estaba en la mano contraria y el escenario no coincidía. En lugar de regenerar todo el clip, cambió de método: generó una imagen limpia y dejó la composición del texto para la edición final con la tipografía exacta. El resultado fue un plano con el mismo personaje, el mismo coliseo y la misma mano. La prueba se superó con nota.</p>
+<p>El segundo error fue más interesante. En un plano, el arma salió como una espada larga en lugar de la daga que pedía el guion. El agente avisó del gasto acumulado y ofreció varias opciones. Una de ellas consistía en quedarse con la espada y convertirla, en el capítulo 2, en dos dagas gemelas. El fallo se integró en la narrativa y se registró en el canon y en el storyboard del segundo episodio. Lejos de ser un problema, el error se transformó en un giro argumental que daba continuidad a la serie. Esa decisión ejemplifica la filosofía del experimento: revisar cada plano y decidir rápido qué error puede aprovecharse en lugar de gastar créditos en regenerar.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El último plano: cuando el agente propone y el humano elige</h3>
+<p>Para el último plano del capítulo 2, se pidió al agente que propusiera varias formas de rodarlo y que explicara qué sentiría el espectador con cada una. El agente ofreció alternativas que iban desde un plano cenital hasta un contrapicado con contraluz, detallando el efecto emocional de cada opción. El humano eligió una y la apuntó en el storyboard. Para asegurar la apariencia exacta del personaje, primero se generó el fotograma y luego se animó desde ahí, evitando que el movimiento distorsionara los rasgos.</p>
+<p>Esta dinámica de propuesta y selección se repitió a lo largo de todo el proceso. El agente no tomaba decisiones creativas finales, sino que ampliaba el abanico de posibilidades y explicaba las consecuencias de cada una. El criterio humano seguía siendo el que decidía qué historia contar y cómo hacerlo. En ese sentido, la herramienta se comportaba como un asistente de dirección, no como un director autónomo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Balance: dos capítulos en menos de dos horas y un canon que funciona</h3>
+<p>El resultado final fueron dos capítulos de anime montados en menos de dos horas, cada uno con seis planos definidos en el storyboard. El agente generó tres clips por capítulo y los revisó antes de mostrarlos, lo que ahorró tiempo de revisión manual. El canon de la serie quedó guardado en un archivo del proyecto que cualquier chat nuevo leía automáticamente, y el agente avisaba del gasto de créditos antes de cada generación, permitiendo aprobar paso a paso. El modelo interno utilizado por Flova para generar los clips fue <strong>Seedance 2.5</strong>.</p>
+<p>La conclusión es matizada: la IA ahorra mucho trabajo técnico, pero el criterio y la dirección siguen siendo humanos. Hay que tratar la herramienta como un rodaje, revisar cada plano y decidir rápido qué errores aprovechar. El agente recuerda el canon y propone soluciones creativas, pero no sustituye la intención narrativa. Para quienes quieran probarlo, el registro con el enlace del creador permite obtener hasta 300 créditos gratis en Flova, y el agente indica cuántos créditos costará cada generación antes de ejecutarla.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Para verificar la memoria del agente, abre un chat nuevo y pregunta: «¿Qué sabes ya de esta serie?».</li>
+<li>Define desde el primer mensaje lo que no se puede romper: vestuario, mano del arma y qué debe verse en el último plano.</li>
+<li>Si un elemento sale mal, valora si puede convertirse en parte de la historia antes de regenerar y gastar créditos.</li>
+<li>Para textos en pantalla, genera la imagen limpia y compón el texto aparte en edición con la tipografía exacta.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://www.flova.ai/?refCode=G5QBNG43" target="_blank" rel="noopener"><strong>Flova 1.5 (modo Agente)</strong></a> — Plataforma de generación de video con IA que actúa como agente director: planifica guion y storyboard, mantiene canon del proyecto, genera clips, monta en línea de tiempo y recuerda contexto entre chats.</li>
+<li><strong>Seedance 2.5</strong> — Modelo de generación de video usado internamente por Flova para crear los clips de cada capítulo.</li>
+<li><a href="https://widesilvente.es/" target="_blank" rel="noopener"><strong>Wide Silvente</strong></a> — Sitio del creador del experimento, con enlaces y recursos adicionales.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-10pyApT3V5c.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
