@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cómo crear animaciones IA en 5 estilos distintos con personajes consistentes usando Higgsfield, GPT Image 2.6 y Seedance 2.5 — Frame &amp; Prompt</title>
+  <meta name="description" content="Un mismo par de personajes protagoniza cinco cortometrajes animados —anime, cartoon 3D, claymation, 2D y acuarela— sin perder su identidad visual. La clave no está en pedir &#x27;estilo anime&#x27; sino en describir cómo se dibuja cada técnica, y en usar hojas de personaje con tres paneles como referencia mae">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Cómo crear animaciones IA en 5 estilos distintos con personajes consistentes usando Higgsfield, GPT Image 2.6 y Seedance 2.5">
+  <meta property="og:description" content="Un mismo par de personajes protagoniza cinco cortometrajes animados —anime, cartoon 3D, claymation, 2D y acuarela— sin perder su identidad visual. La clave no está en pedir &#x27;estilo anime&#x27; sino en describir cómo se dibuja cada técnica, y en usar hojas de personaje con tres paneles como referencia mae">
+  <meta property="og:image" content="https://i.ytimg.com/vi/wxZADHqrQv4/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-wxZADHqrQv4.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cómo crear animaciones IA en 5 estilos distintos con personajes consistentes usando Higgsfield, GPT Image 2.6 y Seedance 2.5">
+  <meta name="twitter:description" content="Un mismo par de personajes protagoniza cinco cortometrajes animados —anime, cartoon 3D, claymation, 2D y acuarela— sin perder su identidad visual. La clave no está en pedir &#x27;estilo anime&#x27; sino en describir cómo se dibuja cada técnica, y en usar hojas de personaje con tres paneles como referencia mae">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/wxZADHqrQv4/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-wxZADHqrQv4.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Cómo crear animaciones IA en 5 estilos distintos con personajes consistentes usando Higgsfield, GPT Image 2.6 y Seedance 2.5</h1>
+        <div class="metadata">
+          <span>Por <strong>Youri van Hofwegen</strong></span>
+          <time datetime='2026-12-12T17:04:32.706491-05:00'>2026-12-12</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/wxZADHqrQv4" title="Cómo crear animaciones IA en 5 estilos distintos con personajes consistentes usando Higgsfield, GPT Image 2.6 y Seedance 2.5" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=wxZADHqrQv4" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Un mismo par de personajes protagoniza cinco cortometrajes animados —anime, cartoon 3D, claymation, 2D y acuarela— sin perder su identidad visual. La clave no está en pedir &#x27;estilo anime&#x27; sino en describir cómo se dibuja cada técnica, y en usar hojas de personaje con tres paneles como referencia maestra. El flujo completo con GPT Image 2.6 Sunburst, Seed Audio 1.0 y Seedance 2.5 demuestra que la consistencia es posible si se controlan encuadres, proporciones y texturas en cada prompt.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Youri van Hofwegen</strong>: <a href="https://www.youtube.com/watch?v=wxZADHqrQv4" target="_blank" rel="noopener">How to Make AI Animation in Any Style (Full Course)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La hoja de personaje: el ancla de toda la consistencia</h3>
+<p>Antes de animar una sola escena, el creador construye una <strong>hoja de personaje fotorrealista</strong> con tres paneles: un primer plano, una vista de cuerpo entero y un primer plano del rostro. El fondo debe ser gris plano y sin sombras, porque cualquier textura o iluminación de la referencia se transfiere luego a los estilos más estilizados y arruina la limpieza del resultado. Este detalle, aparentemente menor, es el que permite que el personaje migre de un mundo visual a otro sin arrastrar artefactos.</p>
+<p>El primer panel se genera deliberadamente <em>sin cabeza</em>. Así el modelo se ve forzado a tomar la cara únicamente del primer plano de la derecha, evitando que invente un rostro distinto en cada panel. Para el personaje basado en el propio creador, se usa una hoja de tres paneles como referencia y se especifica en el prompt que solo tome la cara y la vista con el atuendo deseado: sombrero de copa, levita de terciopelo ciruela y cuello alto negro. La hoja fotorrealista se convierte así en la plantilla maestra de la que colgarán todas las versiones estilizadas.</p>
+<p>El mismo principio se aplica al entorno. Cuando se genera el escenario fotorrealista, se adjunta la hoja de personaje solo para que el estilo coincida, pero se indica explícitamente que deje al personaje fuera de la imagen. De este modo se obtiene un fondo coherente con la iluminación y la paleta, sin que el modelo introduzca una figura humana que luego habría que eliminar.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Voces que no cambian de un mundo a otro</h3>
+<p>La consistencia no es solo visual. Para que los personajes suenen igual en los cinco cortos, se utiliza <strong>Seed Audio 1.0</strong> describiendo el tono con precisión: por ejemplo, una voz <em>alta y juguetona con un tono ligeramente competitivo</em>, y siempre se pide sin música ni ruido de fondo. Esa limpieza es importante porque el audio se reutiliza en la edición final y cualquier resto de ambiente complica la mezcla.</p>
+<p>Cuando el personaje está basado en una persona real, la solución es grabar unos <strong>nueve segundos de habla continua</strong>, sin música ni ruido, y exportarlos como archivo de audio separado. Ese clip se convierte en la referencia de voz para todas las generaciones posteriores. El resultado es un personaje que mantiene timbre y cadencia aunque cambie por completo de estética.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Anime: describir el trazo, no nombrar el género</h3>
+<p>El error más común al pedir anime es escribir &#x27;versión anime de la foto&#x27;. El creador hace lo contrario: describe cómo se dibuja el estilo. La nariz es una línea pequeña, los ojos son más grandes y llevan un brillo, los rizos se representan como grupos de mechones gruesos y las proporciones reales se descartan. Además, se especifica que <strong>el estilo importa más que la referencia</strong>, lo que da al modelo licencia para simplificar sin perder el parecido.</p>
+<p>Para que el segundo personaje parezca dibujado por el mismo animador, se usa la hoja del primero ya estilizada como referencia de estilo, indicando que tome solo el grosor de línea, el sombreado y las proporciones, sin copiar cara, pelo ni atuendo. El resultado en anime fue especialmente sólido: ambos personajes comparten línea y sombreado, como si salieran de la misma mesa de dibujo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Cartoon 3D: proporciones y imperfecciones para evitar el plástico</h3>
+<p>En el estilo cartoon 3D, el prompt fija las proporciones con números: <em>aproximadamente 4.5 cabezas de altura, cabeza redonda grande, ojos grandes y anchos, manos y zapatillas robustas</em>. También se añade que es un diseño original que no se parece a ningún personaje de estudio existente, una salvaguarda legal y creativa que evita parecidos no deseados.</p>
+<p>Para el segundo personaje se iguala la forma y el tamaño de la cabeza al primero, y se especifica que el pelo es ondulado y peinado hacia atrás para no copiar los rizos del otro. El detalle que marca la diferencia llega en el escenario: se piden imperfecciones en los tejados, lo que evita el aspecto plástico que suele delatar a los renders generados. El clip de este estilo dura 18 segundos y se beneficia de esa textura irregular.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Claymation: huellas dactilares y tartamudeo de 12 fps</h3>
+<p>La claymation exige describir cada parte del cuerpo como si estuviera hecha de arcilla. Los rizos son rollos gruesos presionados, las pecas son puntos perforados y la textura de punto del suéter son marcas de herramienta. Se piden <strong>huellas dactilares y marcas de herramienta</strong>, superficies ligeramente irregulares y un tamaño de pequeño puppet sobre mesa. Para el segundo personaje se insiste en que parezca hecho por las mismas manos, con la barba como puntos perforados y el sombrero de copa como un cilindro de arcilla ligeramente torcido.</p>
+<p>El truco definitivo está en el prompt de video: añadir <em>un sutil tartamudeo de 12 fotogramas por segundo en el movimiento</em> para simular stop motion. Ese detalle, junto con las huellas dactilares, da una apariencia real de animación cuadro a cuadro. El clip de 14 segundos incluye aldeanos de fondo que no distraen gracias a una línea que los mantiene a distancia.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">2D dibujado a mano: simplificar y evitar duplicados</h3>
+<p>El 2D requiere simplificar cada característica a una forma simple: los rizos son una gran nube oscura con borde rizado, las pecas son puntos, y brazos y piernas son líneas largas y flexibles sin codos ni rodillas. Se piden <strong>contornos negros gruesos, colores planos con un solo tono de sombra</strong> y ausencia total de degradados o texturas. Para el segundo personaje se iguala la forma y el tamaño de la cabeza al primero y se simplifica el resto: barba como puntos en la barbilla, levita como una forma plana con dos colas puntiagudas.</p>
+<p>En el prompt de video se solicita <em>gran squash and stretch exagerado en todo</em> y se añade una regla crítica: debe haber exactamente una copia de cada personaje en cada fotograma, sin duplicados ni estelas. Esa instrucción evita el fallo típico de los modelos de video, que a veces clonan al personaje al moverlo rápido. El resultado, de 20 segundos, es muy divertido y fiel al cartoon clásico.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Acuarela: pintura húmeda y sangrado controlado</h3>
+<p>La acuarela se describe por el comportamiento de la pintura: bordes suaves y húmedos, grano de papel visible y sangrado de color más allá de las líneas de lápiz. La paleta debe ser suave, pero los colores clave —suéter mostaza, jeans azules— tienen que seguir siendo reconocibles. Para el segundo personaje se usa la hoja del primero como referencia de estilo y se pide que el mismo ilustrador parezca haber pintado a ambos, con el sombrero de copa como una suave aguada negra con contorno de lápiz ondulado.</p>
+<p>En el video se indica que la pintura del agua y el cielo se sigue extendiendo suavemente en los bordes y que se mantiene acuarela desde el primer hasta el último fotograma. Este clip, de 22 segundos, fue el favorito del creador por su belleza y su consistencia. Es también el que mejor demuestra que el método funciona: el mismo par de personajes parece pintado a mano sobre papel.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Transiciones, sonido y montaje final</h3>
+<p>Los cinco clips se unen mediante un <strong>fundido a blanco</strong>. Cada film, excepto el primero, empieza en blanco puro; cada uno, excepto el último, termina en blanco. En la edición se superponen cuatro fotogramas y se hace fade out del primero, se añade un desenfoque breve al inicio del siguiente que se aclara en ocho fotogramas, y se alinea un efecto de sonido <em>whoosh</em> con el cambio. Ese whoosh se genera también con Seed Audio 1.0 describiendo un sonido suave y brillante de aproximadamente 1.5 segundos, sin voz ni música.</p>
+<p>El montaje final se realiza en <strong>CapCut</strong>. Allí se iguala el volumen de todos los diálogos, se añade música desde el primer chasquido de dedos hasta el final a bajo volumen y se exporta a 1080p y 24 fps. Las duraciones de los clips —30 segundos para anime, 18 para cartoon 3D, 14 para claymation, 20 para 2D y 22 para acuarela— se ajustan para que la película respire con un ritmo coherente.</p>
+<p>La conclusión del curso es que el proceso funciona para cualquier estilo; lo único que cambia es el prompt. La clave está en describir cómo se dibuja o construye cada estilo, no solo nombrarlo. Las imágenes se generan en 4K con aspecto 16:9 y calidad máxima, y los videos en 1080p con audio activado. Con esas bases, la consistencia deja de ser un golpe de suerte y se convierte en un procedimiento repetible.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Hoja de personaje: tres paneles (primer plano, cuerpo entero, rostro), fondo gris plano y sin sombras; el primer panel sin cabeza para forzar la cara del panel derecho.</li>
+<li>Para estilos: describe cómo se dibuja (trazo, proporciones, texturas) en lugar de nombrar el género; usa la hoja del primer personaje estilizado como referencia de estilo para el segundo.</li>
+<li>Claymation: añade &#x27;sutil tartamudeo de 12 fotogramas por segundo&#x27; en el prompt de video para simular stop motion.</li>
+<li>2D: exige &#x27;exactamente una copia de cada personaje en cada fotograma&#x27; para evitar duplicados y estelas.</li>
+<li>Transición: fundido a blanco con superposición de 4 fotogramas, desenfoque que se aclara en 8 fotogramas y whoosh de 1.5 segundos.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://youricreates.com/Higgsfield" target="_blank" rel="noopener"><strong>Higgsfield</strong></a> — Plataforma todo en uno que aloja GPT Image 2.6 Sunburst, Seed Audio 1.0 y Seedance 2.5; requiere suscripción.</li>
+<li><strong>GPT Image 2.6 Sunburst</strong> — Modelo de generación de imágenes para hojas de personaje fotorrealistas y versiones estilizadas.</li>
+<li><strong>Seed Audio 1.0</strong> — Síntesis de voz para voces consistentes y efectos de sonido como el whoosh.</li>
+<li><strong>Seedance 2.5</strong> — Generación de video a partir de imágenes y prompts; clips de 14 a 30 segundos.</li>
+<li><strong>CapCut</strong> — Editor para unir clips, aplicar transiciones, ajustar audio y exportar a 1080p y 24 fps.</li>
+<li><a href="https://www.videoprompt.studio/" target="_blank" rel="noopener"><strong>Video Prompt Studio</strong></a> — Herramienta gratuita para generar prompts de video de alta calidad.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-wxZADHqrQv4.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
