@@ -3,7 +3,133 @@
 <title>News | CineD – Completo</title>
 <link href="https://www.cined.com/news/"/>
 <id>https://www.cined.com/news/</id>
-<updated>2026-12-12T20:55:21+00:00</updated>
+<updated>2026-12-13T10:51:15+00:00</updated>
+<entry>
+  <title>OpenAI GPT-6.3 Astra Released – Native Video and Audio Understanding, Storyboard-Based Video Editing, Persistent Mode</title>
+  <link href="https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/"/>
+  <id>https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/</id>
+  <published>2026-12-13T10:51:15+00:00</published>
+  <updated>2026-12-13T10:51:15+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-video-audio-understanding-featured.jpg"/>
+  <media:content url="https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-video-audio-understanding-featured.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-video-audio-understanding-featured.jpg"/>
+  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-video-audio-understanding-featured.jpg</webfeeds:featuredImage>
+  <summary>OpenAI’s new flagship model, GPT-6.3 Astra, no longer needs a transcript or a pile of still frames to understand footage: it watches and listens to video and audio directly. OpenAI also says the model is substantially better at creating and editing video and follows storyboards m</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-video-audio-understanding-featured.jpg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
+&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;OpenAI&amp;#8217;s new flagship model, GPT-6.3 Astra, no longer needs a transcript or a pile of still frames to understand footage: it watches and listens to video and audio directly. OpenAI also says the model is substantially better at creating and editing video and follows storyboards more closely. I took a look at what this could mean for editors and post-production, and at what OpenAI doesn&amp;#8217;t tell us yet.&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;GPT-6.3 Astra is rolling out now in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and in the API as gpt-6.3-astra, at the same API prices as GPT-6.2 Astra. The headline for our audience is native perception. According to &lt;a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener"&gt;OpenAI&amp;#8217;s announcement&lt;/a&gt;, the model processes sound as tokens, the same way it handles text and images, follows motion in video and understands how sounds line up with the action on screen. It can also decide on its own to look at a few seconds of an hour-long video again at a higher frame rate, or to listen to a short exchange a second time. On top of that, OpenAI introduces a persistent mode in Codex and the API that lets the model work on a single task for hours, in some cases for more than a day.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;We have followed OpenAI&amp;#8217;s moves in our field closely this year. In March, &lt;a href="https://www.cined.com/openai-shuts-down-sora-as-disney-exits-1-billion-ai-video-deal/" target="_blank" rel="noopener"&gt;OpenAI shut down Sora as Disney exited its $1 billion AI video deal&lt;/a&gt;, and in September we reported that the company &lt;a href="https://www.cined.com/openai-reportedly-buys-glass-imaging-for-the-camera-in-its-first-hardware-device-ai-image-processing-from-an-ex-apple-team/" target="_blank" rel="noopener"&gt;reportedly bought Glass Imaging for the camera in its first hardware device&lt;/a&gt;. At the same time, AI assistants keep moving into the tools many of you use every day: &lt;a href="https://www.cined.com/davinci-resolve-21-1-released-ai-assistant-integration-via-mcp-individual-hdr-trims-and-python-scripting-moves-to-studio/" target="_blank" rel="noopener"&gt;DaVinci Resolve 21.1 added AI assistant integration via MCP&lt;/a&gt;, and &lt;a href="https://www.cined.com/eddie-ai-v4-explained-visual-b-roll-edits-reference-edits-an-agent-that-joins-your-nle-project/" target="_blank" rel="noopener"&gt;Eddie AI v4 joins your NLE project as an agent&lt;/a&gt;. A general-purpose model that actually watches and listens to footage is the missing piece for many of these workflows, which is why I think this release matters more to post-production than the usual benchmark race.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Watching and listening instead of reading a transcript&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;OpenAI explains that its models previously relied on tools to analyze recordings, for example by transcribing speech or extracting individual frames from a video. GPT-6.3 Astra processes audio directly, so it can pick up a change in a speaker&amp;#8217;s tone or a background sound that a transcript would miss. In video, OpenAI says the model catches movements too subtle to notice in still frames, and it understands how sound and picture fit together.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;To keep this affordable, the model encodes video frames together, a form of compression that uses fewer tokens than processing every frame on its own. OpenAI&amp;#8217;s own demo is a tennis rally filmed from a single camera angle behind the server. By listening for each racket hit and watching the players and the ball, Astra reconstructed the ball&amp;#8217;s path in 3D, including a perspective view that shows how high the ball cleared the net and an overhead view of where it bounced. One small detail: the tennis clip itself is AI-generated, which OpenAI states openly.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img fetchpriority="high" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-tennis-rally-video-perception.jpg" alt="OpenAI GPT-6.3 Astra tennis rally video perception demo" class="wp-image-453234" srcset="https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-tennis-rally-video-perception.jpg 1920w, https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-tennis-rally-video-perception-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-tennis-rally-video-perception-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-tennis-rally-video-perception-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-tennis-rally-video-perception-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-tennis-rally-video-perception-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-tennis-rally-video-perception-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-tennis-rally-video-perception-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-tennis-rally-video-perception-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;OpenAI&amp;#8217;s tennis rally demo: Astra used the sound of each hit and the ball&amp;#8217;s motion to reconstruct its path in 3D. Image credit: OpenAI&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;On LVBench, a benchmark that asks questions about hour-long videos, OpenAI lists 90.6% accuracy for GPT-6.3 Astra with perception, against 89.5% for GPT-6.2 Astra. That is a small step. The more interesting number is the cost: OpenAI estimates $0.26 per answer, compared to $5.11 for the previous model. If those figures hold up in real use, asking questions about long footage gets almost 20 times cheaper.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;What could this mean for editors?&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;This is where it gets interesting for us. Logging is one of the most time-consuming and least loved jobs in post-production, and a model that hears who is speaking and sees what the camera does could take over a good part of it. The partner quotes in OpenAI&amp;#8217;s announcement point in exactly that direction. Adobe&amp;#8217;s Hannah Elsakr, Global VP of GenAI New Business, highlights how the model &amp;#8220;combines visual reasoning with audio comprehension, from lip sync to speaker attribution and camera-motion analysis.&amp;#8221; Magnific&amp;#8217;s Agustin Rodríguez says it picked up details &amp;#8220;from who said what to on-screen text and subtle motion,&amp;#8221; and Higgsfield&amp;#8217;s Toktar Akhmetov mentions a camera &amp;#8220;moving past a product label faster than viewers can read it.&amp;#8221;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;My feeling is that the first practical uses will be search and logging: finding the take where the interviewee&amp;#8217;s tone changes, flagging every shot with a specific camera move, or matching dialogue to speakers across hours of documentary material. Rough cuts built from a storyboard are a much bigger promise. I would like to see that working on a real, messy multicamera shoot before I believe it (OpenAI, if you are reading this, we have plenty of rushes for a proper test).&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Better at creating video, but how?&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;OpenAI calls GPT-6.3 Astra its best model yet for accelerating creative work. According to the company, it is substantially better at creating and editing videos and animations, and improvements in visual reasoning and coding help it follow a storyboard more closely, create more natural movement and make precise changes to a scene. OpenAI adds that its own marketing teams have used the model &amp;#8220;to bring storyboards to life,&amp;#8221; while product teams create narrated walkthroughs with it.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-creating-video-demo.jpg" alt="Frame from OpenAI GPT-6.3 Astra creating and communicating with video demo" class="wp-image-453242" srcset="https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-creating-video-demo.jpg 1920w, https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-creating-video-demo-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-creating-video-demo-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-creating-video-demo-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-creating-video-demo-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-creating-video-demo-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-creating-video-demo-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-creating-video-demo-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-creating-video-demo-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;A frame from OpenAI&amp;#8217;s &amp;#8220;Creating and communicating with video&amp;#8221; demo for GPT-6.3 Astra. Image credit: OpenAI&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;What OpenAI doesn&amp;#8217;t explain is how this video is actually made. Sora is gone, and the announcement names visual reasoning and coding as the reasons for the improvement. My guess is that a lot of it happens through code and tools (animation, rendering and assembling clips) rather than through a new video generation model. OpenAI&amp;#8217;s own example for persistent mode points the same way: for an animation, it says, Astra can build a custom renderer and fine-tune the lighting. If you want to look at AI in the pre-production and storyboard stage more systematically, our MZed course &lt;a href="https://www.mzed.com/courses/ai-video-for-filmmakers?tap_a=17272-420962&amp;amp;tap_s=10607075-b39769&amp;amp;utm_source=cined&amp;amp;utm_medium=article&amp;amp;utm_campaign=openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing" target="_blank" rel="noopener"&gt;Directing the Future: Ethical AI Video for Filmmakers&lt;/a&gt; with Drew Geraci covers exactly that.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;For developers: the video_read tool&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;In the API, video understanding works through a server-side video_read tool in the Responses API, and the Agents API supports it too. &lt;a href="https://developers.openai.com/api/docs/guides/tools-video-understanding" target="_blank" rel="noopener"&gt;OpenAI&amp;#8217;s documentation&lt;/a&gt; says GPT-6.3 Astra is currently the only model that supports it. Videos can be uploaded with the Files API, or they can stay in your own storage, with the model requesting the sections it needs. That second option is relevant for anyone working under strict data rules.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;There is no separate fee per video read; you pay for the frames and audio that are processed. In OpenAI&amp;#8217;s example, four frames at 768 x 432 pixels use about 1,616 image tokens before compression, and two seconds of audio add 40 input tokens. The examples sample frames at 2 fps, so at least in OpenAI&amp;#8217;s documentation this is about understanding content, not about technical QC of your 6K originals.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Persistent mode&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Persistent mode gives Astra more time on a single request than it would normally spend, even at maximum effort. According to OpenAI, it can work independently for hours, sometimes for more than a day, and it uses what it learns from each attempt to improve the next one. Besides the animation example, OpenAI describes simulating thousands of game playthroughs to find spikes in difficulty. Persistent mode is available in Codex (enabled in the settings) and in the Responses API.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;What OpenAI doesn&amp;#8217;t tell us&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;As always with AI announcements, the figures come from the company itself, and OpenAI picks the benchmarks. The LVBench gain is about one percentage point; the big change is the price per answer, not the accuracy. The documentation lists no maximum video length, file size or supported formats; the announcement only talks about hour-long videos. For video creation, OpenAI shows demos but gives no information on output resolution or how the results compare to dedicated video models.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The system card says only that the model was &amp;#8220;trained on diverse datasets&amp;#8221; that were filtered to reduce personal information. There is no word on which video and audio material went into the new perception abilities. Anyone who uploads unreleased client footage should also read the fine print: according to OpenAI, its safety checks review transcripts of audio and video uploads and selected video frames, and files uploaded through the Files API stay there until you delete them or they expire.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;OpenAI also writes that GPT-6.3 Astra was, in some evaluations, more likely than its predecessor to continue past warnings or take actions beyond what the user asked for. OpenAI says these regressions were mainly in lower-severity behaviors, but it is worth keeping in mind before you let an agent loose on a project folder. The &lt;a href="https://deploymentsafety.openai.com/gpt-6-3-astra" target="_blank" rel="noopener"&gt;GPT-6.3 Astra system card&lt;/a&gt; has the full details.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Why post-production can&amp;#8217;t ignore it&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;With all these caveats, a model that understands footage at roughly a twentieth of the previous cost per question changes the economics of logging, search and review. Adobe is already quoted as a partner, and tools like Eddie AI or Resolve&amp;#8217;s MCP integration can plug such models into existing workflows. Whether you like it or not, this is the kind of capability that will appear inside the NLEs and asset managers many of us use, probably sooner than we think.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Price and availability&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;GPT-6.3 Astra is rolling out now in ChatGPT and Codex for all Plus, Pro, Business, Edu and Enterprise users. Audio and video understanding rolls out with it: you drop a video or audio recording into ChatGPT or Codex and ask a question about it. OpenAI says usage limits for Plus, Pro and Business users are three times higher than with GPT-6.2 Astra. In the &lt;a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra" target="_blank" rel="noopener"&gt;API&lt;/a&gt;, the model is called gpt-6.3-astra, and the prices are unchanged at $8 per million input tokens, $0.40 per million cached input tokens and $40 per million output tokens. OpenAI lists these prices in US dollars only. The company also says that API serving speeds increase by 25% for both standard and fast modes.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Would you let an AI model log your rushes or build a first cut from your storyboard, and would you upload client footage to do it? Let me know what you think in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
   <title>The New York Times to Acquire Letterboxd – Platform Stays Free, Founders Stay On, Base Remains in New Zealand</title>
   <link href="https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/"/>
@@ -1971,119 +2097,5 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Is Nano Banana 3 already part of your work, or a threat to it? Have clients started to ask for AI-generated storyboards, key art or retouching, and how does that change what you charge? Let me know what you think in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>New York City Launches “Open for Production” – $3 Million Filmmaker Fund, Film Concierge Services and Free Indie Films</title>
-  <link href="https://www.cined.com/new-york-city-launches-open-for-production-3-million-filmmaker-fund-film-concierge-services-and-free-indie-films/"/>
-  <id>https://www.cined.com/new-york-city-launches-open-for-production-3-million-filmmaker-fund-film-concierge-services-and-free-indie-films/</id>
-  <published>2026-12-08T17:05:11+00:00</published>
-  <updated>2026-12-08T17:05:11+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/new-york-city-film-shoot-fifth-avenue-featured.jpg"/>
-  <media:content url="https://www.cined.com/content/uploads/2026/12/new-york-city-film-shoot-fifth-avenue-featured.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/new-york-city-film-shoot-fifth-avenue-featured.jpg"/>
-  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/new-york-city-film-shoot-fifth-avenue-featured.jpg</webfeeds:featuredImage>
-  <summary>New York City has announced “Open for Production”, a package that aims to make the city the best place in the world to make a film. It includes a $3 million “Made in NY” Filmmaker Fund that opens in 2027 and accepts first-time filmmakers, new concierge services for permits, an on</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/new-york-city-film-shoot-fifth-avenue-featured.jpg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
-&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;New York City has announced &amp;#8220;Open for Production&amp;#8221;, a package that aims to make the city the best place in the world to make a film. It includes a $3 million &amp;#8220;Made in NY&amp;#8221; Filmmaker Fund that opens in 2027 and accepts first-time filmmakers, new concierge services for permits, an online Location Library and a simpler NYC Parks approval. Independent films by New Yorkers are now free to stream on the city&amp;#8217;s NYC Media app, and Cinema Week returns from March 19 to 25, 2027, in more than 30 independent theaters. Let me walk you through what is new and what it means for productions.&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Mayor Zohran Mamdani and Rafael Espinal, Commissioner of the NYC Mayor&amp;#8217;s Office of Media and Entertainment (MOME, the city agency that issues film permits and supports the local film and TV industry), have just presented the initiative. The &lt;a href="https://www.nyc.gov/site/mome/news/12032026-open-for-production.page" target="_blank" rel="noopener"&gt;official announcement&lt;/a&gt; is unusually direct about the goal: New York wants to be &amp;#8220;the film capital of the world&amp;#8221;. We reported only a few weeks ago that &lt;a href="https://www.cined.com/new-york-closes-in-on-california-as-top-us-production-state-california-answers-with-1-billion-tax-credit-plan/" target="_blank" rel="noopener"&gt;New York is closing in on California as the top US production state&lt;/a&gt;, and this announcement is the city&amp;#8217;s next step to keep that momentum.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img fetchpriority="high" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/nyc-street-film-shoot-person-of-interest-manhattan.jpg" alt="A film crew shoots a scene of the TV series Person of Interest on a sidewalk in Manhattan, New York City" class="wp-image-450906" srcset="https://www.cined.com/content/uploads/2026/12/nyc-street-film-shoot-person-of-interest-manhattan.jpg 1920w, https://www.cined.com/content/uploads/2026/12/nyc-street-film-shoot-person-of-interest-manhattan-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/nyc-street-film-shoot-person-of-interest-manhattan-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/nyc-street-film-shoot-person-of-interest-manhattan-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/nyc-street-film-shoot-person-of-interest-manhattan-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/nyc-street-film-shoot-person-of-interest-manhattan-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/nyc-street-film-shoot-person-of-interest-manhattan-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/nyc-street-film-shoot-person-of-interest-manhattan-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/nyc-street-film-shoot-person-of-interest-manhattan-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;A street shoot for the TV series Person of Interest in Manhattan. Image credit: Sebastian Sommer via Wikimedia Commons (CC BY-SA 3.0)&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Why now?&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The city has good numbers to point at. According to MOME, it processed 23% more production permits from January to October 2026 than in the same period of 2025. October 2026 was the busiest month since the pandemic, with 998 permits for 255 projects. The state-level data comes from ProdPro, a production intelligence platform: in its &lt;a href="https://prodpro.com/blog/prodpro-q3-2026-tv-film-industry-insights-report/" target="_blank" rel="noopener"&gt;Q3 2026 report&lt;/a&gt;, production spending in New York State rose 87% year over year to $1.6 billion. In the same quarter, 17 feature films with budgets above $10 million were shooting in New York, compared with 13 in California. In a separate ProdPro survey, New York ranked first among the locations that producers budget for in 2026 and 2027.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The mayor says that New York &amp;#8220;has surpassed California in the number of big-budget feature films&amp;#8221;, and that is correct for that one metric. In total production spend, California still led in Q3 with $1.76 billion, so the race is not over yet. California is also not standing still, with Governor Newsom&amp;#8217;s proposal to raise the state&amp;#8217;s credit to at least $1 billion per year.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1600" height="900" src="https://www.cined.com/content/uploads/2026/11/us-production-spend-by-state-q3-2026-chart.png" alt="Bar chart of US film and TV production spend by state in Q3 2026: California $1.76 billion, New York $1.61 billion, Georgia $459 million" class="wp-image-446661" srcset="https://www.cined.com/content/uploads/2026/11/us-production-spend-by-state-q3-2026-chart.png 1600w, https://www.cined.com/content/uploads/2026/11/us-production-spend-by-state-q3-2026-chart-300x169.png 300w, https://www.cined.com/content/uploads/2026/11/us-production-spend-by-state-q3-2026-chart-768x432.png 768w, https://www.cined.com/content/uploads/2026/11/us-production-spend-by-state-q3-2026-chart-1536x864.png 1536w, https://www.cined.com/content/uploads/2026/11/us-production-spend-by-state-q3-2026-chart-900x506.png 900w, https://www.cined.com/content/uploads/2026/11/us-production-spend-by-state-q3-2026-chart-340x190.png 340w, https://www.cined.com/content/uploads/2026/11/us-production-spend-by-state-q3-2026-chart-460x259.png 460w, https://www.cined.com/content/uploads/2026/11/us-production-spend-by-state-q3-2026-chart-409x230.png 409w" sizes="(max-width: 1600px) 100vw, 1600px" /&gt;&lt;figcaption class="wp-element-caption"&gt;US film and TV production spend by state, Q3 2026. Image credit: CineD (data: ProdPro)&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The money that brings large productions to New York is the state&amp;#8217;s &lt;a href="https://esd.ny.gov/new-york-state-film-tax-credit-program-production" target="_blank" rel="noopener"&gt;Film Tax Credit Program&lt;/a&gt;, and &amp;#8220;Open for Production&amp;#8221; does not change it. Tax credits are set by the state in Albany, not by City Hall, so the city works on the parts it controls: permits, locations, grants for local filmmakers and audiences. In my opinion, that is the right split. A 30% credit gets a production to look at New York, but a slow permit or a confusing chain of city agencies can still cost days on a schedule.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Film Concierge Services: Production Playbook and Location Library&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The first part of the package is a set of tools that should make it easier to work with the city:&lt;/p&gt;
-
-
-
-&lt;ul class="wp-block-list"&gt;
-&lt;li&gt;Production Playbook: a &lt;a href="https://www.nyc.gov/assets/mome/pdf/NYC-Production-Playbook.pdf" target="_blank" rel="noopener"&gt;guide (PDF)&lt;/a&gt; that answers production questions in one place and explains the permit processes of MOME and other city agencies, including NYC Parks, the Fire Department, the Department of Transportation and the Department of Buildings.&lt;/li&gt;
-
-&lt;li&gt;Location Library: an &lt;a href="https://storymaps.arcgis.com/collections/1bfc926be6234c35b8b774d80c5da4bd" target="_blank" rel="noopener"&gt;interactive collection&lt;/a&gt; of public filming locations in all five boroughs, with photos to help with scouting.&lt;/li&gt;
-
-&lt;li&gt;Film permit applications: MOME already updated its &lt;a href="https://www.nyc.gov/site/mome/permits/permits.page" target="_blank" rel="noopener"&gt;permit system&lt;/a&gt; earlier this year and says that it will continue to remove unnecessary steps.&lt;/li&gt;
-
-&lt;li&gt;NYC Parks: in coordination with MOME, NYC Parks introduced a new &lt;a href="https://nyceventpermits.nyc.gov/parks/medialogin.aspx" target="_blank" rel="noopener"&gt;Media Production Authorization (MPA)&lt;/a&gt; application. According to the city, it gives the same approval procedure in all five boroughs, clearer guidance and faster response times.&lt;/li&gt;
-&lt;/ul&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;For location managers and producers from outside the US, the Playbook is the most useful part, because it puts the agency logic of a large city into one document. The Location Library is a good idea too. I would like to see a library like this from many more film commissions (Vienna, are you reading this?). The city has not said how fast the MPA approvals actually are, so we will have to wait for feedback from productions on that one.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="980" height="400" src="https://www.cined.com/content/uploads/2026/11/new-york-steiner-studios-brooklyn-navy-yard-aerial.jpg" alt="Aerial view of Steiner Studios at the Brooklyn Navy Yard in New York City" class="wp-image-446666" srcset="https://www.cined.com/content/uploads/2026/11/new-york-steiner-studios-brooklyn-navy-yard-aerial.jpg 980w, https://www.cined.com/content/uploads/2026/11/new-york-steiner-studios-brooklyn-navy-yard-aerial-300x122.jpg 300w, https://www.cined.com/content/uploads/2026/11/new-york-steiner-studios-brooklyn-navy-yard-aerial-767x313.jpg 767w, https://www.cined.com/content/uploads/2026/11/new-york-steiner-studios-brooklyn-navy-yard-aerial-900x367.jpg 900w, https://www.cined.com/content/uploads/2026/11/new-york-steiner-studios-brooklyn-navy-yard-aerial-564x230.jpg 564w, https://www.cined.com/content/uploads/2026/11/new-york-steiner-studios-brooklyn-navy-yard-aerial-370x150.jpg 370w" sizes="(max-width: 980px) 100vw, 980px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Steiner Studios at the Brooklyn Navy Yard. Image credit: Steiner Studios&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;$3 million &amp;#8220;Made in NY&amp;#8221; Filmmaker Fund&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The second part is money for independent and emerging filmmakers. The $3 million &amp;#8220;Made in NY&amp;#8221; Filmmaker Fund launches in 2027 in partnership with CitizensNYC, a nonprofit that has helped New Yorkers fund community projects for more than 50 years. The fund is open to first-time filmmakers as well as established creatives. That is the important detail here: according to MOME, many programs require applicants to show an existing body of work, and this one does not.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;What we do not know yet: the size of each grant, the number of grants, the application dates and the exact eligibility rules (for example, how &amp;#8220;New York filmmaker&amp;#8221; is defined). MOME has not published these details. As a comparison, the &lt;a href="https://www.cined.com/adobe-film-tv-fund-names-first-10-filmmakers-1-million-in-direct-grants-and-new-advisory-board/" target="_blank" rel="noopener"&gt;Adobe Film &amp;amp; TV Fund&lt;/a&gt; just gave $1 million in direct grants to its first ten filmmakers. If New York divides $3 million into many small grants, it can help a large number of short films and first features, but not finance them completely.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;MOME also expands its Colectivo Initiative. For the first time, the agency will fund a New York City filmmaker through a partnership with the Miranda Family Fellowship Program, Tribeca Enterprises and the Hispanic Federation.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Free indie films on NYC Media and Cinema Week 2027&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The third part is about audiences. Independent films made by New Yorkers are now available for free on the NYC Media streaming app, the city&amp;#8217;s official TV and digital network. The first five films are online in &lt;a href="https://www.nyc.gov/site/media/shows/the-nyc-indie-spotlight.page" target="_blank" rel="noopener"&gt;The NYC Indie Spotlight&lt;/a&gt;, and more will follow. Filmmakers can &lt;a href="https://www.nyc.gov/site/media/about/streaming-on-nycmedia.page" target="_blank" rel="noopener"&gt;submit their work&lt;/a&gt; for future consideration. The announcement does not say whether filmmakers are paid for these streams, and I think that is a fair question to ask before you submit.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Cinema Week 2027 runs from March 19 to 25, 2027. The city works with &lt;a href="https://arthouseny.org/" target="_blank" rel="noopener"&gt;Art House New York&lt;/a&gt; to bring together more than 30 independent theaters, with special events, affordable screenings and ticket giveaways. According to Art House NY, it is the second edition of the event.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;What does this mean for productions elsewhere?&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&amp;#8220;Open for Production&amp;#8221; is part of the wider &amp;#8220;Film Forward&amp;#8221; agenda of the Mamdani administration and MOME. Earlier steps in 2026 included a five-borough listening tour with filmmakers, the &amp;#8220;Make it in NY&amp;#8221; PSA with Darren Aronofsky, John Krasinski, Spike Lee, Natasha Lyonne, Amy Schumer and Celine Song, and the &amp;#8220;Made in NY&amp;#8221; Media Academy.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;My feeling is that the timing is deliberate. California&amp;#8217;s governor has proposed a bigger tax credit, and London keeps pulling large productions away from Los Angeles, as we wrote in our article about &lt;a href="https://www.cined.com/welcome-to-lollywood-why-film-production-is-leaving-los-angeles-for-london/" target="_blank" rel="noopener"&gt;&amp;#8220;Lollywood&amp;#8221;&lt;/a&gt;. When the incentives are similar, the experience on the ground decides more: how fast you get a permit, how many agencies you need to call, and how easily you can find a location. That is where New York now competes. The $3 million fund is small next to the state&amp;#8217;s tax credit budget, but it targets a group that tax credits usually do not reach: first-time filmmakers with no track record.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;New York wants to be the best city in the world to make a film, and it starts with permits, locations and a small fund for new voices. Have you shot in New York City, and how was your experience with permits? Which city should copy the Location Library next? Let me know what you think in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
