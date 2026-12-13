@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GPT-6.3 Astra en modo persistente: una sola instrucción basta para generar una ciudad medieval en 3D, un videojuego o un cortometraje completo — Frame &amp; Prompt</title>
+  <meta name="description" content="El modo persistente de GPT-6.3 Astra, activado dentro de Codex, permite al modelo trabajar de forma autónoma durante horas a partir de un objetivo bien definido. Xavier Mitjana lo prueba pidiendo la recreación de Lleida en 1476 y Astra documenta, construye en Blender, corrige errores y genera sonido">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="GPT-6.3 Astra en modo persistente: una sola instrucción basta para generar una ciudad medieval en 3D, un videojuego o un cortometraje completo">
+  <meta property="og:description" content="El modo persistente de GPT-6.3 Astra, activado dentro de Codex, permite al modelo trabajar de forma autónoma durante horas a partir de un objetivo bien definido. Xavier Mitjana lo prueba pidiendo la recreación de Lleida en 1476 y Astra documenta, construye en Blender, corrige errores y genera sonido">
+  <meta property="og:image" content="https://i.ytimg.com/vi/XykdAg2-mUg/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-XykdAg2-mUg.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GPT-6.3 Astra en modo persistente: una sola instrucción basta para generar una ciudad medieval en 3D, un videojuego o un cortometraje completo">
+  <meta name="twitter:description" content="El modo persistente de GPT-6.3 Astra, activado dentro de Codex, permite al modelo trabajar de forma autónoma durante horas a partir de un objetivo bien definido. Xavier Mitjana lo prueba pidiendo la recreación de Lleida en 1476 y Astra documenta, construye en Blender, corrige errores y genera sonido">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/XykdAg2-mUg/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-XykdAg2-mUg.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">GPT-6.3 Astra en modo persistente: una sola instrucción basta para generar una ciudad medieval en 3D, un videojuego o un cortometraje completo</h1>
+        <div class="metadata">
+          <span>Por <strong>Xavier Mitjana</strong></span>
+          <time datetime='2026-12-13T17:09:16.145236-05:00'>2026-12-13</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/XykdAg2-mUg" title="GPT-6.3 Astra en modo persistente: una sola instrucción basta para generar una ciudad medieval en 3D, un videojuego o un cortometraje completo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=XykdAg2-mUg" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">El modo persistente de GPT-6.3 Astra, activado dentro de Codex, permite al modelo trabajar de forma autónoma durante horas a partir de un objetivo bien definido. Xavier Mitjana lo prueba pidiendo la recreación de Lleida en 1476 y Astra documenta, construye en Blender, corrige errores y genera sonido, todo con un consumo mínimo del plan. Otros usuarios han creado desde la Sagrada Familia en 3D hasta videojuegos y videos completos, demostrando el potencial de esta capacidad para flujos creativos profesionales.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Xavier Mitjana</strong>: <a href="https://www.youtube.com/watch?v=XykdAg2-mUg" target="_blank" rel="noopener">ChatGPT estrena su modo más BESTIA: Pruebo el modo PERSISTENTE</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El modo persistente: autonomía real con consumo mínimo</h3>
+<p>El modo persistente de GPT-6.3 Astra, disponible dentro de Codex, marca un cambio de paradigma en la interacción con modelos de lenguaje. A diferencia de las conversaciones tradicionales, donde el usuario debe guiar cada paso, este modo permite al modelo trabajar de forma autónoma durante horas, siempre que se le proporcione un objetivo claro y verificable. La clave está en formular la instrucción en tres partes: qué resultado se quiere, con qué condiciones debe trabajar y cómo puede comprobar el propio modelo que lo ha conseguido. Si el objetivo no está claro, se puede pedir primero un plan a Astra; el modelo hará preguntas y lo dejará por escrito antes de empezar.</p>
+<p>Una de las sorpresas más gratas es su bajo consumo. El proyecto de recreación de Lleida en 1476 consumió apenas un 10% del límite semanal de la cuenta Pro de 100€ en su primera versión, y el proyecto completo, aún en marcha, lleva un 20%, es decir, unos 5€ hasta ahora. Otros ejemplos confirman esta eficiencia: un juego de rol de fantasía oscura generado en menos de una hora gastó solo el 2% del plan Pro de 200 dólares, y una animación de 15 segundos de una célula del sistema inmunitario tardó 7 minutos y consumió menos del 1% de la cuota. Además, cuando el modelo está en reposo esperando, no consume nada del plan, lo que lo hace ideal para proyectos de larga duración.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Lleida en 1476: una ciudad medieval reconstruida con rigor histórico</h3>
+<p>El experimento estrella de Xavier Mitjana consistió en pedir a Astra la recreación de la ciudad de Lleida tal como era en 1476. El modelo trabajó durante más de 12 horas de forma autónoma, documentándose con más de 1400 imágenes y documentos históricos, y generando 38 referencias comentadas. El resultado es una ciudad construida en Blender con más de 21,000 objetos y 142 personas animadas. Cada detalle fue meticulosamente elaborado: la cubierta del claustro tiene 3,431 losas colocadas una a una, y el campanario supera los 7,000 sillares. El vuelo de cámara final, de 1 minuto de duración, se compone de 1440 fotogramas y requirió 6.5 horas de generación para la primera escena.</p>
+<p>Lo más impresionante es la capacidad de Astra para separar lo que sabe de lo que supone. Tras revisar documentos, corrigió errores: añadió casas en la ladera, cambió las campanas y retiró una galería de madera del Palacio del Obispo que no correspondía a la época. Además, generó el sonido calculando el retardo según la distancia, y llevó a cabo 7 rondas de revisión por otros agentes de IA. El autor concluye que el resultado es alucinante y que el modelo demuestra una autonomía y rigor notables. Todo el proyecto consumió un 20% del plan Pro de 100€, unos 5€ hasta la fecha.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">De la Sagrada Familia a un piso en 3D: versatilidad en arquitectura</h3>
+<p>La capacidad de Astra para construir modelos 3D complejos no se limita a ciudades medievales. El usuario Chris logró que el modelo reconstruyera la Sagrada Familia en 3D tras 20 horas de trabajo autónomo. Astra construyó el modelo completo en Blender etapa a etapa, utilizando 132 referencias, y generó un video de 2 minutos en 4K. Eso sí, se aclara que los obreros y la vida callejera son una dramatización añadida. En otra prueba, Ethan Mollick comparó GPT-6 Astra con GPT-6.3 Astra en la reconstrucción del Cenotafio de Newton en Blender; la nueva versión mostró una mejora muy grande, celebrada por OpenAI.</p>
+<p>La versatilidad llega incluso a planos de viviendas. Un usuario proporcionó únicamente el plano de un piso y Astra devolvió el piso entero en 3D con una visita guiada de 20 paradas, control de luces en 13 zonas, grifos, fogones, nevera, sonido y vista día/noche, todo en un archivo de solo 3 MB. El piso tiene 155 metros cuadrados y demuestra cómo el modelo puede interpretar información bidimensional y convertirla en una experiencia inmersiva sin intervención humana.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Cortometrajes, videojuegos y animaciones: creatividad autónoma</h3>
+<p>El modo persistente también brilla en la creación de contenido audiovisual y videojuegos. Elliot Mogenet utilizó Astra para construir en 3 horas un decorado para un cortometraje: un banco por dentro y fuera, con aparcamiento y gasolinera. El objetivo era resolver el problema de consistencia entre planos, y lo logró reduciendo el número de intentos y el costo. Para ello, Astra escribió el plan de la escena, construyó la habitación en 3D con formas simples, marcó el recorrido de cámara, generó 8 imágenes realistas con Nano Banana 3 y luego Seedance 2.5 generó el video usando el 3D y las imágenes como referencia. Esta técnica de construir un decorado 3D completo y usar sus distintos ángulos como referencia para todos los planos es clave para mantener la consistencia en videos con IA.</p>
+<p>En el terreno de los videojuegos, un usuario creó un juego de rol de fantasía oscura en menos de una hora, con catedral gótica, patios inundados, caballero con armadura articulada, barra de vida y misión. Gastó solo el 2% del plan Pro de 200 dólares y no utilizó recursos externos. Otro caso, el de Matt Schumer, generó un juego de destrucción de ciudad con más de 10 misiones a la primera, aunque contaba con acceso casi ilimitado previo al lanzamiento. En animación, Astra produjo un video de 15 segundos de una célula del sistema inmunitario íntegramente con código, incluyendo música y efectos, en 7 minutos y con menos del 1% de cuota. También ideó y montó un mini documental sobre un superviviente de un naufragio, con reconstrucción 3D del barco, mapas y rótulos, sin referencias previas.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Integración con herramientas profesionales: DaVinci Resolve y más</h3>
+<p>Astra no se limita a generar contenido desde cero, sino que puede integrarse en flujos de trabajo profesionales. Por ejemplo, es capaz de conectarse a DaVinci Resolve para montar videos automáticamente, eligiendo el mejor método según el tipo de video. En una demostración, montó un video de más de media hora con decenas de clips en 7 pistas y efectos de sonido, todo de forma autónoma. Esta capacidad de interactuar con software de edición abre un abanico de posibilidades para la postproducción automatizada.</p>
+<p>Otras pruebas demuestran su habilidad para reconstruir escenas a partir de información limitada. Con solo 56 segundos de audio sin imagen, Astra reconstruyó la escena utilizando código. También dedujo correctamente el texto &#x27;Hello World&#x27; a partir de un video que solo mostraba la mano y la parte superior de un bolígrafo. En el análisis de expresiones faciales, detectó cambios sutiles, como una sonrisa que desaparece en dos décimas de segundo. Estas capacidades sugieren un potencial enorme para tareas de análisis y recreación en diversos campos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Implicaciones y limitaciones: el futuro del trabajo creativo autónomo</h3>
+<p>El modo persistente de GPT-6.3 Astra representa un salto cualitativo en la autonomía de los modelos de IA. Su capacidad para trabajar durante horas, corregir errores, documentarse y utilizar herramientas externas como Blender, Magnific One, Nano Banana 3, Seedance 2.5 y DaVinci Resolve lo convierte en un colaborador incansable para proyectos complejos. El bajo consumo del plan, incluso en tareas prolongadas, lo hace accesible para profesionales y aficionados. Sin embargo, es importante señalar que el modelo advierte que puede consumir el plan, aunque en los ejemplos mostrados el gasto es mínimo. Además, algunas recreaciones incluyen elementos dramatizados, como los obreros en la Sagrada Familia, que no forman parte de la reconstrucción histórica.</p>
+<p>La posibilidad de escribirle mientras trabaja para corregirle sin empezar de cero añade flexibilidad al proceso creativo. En conjunto, estos casos demuestran que nos acercamos a una era en la que los modelos de IA pueden ejecutar proyectos completos con una sola instrucción bien definida, lo que transformará industrias como el diseño 3D, la animación, los videojuegos y la edición de video. La clave está en aprender a formular objetivos claros y verificables, y en aprovechar la capacidad del modelo para planificar y autoevaluarse.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Para activar el modo persistente: en Codex, ir a Ajustes &gt; General y activar &#x27;modo persistente&#x27;. Seleccionar GPT-6.3 Astra y pulsar el botón de infinito.</li>
+<li>La instrucción debe incluir: 1) qué resultado quieres, 2) con qué condiciones debe trabajar, 3) cómo puede comprobar el propio modelo que lo ha conseguido.</li>
+<li>Si no tienes claro el objetivo, pide primero un plan a Astra; él hará preguntas y lo dejará por escrito.</li>
+<li>Mientras trabaja, puedes escribirle para corregirle sin empezar de cero. Cuando está en reposo, no consume nada del plan.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>GPT-6.3 Astra</strong> — Modelo de IA generativa con modo persistente que puede trabajar autónomamente durante horas para crear proyectos complejos (3D, videojuegos, videos, etc.)</li>
+<li><strong>Codex</strong> — Herramienta de OpenAI (dentro de ChatGPT) donde se activa el modo persistente de GPT-6.3 Astra</li>
+<li><strong>Blender</strong> — Programa profesional de 3D utilizado por Astra para construir modelos y escenas</li>
+<li><a href="https://www.magnific.com/app/ai-image-generator?utm_source=youtube&amp;utm_medium=content&amp;utm_campaign=mitjana" target="_blank" rel="noopener"><strong>Magnific One</strong></a> — Modelo de imagen con dirección artística que genera imágenes profesionales a partir de ideas simples; incluye brand kit para consistencia de marca</li>
+<li><strong>Nano Banana 3</strong> — Modelo de generación de imágenes realistas usado para crear las vistas del decorado 3D</li>
+<li><strong>Seedance 2.5</strong> — Modelo de generación de video que utiliza el 3D y las imágenes de referencia para crear el video final</li>
+<li><strong>DaVinci Resolve</strong> — Software de edición de video al que Astra puede conectarse para montar videos automáticamente</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-XykdAg2-mUg.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
