@@ -3,7 +3,275 @@
 <title>News | CineD – Completo</title>
 <link href="https://www.cined.com/news/"/>
 <id>https://www.cined.com/news/</id>
-<updated>2026-12-14T11:54:34+00:00</updated>
+<updated>2026-12-14T16:30:56+00:00</updated>
+<entry>
+  <title>OCTOPUS CINEMA Colori Released – Build GPU Video Tools From a Text Prompt, Real-Time in Premiere</title>
+  <link href="https://www.cined.com/octopus-cinema-colori-released-build-gpu-video-tools-from-a-text-prompt-real-time-in-premiere/"/>
+  <id>https://www.cined.com/octopus-cinema-colori-released-build-gpu-video-tools-from-a-text-prompt-real-time-in-premiere/</id>
+  <published>2026-12-14T16:30:56+00:00</published>
+  <updated>2026-12-14T16:30:56+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-featured.jpg"/>
+  <media:content url="https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-featured.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-featured.jpg"/>
+  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-featured.jpg</webfeeds:featuredImage>
+  <summary>OCTOPUS CINEMA, the small UK company behind the OCTOPUS16 camera prototype and the RAW Studio plugin, has released Colori, an app that turns a text prompt into a GPU-accelerated video tool with its own sliders, color pickers and drop-down menus. The tools run in real time on your</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-featured.jpg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
+&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;OCTOPUS CINEMA, the small UK company behind the OCTOPUS16 camera prototype and the RAW Studio plugin, has released Colori, an app that turns a text prompt into a GPU-accelerated video tool with its own sliders, color pickers and drop-down menus. The tools run in real time on your own GPU, in the Colori app for macOS and Windows or inside Adobe Premiere through a free plugin. Versions for DaVinci Resolve and NUKE are announced as &amp;#8220;coming soon.&amp;#8221; A free plan gives you 8 prompt credits per month, and a PRO plan adds 150 credits, 10/12-bit H.265 export and Apple ProRes export.&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;I have followed OCTOPUS CINEMA for quite a while. We first wrote about the modular &lt;a href="https://www.cined.com/octopus-camera-cinema-camera-prototype-with-upgradable-parts/" target="_blank" rel="noopener"&gt;OCTOPUS CAMERA prototype&lt;/a&gt; in 2019, then about its &lt;a href="https://www.cined.com/octopus-camera-lf-8k-global-shutter-upgrade/" target="_blank" rel="noopener"&gt;8K LF global shutter upgrade&lt;/a&gt; and the &lt;a href="https://www.cined.com/octopus16-prototype-super16-camera-announced-raw-4k-video-and-more/" target="_blank" rel="noopener"&gt;OCTOPUS16 Super16 prototype&lt;/a&gt;. On the software side, the company gave us the open-source &lt;a href="https://www.cined.com/octopus-raw-player-open-source-cinemadng-playback-tool-released/" target="_blank" rel="noopener"&gt;OCTOPUS RAW Player&lt;/a&gt; and the &lt;a href="https://www.cined.com/octopus-raw-studio-enhances-raw-video-workflow-in-adobe-premiere/" target="_blank" rel="noopener"&gt;RAW Studio plugin for Premiere&lt;/a&gt;. &lt;a href="https://www.octopuscinema.com/colori" target="_blank" rel="noopener"&gt;Colori&lt;/a&gt; is a different kind of product, and the company describes it with a confident line: &amp;#8220;The first video tool, for building video tools.&amp;#8221;&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;How does Colori turn a prompt into a tool?&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;In the Colori app, you click the + icon in the Color panel, select &amp;#8220;New Prompt&amp;#8221; and describe the tool you want. According to the &lt;a href="https://www.octopuscinema.com/wiki/index.php/Colori_User_Guide" target="_blank" rel="noopener"&gt;Colori user guide&lt;/a&gt;, the app sends only the prompt text to the company&amp;#8217;s cloud AI service, never your image or video data. The &lt;a href="https://www.octopuscinema.com/legal" target="_blank" rel="noopener"&gt;terms of service&lt;/a&gt; name OpenAI as the subprocessor that receives the prompts. What comes back is an interactive tool with sliders, color pickers and drop-down menus, and that tool then runs on your local GPU without an internet connection.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Each prompt costs one credit, whether you like the result or not, and unused credits do not roll over to the next month. Tool generation needs an internet connection and a signed-in account, but the app itself works without an account. Every tool, apart from the default Exposure and Temperature tools that sit on each clip, can be &amp;#8220;remixed&amp;#8221;: you press &amp;#8220;Edit Prompt,&amp;#8221; change the description and get a new version. The built-in library uses the same engine, so you can edit those tools in the same way.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img fetchpriority="high" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/octopus-colori-prompt-tool-controls.jpg" alt="OCTOPUS Colori tool controls with color picker and sliders" class="wp-image-450701" srcset="https://www.cined.com/content/uploads/2026/12/octopus-colori-prompt-tool-controls.jpg 1920w, https://www.cined.com/content/uploads/2026/12/octopus-colori-prompt-tool-controls-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/octopus-colori-prompt-tool-controls-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/octopus-colori-prompt-tool-controls-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/octopus-colori-prompt-tool-controls-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/octopus-colori-prompt-tool-controls-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/octopus-colori-prompt-tool-controls-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/octopus-colori-prompt-tool-controls-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/octopus-colori-prompt-tool-controls-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;A Colori tool with sliders and a color picker. Image credit: OCTOPUS CINEMA&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Halation, bleach bypass and film gates from a text box&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The Colori Team has already put a set of tools into the &lt;a href="https://colori.octopuscinema.com/" target="_blank" rel="noopener"&gt;Community Library&lt;/a&gt;, and the names show where the focus is: Halation, Bokeh Blur, Highlight Roll-Off, Teal and Orange, Kodak VISION3 Colorimetry, Bleach Bypass, Graduated ND, Dehaze, Skin Tone Saturation, Film Gate Overlay, RGB Channel Zebras and a Fisheye Lens Simulation. Users can share their own tools there and import tools from others as &amp;#8220;.colori-effect&amp;#8221; files. Note that, according to the terms, a tool you publish to the community stays there permanently.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;This is the part that interests me most. Effects such as halation or a film gate usually come as paid plugins, or as a DCTL that somebody has to write by hand. If a short description really gives you a tool with sensible controls that runs in real time, that is a big change for editors and colorists who do not write shader code. But I have not tested Colori yet, so I cannot say how good the generated tools are, or how often a prompt gives a usable result on the first attempt. With 8 free credits per month, you will find out quickly, and each failed attempt costs a credit.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Log input, LUTs and codecs&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Colori is also a player and export tool. The input gamma menu covers ARRI LogC3, RED Log3G10, Blackmagic Film Gen. 1 and Gen. 5, Sony S-Log3, Canon Log 2, DJI D-Log, Panasonic V-Log, Nikon N-Log, ACEScct, Rec. 2020 HLG, Rec. 709 and sRGB. Built-in LUTs to Rec. 709 are included for these log curves and for Apple Log, and you can load your own LUTs.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;For decoding, the user guide lists Apple ProRes from Proxy to 4444 XQ (.mov and .mxf), HEVC in 8-bit 4:2:0 and 10-bit 4:2:0 and 4:2:2, and H.264, plus PNG, JPEG, WebP, BMP and HEIF stills. On the free plan, video export is H.264 only. ProRes and 10/12-bit H.265 export need PRO, and the plans page calls it &amp;#8220;Authorised Apple ProRes export.&amp;#8221;&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/octopus-colori-log-input-gamma-menu.jpg" alt="OCTOPUS Colori input gamma menu with camera log curves" class="wp-image-450705" srcset="https://www.cined.com/content/uploads/2026/12/octopus-colori-log-input-gamma-menu.jpg 1920w, https://www.cined.com/content/uploads/2026/12/octopus-colori-log-input-gamma-menu-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/octopus-colori-log-input-gamma-menu-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/octopus-colori-log-input-gamma-menu-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/octopus-colori-log-input-gamma-menu-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/octopus-colori-log-input-gamma-menu-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/octopus-colori-log-input-gamma-menu-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/octopus-colori-log-input-gamma-menu-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/octopus-colori-log-input-gamma-menu-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The input gamma menu in Colori. Image credit: OCTOPUS CINEMA&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Colori tools inside Premiere&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The free &lt;a href="https://www.octopuscinema.com/wiki/index.php/Colori_for_Premiere" target="_blank" rel="noopener"&gt;Colori for Premiere&lt;/a&gt; plugin supports Premiere Pro 2024, 2025 and 2026, and the company says earlier versions &amp;#8220;may work but have not been thoroughly tested.&amp;#8221; You add the &amp;#8220;OCTOPUS Colori Effect&amp;#8221; to a clip, then load a .colori-effect file through &amp;#8220;Browse,&amp;#8221; or use &amp;#8220;Share to Adobe Premiere&amp;#8221; in the app and click &amp;#8220;Sync From Colori&amp;#8221; in Premiere. The tool&amp;#8217;s controls appear in Effect Controls, and you can animate them with normal Premiere keyframes.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/octopus-colori-share-to-adobe-premiere.jpg" alt="OCTOPUS Colori Share to Adobe Premiere menu" class="wp-image-450710" srcset="https://www.cined.com/content/uploads/2026/12/octopus-colori-share-to-adobe-premiere.jpg 1920w, https://www.cined.com/content/uploads/2026/12/octopus-colori-share-to-adobe-premiere-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/octopus-colori-share-to-adobe-premiere-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/octopus-colori-share-to-adobe-premiere-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/octopus-colori-share-to-adobe-premiere-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/octopus-colori-share-to-adobe-premiere-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/octopus-colori-share-to-adobe-premiere-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/octopus-colori-share-to-adobe-premiere-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/octopus-colori-share-to-adobe-premiere-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Sharing a Colori tool to Adobe Premiere. Image credit: OCTOPUS CINEMA&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;There is one limit: you cannot create new tools from inside Premiere at this time. Prompting happens in the Colori app, and Premiere only runs the finished tools. OCTOPUS CINEMA shows the remix and Premiere workflow in this short video:&lt;/p&gt;
+
+
+&lt;!-- wp:embed/video --&gt;
+&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;div class="wp-block-embed__wrapper"&gt;
+&lt;iframe title="OCTOPUS Colori - How to remix effects and share them with Premiere" width="500" height="375" src="https://www.youtube-nocookie.com/embed/R2UPZSo1hFk?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;
+&lt;/div&gt;&lt;/figure&gt;
+&lt;!-- /wp:embed/video --&gt;
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-sync-from-colori.jpg" alt="OCTOPUS Colori Effect in Premiere Effect Controls" class="wp-image-450714" srcset="https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-sync-from-colori.jpg 1920w, https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-sync-from-colori-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-sync-from-colori-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-sync-from-colori-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-sync-from-colori-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-sync-from-colori-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-sync-from-colori-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-sync-from-colori-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-sync-from-colori-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The OCTOPUS Colori Effect in Premiere Effect Controls. Image credit: OCTOPUS CINEMA&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Resolve and NUKE are next&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The .colori-effect file is the center of the system. The same file runs in the app on macOS and Windows and in Premiere, and OCTOPUS CINEMA lists DaVinci Resolve and NUKE versions as &amp;#8220;coming soon,&amp;#8221; with a sign-up form for updates. There are no dates or technical details yet. My guess is that Resolve support will matter most for the colorists in our audience, but that is only my guess.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/octopus-colori-effect-ecosystem-premiere-resolve-nuke.jpg" alt="Colori effect file for macOS, Windows and Premiere, with Resolve and NUKE coming" class="wp-image-450718" srcset="https://www.cined.com/content/uploads/2026/12/octopus-colori-effect-ecosystem-premiere-resolve-nuke.jpg 1920w, https://www.cined.com/content/uploads/2026/12/octopus-colori-effect-ecosystem-premiere-resolve-nuke-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/octopus-colori-effect-ecosystem-premiere-resolve-nuke-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/octopus-colori-effect-ecosystem-premiere-resolve-nuke-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/octopus-colori-effect-ecosystem-premiere-resolve-nuke-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/octopus-colori-effect-ecosystem-premiere-resolve-nuke-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/octopus-colori-effect-ecosystem-premiere-resolve-nuke-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/octopus-colori-effect-ecosystem-premiere-resolve-nuke-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/octopus-colori-effect-ecosystem-premiere-resolve-nuke-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;One .colori-effect file for the app and Premiere, and later for Resolve and NUKE. Image credit: OCTOPUS CINEMA&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The system requirements are modest. On macOS, you need macOS 12 Monterey or later, an Intel 6th-generation CPU or Apple silicon M1 or newer, 8GB of RAM and a Metal-compatible GPU. On Windows, you need Windows 10 64-bit (22H2) or later, an Intel 6th-generation or AMD Ryzen 1000-series CPU or newer, and 8GB of RAM. The Windows app needs an OpenGL 3.2 and OpenCL 1.2 GPU, while the Premiere plugin on Windows needs OpenCL 1.2 or NVIDIA CUDA 11.8.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Price and availability&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Colori 1.0.1 and Colori for Premiere 1.0.0 are available now as free downloads from the &lt;a href="https://www.octopuscinema.com/colori" target="_blank" rel="noopener"&gt;OCTOPUS CINEMA website&lt;/a&gt;. According to the &lt;a href="https://www.octopuscinema.com/wiki/index.php/OCTOPUS_Colori_Plans" target="_blank" rel="noopener"&gt;Colori plans page&lt;/a&gt;, the FREE plan includes 8 credits per month. The PRO plan is a monthly subscription that you can cancel at any time, with 150 credits per month, 10/12-bit H.265 export and Apple ProRes export. At the time of writing, the plans page does not show a PRO price or a currency (OCTOPUS, please put a number on that page soon). Payments go through Paddle as the merchant of record.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Would you build your own halation or film emulation tool from a text prompt, or do you prefer hand-built DCTLs and established plugins? Let me know what you think in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>The Pocket Vlogging Camera Race – OPPO and vivo Join Insta360 in the Fight Against DJI’s Osmo Pocket</title>
+  <link href="https://www.cined.com/the-pocket-vlogging-camera-race-oppo-and-vivo-join-insta360-in-the-fight-against-djis-osmo-pocket/"/>
+  <id>https://www.cined.com/the-pocket-vlogging-camera-race-oppo-and-vivo-join-insta360-in-the-fight-against-djis-osmo-pocket/</id>
+  <published>2026-12-14T14:36:02+00:00</published>
+  <updated>2026-12-14T14:36:02+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/pocket-vlogging-camera-race-dji-vs-insta360-oppo-vivo-featured.jpg"/>
+  <media:content url="https://www.cined.com/content/uploads/2026/12/pocket-vlogging-camera-race-dji-vs-insta360-oppo-vivo-featured.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/pocket-vlogging-camera-race-dji-vs-insta360-oppo-vivo-featured.jpg"/>
+  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/pocket-vlogging-camera-race-dji-vs-insta360-oppo-vivo-featured.jpg</webfeeds:featuredImage>
+  <summary>For years, DJI had the pocket gimbal camera segment almost to itself. That is over. Insta360 attacked the Osmo Pocket line with the Luna Ultra this summer, and now two of the biggest smartphone makers in the world, OPPO and vivo, have officially confirmed their own dedicated came</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/pocket-vlogging-camera-race-dji-vs-insta360-oppo-vivo-featured.jpg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
+&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;For years, DJI had the pocket gimbal camera segment almost to itself. That is over. Insta360 attacked the Osmo Pocket line with the Luna Ultra this summer, and now two of the biggest smartphone makers in the world, OPPO and vivo, have officially confirmed their own dedicated cameras. Here is what each company has actually said, what DJI has in the field, and why I think this race is about much more than a spec sheet.&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Let&amp;#8217;s start with what triggered this article. A few days ago, OPPO&amp;#8217;s Chief Product Officer Pete Lau teased &amp;#8220;a new camera&amp;#8221; on X: dual lenses, a 1-inch sensor, an &amp;#8220;ultra-large&amp;#8221; aperture, and 17 stops of dynamic range. We covered that in detail in our article &amp;#8220;&lt;a href="https://www.cined.com/oppo-teases-a-possible-dji-osmo-pocket-rival-dual-lenses-1-inch-sensor-17-stops-of-dynamic-range/" target="_blank" rel="noreferrer noopener"&gt;OPPO Teases a Possible DJI Osmo Pocket Rival&lt;/a&gt;&amp;#8220;. But OPPO is not alone. vivo has been talking about its own vlog camera since February, and there are plenty of rumors about other phone brands as well. For this overview, I only include companies that have confirmed their plans themselves. Leaks about unannounced products from other brands stay out.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/pocket-gimbal-camera-race-2026-timeline-dji-insta360-feiyu-oppo-vivo.png" alt="Timeline of pocket gimbal camera launches and announcements in 2026" class="wp-image-453377" srcset="https://www.cined.com/content/uploads/2026/12/pocket-gimbal-camera-race-2026-timeline-dji-insta360-feiyu-oppo-vivo.png 1920w, https://www.cined.com/content/uploads/2026/12/pocket-gimbal-camera-race-2026-timeline-dji-insta360-feiyu-oppo-vivo-300x169.png 300w, https://www.cined.com/content/uploads/2026/12/pocket-gimbal-camera-race-2026-timeline-dji-insta360-feiyu-oppo-vivo-900x506.png 900w, https://www.cined.com/content/uploads/2026/12/pocket-gimbal-camera-race-2026-timeline-dji-insta360-feiyu-oppo-vivo-768x432.png 768w, https://www.cined.com/content/uploads/2026/12/pocket-gimbal-camera-race-2026-timeline-dji-insta360-feiyu-oppo-vivo-1536x864.png 1536w, https://www.cined.com/content/uploads/2026/12/pocket-gimbal-camera-race-2026-timeline-dji-insta360-feiyu-oppo-vivo-340x190.png 340w, https://www.cined.com/content/uploads/2026/12/pocket-gimbal-camera-race-2026-timeline-dji-insta360-feiyu-oppo-vivo-460x259.png 460w, https://www.cined.com/content/uploads/2026/12/pocket-gimbal-camera-race-2026-timeline-dji-insta360-feiyu-oppo-vivo-409x230.png 409w, https://www.cined.com/content/uploads/2026/12/pocket-gimbal-camera-race-2026-timeline-dji-insta360-feiyu-oppo-vivo-1600x900.png 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Pocket gimbal camera launches and announcements in 2026. Image credit: CineD&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;The benchmark: DJI Osmo Pocket 4 and 4P&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Everybody in this race is aiming at the same target. The &lt;a href="https://www.cined.com/dji-osmo-pocket-4-announced-4k-240fps-activetrack-7-0-and-built-in-107gb-storage/" target="_blank" rel="noreferrer noopener"&gt;DJI Osmo Pocket 4&lt;/a&gt; arrived in April with a 1-inch sensor behind a 20mm-equivalent f/2.0 lens, 4K up to 240fps, 10-bit D-Log up to 4K60, and 107GB of built-in storage. It starts at &lt;a href="https://cvp.com/product/dji-osmo-pocket-4?aff_id=101" target="_blank" rel="noreferrer noopener"&gt;€479 / £429&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;In July, DJI followed with the &lt;a href="https://www.cined.com/dji-osmo-pocket-4p-released-dual-lens-design-1-inch-sensor-and-10-bit-d-log-2-recording/" target="_blank" rel="noreferrer noopener"&gt;Osmo Pocket 4P&lt;/a&gt;, and that is the camera that now defines the high end of the category. It has two cameras: a 20mm-equivalent f/2.0 wide camera with a 1-inch sensor, and a 60mm-equivalent f/1.8 telephoto with a 1/1.28-inch sensor. It also debuted DJI&amp;#8217;s new 10-bit D-Log 2 profile. The 4P starts at &lt;a href="https://cvp.com/product/dji-osmo-pocket-4p-standard-combo?aff_id=101" target="_blank" rel="noreferrer noopener"&gt;€599 / £529&lt;/a&gt; for the Standard Combo and &lt;a href="https://cvp.com/product/dji-osmo-pocket-4p-vlog-combo?aff_id=101" target="_blank" rel="noreferrer noopener"&gt;€689 / £605&lt;/a&gt; for the Vlog Combo.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The 4P is not just a spec sheet, either. In our &lt;a href="https://www.cined.com/dji-osmo-pocket-4p-lab-test-rolling-shutter-dynamic-range-and-exposure-latitude/" target="_blank" rel="noreferrer noopener"&gt;DJI Osmo Pocket 4P Lab Test&lt;/a&gt;, the wide camera reached 16 stops of dynamic range at SNR = 2 and 17.2 stops at SNR = 1 in D-Log 2. In our &lt;a href="https://www.cined.com/dji-osmo-pocket-4-pro-beats-the-arri-alexa-35-in-our-lab-while-the-insta360-luna-ultra-fails-focus-check-ep127/" target="_blank" rel="noreferrer noopener"&gt;Focus Check episode about the results&lt;/a&gt;, we put that number next to the ARRI ALEXA 35, and the little gimbal camera came out ahead on that one metric. DJI also keeps adding features with firmware, most recently an &lt;a href="https://www.cined.com/dji-osmo-pocket-4p-firmware-update-released-automatic-d-log-switch-at-3x-film-tone-for-photos-auto-media-transfer-for-more-phones/" target="_blank" rel="noreferrer noopener"&gt;automatic D-Log switch at 3x and Film Tone for photos&lt;/a&gt;.&lt;/p&gt;
+
+
+&lt;!-- wp:embed/video --&gt;
+&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;div class="wp-block-embed__wrapper"&gt;
+&lt;iframe title="DJI Osmo Pocket 4P Almost Beats ALEXA 35, But Insta360 Luna Ultra Fails Lab Test - Focus Check ep127" width="500" height="281" src="https://www.youtube-nocookie.com/embed/UA0QxCD8HVg?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;
+&lt;/div&gt;&lt;/figure&gt;
+&lt;!-- /wp:embed/video --&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;There is one big gap, though: neither the Pocket 4 nor the Pocket 4P is sold in the US through DJI&amp;#8217;s own channels. According to DJI, the authorization for the 4P was still pending at launch. Keep that in mind, because it matters for everything that follows.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer.jpg" alt="DJI Osmo Pocket 4P next to a smartphone" class="wp-image-452687" srcset="https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer.jpg 1920w, https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;DJI Osmo Pocket 4P next to a smartphone. Image credit: DJI&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Insta360 was first through the door&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The first serious challenger came from Insta360. The &lt;a href="https://www.cined.com/insta360-luna-ultra-launched-dual-lens-8k-leica-summicron-optics-detachable-oled-screen/" target="_blank" rel="noreferrer noopener"&gt;Insta360 Luna Ultra&lt;/a&gt; launched in June with a very similar dual-camera concept: a 1-inch main camera behind a 20mm-equivalent f/1.8 Leica Summicron lens, and a 60mm-equivalent f/2.0 telephoto module with a 1/1.3-inch sensor. Insta360 went further on resolution, with 8K up to 30fps, plus 10-bit I-Log, Dolby Vision, and a detachable 2-inch OLED screen. It sells for &lt;a href="https://www.bhphotovideo.com/c/product/1964142-REG/insta360_cinsabta_luna01_luna_ultra_standard_bundle.html/BI/7953/KBID/8488/" target="_blank" rel="noreferrer noopener"&gt;US$769.99&lt;/a&gt; in the US and &lt;a href="https://cvp.com/product/insta360-luna-ultra-standard-bundle-black?aff_id=101" target="_blank" rel="noreferrer noopener"&gt;€785.05&lt;/a&gt; at CVP in Europe, and, unlike the DJI cameras, it is available in the US.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="2560" height="1440" src="https://www.cined.com/content/uploads/2026/06/Insta360-Luna-Ultra-01-scaled.jpg" alt="Insta360 Luna Ultra dual-camera pocket gimbal camera, front, side and rear views" class="wp-image-428657" srcset="https://www.cined.com/content/uploads/2026/06/Insta360-Luna-Ultra-01-scaled.jpg 2560w, https://www.cined.com/content/uploads/2026/06/Insta360-Luna-Ultra-01-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/06/Insta360-Luna-Ultra-01-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/06/Insta360-Luna-Ultra-01-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/06/Insta360-Luna-Ultra-01-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/06/Insta360-Luna-Ultra-01-2048x1152.jpg 2048w, https://www.cined.com/content/uploads/2026/06/Insta360-Luna-Ultra-01-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/06/Insta360-Luna-Ultra-01-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/06/Insta360-Luna-Ultra-01-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/06/Insta360-Luna-Ultra-01-1600x900.jpg 1600w" sizes="auto, (max-width: 2560px) 100vw, 2560px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Insta360 Luna Ultra. Image credit: Insta360&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;On paper, that looked like a strong answer to DJI. In our lab, the picture was different. In our &lt;a href="https://www.cined.com/insta360-luna-ultra-lab-test-rolling-shutter-dynamic-range-and-exposure-latitude/" target="_blank" rel="noreferrer noopener"&gt;Insta360 Luna Ultra Lab Test&lt;/a&gt;, the wide camera in 8K25 I-Log measured 13 stops in every IMATEST metric, a sign of very aggressive in-camera noise reduction, so we called the result invalid. Exposure latitude came in at 4 to a maximum of 5 stops, the weakest result we have measured so far. Insta360 has since released a &lt;a href="https://www.cined.com/insta360-luna-ultra-firmware-update-released-15x-zoom-concert-stage-mode-4k-vertical-video-and-a-450mm-telephoto-lens/" target="_blank" rel="noreferrer noopener"&gt;firmware update&lt;/a&gt; with 15x zoom, a Stage Mode, and support for a 450mm-equivalent snap-on telephoto lens. (Insta360, if you are reading this: please fix the noise reduction in I-Log. That is the update our readers are waiting for.)&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/07/Luna-Ultra-Studio_1.28.1.jpg" alt="Insta360 Luna Ultra during the CineD Lab Test" class="wp-image-433302" srcset="https://www.cined.com/content/uploads/2026/07/Luna-Ultra-Studio_1.28.1.jpg 1920w, https://www.cined.com/content/uploads/2026/07/Luna-Ultra-Studio_1.28.1-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/07/Luna-Ultra-Studio_1.28.1-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/07/Luna-Ultra-Studio_1.28.1-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/07/Luna-Ultra-Studio_1.28.1-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/07/Luna-Ultra-Studio_1.28.1-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/07/Luna-Ultra-Studio_1.28.1-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/07/Luna-Ultra-Studio_1.28.1-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/07/Luna-Ultra-Studio_1.28.1-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Insta360 Luna Ultra in our Lab Test. Image credit: CineD&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The competition also moved to the courtroom. On the day the Luna Ultra went on sale in the US, &lt;a href="https://www.cined.com/dji-sues-insta360-over-luna-cameras-seeking-a-u-s-sales-ban-on-launch-day/" target="_blank" rel="noreferrer noopener"&gt;DJI sued Insta360&lt;/a&gt; in the US District Court for the Eastern District of Texas and asked for a permanent injunction against the Luna Ultra and Luna Pro. Two days later, &lt;a href="https://www.cined.com/insta360-countersues-dji-over-luna-ultra-patent-war-asserting-five-u-s-patents/" target="_blank" rel="noreferrer noopener"&gt;Insta360 countersued&lt;/a&gt; with five utility patents that target the Osmo Pocket series and other DJI gimbals. The Luna Ultra remains on sale in the US while the case proceeds.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;At the other end of the price scale, FeiyuTech launched the &lt;a href="https://www.cined.com/feiyu-pocket-4-announced-1-1-55-inch-sensor-4k60-111gb-built-in-storage/" target="_blank" rel="noreferrer noopener"&gt;Feiyu Pocket 4&lt;/a&gt; in October for US$299. It uses a smaller 1/1.55-inch sensor behind a fixed-focus f/2.2 lens, records 4K up to 60fps at a maximum of 80Mbps, and has no log or 10-bit mode. It is not a match for the 4P or the Luna Ultra, but it shows that the segment now spans from budget cameras to dual-camera flagships.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/10/Feiyu-Pocket-4.jpeg" alt="Feiyu Pocket 4 pocket gimbal camera" class="wp-image-445200" srcset="https://www.cined.com/content/uploads/2026/10/Feiyu-Pocket-4.jpeg 1920w, https://www.cined.com/content/uploads/2026/10/Feiyu-Pocket-4-300x169.jpeg 300w, https://www.cined.com/content/uploads/2026/10/Feiyu-Pocket-4-768x432.jpeg 768w, https://www.cined.com/content/uploads/2026/10/Feiyu-Pocket-4-1536x864.jpeg 1536w, https://www.cined.com/content/uploads/2026/10/Feiyu-Pocket-4-900x506.jpeg 900w, https://www.cined.com/content/uploads/2026/10/Feiyu-Pocket-4-340x190.jpeg 340w, https://www.cined.com/content/uploads/2026/10/Feiyu-Pocket-4-460x259.jpeg 460w, https://www.cined.com/content/uploads/2026/10/Feiyu-Pocket-4-409x230.jpeg 409w, https://www.cined.com/content/uploads/2026/10/Feiyu-Pocket-4-1600x900.jpeg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Feiyu Pocket 4. Image credit: FeiyuTech&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;OPPO: a tease with familiar numbers&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;OPPO&amp;#8217;s entry is the newest, and it is still only a tease. Beyond the four specs in Pete Lau&amp;#8217;s posts, OPPO has not shown the camera, named it, or confirmed that it uses a gimbal. There is no price and no launch date yet.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;For this race, the choice of numbers is the interesting part. Dual lenses, a 1-inch main sensor, and 17 stops of dynamic range come very close to a description of the Osmo Pocket 4P, whose wide camera measured 17.2 stops at SNR = 1 in &lt;a href="https://www.cined.com/dji-osmo-pocket-4p-lab-test-rolling-shutter-dynamic-range-and-exposure-latitude/" target="_blank" rel="noreferrer noopener"&gt;our Lab Test&lt;/a&gt;. I read that as a deliberate signal: OPPO does not want to open a new niche, it wants buyers to compare its camera directly with the market leader.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;vivo: confirmed in February, &amp;#8220;next year&amp;#8221; in September&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;vivo has been the most open about its plans, at least in China. In February, the company confirmed to the Chinese business outlet &lt;a href="https://www.jiemian.com/article/13978108.html" target="_blank" rel="noreferrer noopener"&gt;Jiemian News&lt;/a&gt; that it started an internal vlog camera project at the end of 2025. The target, in vivo&amp;#8217;s own framing, is DJI&amp;#8217;s Pocket series. At that time, vivo said that it expected to release the product in 2026 and that it had no name yet.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The next official step came at the vivo Creator Festival on September 7. There, as &lt;a href="https://www.ithome.com/0/999/431.htm" target="_blank" rel="noreferrer noopener"&gt;IT Home reported from the event&lt;/a&gt;, vivo announced a &amp;#8220;vivo gimbal camera&amp;#8221; as part of an expandable creator ecosystem, next to a professional video kit and its telephoto extender lenses. vivo gave no specs and no date, only the line that it hopes to bring a surprise &amp;#8220;next year&amp;#8221;. So the most recent official word points to 2027. All the sensor and chipset details that you may have read about this camera come from leaks, not from vivo, so I leave them out here.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;vivo&amp;#8217;s phone work gives a hint of where it might go. The &lt;a href="https://www.cined.com/vivo-x300-ultra-introduces-400-mm-zeiss-telephoto-lens-kit/" target="_blank" rel="noreferrer noopener"&gt;vivo X300 Ultra&lt;/a&gt; introduced a 400mm-equivalent ZEISS telephoto kit and log recording, and the &lt;a href="https://www.cined.com/vivo-x500-pro-launching-4k-120fps-10-bit-log-4k-240fps-slow-motion-new-sony-lytia-610-co-developed-sensor/" target="_blank" rel="noreferrer noopener"&gt;vivo X500 Pro&lt;/a&gt; records 4K 120fps 10-bit log. vivo clearly sees accessories and add-ons as part of its imaging strategy, and a gimbal camera fits right into that picture.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/10/Vivo-X500-Pro.jpeg" alt="vivo X500 Pro smartphone camera module" class="wp-image-442457" srcset="https://www.cined.com/content/uploads/2026/10/Vivo-X500-Pro.jpeg 1920w, https://www.cined.com/content/uploads/2026/10/Vivo-X500-Pro-300x169.jpeg 300w, https://www.cined.com/content/uploads/2026/10/Vivo-X500-Pro-768x432.jpeg 768w, https://www.cined.com/content/uploads/2026/10/Vivo-X500-Pro-900x506.jpeg 900w, https://www.cined.com/content/uploads/2026/10/Vivo-X500-Pro-1536x864.jpeg 1536w, https://www.cined.com/content/uploads/2026/10/Vivo-X500-Pro-340x190.jpeg 340w, https://www.cined.com/content/uploads/2026/10/Vivo-X500-Pro-460x259.jpeg 460w, https://www.cined.com/content/uploads/2026/10/Vivo-X500-Pro-409x230.jpeg 409w, https://www.cined.com/content/uploads/2026/10/Vivo-X500-Pro-1600x900.jpeg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;vivo X500 Pro. Image credit: vivo&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Why phone makers want this segment&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Here is my take, and please read it as my opinion rather than as fact. Smartphone makers already own most of the ingredients for a pocket gimbal camera: 1-inch-class sensors, powerful image processors, computational video, and years of work on color science. What they do not have is a reason for a vlogger to carry a second device from their brand. A dedicated camera that pairs with their phones could give them exactly that, and it adds a high-margin product category at a time when phone upgrades slow down.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The numbers explain the interest. As we reported in &amp;#8220;&lt;a href="https://www.cined.com/dji-and-insta360-now-ship-more-than-twice-as-many-cameras-as-the-mirrorless-industry-what-the-numbers-can-and-cant-tell-us/" target="_blank" rel="noreferrer noopener"&gt;DJI and Insta360 Now Ship More Than Twice as Many Cameras as the Mirrorless Industry&lt;/a&gt;&amp;#8220;, IDC counted almost 5.9 million handheld smart cameras shipped in the second quarter of 2026, more than 50% up on the year before. DJI shipped about three out of every four of them, and Insta360 about one in five. Gimbal cameras are now the biggest segment, ahead of classic action cameras. For the full year 2025, IDC puts DJI alone at more than 10 million handheld cameras, while all CIPA members together shipped about 9.4 million cameras, 6.3 million of them mirrorless. IDC and CIPA do not count the same things, but the direction is clear, especially as our &lt;a href="https://www.cined.com/cipa-october-2026-camera-shipments-77-percent-mirrorless-china-half/" target="_blank" rel="noreferrer noopener"&gt;latest CIPA report&lt;/a&gt; shows traditional camera shipments at 77% of last year&amp;#8217;s level. Pocket gimbal cameras are one of the few camera categories that grow, and right now two companies own almost all of it.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/09/cined-camera-shipments-2025.png" alt="Chart of cameras shipped worldwide in 2025: DJI, all CIPA members, mirrorless, Insta360 and GoPro" class="wp-image-442185" srcset="https://www.cined.com/content/uploads/2026/09/cined-camera-shipments-2025.png 1920w, https://www.cined.com/content/uploads/2026/09/cined-camera-shipments-2025-300x169.png 300w, https://www.cined.com/content/uploads/2026/09/cined-camera-shipments-2025-900x506.png 900w, https://www.cined.com/content/uploads/2026/09/cined-camera-shipments-2025-768x432.png 768w, https://www.cined.com/content/uploads/2026/09/cined-camera-shipments-2025-1536x864.png 1536w, https://www.cined.com/content/uploads/2026/09/cined-camera-shipments-2025-340x190.png 340w, https://www.cined.com/content/uploads/2026/09/cined-camera-shipments-2025-460x259.png 460w, https://www.cined.com/content/uploads/2026/09/cined-camera-shipments-2025-409x230.png 409w, https://www.cined.com/content/uploads/2026/09/cined-camera-shipments-2025-1600x900.png 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Cameras shipped worldwide in 2025. Image credit: CineD (data: IDC, CIPA)&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The US gap is the second part of the story. DJI&amp;#8217;s new pocket cameras are not sold there, and Insta360 is the only one of the four companies in this article&amp;#8217;s headline with a current pocket gimbal camera on US shelves. OPPO and vivo do not sell their phones in the US, so I would not expect them to rush in either. My guess is that the first fight between DJI, OPPO, and vivo will take place in China, Europe, and Asia, and that the US market will stay Insta360&amp;#8217;s for some time, unless DJI&amp;#8217;s lawsuit changes that.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;For filmmakers, the real question is not who gets the biggest numbers on a launch slide. It is whether these cameras deliver usable 10-bit log, clean noise reduction, and reliable stabilization. The Luna Ultra shows that a strong spec sheet does not guarantee strong results. As soon as OPPO and vivo cameras are available, we will put them through the same Lab Test as the 4P and the Luna Ultra.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Price and availability&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The DJI Osmo Pocket 4 starts at &lt;a href="https://cvp.com/product/dji-osmo-pocket-4?aff_id=101" target="_blank" rel="noreferrer noopener"&gt;€479 / £429&lt;/a&gt;, and the Osmo Pocket 4P starts at &lt;a href="https://cvp.com/product/dji-osmo-pocket-4p-standard-combo?aff_id=101" target="_blank" rel="noreferrer noopener"&gt;€599 / £529&lt;/a&gt;. Both are available in Europe, the UK, Canada, and Australia, but not in the US. The Insta360 Luna Ultra costs &lt;a href="https://www.bhphotovideo.com/c/product/1964142-REG/insta360_cinsabta_luna01_luna_ultra_standard_bundle.html/BI/7953/KBID/8488/" target="_blank" rel="noreferrer noopener"&gt;US$769.99&lt;/a&gt; (or &lt;a href="https://cvp.com/product/insta360-luna-ultra-standard-bundle-black?aff_id=101" target="_blank" rel="noreferrer noopener"&gt;€785.05&lt;/a&gt; at CVP) and is available, including in the US, and the Feiyu Pocket 4 sells for US$299. OPPO has not announced a name, price, or launch date for its camera. vivo has only said that it hopes to show its gimbal camera &amp;#8220;next year&amp;#8221;. We will report as soon as either company shares more details.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Would you buy a pocket gimbal camera from a smartphone brand, or does DJI&amp;#8217;s head start count for more? And which matters more to you in this category: color, log quality, or stabilization? Let me know in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
   <title>Sony Camera Verify Opens to Individual Photographers – C2PA Authenticity Reports, 3D Depth Check, Stills Only</title>
   <link href="https://www.cined.com/sony-camera-verify-individual-photographers-c2pa-authenticity-reports-3d-depth-stills-only/"/>
@@ -1733,259 +2001,5 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Will Łukasz Żal add the European Cinematographer award to his Golden Frog, or does the 35mm work on La Bola Negra have the edge? Which of the nominated films have you already seen? Don&amp;#8217;t hesitate to let us know in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>FrameRate Video Platform Adds Transfer – 4K Hosting, Frame-Accurate Review and Free Vimeo Migrator</title>
-  <link href="https://www.cined.com/framerate-video-platform-adds-transfer-4k-hosting-frame-accurate-review-and-free-vimeo-migrator/"/>
-  <id>https://www.cined.com/framerate-video-platform-adds-transfer-4k-hosting-frame-accurate-review-and-free-vimeo-migrator/</id>
-  <published>2026-12-09T14:25:15+00:00</published>
-  <updated>2026-12-09T14:25:15+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/image.jpeg"/>
-  <media:content url="https://www.cined.com/content/uploads/2026/12/image.jpeg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/image.jpeg"/>
-  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/image.jpeg</webfeeds:featuredImage>
-  <summary>FrameRate has added a file transfer tool to its video platform, bringing file delivery together with ad-free 4K hosting, frame-accurate client review, and password-protected Showcases. Paid plans start at $10 a month, and a free desktop app helps filmmakers move their existing Vi</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/image.jpeg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
-&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;&lt;strong&gt;FrameRate has added a file transfer tool to its video platform, bringing file delivery together with ad-free 4K hosting, frame-accurate client review, and password-protected Showcases. Paid plans start at $10 a month, and a free desktop app helps filmmakers move their existing Vimeo libraries.&lt;/strong&gt;&amp;nbsp;Let&amp;#8217;s take a look at what it offers.&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;A typical project today can pass through a video host, a review tool, a file transfer service, a portfolio site and a separate tool for client pitches. Each of them comes with its own login, its own bill and its own copy of the work. FrameRate brings the main functions of those services into one platform for filmmakers, motion designers and production companies. Its newest addition is Transfer, which handles large file deliveries from the same place where the work is hosted and reviewed. According to the company, FrameRate shows no ads, and work uploaded to the platform is never used to train AI.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;We have written about the changes at Vimeo quite a bit this year, from the &lt;a href="https://www.cined.com/vimeo-layoffs-eliminate-majority-of-staff-just-four-months-after-1-38b-acquisition/" target="_blank" rel="noreferrer noopener"&gt;large-scale layoffs following its $1.38 billion acquisition by Bending Spoons&lt;/a&gt; to &lt;a href="https://www.cined.com/vimeo-and-filmic-pro-owner-bending-spoons-surges-in-1-68-billion-nasdaq-ipo-debut/" target="_blank" rel="noreferrer noopener"&gt;Bending Spoons&amp;#8217; $1.68 billion Nasdaq IPO&lt;/a&gt;. Many filmmakers who built their portfolios on Vimeo are now looking at where to keep their work. FrameRate is positioned for exactly that audience, and it includes a dedicated migration tool.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img fetchpriority="high" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/framerate-migrator-vimeo-desktop-app.jpg" alt="The FrameRate Migrator desktop app" class="wp-image-452631" srcset="https://www.cined.com/content/uploads/2026/12/framerate-migrator-vimeo-desktop-app.jpg 1920w, https://www.cined.com/content/uploads/2026/12/framerate-migrator-vimeo-desktop-app-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/framerate-migrator-vimeo-desktop-app-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/framerate-migrator-vimeo-desktop-app-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/framerate-migrator-vimeo-desktop-app-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/framerate-migrator-vimeo-desktop-app-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/framerate-migrator-vimeo-desktop-app-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/framerate-migrator-vimeo-desktop-app-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/framerate-migrator-vimeo-desktop-app-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The FrameRate Migrator desktop app. Image credit: FrameRate&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Six tools in one platform&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;FrameRate groups its features into six areas. Hosting offers playback up to 4K, customizable embeds and granular privacy controls. Review adds timestamped comments, version management and live sync sessions. Showcases are password-protected presentations for pitches, festival submissions and treatments, while Transfer sends and receives large files and folders of any type.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The other two areas are about presentation and discovery. Studies are project pages that pair a finished film with images, process material and credits. Community is a professional network for discovering work, with linked credits for every collaborator on a project. It also includes FrameRate Selects, an ongoing spotlight on standout work picked by the FrameRate team.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/image-3.jpeg" alt="FrameRate Review screenshot." class="wp-image-452645"/&gt;&lt;figcaption class="wp-element-caption"&gt;Timestamped comments in FrameRate Review. Image credit: FrameRate&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Review: notes on the exact frame&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;According to FrameRate, Review is one of its most-used features. Clients and collaborators pin comments and drawn annotations to an exact frame, so notes do not get lost in email threads. Each new cut stacks up as a version with a custom name and number, so everyone knows which edit they are looking at.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Sync calls let a director, editor and client review a cut together in real time. During a session, the others see a live view of the client&amp;#8217;s cursor as it moves across the frame. Clients do not need a FrameRate account: anyone with the review link can watch and leave feedback. Review also handles images and audio, not only video.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/image-1.jpeg" alt="FrameRate Showcase presentation screen shot." class="wp-image-452644"/&gt;&lt;figcaption class="wp-element-caption"&gt;A Showcase presentation in FrameRate. Image credit: FrameRate&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Showcases and Studies for pitches and portfolios&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Showcases are full-screen presentations for pitches, festival submissions and client reviews. Studios can arrange the work in a fixed order for each audience, lock the Showcase with a password and see views and downloads for every person they invite. For production companies that pitch the same reel to several agencies, this per-viewer tracking is the main practical difference from a public portfolio page.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Studies take a different approach. They are project pages that tell the story behind a piece of work, pairing the finished film with stills, process material and credits.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/image-2.jpeg" alt="FrameRate delivery folder example in screenshot." class="wp-image-452643"/&gt;&lt;figcaption class="wp-element-caption"&gt;A delivery folder in FrameRate Transfer. Image credit: FrameRate&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;What does the new Transfer feature do?&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Transfer is FrameRate&amp;#8217;s newest launch. Members can send final deliverables to clients, receive footage from collaborators and share large files&amp;nbsp;of up to 500GB each&amp;nbsp;from the same platform that hosts and reviews the work. Links can be password protected and set to expire. Recipients do not need a FrameRate account, and&amp;nbsp;there are no separate upload or download charges.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Every paid plan includes 15GB of Transfer storage. On the Teams plan, the 15GB is shared across the team. Extra storage costs $0.08 per GB per month and is charged only while files are stored. Free account holders can receive files but need a paid plan to initiate their own transfers. Transfer is available now as a beta.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Teams and Roster for production companies&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The Teams plan gives production companies a shared library, shared reviews and Showcases, user roles and centralized billing. Five seats are included, and more can be added at any time.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Roster is included with the Pro and Teams plans. It lets companies manage the directors and creatives they represent and organize the work by artist, which is aimed at production companies and agencies with a director roster.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Moving a Vimeo library with the FrameRate Migrator&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;For filmmakers with years of work on Vimeo, the &lt;a href="https://framerate.tv/migrator" target="_blank" rel="noreferrer noopener"&gt;FrameRate Migrator&lt;/a&gt; is a free desktop app for Mac and Windows. It signs in to a Vimeo account and downloads the highest-quality file Vimeo provides for each video. It also copies titles, descriptions, tags and privacy settings.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The Migrator can move a whole library at once. The downloaded files can stay on a local drive as a backup, or they can be uploaded to FrameRate, which requires a paid plan.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Who is behind FrameRate?&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;FrameRate was founded by people with long careers in the creative industry. Tyler Williams co-founded Motion Array, the marketplace for templates, stock footage and assets used by video editors and motion designers. Justin Cone has spent more than 25 years building platforms and communities for motion designers and filmmakers, including Motionographer and The Motion Awards.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&amp;#8220;Creative people shouldn&amp;#8217;t need five subscriptions and five logins to get one project out the door,&amp;#8221; said Tyler Williams, co-founder of FrameRate. &amp;#8220;We built FrameRate because the tools filmmakers depend on every day weren&amp;#8217;t built with them in mind.&amp;#8221;&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Price and availability&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;FrameRate is &lt;a href="https://framerate.tv/" target="_blank" rel="noreferrer noopener"&gt;available now&lt;/a&gt; with a free plan and three paid plans. The prices below are based on annual billing:&lt;/p&gt;
-
-
-
-&lt;ul class="wp-block-list"&gt;
-&lt;li&gt;&lt;strong&gt;Free:&lt;/strong&gt; 500MB of storage, 4K video quality, Reviews, Studies, and Showcases.&lt;/li&gt;
-
-
-
-&lt;li&gt;&lt;strong&gt;Plus ($10/month):&lt;/strong&gt; 2.5TB of storage, private and password-protected videos, and files of up to 50GB per video.&lt;/li&gt;
-
-
-
-&lt;li&gt;&lt;strong&gt;Pro ($20/month):&lt;/strong&gt; 5TB of storage, files of up to 100GB per video, 4K playback in Reviews and Roster.&lt;/li&gt;
-
-
-
-&lt;li&gt;&lt;strong&gt;Teams ($30/month):&lt;/strong&gt;&amp;nbsp;7TB of storage, five seats, and a shared team library.&lt;/li&gt;
-&lt;/ul&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Transfer is currently in beta. Every paid plan includes 15GB of dedicated Transfer storage. Additional Transfer storage costs $0.08 per GB per month and is charged only while the files are stored. The full plan comparison is on the&amp;nbsp;&lt;a href="https://www.framerate.tv/pricing" target="_blank" rel="noreferrer noopener"&gt;FrameRate pricing page&lt;/a&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;How many separate services do you use today to host, review and deliver a project? Would one platform such as FrameRate replace them in your workflow, or do you prefer specialized tools? Don&amp;#8217;t hesitate to let us know in the comments below!&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>DJI Osmo Pocket 4P Firmware Update Released – Automatic D-Log Switch at 3x, Film Tone for Photos, Auto Media Transfer for More Phones</title>
-  <link href="https://www.cined.com/dji-osmo-pocket-4p-firmware-update-released-automatic-d-log-switch-at-3x-film-tone-for-photos-auto-media-transfer-for-more-phones/"/>
-  <id>https://www.cined.com/dji-osmo-pocket-4p-firmware-update-released-automatic-d-log-switch-at-3x-film-tone-for-photos-auto-media-transfer-for-more-phones/</id>
-  <published>2026-12-09T14:00:02+00:00</published>
-  <updated>2026-12-09T14:00:02+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-log-vs-film-tone-featured.jpg"/>
-  <media:content url="https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-log-vs-film-tone-featured.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-log-vs-film-tone-featured.jpg"/>
-  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-log-vs-film-tone-featured.jpg</webfeeds:featuredImage>
-  <summary>DJI has pushed another firmware update for the Osmo Pocket 4P through the DJI Mimo app, only about a month after the big November release. This one is smaller, but one change removes a real annoyance for log shooters: when you shoot D-Log 2 at 1x and tap 3x, the camera now switch</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-log-vs-film-tone-featured.jpg" alt="" class="webfeedsFeaturedVisual"&gt;&lt;/p&gt;
-&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;DJI has pushed another firmware update for the Osmo Pocket 4P through the DJI Mimo app, only about a month after the big November release. This one is smaller, but one change removes a real annoyance for log shooters: when you shoot D-Log 2 at 1x and tap 3x, the camera now switches to D-Log on the telephoto camera by itself. Film Tone also comes to photos and Live Photos, and Auto Media Transfer works with more phones.&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;DJI announced the update on its djiglobal and osmo_global &lt;a href="https://www.instagram.com/djiglobal/" target="_blank" rel="noopener"&gt;Instagram&lt;/a&gt; accounts with three headline features. At the time of writing, the &lt;a href="https://www.dji.com/downloads/products/osmo-pocket-4p" target="_blank" rel="noopener"&gt;Osmo Pocket 4P download page&lt;/a&gt; still shows the release notes for firmware V01.02.11.49 from November 9, so we don&amp;#8217;t have the new version number or the full changelog yet. (DJI, please put the release notes online on the same day as the update. Owners like to know what they install.) I will update this article when the notes appear.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;As a reminder, the Osmo Pocket 4P pairs a 20mm-equivalent f/2.0 wide camera on a 1-inch sensor with a 60mm-equivalent f/1.8 medium telephoto camera on a 1/1.28-inch sensor. We covered the &lt;a href="https://www.cined.com/dji-osmo-pocket-4p-released-dual-lens-design-1-inch-sensor-and-10-bit-d-log-2-recording/" target="_blank" rel="noopener"&gt;launch of the Osmo Pocket 4P&lt;/a&gt;, and in our &lt;a href="https://www.cined.com/dji-osmo-pocket-4p-lab-test-rolling-shutter-dynamic-range-and-exposure-latitude/" target="_blank" rel="noopener"&gt;DJI Osmo Pocket 4P Lab Test&lt;/a&gt;, the wide camera measured 16 stops of dynamic range at SNR = 2. Since then, DJI has added &lt;a href="https://www.cined.com/dji-osmo-pocket-4-and-4p-firmware-updates-released-cloud-uploads-d-log-slow-motion-and-frame-tracking/" target="_blank" rel="noopener"&gt;cloud uploads and D-Log for slow motion&lt;/a&gt; in August and &lt;a href="https://www.cined.com/dji-osmo-pocket-4p-firmware-v01-02-1149-released-18x-zoom-smoother-lens-switching-and-scene-presets/" target="_blank" rel="noopener"&gt;18x zoom, scene presets and smoother lens switching&lt;/a&gt; with V01.02.11.49 in November.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/07/DJI-in-the-lab_1.33.1.jpg" alt="The DJI Osmo Pocket 4P in our CineD studio" class="wp-image-432502" srcset="https://www.cined.com/content/uploads/2026/07/DJI-in-the-lab_1.33.1.jpg 1920w, https://www.cined.com/content/uploads/2026/07/DJI-in-the-lab_1.33.1-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/07/DJI-in-the-lab_1.33.1-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/07/DJI-in-the-lab_1.33.1-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/07/DJI-in-the-lab_1.33.1-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/07/DJI-in-the-lab_1.33.1-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/07/DJI-in-the-lab_1.33.1-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/07/DJI-in-the-lab_1.33.1-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/07/DJI-in-the-lab_1.33.1-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The DJI Osmo Pocket 4P in our CineD Lab Test studio (latitude test). Image credit: CineD&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;D-Log 2 at 1x, D-Log at 3x, no menu trip&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;This is the change that matters most for anybody who grades their Pocket 4P footage. D-Log 2 is available only at 1x, on the wide camera. The telephoto camera records the older D-Log 10-bit profile. Until now, this meant that you had to go back into the menu and change the color profile every time you wanted to move from the wide to the tight framing in log.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;With the new firmware, DJI says that when you shoot D-Log 2 at 1x and tap 3x, the camera switches to D-Log 10-bit at 3x automatically (note from me: finally!!!). A footnote in DJI&amp;#8217;s post states it plainly: footage at 3x is recorded in D-Log 10-bit, and D-Log 2 is supported at 1x only. DJI calls the feature &amp;#8220;Color Follows.&amp;#8221; The post does not say what happens when you tap back to 1x. My guess is that the camera returns to D-Log 2, but that is only a guess, so check it before an important shoot.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The workflow effect is simple: a log project from the Pocket 4P can now contain two different log curves, and each clip needs the correct transform or LUT in the grade. In our Lab Test, the wide camera recorded D-Log 2 at a native ISO of 1600, and the telephoto camera recorded D-Log at ISO 400. DJI offers its D-Log to Rec.709 LUTs and a recommended ACES workflow document for D-Log 2 on the &lt;a href="https://www.dji.com/downloads/products/osmo-pocket-4p" target="_blank" rel="noopener"&gt;download page&lt;/a&gt;. If you sort your clips by camera before grading, this is a small extra step for a lot more freedom on set.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="900" height="506" src="https://www.cined.com/content/uploads/2026/11/Pocket-4P-FW-Update-900x506-1.jpg" alt="The Osmo Pocket 4P switches from the wide to the telephoto camera at 3x" class="wp-image-446002" srcset="https://www.cined.com/content/uploads/2026/11/Pocket-4P-FW-Update-900x506-1.jpg 900w, https://www.cined.com/content/uploads/2026/11/Pocket-4P-FW-Update-900x506-1-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/11/Pocket-4P-FW-Update-900x506-1-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/11/Pocket-4P-FW-Update-900x506-1-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/11/Pocket-4P-FW-Update-900x506-1-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/11/Pocket-4P-FW-Update-900x506-1-409x230.jpg 409w" sizes="auto, (max-width: 900px) 100vw, 900px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The Osmo Pocket 4P switches from the wide to the telephoto camera at 3x. Image credit: CineD&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Film Tone comes to photos&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Film Tone is DJI&amp;#8217;s set of built-in looks: CC Film, NC Film, Movie, Pastel, Warm Tone and Retro. According to the Osmo Pocket 4P user manual from June, Film Tone was available only in Video mode, and it could not be used together with Beautify. With the new firmware, Film Tone also works in Photo and Live Photo modes. There is one limit: it is not supported with HDR.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Film Tone bakes the look into the file, so it is the opposite of the log workflow above. I would not use it for professional work, but many Pocket 4P owners use the camera as a photo and social media device, and for them a finished look without editing makes sense. DJI does not say if the intensity settings of Film Tone in Video mode also apply to photos.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Auto Media Transfer for more phones&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Auto Media Transfer sends your files to the phone without a cable. According to DJI, you turn off the camera screen after shooting, and your photos, Live Photos and videos go to the phone&amp;#8217;s album automatically. The update extends support to more phones, which DJI names only as &amp;#8220;selected vivo models.&amp;#8221; The phone needs an updated system software version, and you must pair the camera in DJI Mimo and turn on Auto Media Transfer. The full list of supported models is in the Mimo app.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Instant Transfer, which DJI added in November, still supports only photos and Live Photos. DJI says the transfer starts automatically when system resources are available, and a pop-up notification on the phone shows the status. The November firmware also added a one-tap Direct Transfer to Huawei devices with HarmonyOS 6.1 or later. DJI clearly works with individual phone makers on these features, as the &lt;a href="https://www.cined.com/huawei-launch-event-mate90-mobile-phone-series-ruiying-z10-1-inch-sensor-modular-camera-and-a-dji-osmo-pocket-4-collaboration/" target="_blank" rel="noopener"&gt;Huawei Osmo Pocket 4 collaboration&lt;/a&gt; showed. (DJI, a list of supported phones on your website, and not only in the app, would help buyers before they buy.)&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer.jpg" alt="The Osmo Pocket 4P can send photos, Live Photos and videos to a phone" class="wp-image-452687" srcset="https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer.jpg 1920w, https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/dji-osmo-pocket-4p-phone-media-transfer-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The Osmo Pocket 4P can send photos, Live Photos and videos to a phone. Image credit: DJI&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;How to update&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The firmware is free and installs through the DJI Mimo app. With the November update, the prompt showed up for us only on the Mimo start screen and not in the device settings, so look there first. According to DJI&amp;#8217;s release notes for the previous firmware, the battery handle and fill light update together with the camera when they are attached, and you should not remove them until the update is complete.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;If you don&amp;#8217;t own an Osmo Pocket 4P yet, CVP sells the &lt;a href="https://cvp.com/product/dji-osmo-pocket-4p-standard-combo?aff_id=101" target="_blank" rel="noopener"&gt;Standard Combo&lt;/a&gt; for €503.36 or £440.83 and the &lt;a href="https://cvp.com/product/dji-osmo-pocket-4p-vlog-combo?aff_id=101" target="_blank" rel="noopener"&gt;Vlog Combo&lt;/a&gt; for €592.92 or £495, excluding VAT.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Do you shoot D-Log 2 and D-Log in the same project, or do you stay on the wide camera for log? And would you use Film Tone for photos? Let me know in the comments below!&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
