@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Midjourney V9: Thinking Mode, upscaler 4K y texto mejorado en un análisis completo con 19 trucos — Frame &amp; Prompt</title>
+  <meta name="description" content="Midjourney V9 ya está aquí y supone un salto cualitativo frente a V8.2: Thinking Mode para prompts complejos, un upscaler 4K que mantiene la fidelidad, renderizado de texto casi infalible y una coherencia corporal que elimina extremidades extra. Los códigos SREF, moodboards y perfiles de personaliza">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Midjourney V9: Thinking Mode, upscaler 4K y texto mejorado en un análisis completo con 19 trucos">
+  <meta property="og:description" content="Midjourney V9 ya está aquí y supone un salto cualitativo frente a V8.2: Thinking Mode para prompts complejos, un upscaler 4K que mantiene la fidelidad, renderizado de texto casi infalible y una coherencia corporal que elimina extremidades extra. Los códigos SREF, moodboards y perfiles de personaliza">
+  <meta property="og:image" content="https://i.ytimg.com/vi/WiO8lE-MW0E/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-WiO8lE-MW0E.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Midjourney V9: Thinking Mode, upscaler 4K y texto mejorado en un análisis completo con 19 trucos">
+  <meta name="twitter:description" content="Midjourney V9 ya está aquí y supone un salto cualitativo frente a V8.2: Thinking Mode para prompts complejos, un upscaler 4K que mantiene la fidelidad, renderizado de texto casi infalible y una coherencia corporal que elimina extremidades extra. Los códigos SREF, moodboards y perfiles de personaliza">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/WiO8lE-MW0E/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-WiO8lE-MW0E.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Midjourney V9: Thinking Mode, upscaler 4K y texto mejorado en un análisis completo con 19 trucos</h1>
+        <div class="metadata">
+          <span>Por <strong>Woollyfern</strong></span>
+          <time datetime='2026-12-14T17:07:58.831209-05:00'>2026-12-14</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/WiO8lE-MW0E" title="Midjourney V9: Thinking Mode, upscaler 4K y texto mejorado en un análisis completo con 19 trucos" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=WiO8lE-MW0E" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Midjourney V9 ya está aquí y supone un salto cualitativo frente a V8.2: Thinking Mode para prompts complejos, un upscaler 4K que mantiene la fidelidad, renderizado de texto casi infalible y una coherencia corporal que elimina extremidades extra. Los códigos SREF, moodboards y perfiles de personalización de versiones anteriores siguen funcionando, y el nuevo modo de edición comprende mejor las intenciones. La prueba gratuita de 25 imágenes está disponible para antiguos suscriptores, mientras Thinking Mode duplica el coste por job pero puede usarse en modo relax.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Woollyfern</strong>: <a href="https://www.youtube.com/watch?v=WiO8lE-MW0E" target="_blank" rel="noopener">Midjourney V9 is HERE! 4K Upscaler, Thinking Mode, Better Text, Edit &amp; More | FULL Breakdown</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Calidad de imagen y adherencia al prompt: el salto generacional</h3>
+<p>La comparación directa entre V9 y V8.2 revela mejoras sustanciales en nitidez y detalle. Las líneas son más definidas, la textura de la piel gana realismo y el grano de película resulta más convincente. Al hacer zoom, los detalles no se vuelven borrosos, lo que supone un avance notable para quienes trabajan con impresiones o ampliaciones. Pero la mejora no es solo estética: la adherencia al prompt da un salto cualitativo. V9 capta mejor los detalles específicos, la escala y la conciencia espacial. Un ejemplo claro es un prompt de una chica en un entorno que V8.2 colocaba incorrectamente; V9 lo resuelve sin titubeos.</p>
+<p>La coherencia corporal es otro de los grandes avances. V9 elimina casi por completo las extremidades extra y las manos deformes, problemas endémicos en versiones anteriores. Poses que V8.2 fallaba sistemáticamente, como brazos extendidos hacia abajo con puños cerrados, ahora se generan con precisión. Las expresiones faciales también ganan matices, y las cuadrículas de expresiones resultan más consistentes. Para los amantes del anime, Niji 8 sigue siendo la opción dedicada, pero V9 cubre un espectro más amplio con fiabilidad.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Thinking Mode: cuando la IA se toma su tiempo para pensar</h3>
+<p>Thinking Mode es la función estrella de V9. Se activa desde el menú de imagen, añadiendo el parámetro --thinking al prompt o mediante la opción Rerun with Thinking sobre un resultado existente. Este modo hace que Midjourney dedique más tiempo a analizar la solicitud, lo que mejora la adherencia y permite generar contenido inferido. En las pruebas, Thinking Mode logró crear infografías coherentes sobre cómo viaja una carta o cómo elaboran la miel las abejas sin que se especificaran las escenas, algo impensable en el modo normal. También resolvió prompts de texto largo que el modo estándar no lograba completar.</p>
+<p>El coste es el principal inconveniente: Thinking Mode cuesta aproximadamente el doble que un job normal, tanto en SD como en HD. Sin embargo, puede usarse en modo relax para no consumir horas fast, lo que lo hace viable para proyectos sin prisa. Para relojes que deban mostrar una hora distinta a las 10:10, o para centauros, V9 ya los genera de forma fiable sin necesidad de Thinking Mode, pero para textos extensos o escenas complejas, este modo se convierte en un aliado imprescindible.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Texto, infografías y cómics: la revolución tipográfica</h3>
+<p>El renderizado de texto en V9 es otro de los avances más celebrados. Donde V8.2 solo acertaba en uno o dos de cada cuatro resultados, V9 acierta siempre en prompts que antes eran una lotería. Reproduce alfabetos completos y textos largos con precisión, aunque una historia de noticias completa aún falla parcialmente. Para infografías o cómics, Thinking Mode puede inventar escenas y subtítulos coherentes sin que se los especifiques, pero conviene revisar la información generada, ya que la IA puede alucinar datos.</p>
+<p>Los prompts ahora pueden ser unas cuatro veces más largos que antes, con un límite de tokens de aproximadamente 1024. Esto permite descripciones mucho más detalladas y complejas, lo que se traduce en imágenes más fieles a la visión del usuario. Para texto largo, si el modo normal falla, activar Thinking Mode suele resolver el problema. En el caso de infografías, la combinación de Thinking Mode con prompts detallados ofrece resultados sorprendentes, aunque siempre con la cautela de verificar la información.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Compatibilidad con estilos y parámetros: SREF, moodboards y perfiles</h3>
+<p>Una de las mejores noticias para los usuarios veteranos es que los códigos SREF de V8 funcionan en V9 con muy poca variación de estilo. La estética se mantiene, pero con la mejora de calidad inherente a la nueva versión. Los moodboards y perfiles de personalización de V7 y V8 también son compatibles. En las pruebas, los moodboards produjeron mejor coherencia y calidad que en V8.2, y parecieron reproducir mejor el vibe del moodboard original. Los perfiles de personalización, comparados con un prompt de faro, mostraron diferencias sutiles o drásticas según el perfil elegido, desde un estilo brillante y audaz hasta uno suave y soñador.</p>
+<p>Draft Mode sigue disponible en V9 y funciona con sref random, generando cuadrículas de 24 imágenes. Los parámetros exp, weird y no también están presentes. Para patrones sin costuras, --tile, --tile x y --tile y funcionan en V9 y V8 sin el borde tenue que aparecía antes, lo que facilita la creación de texturas repetibles. En el menú de estilo, las opciones Preview y Preview all permiten ver cómo se aplica un SREF, moodboard o perfil de personalización al prompt actual. El Style Explorer de la página Explore ofrece la misma funcionalidad para probar estilos con el prompt actual o el último usado.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Upscaler 4K, edición y reestilizado: herramientas para el flujo profesional</h3>
+<p>El upscaler 4K es una de las funciones más esperadas. Se accede haciendo clic derecho y seleccionando Upscale, o desde la vista Lightbox pulsando el botón 4K. Funciona tanto con V9 como con V8, y en las pruebas mantuvo la fidelidad y mejoró el detalle sin artefactos. Esto es especialmente útil para quienes necesitan imágenes de alta resolución para impresión o proyectos profesionales. V8 no tenía upscaler, por lo que esta es una ventaja exclusiva de V9 (y de V8.2, que también lo soporta).</p>
+<p>El nuevo Edit Mode de V8.2, ahora también en V9, comprende mejor las intenciones en prompts difíciles, como bocetos simples o escenas con múltiples personajes de energías contrastantes. Con un boceto de caballero y dragón, el modo entiende la intención desde el principio; con una escena de dos personajes (Frank y Ted) de energías opuestas, los resultados son más consistentes. Para reestilizar una imagen, la sección Change Style en Lightbox permite elegir un SREF o moodboard, ajustar la fuerza (que corresponde a style weights o stylized values) o escribir un prompt de texto para modificar la imagen. Esta herramienta funciona mejor que el antiguo retexture.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Precios, acceso y hoja de ruta: lo que debes saber antes de lanzarte</h3>
+<p>Midjourney ofrece una prueba gratuita de 25 imágenes de V9 a usuarios que hayan tenido una suscripción de pago en el pasado. Para quienes no hayan sido suscriptores, será necesario contratar un plan. Thinking Mode cuesta aproximadamente el doble que un job normal, pero puede usarse en modo relax para no consumir horas fast. El acceso a la comunidad de Patreon cuesta lo equivalente a un buen sándwich, sin cifra concreta, y incluye contenido adicional y soporte.</p>
+<p>En cuanto a la hoja de ruta, se espera un modelo de video V2 de Midjourney para 2027, así como un modelo de edición V9 en los próximos meses, junto con control de cámara 3D y transparencia (esta última no llegó a V9). La comunidad de Woollyfern ofrece una guía gratuita de parámetros de Midjourney para V9 y Niji 8, además de un curso para principiantes en Gumroad y Patreon. Para los interesados, el enlace a la guía es woollyfern.gumroad.com, y el curso está disponible en geni.us/h0Wn.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">19 trucos prácticos para exprimir Midjourney V9</h3>
+<p>Para tomas sobre el hombro, la fórmula de prompt que funcionaba en V8.2 es aún más consistente en V9. Para relojes que muestren una hora distinta a las 10:10, usa Thinking Mode. Para centauros, V9 los genera de forma fiable sin necesidad de Thinking Mode, bajar el valor de estilización ni usar modo raw. Para poses con brazos extendidos hacia abajo y puños cerrados, V9 acierta siempre; V8.2 tendía a subir los brazos. Para expresiones faciales, prueba a crear una cuadrícula de expresiones en una sola imagen; también puedes usar Edit Mode con una referencia de personaje y añadir un style reference. Para texto largo, V9 reproduce con mayor precisión; si falla, activa Thinking Mode. Para infografías o cómics, Thinking Mode puede inventar escenas y subtítulos coherentes sin que se los especifiques; aun así, revisa la información. Los prompts pueden ser unas cuatro veces más largos que antes; el límite de tokens es de aproximadamente 1024. Los códigos SREF de V8 funcionan en V9 con muy poca variación de estilo; los moodboards y perfiles de personalización de V7 y V8 también son compatibles. Draft Mode sigue disponible en V9 y funciona con sref random; también están los parámetros exp, weird y no. Para el upscaler 4K: haz clic derecho y selecciona Upscale, o en la vista Lightbox pulsa el botón 4K; funciona con V9 y V8. Para patrones sin costuras, usa --tile; para solo horizontal, --tile x; para solo vertical, --tile y; funciona en V9 y V8 sin el borde tenue anterior. Thinking Mode se activa desde el menú de imagen, añadiendo --thinking al prompt o con Rerun with Thinking sobre un resultado existente. Thinking Mode cuesta aproximadamente el doble que un job normal, pero puede usarse en modo relax para no consumir horas fast. Las previsualizaciones en tiempo real aparecen en la página de creación; puedes hacer clic para ampliarlas, usar Describe and send o Hide Preview (se reactiva en Settings &gt; Preview &gt; Show). En el menú de estilo, usa Preview o Preview all para ver cómo se aplica un SREF, moodboard o perfil de personalización a tu prompt actual. En el Style Explorer de la página Explore, usa Preview all o Preview individual para probar estilos con el prompt actual o el último usado. Para restylear una imagen, abre la imagen y usa la sección Change Style: elige un SREF o moodboard, ajusta la fuerza (corresponde a style weights o stylized values) o escribe un prompt de texto para modificar la imagen. El nuevo Edit Mode de V8.2 entiende mejor las intenciones en prompts difíciles, como bocetos simples o escenas con múltiples personajes de energías contrastantes.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Thinking Mode: activar con --thinking o Rerun with Thinking; cuesta ~2x un job normal, pero puede usarse en modo relax.</li>
+<li>Límite de tokens en V9: ~1024, lo que permite prompts ~4x más largos que en versiones anteriores.</li>
+<li>Upscaler 4K: clic derecho &gt; Upscale o botón 4K en Lightbox; funciona en V9 y V8.</li>
+<li>Patrones sin costuras: --tile (ambas direcciones), --tile x (horizontal), --tile y (vertical); sin borde tenue en V9 y V8.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://www.midjourney.com" target="_blank" rel="noopener"><strong>Midjourney V9</strong></a> — Modelo de generación de imágenes con mejor calidad, adherencia al prompt, coherencia corporal, texto y nuevas funciones como Thinking Mode y upscaler 4K.</li>
+<li><strong>Midjourney V8.2</strong> — Versión anterior del modelo, compatible con el upscaler 4K y con el nuevo Edit Mode actualizado.</li>
+<li><strong>Niji 8</strong> — Modelo de Midjourney para estilos anime, mencionado como reciente.</li>
+<li><strong>Thinking Mode</strong> — Modo que hace que Midjourney dedique más tiempo a analizar el prompt, mejorando la adherencia y permitiendo generar contenido inferido.</li>
+<li><strong>4K Upscaler</strong> — Escalador de imágenes a 4K que mantiene fidelidad y mejora el detalle sin artefactos, compatible con V9 y V8.</li>
+<li><strong>Edit Mode</strong> — Herramienta de edición de imágenes que en V8.2 comprende mejor las instrucciones, útil para bocetos y escenas complejas.</li>
+<li><strong>Change Style (Lightbox)</strong> — Sección para reestilizar una imagen usando SREF, moodboards o un prompt de texto, con control de intensidad.</li>
+<li><strong>Style Explorer</strong> — Explorador de estilos en la página Explore con previsualizaciones para probar SREFs con el prompt actual.</li>
+<li><strong>Draft Mode</strong> — Modo que genera cuadrículas de 24 imágenes y funciona con sref random en V9.</li>
+<li><strong>Parámetros --tile, --tile x, --tile y</strong> — Generan imágenes que se repiten sin costuras en todas las direcciones o solo en horizontal/vertical.</li>
+<li><a href="https://woollyfern.gumroad.com/" target="_blank" rel="noopener"><strong>Guía gratuita de parámetros de Midjourney</strong></a> — Documento con detalles de parámetros para V9 y Niji 8.</li>
+<li><a href="https://geni.us/h0Wn" target="_blank" rel="noopener"><strong>Curso de Midjourney para principiantes</strong></a> — Curso en Gumroad y Patreon.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-WiO8lE-MW0E.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

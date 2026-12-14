@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HeyGen Avatar 6: guía definitiva para configurar gestos, tonos y evitar rostros en blanco — Frame &amp; Prompt</title>
+  <meta name="description" content="La nueva interfaz de HeyGen Avatar 6 puede generar expresiones caóticas si no se ajustan los parámetros correctamente, pero con la configuración adecuada y una foto de inicio estratégica se logra un realismo sobresaliente. El truco clave para eliminar el rostro en blanco al inicio y final de los cli">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="HeyGen Avatar 6: guía definitiva para configurar gestos, tonos y evitar rostros en blanco">
+  <meta property="og:description" content="La nueva interfaz de HeyGen Avatar 6 puede generar expresiones caóticas si no se ajustan los parámetros correctamente, pero con la configuración adecuada y una foto de inicio estratégica se logra un realismo sobresaliente. El truco clave para eliminar el rostro en blanco al inicio y final de los cli">
+  <meta property="og:image" content="https://i.ytimg.com/vi/e6W6lUvOyQ4/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-e6W6lUvOyQ4.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HeyGen Avatar 6: guía definitiva para configurar gestos, tonos y evitar rostros en blanco">
+  <meta name="twitter:description" content="La nueva interfaz de HeyGen Avatar 6 puede generar expresiones caóticas si no se ajustan los parámetros correctamente, pero con la configuración adecuada y una foto de inicio estratégica se logra un realismo sobresaliente. El truco clave para eliminar el rostro en blanco al inicio y final de los cli">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/e6W6lUvOyQ4/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-e6W6lUvOyQ4.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">HeyGen Avatar 6: guía definitiva para configurar gestos, tonos y evitar rostros en blanco</h1>
+        <div class="metadata">
+          <span>Por <strong>Thaeyne</strong></span>
+          <time datetime='2026-12-14T17:07:48.831209-05:00'>2026-12-14</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/e6W6lUvOyQ4" title="HeyGen Avatar 6: guía definitiva para configurar gestos, tonos y evitar rostros en blanco" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=e6W6lUvOyQ4" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">La nueva interfaz de HeyGen Avatar 6 puede generar expresiones caóticas si no se ajustan los parámetros correctamente, pero con la configuración adecuada y una foto de inicio estratégica se logra un realismo sobresaliente. El truco clave para eliminar el rostro en blanco al inicio y final de los clips es utilizar una imagen de inicio adecuada. Además, el control de intensidad (Subtle vs. Strong) y la selección del tono entre siete opciones permiten esculpir la expresividad del avatar. Las pruebas ciegas revelan que, aunque HeyGen afirma un 84.4% de realismo, los espectadores identifican el clip como real solo un 42.2% de las veces, lo que demuestra que la tecnología engaña al ojo humano.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Thaeyne</strong>: <a href="https://www.youtube.com/watch?v=e6W6lUvOyQ4" target="_blank" rel="noopener">I tested every HeyGen Avatar 6 setting (twice)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El rediseño que cambió las reglas del juego</h3>
+<p>En menos de dos semanas, HeyGen transformó por completo el último paso de su flujo de trabajo, obligando a los usuarios a reaprender la configuración de Avatar 6. Thaeyne, creador especializado en pruebas de herramientas de IA, ejecutó dos rondas completas de experimentos: una en noviembre con la interfaz original y otra en diciembre con el rediseño. El objetivo era claro: dominar cada ajuste para evitar los resultados erráticos que muchos usuarios reportaron tras el cambio. La conclusión es que, aunque la nueva interfaz puede parecer abrumadora, ofrece un control sin precedentes sobre la expresividad del avatar, siempre que se sepa dónde tocar.</p>
+<p>El primer paso es comprender la sección <strong>&#x27;How you come across&#x27;</strong>, donde se concentran los controles de gestos, tono de voz, velocidad y modelo de avatar. Aquí, la clave está en no dejar todo en automático. Thaeyne recomienda ajustar manualmente cada parámetro para que el avatar refleje la intención del guion. Por ejemplo, el interruptor <strong>&#x27;Include gestures&#x27;</strong> permite activar o desactivar la sincronización de movimientos corporales con el texto, algo esencial para escenas donde los gestos deben ser mínimos o, por el contrario, muy expresivos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Gestos y tonos: el control fino de la expresividad</h3>
+<p>La opción <strong>&#x27;Custom&#x27;</strong> dentro del menú de gestos es la herramienta más poderosa para controlar el lenguaje corporal. Permite describir movimientos con palabras o insertar etiquetas de gestos manualmente en el guion, lo que brinda una precisión quirúrgica. Thaeyne probó ambas aproximaciones y concluyó que las etiquetas manuales son más efectivas para secuencias complejas, mientras que las descripciones textuales funcionan mejor para ajustes generales. Además, el menú ofrece siete tonos predefinidos: <em>Auto, Friendly, Confident, Excited, Sincere, Casual y Custom</em>. Cada uno matiza la expresividad del avatar de forma distinta, y combinarlos con el control de intensidad permite desde una sonrisa sutil hasta una energía arrolladora.</p>
+<p>El control de intensidad, con opciones <strong>&#x27;Subtle&#x27;</strong> y <strong>&#x27;Strong&#x27;</strong>, determina cuán pronunciados son los gestos y las expresiones faciales. En las pruebas, Thaeyne descubrió que <em>Subtle</em> es ideal para presentaciones corporativas o tutoriales, donde la naturalidad es prioritaria, mientras que <em>Strong</em> funciona mejor para contenido dinámico, como anuncios o videos de entretenimiento. La combinación de un tono <em>Confident</em> con intensidad <em>Strong</em> produjo los resultados más realistas en las pruebas ciegas, aunque el exceso de expresividad puede resultar artificial si no se equilibra con el guion.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El truco de la foto inicial para eliminar el rostro en blanco</h3>
+<p>Uno de los problemas más frustrantes de Avatar 6 es el <strong>rostro en blanco</strong> que aparece al inicio y al final de cada clip generado, como si el avatar se congelara antes de cobrar vida. Thaeyne probó tres fotos iniciales distintas y descubrió que la solución está en utilizar una imagen de inicio adecuada: una foto nítida, con iluminación frontal y una expresión neutra pero relajada. Al seleccionar esta imagen como punto de partida, el avatar adopta esa expresión como base y evita el efecto de máscara vacía. El truco consiste en subir la foto en el campo <strong>&#x27;Start picture&#x27;</strong> antes de generar el clip, lo que fuerza al modelo a inicializar la animación desde un rostro con rasgos definidos.</p>
+<p>Además, Thaeyne recomienda generar un <strong>look</strong> en el Look Studio antes de crear el clip, lo que cuesta 2 créditos y permite personalizar la apariencia del avatar. Los clips de prueba en Avatar 6 Standard tienen un costo de 3 créditos cada uno, por lo que conviene experimentar con moderación. La inversión vale la pena: con la foto inicial correcta, el rostro en blanco desaparece por completo y la transición entre el primer fotograma y la animación es imperceptible.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Motor de voz y el mito del 84% de realismo</h3>
+<p>La gestión del motor de voz es otro pilar para lograr un resultado convincente. HeyGen permite integrar motores externos como <strong>ElevenLabs</strong>, que Thaeyne utilizó para el doblaje y las líneas de voz en off. La combinación de una voz clonada de alta calidad con los gestos y tonos ajustados eleva la sensación de realismo. En las pruebas, los clips con voz de ElevenLabs fueron consistentemente mejor valorados que los que usaban la voz predeterminada de HeyGen, especialmente en cuanto a la sincronización labial y la naturalidad de las pausas.</p>
+<p>HeyGen afirma que Avatar 6 alcanza un <strong>84.4% de realismo</strong> según métricas de pruebas ciegas, pero Thaeyne desmenuza esta cifra. En sus propias pruebas ciegas de lado a lado, los espectadores identificaron correctamente el clip de Avatar 6 como real solo un <strong>42.2% de las veces</strong>. La discrepancia se debe a que HeyGen duplica esa cifra bajo la premisa de que un 50% significaría que nadie puede distinguirlo. En otras palabras, la métrica de la empresa es engañosa: un 42.2% de aciertos indica que el avatar engaña al ojo humano en casi la mitad de los casos, lo que sigue siendo un logro notable, pero no el 84% que sugiere la cifra oficial. Aun así, el veredicto de Thaeyne es positivo: con los ajustes correctos, Avatar 6 resuelve los antiguos problemas de sincronización labial y miradas desviadas, y ofrece un realismo sobresaliente que justifica el esfuerzo de configuración.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Para eliminar el rostro en blanco, sube una foto de inicio nítida con iluminación frontal y expresión neutra en el campo &#x27;Start picture&#x27; antes de generar el clip.</li>
+<li>Los clips de prueba en Avatar 6 Standard cuestan 3 créditos; generar un look en Look Studio cuesta 2 créditos.</li>
+<li>La opción &#x27;Custom&#x27; en gestos permite insertar etiquetas manuales en el guion para control preciso del lenguaje corporal.</li>
+<li>El control de intensidad &#x27;Subtle&#x27; es ideal para contenido corporativo; &#x27;Strong&#x27; para contenido dinámico.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://app.heygen.com/invite/ce7411c8" target="_blank" rel="noopener"><strong>HeyGen Avatar 6</strong></a> — Plataforma principal para generación de avatares hiperrealistas con IA</li>
+<li><a href="https://try.elevenlabs.io/roop8ie4d4d2" target="_blank" rel="noopener"><strong>ElevenLabs</strong></a> — Motor de clonación y síntesis de voz para doblaje y voz en off</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-e6W6lUvOyQ4.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
