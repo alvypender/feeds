@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skydive de OpenAI: controla tu ordenador por voz a velocidad de pensamiento, con límites de 5-10 horas semanales y errores por exceso de velocidad — Frame &amp; Prompt</title>
+  <meta name="description" content="OpenAI ha lanzado Skydive, una función del app de escritorio de ChatGPT que permite controlar el ordenador en tiempo real mediante voz, sin necesidad de MCP ni conectores. El creador Paul J Lipsky lo ha probado en Gmail, moderación de comentarios de YouTube, GarageBand, iPhone Mirroring y hasta un d">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Skydive de OpenAI: controla tu ordenador por voz a velocidad de pensamiento, con límites de 5-10 horas semanales y errores por exceso de velocidad">
+  <meta property="og:description" content="OpenAI ha lanzado Skydive, una función del app de escritorio de ChatGPT que permite controlar el ordenador en tiempo real mediante voz, sin necesidad de MCP ni conectores. El creador Paul J Lipsky lo ha probado en Gmail, moderación de comentarios de YouTube, GarageBand, iPhone Mirroring y hasta un d">
+  <meta property="og:image" content="https://i.ytimg.com/vi/LWGo6K3vrM0/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-LWGo6K3vrM0.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Skydive de OpenAI: controla tu ordenador por voz a velocidad de pensamiento, con límites de 5-10 horas semanales y errores por exceso de velocidad">
+  <meta name="twitter:description" content="OpenAI ha lanzado Skydive, una función del app de escritorio de ChatGPT que permite controlar el ordenador en tiempo real mediante voz, sin necesidad de MCP ni conectores. El creador Paul J Lipsky lo ha probado en Gmail, moderación de comentarios de YouTube, GarageBand, iPhone Mirroring y hasta un d">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/LWGo6K3vrM0/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-LWGo6K3vrM0.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Skydive de OpenAI: controla tu ordenador por voz a velocidad de pensamiento, con límites de 5-10 horas semanales y errores por exceso de velocidad</h1>
+        <div class="metadata">
+          <span>Por <strong>Paul J Lipsky</strong></span>
+          <time datetime='2026-12-15T17:11:20.268016-05:00'>2026-12-15</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/LWGo6K3vrM0" title="Skydive de OpenAI: controla tu ordenador por voz a velocidad de pensamiento, con límites de 5-10 horas semanales y errores por exceso de velocidad" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=LWGo6K3vrM0" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">OpenAI ha lanzado Skydive, una función del app de escritorio de ChatGPT que permite controlar el ordenador en tiempo real mediante voz, sin necesidad de MCP ni conectores. El creador Paul J Lipsky lo ha probado en Gmail, moderación de comentarios de YouTube, GarageBand, iPhone Mirroring y hasta un dron, demostrando que puede ejecutar tareas más rápido que un humano pero con fallos de percepción visual y decisiones precipitadas. La principal limitación es el coste: consume la cuota de ChatGPT y Codex, ofreciendo solo 5 horas semanales en el plan Pro de 100 $ y 10 horas en el de 200 $. Aun así, se posiciona como una herramienta valiosa para tareas puntuales, accesibilidad y aprendizaje de software.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Paul J Lipsky</strong>: <a href="https://www.youtube.com/watch?v=LWGo6K3vrM0" target="_blank" rel="noopener">ChatGPT Skydive Is Truly Insane (How I’m Using It)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Skydive: el control por voz que convierte tu escritorio en un asistente ejecutable</h3>
+<p>OpenAI ha presentado Skydive, una función integrada en la aplicación de escritorio de ChatGPT que permite controlar el ordenador en tiempo real mediante voz, sin necesidad de configurar MCP ni conectores externos. El sistema se activa desde el icono en la parte inferior izquierda de la app o mediante el atajo de teclado <strong>Control+Opción+Espacio</strong>, que permite invocarlo al instante sin abandonar el flujo de trabajo. La primera vez solicita permisos de accesibilidad y control, y a partir de ahí el usuario puede dar instrucciones habladas para que Skydive ejecute acciones directamente sobre la interfaz.</p>
+<p>El motor detrás de Skydive es <strong>GPT 6.1 Terra</strong>, no el modelo más potente de la compañía, lo que se traduce en errores ocasionales y una comprensión visual limitada. Para obtener el mejor rendimiento, el creador recomienda seleccionar el modelo <strong>GPT 6.3 Astra</strong>, ajustar el nivel de esfuerzo a medio y activar el modo rápido (icono de rayo) para mantener la fluidez. Skydive no habla en voz alta; se comunica escribiendo en pantalla, lo que permite seguir sus acciones sin interrumpir el audio del entorno.</p>
+<p>La velocidad es una de sus señas de identidad: a veces actúa demasiado rápido y comete errores antes de que el usuario pueda detenerlo, aunque suele reconocerlos y corregirlos. Esa velocidad, combinada con la capacidad de operar sobre cualquier aplicación visible, convierte a Skydive en una herramienta que puede ejecutar tareas más rápido que un humano, pero que exige supervisión y una buena dosis de paciencia cuando la percepción visual falla.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">De Gmail a YouTube: pruebas reales de un asistente que no siempre entiende el contexto</h3>
+<p>En la primera prueba, Skydive abrió Gmail usando Spotlight en lugar de cambiar a la pestaña ya abierta, redactó y envió un correo más rápido que un humano. Sin embargo, el creador concluye que para tareas simples es más eficiente usar el chat normal de ChatGPT, porque Skydive añade una capa de interacción que no siempre compensa. La lección es clara: Skydive brilla cuando hay que operar sobre interfaces que el chat no puede tocar, no cuando basta con generar texto.</p>
+<p>La moderación de comentarios de YouTube fue uno de los casos de uso más convincentes. Skydive escaneó los comentarios a una velocidad superior a la capacidad humana de lectura y se detuvo en un comentario potencialmente problemático. El creador lo considera un caso de uso ideal porque no requiere conectar MCP y permite supervisión en tiempo real: se le puede pedir que se detenga y rodee con un círculo el comentario problemático para revisión manual. Esa combinación de velocidad y control humano es lo que diferencia a Skydive de un simple script de automatización.</p>
+<p>El aprendizaje de software también salió bien parado. En GarageBand, Skydive desactivó el metrónomo y dibujó un recuadro alrededor del botón, enseñando al usuario dónde está. El creador valora el atajo de teclado para mantener el flujo y sugiere pedir a Skydive que realice la acción y luego que dibuje un recuadro alrededor del botón para identificar su ubicación. Es una forma práctica de aprender una app mientras se usa, sin necesidad de tutoriales externos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">iPhone Mirroring y un dron: cuando la percepción visual se queda corta</h3>
+<p>El control de un iPhone mediante iPhone Mirroring mostró tanto el potencial como las limitaciones de Skydive. El asistente descargó Tinder, buscó fotos recientes e intentó editarlas, pero mostró poca comprensión visual: eligió una foto poco favorecedora y la edición fue deficiente. El creador destaca que, aun así, el potencial para accesibilidad es enorme, porque permite a personas con movilidad reducida operar el teléfono desde el Mac con instrucciones de voz. Para evitar que revise todo el carrete, recomienda especificar que solo mire las fotos más recientes.</p>
+<p>La prueba con un dron llevó a Skydive al límite. El asistente logró despegar y mover el dron hacia la TV y hacia el usuario, pero falló en la percepción de profundidad y evitó acercarse demasiado. El creador concluye que funcionó parcialmente y que se pusieron al límite las capacidades del sistema. Es un recordatorio de que Skydive está diseñado para interfaces de software, no para controlar hardware físico con requisitos de seguridad.</p>
+<p>Otras pruebas demostraron utilidad en tareas de recuperación y papeleo. Skydive restauró el contenido borrado de un documento en Google Docs (probablemente con Cmd+Z), lo que resulta útil para usuarios inexpertos. Además, completó en aproximadamente un minuto una tarea de varios pasos en diferentes sitios web, descargando y subiendo archivos. El creador lo considera un caso de uso perfecto para tareas puntuales: activar Skydive, dar la instrucción y desactivarlo al terminar para ahorrar cuota.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El coste de la velocidad: cuotas semanales y la necesidad de usarlo con estrategia</h3>
+<p>La limitación más inmediata de Skydive es su coste. La función consume la cuota existente de ChatGPT y Codex, y ofrece solo <strong>5 horas semanales</strong> en el plan Pro de 100 $/mes si se usa exclusivamente para ello, y <strong>10 horas semanales</strong> en el plan Pro de 200 $/mes. El nivel de esfuerzo más alto en el selector de modelos es el más caro; el más bajo es el más económico. Esa economía de recursos obliga a usarlo de forma estratégica: activarlo para tareas puntuales y desactivarlo al terminar, evitando dejarlo encendido todo el tiempo.</p>
+<p>El creador recomienda usar Skydive para tareas repetitivas o de varios pasos, como rellenar formularios, y luego desactivarlo. También sugiere adjuntar archivos haciendo clic en el icono &#x27;+&#x27; y luego en el icono de añadir fotos/archivos, seleccionar el archivo y abrirlo. Para tareas de accesibilidad, como controlar el ordenador o el iPhone mediante iPhone Mirroring, Skydive es una herramienta valiosa que justifica su coste. La conclusión es que Skydive no es un asistente permanente, sino un ejecutor bajo demanda que hay que dosificar.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Veredicto: una función increíble con límites que invitan a la experimentación</h3>
+<p>Paul J Lipsky califica Skydive como la función más increíble que ha visto de una empresa de IA en mucho tiempo. Su capacidad para ejecutar tareas en tiempo real, aprender software y controlar dispositivos conectados abre un abanico de posibilidades para accesibilidad, automatización de papeleo y supervisión de contenido. Sin embargo, los fallos de percepción visual, las decisiones precipitadas y las cuotas semanales limitan su uso continuado. La recomendación es clara: usarlo para tareas puntuales, activarlo con el atajo Control+Opción+Espacio y desactivarlo al terminar, y combinarlo con el chat normal de ChatGPT para tareas simples.</p>
+<p>El ecosistema que rodea a Skydive incluye también <strong>Hyperagent</strong>, una plataforma para contratar empleados de IA que gestionan roles como marketing, ventas y prospección, con credenciales y permisos propios. Se puede probar gratis y permite iniciar sesión con ChatGPT para usar la cuota del plan dentro de Hyperagent. Es una muestra de cómo las funciones de OpenAI se integran en herramientas de terceros para ampliar su alcance.</p>
+<p>En definitiva, Skydive representa un salto cualitativo en la interacción por voz con el ordenador, pero su verdadero valor se descubrirá cuando los usuarios aprendan a dosificarlo y a combinarlo con otras herramientas. Por ahora, es una función experimental que ya demuestra su utilidad en casos concretos y que invita a seguir experimentando.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Atajo para activar Skydive: Control+Opción+Espacio.</li>
+<li>Cuota semanal: 5 horas en Pro de 100 $/mes; 10 horas en Pro de 200 $/mes.</li>
+<li>Modelo recomendado: GPT 6.3 Astra con esfuerzo medio y modo rápido (rayo).</li>
+<li>Para moderar comentarios: pedir que se detenga y rodee con un círculo el comentario problemático.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Skydive</strong> — Función de control por voz del ordenador en tiempo real dentro de la app de escritorio de ChatGPT.</li>
+<li><strong>ChatGPT</strong> — Aplicación de escritorio que integra Skydive y los modelos GPT 6.3 Astra y GPT 6.1 Terra.</li>
+<li><a href="https://www.hyperagent.com/login?utm_source=youtube&amp;utm_medium=influencer&amp;utm_campaign=PAUL" target="_blank" rel="noopener"><strong>Hyperagent</strong></a> — Plataforma para contratar empleados de IA que gestionan roles como marketing, ventas y prospección.</li>
+<li><strong>GarageBand</strong> — App de Apple usada como ejemplo para aprender a desactivar el metrónomo mediante Skydive.</li>
+<li><strong>iPhone Mirroring</strong> — Función de macOS que permite controlar un iPhone desde el Mac; usada con Skydive para descargar apps y editar fotos.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-LWGo6K3vrM0.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

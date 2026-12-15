@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Midjourney V9: análisis completo de sus mejoras en detalle, upscaling 4K y edición inteligente — Frame &amp; Prompt</title>
+  <meta name="description" content="Midjourney V9 llega con un salto cualitativo en detalle y textura, upscaling a 4K (4096x4096) y herramientas de edición que permiten modificar imágenes con instrucciones en lenguaje natural. La función &#x27;Thinking&#x27; mejora la adherencia a prompts complejos, aunque sacrifica creatividad. El veredicto: V">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Midjourney V9: análisis completo de sus mejoras en detalle, upscaling 4K y edición inteligente">
+  <meta property="og:description" content="Midjourney V9 llega con un salto cualitativo en detalle y textura, upscaling a 4K (4096x4096) y herramientas de edición que permiten modificar imágenes con instrucciones en lenguaje natural. La función &#x27;Thinking&#x27; mejora la adherencia a prompts complejos, aunque sacrifica creatividad. El veredicto: V">
+  <meta property="og:image" content="https://i.ytimg.com/vi/UxoRHcgefwo/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-UxoRHcgefwo.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Midjourney V9: análisis completo de sus mejoras en detalle, upscaling 4K y edición inteligente">
+  <meta name="twitter:description" content="Midjourney V9 llega con un salto cualitativo en detalle y textura, upscaling a 4K (4096x4096) y herramientas de edición que permiten modificar imágenes con instrucciones en lenguaje natural. La función &#x27;Thinking&#x27; mejora la adherencia a prompts complejos, aunque sacrifica creatividad. El veredicto: V">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/UxoRHcgefwo/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-UxoRHcgefwo.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Midjourney V9: análisis completo de sus mejoras en detalle, upscaling 4K y edición inteligente</h1>
+        <div class="metadata">
+          <span>Por <strong>Wade McMaster (Creator Impact)</strong></span>
+          <time datetime='2026-12-15T17:11:10.268016-05:00'>2026-12-15</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/UxoRHcgefwo" title="Midjourney V9: análisis completo de sus mejoras en detalle, upscaling 4K y edición inteligente" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=UxoRHcgefwo" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Midjourney V9 llega con un salto cualitativo en detalle y textura, upscaling a 4K (4096x4096) y herramientas de edición que permiten modificar imágenes con instrucciones en lenguaje natural. La función &#x27;Thinking&#x27; mejora la adherencia a prompts complejos, aunque sacrifica creatividad. El veredicto: V9 es claramente superior a V8.2, pero no es perfecto; aún quedan asperezas en la interfaz y en la consistencia de estilos.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Wade McMaster (Creator Impact)</strong>: <a href="https://www.youtube.com/watch?v=UxoRHcgefwo" target="_blank" rel="noopener">Midjourney V9 is AWESOME...  but not perfect.</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Del 2K al 4K: el salto de resolución que cambia las reglas</h3>
+<p>La mejora más tangible de Midjourney V9 es el <strong>upscaling a 4K</strong>, que eleva las imágenes a <strong>4096x4096 píxeles</strong> en relación de aspecto 1:1 (las dimensiones varían según el aspecto). Hasta ahora, la versión anterior limitaba el upscale a 2K (2048x2048), por lo que el salto es de cuatro veces más píxeles. En la comparativa directa entre una imagen original 1K (1024x1024), una HD/2K (2048x2048) y el nuevo upscale 4K, la diferencia en nitidez y textura es evidente: los detalles finos, como telas, cabello o superficies, se vuelven mucho más definidos y creíbles.</p>
+<p>Este avance no solo beneficia la impresión o el recorte, sino que también mejora la experiencia de edición posterior. Al trabajar con una base de mayor resolución, las herramientas de retoque y los ajustes de estilo tienen más información para operar, lo que se traduce en resultados más limpios. El autor destaca que esta mejora es especialmente relevante para usuarios que necesitan imágenes listas para producción sin depender de software externo de upscaling, aunque herramientas como <strong>Topaz Photo AI</strong> o <strong>Gigapixel AI</strong> siguen siendo útiles para flujos que requieren aún más control.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Edición inteligente: &#x27;Describe changes to make&#x27; y &#x27;Change style&#x27;</h3>
+<p>Midjourney V9 introduce la función <strong>&#x27;Describe changes to make&#x27;</strong>, que permite seleccionar un área de la imagen y aplicar una instrucción en lenguaje natural para modificarla. En la demostración, el autor selecciona una zona y escribe <em>&#x27;Make this image look like golden hour, with the sun behind the couple&#x27;</em>; el resultado es una edición coherente que respeta la composición original y añade la iluminación solicitada. Esta herramienta reduce la necesidad de editar manualmente en Photoshop y abre un abanico de posibilidades para ajustes rápidos de atmósfera, color o elementos.</p>
+<p>Otra novedad es <strong>&#x27;Change style&#x27;</strong>, que permite mezclar estilos predefinidos (Moodboards, Liked styles) y ajustar el <strong>&#x27;Style weight&#x27;</strong> para controlar la influencia del estilo en el resultado final. El autor combina códigos de estilo de diferentes fuentes y muestra cómo el peso ajustable permite desde una aplicación sutil hasta una dominante. Además, la función <strong>&#x27;Attachments&#x27;</strong> facilita arrastrar y soltar imágenes como referencias de estilo, extraer estilos, animar imágenes o describirlas, lo que agiliza el flujo de trabajo creativo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Modo &#x27;Thinking&#x27;: precisión a costa de creatividad</h3>
+<p>La función <strong>&#x27;Thinking&#x27;</strong> (activada con <code>--thinking</code>) está diseñada para prompts complejos. En las pruebas, el autor observa que el modelo sigue las instrucciones con mayor exactitud y detalle, pero con una menor dosis de creatividad. Es decir, si buscas resultados precisos y apegados a una descripción detallada, este modo es ideal; si prefieres interpretaciones más libres, conviene desactivarlo. Esta dualidad refleja una tendencia en las herramientas de IA generativa: la tensión entre control y sorpresa.</p>
+<p>El modo &#x27;Thinking&#x27; también parece mejorar la coherencia en escenas con múltiples elementos o relaciones espaciales complejas, aunque el autor advierte que no es perfecto y que en ocasiones los resultados pueden volverse demasiado rígidos. La recomendación es probar ambos modos según el objetivo de cada proyecto.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">V9 frente a V8.2: avances y limitaciones</h3>
+<p>La comparación directa entre <strong>Midjourney V8.2</strong> y <strong>V9</strong> muestra mejoras en detalle, adherencia al estilo y calidad general. Las imágenes generadas con V9 presentan texturas más ricas y una mayor fidelidad a los prompts, especialmente en escenas con iluminación compleja o materiales diversos. Sin embargo, el autor concluye que V9 <em>no es perfecto</em>: aún se observan inconsistencias en algunos estilos y una curva de aprendizaje para aprovechar al máximo las nuevas herramientas.</p>
+<p>En la interfaz, V9 mantiene los parámetros clásicos: <strong>Chaos</strong> (0-100), <strong>Weird</strong> (0-3000), <strong>Raw Mode</strong> y <strong>Speed</strong> (Relax/Fast). El selector de versiones incluye 9, 8.2, 8.1, 7, 6.1, 6, 5.2, 5.1, 5, 4, 3 y 2, lo que permite a los usuarios experimentar con versiones anteriores si lo necesitan. Además, el parámetro <code>--tile</code> sigue disponible para crear patrones sin costuras, una función muy valorada por diseñadores de estampados.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Organización y flujo de trabajo en la interfaz</h3>
+<p>La pestaña <strong>&#x27;Organize&#x27;</strong> permite seleccionar múltiples imágenes, añadirlas a carpetas, descargarlas o eliminarlas. Los filtros disponibles incluyen <em>liked, unrated, trash, upscale status, media type, version, aspect ratio, styles, date</em> y más, lo que facilita la gestión de grandes volúmenes de imágenes. También se puede cambiar entre vistas de cuadrícula, lista o completa para visualizar mejor los resultados.</p>
+<p>Para quienes prefieren la interfaz anterior, es posible volver a ella desde la configuración de la cuenta. El autor recomienda explorar esta sección para personalizar la experiencia y agilizar la búsqueda de imágenes. En cuanto a los ajustes, se pueden modificar los parámetros en <strong>Settings</strong> y seleccionar la versión deseada en el menú desplegable.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Consejos prácticos y herramientas complementarias</h3>
+<p>Para aprovechar al máximo V9, el autor sugiere usar el modo <strong>&#x27;Thinking&#x27;</strong> cuando se necesite precisión en prompts complejos, y desactivarlo cuando se busque creatividad. También recomienda experimentar con la mezcla de estilos y el ajuste de <strong>Style weight</strong> para encontrar el equilibrio adecuado. El parámetro <code>--tile</code> es esencial para patrones sin costuras, y el upscaling 4K es ideal para impresión o edición posterior.</p>
+<p>Aunque V9 mejora la calidad, herramientas externas como <strong>Topaz Photo AI</strong>, <strong>Gigapixel AI</strong> y <strong>Adobe Photoshop</strong> siguen siendo valiosas para flujos que requieren un control más fino o upscaling adicional. El autor también menciona recursos gratuitos como <em>prompt formulas</em> y <em>cheat sheets</em> disponibles en su sitio web, que pueden ayudar a los usuarios a estructurar mejor sus prompts.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Upscaling 4K: 4096x4096 píxeles en 1:1 (varía según relación de aspecto).</li>
+<li>Modo &#x27;Thinking&#x27; (--thinking): mayor adherencia a prompts complejos, menor creatividad.</li>
+<li>Parámetros: Chaos (0-100), Weird (0-3000), Raw Mode, Speed (Relax/Fast).</li>
+<li>Para editar: selecciona área y usa &#x27;Describe changes to make&#x27; con instrucción en lenguaje natural.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://www.midjourney.com" target="_blank" rel="noopener"><strong>Midjourney V9</strong></a> — Generación de imágenes con IA, upscaling 4K y edición inteligente.</li>
+<li><a href="https://creatorimpact.com/topazphotoai" target="_blank" rel="noopener"><strong>Topaz Photo AI</strong></a> — Upscaling y mejora de imágenes con IA.</li>
+<li><a href="https://creatorimpact.com/gigapixelupscale" target="_blank" rel="noopener"><strong>Gigapixel AI</strong></a> — Upscaling de imágenes con IA para mayor resolución.</li>
+<li><a href="https://creatorimpact.com/adobephotoshop" target="_blank" rel="noopener"><strong>Adobe Photoshop</strong></a> — Edición y postprocesamiento de imágenes.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-UxoRHcgefwo.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
