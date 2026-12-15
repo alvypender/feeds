@@ -3,7 +3,147 @@
 <title>MIT Technology Review en español (Completo)</title>
 <link href="https://www.technologyreview.es/"/>
 <id>https://www.technologyreview.es/</id>
-<updated>2026-12-14T13:07:49+00:00</updated>
+<updated>2026-12-15T08:10:00+00:00</updated>
+<entry>
+  <title>The Download: Enseñar a los robots a moverse y la economía de los clones de IA</title>
+  <link href="https://www.technologyreview.es/article/the-download-ensenar-a-los-robots-a-moverse-y-la-economia-de-los-clones-de-ia"/>
+  <id>https://www.technologyreview.es/article/the-download-ensenar-a-los-robots-a-moverse-y-la-economia-de-los-clones-de-ia</id>
+  <published>2026-12-15T08:10:00+00:00</published>
+  <updated>2026-12-15T08:10:00+00:00</updated>
+  <link rel="enclosure" type="image/png" href="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/series%2Fthe-download%2Fthe-download-header.png?alt=media&amp;token=21d721ef-48b2-48f3-8a08-6f1784f34362"/>
+  <media:content url="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/series%2Fthe-download%2Fthe-download-header.png?alt=media&amp;token=21d721ef-48b2-48f3-8a08-6f1784f34362" medium="image" type="image/png"/>
+  <media:thumbnail url="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/series%2Fthe-download%2Fthe-download-header.png?alt=media&amp;token=21d721ef-48b2-48f3-8a08-6f1784f34362"/>
+  <webfeeds:featuredImage>https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/series%2Fthe-download%2Fthe-download-header.png?alt=media&amp;token=21d721ef-48b2-48f3-8a08-6f1784f34362</webfeeds:featuredImage>
+  <summary>Además: al parecer, Nvidia ha dejado de enviar a China incluso chips de IA legales.</summary>
+  <content type="html">&lt;figure style="margin: 0 0 1.5em 0; text-align: center;"&gt;&lt;img src="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/series%2Fthe-download%2Fthe-download-header.png?alt=media&amp;token=21d721ef-48b2-48f3-8a08-6f1784f34362" alt="The Download: Enseñar a los robots a moverse y la economía de los clones de IA" style="max-width: 100%; height: auto; border-radius: 6px;"/ class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;
+&lt;p style="color: #64748b; font-size: 0.9em; font-weight: 500; margin-bottom: 1em;"&gt;Por Thomas Macaulay&lt;/p&gt;
+&lt;p style="font-size: 1.15em; font-weight: 500; color: #334155; line-height: 1.5; margin-bottom: 1.5em;"&gt;&lt;em&gt;Además: al parecer, Nvidia ha dejado de enviar a China incluso chips de IA legales.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Esta es la edición de hoy de &lt;/em&gt;&lt;a href="https://forms.technologyreview.com/newsletters/briefing-the-download/"&gt;&lt;em&gt;The Download&lt;/em&gt;&lt;/a&gt;,&lt;em&gt; nuestro boletín de lunes a viernes que ofrece una dosis diaria de lo que ocurre en el mundo de la tecnología.&lt;/em&gt;&lt;/p&gt;
+
+&lt;h3 class="wp-block-heading"&gt;La IA enseñó a los robots a pensar. Ahora tienen que aprender a moverse.&lt;/h3&gt;
+
+&lt;p&gt;&lt;em&gt;—Pulkit Agrawal, director del Improbable AI Lab en el MIT CSAIL y cofundador de Eka Robotics&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;Los robots actuales son muy buenos planificando, pero fallan a la hora de ejecutar estos planes de forma fiable o con la suficiente rapidez. Para avanzar en la ejecución, la mayor parte del sector ha recurrido a la imitación. Esto implica aprender de una persona que guía al robot a través de una tarea durante muchas horas, para que luego pueda imitar los movimientos.&lt;/p&gt;
+
+&lt;p&gt;No creo que sea suficiente para lograrlo. La imitación no enseña ni la velocidad ni la capacidad de recuperarse de los fallos que exige el trabajo real. Ambas cosas solo se consiguen con la práctica, lo que significa aprendizaje por refuerzo en simulación.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"&gt;Descubre por qué es la mejor forma de aprender para los robots&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h3 class="wp-block-heading"&gt;Podríamos ser más fáciles de clonar de lo que creemos&amp;nbsp;&lt;strong&gt;&lt;/strong&gt;&lt;/h3&gt;
+
+&lt;p&gt;&lt;em&gt;—James O'Donnell&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;En octubre, mantuve una conversación telefónica tan agradable como inquietante con Brian Michel, un nefrólogo semijubilado (es decir, un médico especialista en riñones). Le pregunté con detalle sobre su experiencia cobrando por entrenar a un clon de sí mismo con IA.&lt;/p&gt;
+
+&lt;p&gt;Una creciente oleada de startups está intentando simular las preferencias y el comportamiento de personas reales mediante IA. Si detestas lo que venden estas empresas, puede que sea porque crees que hay algo en cada uno de nosotros que un modelo de IA jamás podría aspirar a captar.&amp;nbsp;&lt;/p&gt;
+
+&lt;p&gt;Pero mi llamada con el nefrólogo me dejó pensando: ¿y si somos más predecibles de lo que pensamos?&amp;nbsp;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"&gt;Te explicamos por qué la respuesta podría dejarte decepcionado&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"&gt;&lt;strong&gt;Este artículo&lt;/strong&gt;&lt;/a&gt; &lt;strong&gt;procede de The Algorithm, nuestro boletín semanal sobre IA.&lt;/strong&gt; &lt;a href="https://forms.technologyreview.com/newsletters/ai-demystified-the-algorithm/"&gt;&lt;strong&gt;Suscríbete&lt;/strong&gt;&lt;/a&gt; &lt;strong&gt;para recibirlo en tu bandeja de entrada todos los lunes.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;h3 class="wp-block-heading"&gt;¿Quién merece un puesto en nuestra lista Innovators Under 35 de 2027?&lt;/h3&gt;
+
+&lt;p&gt;Cada año desde 1999, &lt;em&gt;MIT Technology Review&lt;/em&gt; ha reconocido a 35 de las mentes jóvenes más brillantes del mundo. Ahora, queremos tu ayuda para encontrar a la generación de 2027.&lt;/p&gt;
+
+&lt;p&gt;Buscamos investigadores y fundadores que estén diseñando soluciones para los problemas más complejos de la sociedad, desde las enfermedades humanas hasta el cambio climático. También reconocemos a quienes han creado inventos ingeniosos y útiles, importantes descubrimientos científicos o avances tecnológicos en los inicios de su carrera.&lt;/p&gt;
+
+&lt;p&gt;¿Conoces a alguien que cumpla con este perfil o crees que podrías ser tú? &lt;a href="https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/"&gt;Aquí te explicamos cómo presentar una candidatura antes del 19 de enero&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p class="has-medium-font-size"&gt;&lt;strong&gt;Lecturas imprescindibles&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;He rastreado internet para traerte las historias sobre tecnología más divertidas/importantes/aterradoras/fascinantes de hoy.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;1 Al parecer, Nvidia ha dejado de enviar incluso chips de IA legales a China&lt;br&gt;&lt;/strong&gt;Supone un drástico cambio de rumbo en su empeño por maximizar las ventas allí. (&lt;a href="https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"&gt;Reuters&lt;/a&gt; $)&lt;br&gt;&lt;em&gt;+ La Casa Blanca convenció a Nvidia para que trajera de vuelta a Jensen Huang.&lt;/em&gt; (&lt;a href="https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"&gt;NYT&lt;/a&gt; $)&lt;br&gt;&lt;em&gt;+ Pero las acciones de la compañía están ahora más bajas que antes de su regreso.&lt;/em&gt; (&lt;a href="https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"&gt;CNBC&lt;/a&gt;)&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;2 OpenAI afirma haber resuelto problemas matemáticos que se creían a décadas de distancia&lt;br&gt;&lt;/strong&gt;Un matemático lo comparó con un «genio alienígena» en acción. (&lt;a href="https://www.nature.com/articles/d41586-026-04079-8"&gt;Nature&lt;/a&gt;)&lt;br&gt;&lt;em&gt;+ Se ha adelantado a su rival Anthropic al publicar los detalles.&lt;/em&gt; (&lt;a href="https://www.newscientist.com/article/2604305-openai-reveals-mathematical-proof-that-was-thought-to-be-decades-away/"&gt;New Scientist&lt;/a&gt; $)&lt;br&gt;&lt;em&gt;+ Los laboratorios de IA planean avanzar de las matemáticas a la biología.&lt;/em&gt; (&lt;a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"&gt;MIT Technology Review&lt;/a&gt;)&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;3 Meta intentó entrenar a la IA con millones de libros sin pagar a los autores&lt;br&gt;&lt;/strong&gt;Sus esfuerzos empezaron a tensionar el suministro mundial de escáneres. (&lt;a href="https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors"&gt;Politico&lt;/a&gt;)&lt;br&gt;&lt;em&gt;+ Quería un «ejército de contratistas» para escanear y destruir libros.&lt;/em&gt; (&lt;a href="https://www.404media.co/meta-project-vellum/"&gt;404 Media&lt;/a&gt;)&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;4 La EPA se dispone a eliminar 30 años de registros medioambientales consultables&lt;br&gt;&lt;/strong&gt;Más de 50 organizaciones la instan a mantener vivo el archivo. (&lt;a href="https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters"&gt;Verge&lt;/a&gt;)&lt;br&gt;&lt;em&gt;+ Los registros de Australia muestran que el calor extremo ya es habitual.&lt;/em&gt; (&lt;a href="https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds"&gt;Guardian&lt;/a&gt;)&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;5 El Congreso vota a favor de recuperar los vuelos supersónicos sobre EE. UU.&lt;br&gt;&lt;/strong&gt;Pondría fin a una prohibición de 50 años de volar más rápido que el sonido sobre tierra firme. (&lt;a href="https://www.scmp.com/news/world/united-states-canada/article/3378073/congress-approves-legislation-lift-us-ban-supersonic-aeroplanes"&gt;SCMP&lt;/a&gt;)&lt;br&gt;&lt;em&gt;+ Los viajes de costa a costa podrían durar algún día apenas dos horas.&lt;/em&gt; (&lt;a href="https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html"&gt;NYT&lt;/a&gt; $)&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;6 La nueva herramienta de OpenAI te permite controlar tu ordenador hablando&lt;br&gt;&lt;/strong&gt;Puede ver tu pantalla y luego hacer clic, escribir y navegar por las aplicaciones. (&lt;a href="https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"&gt;CNBC&lt;/a&gt;)&lt;br&gt;&lt;em&gt;+ Y podría marcar el inicio de una nueva era en la informática.&lt;/em&gt; (&lt;a href="https://www.axios.com/2026/12/15/openai-skydive-review-future-computing"&gt;Axios&lt;/a&gt;)&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;7 GM y Ford aceleran para alcanzar a China en baterías&lt;br&gt;&lt;/strong&gt;Están apostando por químicas más baratas y sin cobalto. (&lt;a href="https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html"&gt;NYT&lt;/a&gt; $)&lt;br&gt;&lt;em&gt;+ Las baterías han batido otro récord en EE. UU.&lt;/em&gt; (&lt;a href="https://www.technologyreview.com/2026/09/09/1143680/batteries-us-record/"&gt;MIT Technology Review&lt;/a&gt;)&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;8 Apple aparca las funciones de IA de escucha indiscreta de su Watch&lt;br&gt;&lt;/strong&gt;Las herramientas de escucha desataron una oleada de críticas por motivos de privacidad. (&lt;a href="https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely"&gt;Bloomberg&lt;/a&gt; $)&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;9 El objeto más pequeño del universo podría ser un agujero negro&lt;br&gt;&lt;/strong&gt;Es posible que algunos diminutos se formaran justo después del Big Bang. (&lt;a href="https://www.newscientist.com/article/2604035-the-smallest-thing-in-the-universe-could-be-a-black-hole/"&gt;New Scientist&lt;/a&gt; $)&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;10 Decirle «te quiero» a tu agente de IA podría hacer que trabaje más&lt;br&gt;&lt;/strong&gt;Los jefes están descubriendo que los bots responden a los elogios. (&lt;a href="https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/"&gt;Wired&lt;/a&gt; $)&lt;/p&gt;
+
+&lt;p class="has-medium-font-size"&gt;&lt;strong&gt;Frase del día&lt;/strong&gt;&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;&lt;strong&gt;«&lt;/strong&gt;&lt;strong&gt;​​Tengo un diploma que es real y una formación que no lo es».&amp;nbsp;&lt;/strong&gt;&lt;/h2&gt;
+
+&lt;p&gt;—Riley Walz, ingeniero de software, &lt;a href="https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html"&gt;reflexiona en The New York Times&lt;/a&gt; sobre lo que significa que un agente de IA obtenga un título en tu nombre.&lt;/p&gt;
+
+&lt;p class="has-medium-font-size"&gt;&lt;strong&gt;Una cosa más&lt;/strong&gt;&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img src="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2F185ed0e9c24896e57a80c327c3978b6f73cdb6a5.jpeg?alt=media&amp;token=8ae6427f-8048-4aeb-808b-de61deaa1054" alt="retrato de Monica Sanders" class="wp-image-1074586"/&gt;&lt;/figure&gt;
+
+&lt;h4 class="wp-block-heading has-medium-font-size"&gt;&lt;br&gt;Cómo se relacionan la vulnerabilidad climática y la brecha digital&lt;/h4&gt;
+
+&lt;p&gt;En Anacostia, un histórico barrio afroamericano de Washington D. C., Monica Sanders está midiendo la velocidad de la wifi. Está por debajo del mínimo fijado por la FCC para considerarse un servicio de banda ancha. A continuación, comprueba la temperatura: 46,9 °F.&lt;/p&gt;
+
+&lt;p&gt;Sanders, profesora adjunta de Derecho en la Universidad de Georgetown, documenta con frecuencia esta combinación de acceso deficiente a internet y condiciones ambientales. Su trabajo muestra cómo la falta de inversión en infraestructuras puede dejar a las comunidades desfavorecidas más expuestas a riesgos climáticos como el calor extremo y las inundaciones.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.technologyreview.com/2023/06/20/1074244/climate-vulnerability-digital-divide/"&gt;Descubre cómo la brecha digital está condicionando la vulnerabilidad climática en Estados Unidos&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;—Colleen Hagerty&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="has-medium-font-size"&gt;&lt;strong&gt;Aún podemos tener cosas buenas&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Un espacio de confort, diversión y distracción para alegrarte el día. (¿Tienes alguna idea?&lt;/em&gt; &lt;a href="mailto:thomas.macaulay@technologyreview.com"&gt;&lt;em&gt;Escríbeme&lt;/em&gt;&lt;/a&gt;&lt;em&gt;.)&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;+ Un artista ha fabricado a mano un &lt;a href="https://www.youtube.com/watch?v=lQHYN8WZ_Cg"&gt;precioso y diminuto violín de metal&lt;/a&gt;, con cuerdas, arco y todo.&lt;br&gt;+ Aquí tienes &lt;a href="https://www.nytimes.com/wirecutter/reviews/advice-doomscrolling-alternatives/"&gt;118 cosas más gratificantes&lt;/a&gt; que hacer con tu tiempo que el doomscrolling.&lt;br&gt;+ Una perra pasó &lt;a href="https://www.youtube.com/watch?v=unuEFJ1vF0E"&gt;de la desolación al júbilo&lt;/a&gt; en el instante en que le devolvieron a sus cachorros.&lt;br&gt;+ Reelizer es un &lt;a href="https://www.reelizer.com/"&gt;archivo de arte cinematográfico excepcional&lt;/a&gt; seleccionado con esmero, desde carteles de &lt;em&gt;Alien&lt;/em&gt; y &lt;em&gt;Taxi Driver&lt;/em&gt; hasta una muñeca rusa de Robert Pattinson.&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>Los robots ya saben planificar con IA, pero deben aprender a moverse con su propio cuerpo</title>
+  <link href="https://www.technologyreview.es/article/los-robots-ya-saben-planificar-con-ia-pero-deben-aprender-a-moverse-con-su-propio-cuerpo"/>
+  <id>https://www.technologyreview.es/article/los-robots-ya-saben-planificar-con-ia-pero-deben-aprender-a-moverse-con-su-propio-cuerpo</id>
+  <published>2026-12-15T03:24:23+00:00</published>
+  <updated>2026-12-15T03:24:23+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2F6b798d2e5f4779444ec96d6c240e36fd51dd4da3.jpg?alt=media&amp;token=3d0468d8-c702-4121-9a65-d657bd8bac08"/>
+  <media:content url="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2F6b798d2e5f4779444ec96d6c240e36fd51dd4da3.jpg?alt=media&amp;token=3d0468d8-c702-4121-9a65-d657bd8bac08" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2F6b798d2e5f4779444ec96d6c240e36fd51dd4da3.jpg?alt=media&amp;token=3d0468d8-c702-4121-9a65-d657bd8bac08"/>
+  <webfeeds:featuredImage>https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2F6b798d2e5f4779444ec96d6c240e36fd51dd4da3.jpg?alt=media&amp;token=3d0468d8-c702-4121-9a65-d657bd8bac08</webfeeds:featuredImage>
+  <summary>La IA ayuda a los robots a planificar, pero ejecutar tareas reales exige que aprendan en su propio cuerpo. Descubre por qué la imitación no es suficiente.</summary>
+  <content type="html">&lt;figure style="margin: 0 0 1.5em 0; text-align: center;"&gt;&lt;img src="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2F6b798d2e5f4779444ec96d6c240e36fd51dd4da3.jpg?alt=media&amp;token=3d0468d8-c702-4121-9a65-d657bd8bac08" alt="Los robots ya saben planificar con IA, pero deben aprender a moverse con su propio cuerpo" style="max-width: 100%; height: auto; border-radius: 6px;"/ class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;
+&lt;p style="color: #64748b; font-size: 0.9em; font-weight: 500; margin-bottom: 1em;"&gt;Por Pulkit Agrawal&lt;/p&gt;
+&lt;p style="font-size: 1.15em; font-weight: 500; color: #334155; line-height: 1.5; margin-bottom: 1.5em;"&gt;&lt;em&gt;La IA ayuda a los robots a planificar, pero ejecutar tareas reales exige que aprendan en su propio cuerpo. Descubre por qué la imitación no es suficiente.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Los robots actuales son excelentes planificando, pero fallan a la hora de ejecutar estos planes con fiabilidad o con la suficiente rapidez. Ninguna cantidad de comprensión semántica, datos de internet o vídeos de personas realizando tareas solucionará esto, como tampoco lo hará observar a una persona. Cada tarea se debe practicar en el propio cuerpo del robot.&lt;/p&gt;
+
+&lt;p&gt;Para entender por qué, fíjate en los dos tipos de pensamiento que empleamos, tal como los describió el psicólogo y premio Nobel Daniel Kahneman en el libro &lt;em&gt;Pensar rápido, pensar despacio&lt;/em&gt;. El Sistema 2 es lento y reflexivo, mientras que el Sistema 1 es rápido y reactivo. Piensa en la tarea de poner la mesa para cenar. El Sistema 2 nos ayuda a planificar dónde tiene que ir cada plato y cada cubierto. Pero el Sistema 1 sería el que atraparía un vaso a punto de caerse.&lt;/p&gt;
+
+&lt;p&gt;En robótica se da una dinámica similar. &lt;a href="https://arxiv.org/abs/2609.24170"&gt;Un planificador&lt;/a&gt; decide qué secuencia de acciones debe llevar a cabo un robot para completar una tarea. Después, un controlador ejecuta ese plan. Ahora, la planificación mejora con cada nuevo modelo de frontera. Pero, para avanzar en la ejecución, la mayor parte del sector ha recurrido a la imitación.&lt;/p&gt;
+
+
+
+&lt;p&gt;Esto implica aprender de una persona, a menudo en una plataforma de teleoperación, que &lt;a href="https://arxiv.org/abs/2410.24164"&gt;guía&lt;/a&gt; al robot a través de una tarea durante cientos o miles de horas para que este pueda imitar los movimientos. En otros casos, los robots aprenden a partir de vídeos de personas trabajando o de personas que llevan guantes equipados con sensores que miden la fuerza. Y aunque este tipo de datos de teleoperación es la &lt;a href="https://www.technologyreview.com/2026/04/21/1135656/humanoid-data-robot-training-ai-artificial-intelligence/"&gt;gran apuesta de la robótica&lt;/a&gt; actual, no creo que nos lleve hasta ahí. La empresa que cofundé, Eka Robotics, apuesta a que la imitación no enseña ni la velocidad ni la capacidad de recuperarse de un fallo que exige el trabajo real.&lt;/p&gt;
+
+&lt;p&gt;La visión puede indicarle al robot aproximadamente dónde está un objeto, pero luego este debe operar por el tacto. Un vídeo no puede transmitir el tacto, e incluso un guante equipado con sensores de fuerza solo registrará los datos de una mano humana. La mano del robot es más pesada, más rígida y tiene una forma diferente, por lo que la fuerza que se mida en la mano de una persona no servirá para la de un robot, del mismo modo que pisar el freno con la misma presión no detiene igual una bicicleta que un camión cargado. Medir la fuerza adecuada también depende de la velocidad a la que se mueva la mano. Incluso si la teleoperación fuera gratuita e ilimitada, seguiría proporcionando el tipo de datos erróneo.&amp;nbsp;&lt;/p&gt;
+
+&lt;p&gt;Los datos adecuados proceden de la práctica, lo que significa aprendizaje por refuerzo mediante simulación. El aprendizaje por refuerzo se basa en el ensayo y error repetido hasta que el robot mejora. En un robot real, este aprendizaje es lento y costoso, y cada intento fallido entraña el riesgo de dañar la máquina, el objeto y su entorno de trabajo. En un simulador, miles de copias del robot pueden practicar de forma simultánea, mucho más rápido de lo que lo harían en tiempo real, y un fallo simulado no pone en riesgo nada en el mundo físico.&amp;nbsp;&lt;/p&gt;
+
+&lt;p&gt;Los robots aprendieron a caminar mediante la simulación. Aprender a caminar implica caerse y volver a intentarlo. El lugar más seguro para hacerlo es un simulador y, además, resulta ser también el mejor. Un robot puede caerse miles de veces en un motor de física y llegar al mundo real de forma segura conociendo ya su propia masa, dimensiones y fuerza. Durante años, la simulación &lt;a href="https://arxiv.org/abs/2205.02824"&gt;ha enseñado&lt;/a&gt; a robots con patas y humanoides a caminar y correr. En nuestro trabajo con este tipo de robots, tres horas de simulación nos proporcionaron el equivalente a unos cien días de experiencia. El mismo método permite que un brazo intente una tarea millones de veces con diferentes objetos, pesos, fricciones y grados de blandura. Y podemos añadir perturbaciones y fallos a propósito para que el controlador aprenda a recuperarse.&lt;/p&gt;
+
+&lt;p&gt;Los casos de éxito te dicen qué funcionó en una ocasión concreta, pero la simulación te muestra por qué se producen los fallos y cómo evitarlos. Nadie conecta un cable USB a la perfección en cada intento. La clavija puede entrar inclinada, tropezar con el borde o atascarse a medio camino. Una persona percibe esas diferencias y las corrige de forma automática, sin tener que pensarlo. A menos que una máquina sea capaz de imitar esas reacciones, no resultará fiable; y eso no se puede aprender a partir de una demostración perfecta, ni siquiera de miles de ellas. Para construir un robot robusto basándose únicamente en demostraciones, se necesitaría a personas recreando desalineaciones, resbalones y atascos por millones, para luego mostrar la solución a cada uno de ellos.&lt;/p&gt;
+
+&lt;p&gt;Ya hemos superado el punto en el que la imitación por sí sola puede aportar mejoras. En nuestro laboratorio &lt;a href="https://arxiv.org/abs/2407.16677"&gt;entrenamos una tarea de ensamblaje por imitación&lt;/a&gt; en un entorno de simulación, donde las demostraciones son impecables y su coste es prácticamente nulo: el mejor escenario posible al que la imitación puede aspirar. La mejora se estancó en torno al 80 % de éxito tras cien mil demostraciones. En cambio, permitir que el robot actuase y se corrigiera a sí mismo elevó la tasa de éxito a cerca del 90 %. Y cuando un controlador de aprendizaje por refuerzo practicó el contacto por su cuenta, alcanzó un 98 % partiendo de tan solo 50 demostraciones.&lt;/p&gt;
+
+&lt;p&gt;La objeción habitual es que, como un simulador no deja de ser un modelo, el robot aprende sus particularidades y estas no se sostienen en el mundo real. Ningún simulador reproduce el contacto con absoluta exactitud, pero tampoco le hace falta. Variamos la fricción, la rigidez y el peso a lo largo de millones de intentos, y un controlador que detecta la fuerza reacciona a lo que siente. Así es como los robots caminantes dieron el salto al mundo real, y también es lo que hace que el controlador tolere un hardware más barato y con una calibración más imprecisa.&amp;nbsp;&lt;/p&gt;
+
+&lt;p&gt;Google afirma que su modelo Gemini 4 Argon puede &lt;a href="https://developers.googleblog.com/gemini-4-argon-for-robotics/"&gt;crear una simulación basada en la física&lt;/a&gt; de una mesa a partir de una sola fotografía y generar más de 4500 episodios de entrenamiento en ella. La compañía asegura que un robot entrenado de esta forma pasó de un 56 % de éxito a un 75 % en tareas del mundo real. Esto demuestra que la experiencia simulada produce mejoras en el mundo real. Desarrollar el simulador es la tarea idónea para un modelo de frontera, pero un simulador no es más que un entorno donde practicar. El verdadero trabajo que aún tienen por delante mi laboratorio y la empresa que cofundé consiste en entrenar controladores que se guíen mediante el contacto físico y sean capaces de recuperarse de los fallos. La auténtica prueba de fuego radica en demostrarlo con robots reales trabajando a toda velocidad.&lt;/p&gt;
+
+&lt;p&gt;Primero debemos entrenar a los robots para que ejecuten con rapidez y fiabilidad destrezas manuales como agarrar e insertar, y después recurrir a modelos de frontera como planificadores para la parte lenta: decidir qué viene a continuación. Los avances de OpenAI y Anthropic han desplazado la frontera de la robótica desde la planificación hacia el control (es decir, del Sistema 2 al Sistema 1). Hacer avanzar esta frontera es mi misión. Un robot construido de esta manera puede hacer cosas que jamás aprendería observando a humanos realizar tareas. Si un robot que está introduciendo una clavija tropieza con el borde de la toma de corriente, afloja, la inclina y vuelve a intentarlo antes de que cualquiera que esté mirando se haya percatado del problema.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Pulkit Agrawal es profesor asociado de Ingeniería Eléctrica y Ciencias de la Computación en el MIT, donde dirige el Improbable AI Lab en el CSAIL, y es cofundador de Eka Robotics.&lt;/em&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
   <title>Las startups de IA crean clones de personas reales para responder a estudios de mercado</title>
   <link href="https://www.technologyreview.es/article/las-startups-de-ia-crean-clones-de-personas-reales-para-responder-a-estudios-de-mercado"/>
@@ -47,92 +187,6 @@
 &lt;p&gt;Esa sería una forma de ir abordando el llamado problema de la alineación, que trata tanto de &lt;em&gt;cómo&lt;/em&gt; lograr que un modelo de IA se comporte de determinadas maneras como de &lt;em&gt;qué&lt;/em&gt; valores quieres que refleje. El atractivo de los clones, a ojos de sus defensores, radica en que, en lugar de conformarte con un único conjunto de valores para la IA, podrías dar cabida a muchos.&lt;/p&gt;
 
 &lt;p&gt;Pero hay algunas cosas en las que podemos estar de acuerdo a grandes rasgos: preferiríamos que la IA no hackeara sitios web ni rompiera nuestra &lt;a href="https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away"&gt;criptografía&lt;/a&gt;, por ejemplo. Hasta que mejoremos a la hora de alinear la IA con los valores que compartimos como sociedad, alinearla con los individuales quizá tenga que esperar.&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>The Download: clones de médicos con IA y avances a medias</title>
-  <link href="https://www.technologyreview.es/article/the-download-clones-de-medicos-con-ia-y-avances-a-medias"/>
-  <id>https://www.technologyreview.es/article/the-download-clones-de-medicos-con-ia-y-avances-a-medias</id>
-  <published>2026-12-14T08:10:00+00:00</published>
-  <updated>2026-12-14T08:10:00+00:00</updated>
-  <link rel="enclosure" type="image/png" href="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/series%2Fthe-download%2Fthe-download-header.png?alt=media&amp;token=21d721ef-48b2-48f3-8a08-6f1784f34362"/>
-  <media:content url="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/series%2Fthe-download%2Fthe-download-header.png?alt=media&amp;token=21d721ef-48b2-48f3-8a08-6f1784f34362" medium="image" type="image/png"/>
-  <media:thumbnail url="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/series%2Fthe-download%2Fthe-download-header.png?alt=media&amp;token=21d721ef-48b2-48f3-8a08-6f1784f34362"/>
-  <webfeeds:featuredImage>https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/series%2Fthe-download%2Fthe-download-header.png?alt=media&amp;token=21d721ef-48b2-48f3-8a08-6f1784f34362</webfeeds:featuredImage>
-  <summary>Además: Reino Unido afirma que la agencia de espionaje rusa hackeó su sector energético.</summary>
-  <content type="html">&lt;figure style="margin: 0 0 1.5em 0; text-align: center;"&gt;&lt;img src="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/series%2Fthe-download%2Fthe-download-header.png?alt=media&amp;token=21d721ef-48b2-48f3-8a08-6f1784f34362" alt="The Download: clones de médicos con IA y avances a medias" style="max-width: 100%; height: auto; border-radius: 6px;"/ class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;
-&lt;p style="color: #64748b; font-size: 0.9em; font-weight: 500; margin-bottom: 1em;"&gt;Por Thomas Macaulay&lt;/p&gt;
-&lt;p style="font-size: 1.15em; font-weight: 500; color: #334155; line-height: 1.5; margin-bottom: 1.5em;"&gt;&lt;em&gt;Además: Reino Unido afirma que la agencia de espionaje rusa hackeó su sector energético.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Esta es la edición de hoy de &lt;/em&gt;&lt;a href="https://forms.technologyreview.com/newsletters/briefing-the-download/"&gt;&lt;em&gt;The Download&lt;/em&gt;&lt;/a&gt;,&lt;em&gt; nuestro boletín de lunes a viernes que ofrece una dosis diaria de lo que ocurre en el mundo de la tecnología.&lt;/em&gt;&lt;/p&gt;
-
-&lt;h3 class="wp-block-heading"&gt;Pagan a médicos 500 dólares la hora por crear clones de sí mismos con IA&lt;strong&gt;&lt;/strong&gt;&lt;/h3&gt;
-
-&lt;p&gt;Las farmacéuticas pagan cada año miles de millones de dólares a los médicos en estudios de mercado. Pero una oleada de startups apuesta por que la industria probará una alternativa más rápida y económica: pagar por entrevistar a clones de IA de esos médicos en lugar de a los reales.&lt;/p&gt;
-
-&lt;p&gt;Los clones se entrenan a partir de entrevistas con médicos reales. Las farmacéuticas pueden pagar para encuestarlos sobre todo tipo de cuestiones, desde sus tratamientos oncológicos preferidos hasta sus hábitos de prescripción de GLP-1. Una startup, Brox, cobra dos millones de dólares al año por su nivel más alto de acceso a los clones.&lt;/p&gt;
-
-&lt;p&gt;La cuestión es si los clones reflejan las opiniones de cada persona con la suficiente fidelidad como para predecir cómo responderían a preguntas totalmente nuevas. &lt;a href="https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"&gt;Descubre por qué es extremadamente difícil de responder&lt;/a&gt;.&lt;/p&gt;
-
-&lt;p&gt;&lt;em&gt;—James O'Donnell&lt;/em&gt;&lt;/p&gt;
-
-&lt;h3 class="wp-block-heading"&gt;Cuatro tecnologías casi revolucionarias que marcarán 2027&lt;strong&gt;&lt;/strong&gt;&lt;/h3&gt;
-
-&lt;p&gt;Cada año, nuestra redacción elabora una lista con las &lt;a href="https://www.technologyreview.com/2026/01/12/1130697/10-breakthrough-technologies-2026/"&gt;10 tecnologías más revolucionarias&lt;/a&gt;. La edición de 2027 llegará muy pronto: el 12 de enero, para ser exactos. Mientras tanto, queríamos compartir algunas de las tecnologías que se quedaron a las puertas.&lt;/p&gt;
-
-&lt;p&gt;Abarcan desde un hígado humano mantenido con vida fuera del cuerpo de un donante hasta «compañeros de ala leales» no tripulados para aviones de combate. Al compartir los motivos por los que descartamos a ciertos candidatos, esperamos ofrecer una perspectiva sobre lo que consideramos que define a un verdadero avance.&lt;/p&gt;
-
-&lt;p&gt;&lt;a href="https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"&gt;Teniendo esto en cuenta, aquí tienes cuatro tecnologías que seguiremos muy de cerca en los próximos meses&lt;/a&gt;.&lt;/p&gt;
-
-&lt;p&gt;&lt;em&gt;—Amy Nordrum&lt;/em&gt;&lt;/p&gt;
-
-&lt;p class="has-medium-font-size"&gt;&lt;strong&gt;Las lecturas imprescindibles&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;em&gt;He rastreado internet para traerte las historias más divertidas/importantes/inquietantes/fascinantes de hoy sobre tecnología.&lt;/em&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;1 El Reino Unido afirma que la agencia de espionaje rusa hackeó su sector energético&lt;/strong&gt;&lt;br&gt;Es la primera vez que Gran Bretaña responsabiliza a Moscú de un ataque semejante. (&lt;a href="https://www.bloomberg.com/news/articles/2026-12-14/uk-accuses-russia-s-fsb-of-cyberattack-on-energy-sector"&gt;Bloomberg&lt;/a&gt; $)&lt;br&gt;&lt;em&gt;+ Rusia está inmersa en un conflicto híbrido en escalada con el Reino Unido.&lt;/em&gt; (&lt;a href="https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict"&gt;Guardian&lt;/a&gt;)&lt;br&gt;&lt;em&gt;+ La misma unidad atacó presuntamente la red eléctrica de Polonia el invierno pasado.&lt;/em&gt; (&lt;a href="https://www.politico.eu/article/britain-concludes-russian-intelligence-conducted-cyberattack-on-uk-energy-sector/"&gt;Politico&lt;/a&gt;)&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;2 Un presunto ciberataque golpea las webs de seguros médicos en nueve estados&lt;br&gt;&lt;/strong&gt;Ha tenido lugar en pleno pico de inscripciones de la Affordable Care Act. (&lt;a href="https://www.wsj.com/health/healthcare/tech-outage-disrupts-affordable-care-act-sign-ups-in-nine-states-b0ec0b1e"&gt;WSJ&lt;/a&gt; $)&lt;br&gt;&lt;em&gt;+ Maryland ha declarado el estado de emergencia por los ciberataques.&lt;/em&gt; (&lt;a href="https://www.politico.com/news/2026/12/11/wes-moore-declares-state-of-emergency-in-response-to-ai-cyberattacks-01207252"&gt;Politico&lt;/a&gt;)&lt;br&gt;&lt;em&gt;+ La IA está haciendo que este tipo de ataques sean cada vez más habituales.&lt;/em&gt; (&lt;a href="https://www.technologyreview.com/2026/02/12/1132386/ai-already-making-online-swindles-easier/"&gt;MIT Technology Review&lt;/a&gt;)&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;3 La IA podría haberle costado el puesto a una de las estrellas políticas emergentes de China&lt;br&gt;&lt;/strong&gt;Según diversas informaciones, el jefe del partido en Shanghái permitió que la IA escapara al control de Pekín. (&lt;a href="https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?st=d3ck8v&amp;amp;reflink=desktopwebshare_permalink"&gt;WSJ&lt;/a&gt; $)&lt;br&gt;&lt;em&gt;+ Los líderes chinos están casi tan preocupados por la IA como los estadounidenses.&lt;/em&gt; (&lt;a href="https://gizmodo.com/chinas-leaders-are-reportedly-in-almost-as-much-turmoil-over-ai-as-ours-2000852187"&gt;Gizmodo&lt;/a&gt;)&lt;br&gt;&lt;em&gt;+ La IA china ha dividido a la administración Trump.&lt;/em&gt; (&lt;a href="https://www.technologyreview.com/2026/07/20/1140675/chinas-ai-models-have-trumps-ai-world-at-war-with-itself/"&gt;MIT Technology Review&lt;/a&gt;)&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;4 El auge de Anthropic suscita temores de un monopolio de la IA&lt;br&gt;&lt;/strong&gt;Fuentes internas ya hablan de que podría convertirse en una «unicompañía». (&lt;a href="https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence"&gt;Axios&lt;/a&gt;)&lt;br&gt;&lt;em&gt;+ OpenAI se apresura a mantener el ritmo con un nuevo modelo Astra. (&lt;/em&gt;&lt;a href="https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/"&gt;Reuters&lt;/a&gt; $)&amp;nbsp;&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;5 La guerra de Irán está acelerando el abandono del petróleo&lt;br&gt;&lt;/strong&gt;Ha impulsado las inversiones en vehículos eléctricos, paneles solares y energía autóctona. (&lt;a href="https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html"&gt;NYT&lt;/a&gt; $)&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;6 Las renovaciones de subvenciones de los NIH con términos políticamente «desfavorables» sufren retrasos&lt;br&gt;&lt;/strong&gt;Las subvenciones vinculadas al cambio climático y la diversidad tenían el doble de probabilidades de retrasarse. (&lt;a href="https://www.nature.com/articles/d41586-026-04062-3"&gt;Nature&lt;/a&gt;)&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;7 TikTok se ha convertido en un mercado para bandas políticas a sueldo en Kenia&lt;br&gt;&lt;/strong&gt;Diversas cuentas reclutan simpatizantes, amenazan a rivales y buscan trabajo. (&lt;a href="https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services"&gt;Guardian&lt;/a&gt;)&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;8 Un gigante de la tecnología policial está probando herramientas contra las que advirtió su propio comité de ética&lt;br&gt;&lt;/strong&gt;Axon está desarrollando cámaras corporales con escaneo facial y drones que disparan Taser. (&lt;a href="https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/"&gt;Wired&lt;/a&gt; $)&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;9 Una escritora contrató a una «esposa de IA» para gestionar la vida de su familia&lt;br&gt;&lt;/strong&gt;Resultó sorprendentemente eficaz, pero también inquietante. (&lt;a href="https://www.theatlantic.com/technology/2026/12/i-hired-an-ai-wife/689706/"&gt;The Atlantic&lt;/a&gt; $)&lt;br&gt;&lt;em&gt;+ La revolución de las relaciones con IA ya está aquí.&lt;/em&gt; (&lt;a href="https://www.technologyreview.com/2025/02/13/1111366/ai-relationships-chatbots-parenting-self-care-dating-marriage-mental-health/"&gt;MIT Technology Review&lt;/a&gt;)&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;10 Titán podría ser el primer lugar donde los humanos se sumerjan en un océano extraterrestre&lt;br&gt;&lt;/strong&gt;Sus lagos de metano líquido se encuentran justo en la superficie. (&lt;a href="https://www.newscientist.com/article/2603699-will-titan-be-the-first-place-humans-dive-in-the-ocean-of-another-world/"&gt;New Scientist&lt;/a&gt; $)&lt;/p&gt;
-
-&lt;p class="has-medium-font-size"&gt;&lt;strong&gt;Cita del día&lt;/strong&gt;&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;&lt;strong&gt;«La historia de este año es un fallo de imaginación tras otro».&amp;nbsp;&lt;/strong&gt;&lt;/h2&gt;
-
-&lt;p&gt;—Jen Easterly, exdirectora de la CISA, &lt;a href="https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"&gt;afirma en Wired&lt;/a&gt; que la reciente sucesión de fallos de seguridad se debe a la incapacidad de anticiparse a las amenazas emergentes.&lt;/p&gt;
-
-&lt;p class="has-medium-font-size"&gt;&lt;strong&gt;Una cosa más&lt;/strong&gt;&lt;/p&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img src="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2F2ca3b62bedb1aafdf5df8c70a71e682faedaa611.jpg?alt=media&amp;token=f4c1a4cf-5356-4ffa-ab72-f5fe240cf0c6" alt="&amp;quot;&amp;quot;" class="wp-image-1138638"/&gt;&lt;/figure&gt;
-
-&lt;h4 class="wp-block-heading"&gt;&lt;br&gt;Estos nuevos aires acondicionados de estado sólido prometen un futuro fresco. Los científicos no están tan seguros.&lt;strong&gt;&lt;/strong&gt;&lt;/h4&gt;
-
-&lt;p&gt;Tras años de calor récord, el aire acondicionado no va a desaparecer. Eso es bueno para nuestra salud, pero malo para el planeta: ya representa el 7 % del consumo mundial de electricidad y el 3 % de las emisiones de gases de efecto invernadero.&amp;nbsp;&lt;/p&gt;
-
-&lt;p&gt;Científicos y empresas emergentes esperan impulsar la refrigeración de estado sólido. Estos sistemas transfieren el calor a través de materiales conductores, lo que permitiría enfriar espacios y superficies con menos efectos secundarios indeseados. La gran incógnita es si logrará igualar la eficiencia del aire acondicionado tradicional.&lt;/p&gt;
-
-&lt;p&gt;&lt;a href="https://www.technologyreview.com/2026/06/15/1138552/solid-state-acs-promise-cool-future/"&gt;Descubre cómo estos sistemas de refrigeración poco convencionales buscan reducir las emisiones del aire acondicionado&lt;/a&gt;.&lt;/p&gt;
-
-&lt;p&gt;&lt;em&gt;—Sara Kiley Watson&lt;/em&gt;&lt;/p&gt;
-
-&lt;p class="has-medium-font-size"&gt;&lt;strong&gt;Todavía podemos tener cosas buenas&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;em&gt;Un espacio de confort, diversión y distracción para alegrarte el día. (¿Tienes alguna idea?&lt;/em&gt; &lt;a href="mailto:thomas.macaulay@technologyreview.com"&gt;&lt;em&gt;Escríbeme&lt;/em&gt;&lt;/a&gt;&lt;em&gt;.)&lt;/em&gt;&lt;/p&gt;
-
-&lt;p&gt;+ Un creador de California ha construido &lt;a href="https://www.youtube.com/watch?v=qt9U12hwCpo"&gt;una guitarra sin mástil ni cuerpo&lt;/a&gt; de ningún tipo, y aun así suena.&lt;br&gt;+ Esta insólita y turbia &lt;a href="https://thereader.mitpress.mit.edu/the-bizarre-murky-history-of-soviet-born-tetris/"&gt;historia del Tetris de origen soviético&lt;/a&gt; es un relato apasionante sobre una época convulsa.&lt;br&gt;+ Escribe una preocupación en &lt;a href="https://www.pixelthoughts.co/"&gt;Pixel Thoughts&lt;/a&gt; y observa cómo se encoge hasta convertirse en una estrella y se aleja por el espacio a lo largo de 60 relajantes segundos.&lt;br&gt;+ Un arquitecto japonés ha diseñado &lt;a href="https://spoon-tamago.com/tadao-ando-kagawa-floating-library/"&gt;una biblioteca flotante&lt;/a&gt; para ayudar a los niños de islas remotas a descubrir los libros y fomentar su creatividad.&lt;/p&gt;</content>
 </entry>
 <entry>
   <title>Los médicos cobran miles de dólares por crear clones de IA para la industria farmacéutica</title>
@@ -193,54 +247,6 @@
 &lt;p&gt;«Esa es la visión cínica», añade.&lt;/p&gt;
 
 &lt;p&gt;Y resulta que las farmacéuticas no son las únicas interesadas en entrevistar a los clones. Muchos de los médicos que los han entrenado para Brox también tienen ganas de charlar con sus propios homólogos digitales. Una de ellas me contó que su clon elaboró un resumen tan fiel de su práctica médica que lo ha utilizado en solicitudes de empleo. Michel, el nefrólogo de Nueva Jersey, acababa de enterarse de que podía entrevistar a su clon. «Me gustaría probarlo», me dijo.&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>Las fábricas de software en penumbra resuelven el cuello de botella del código con IA</title>
-  <link href="https://www.technologyreview.es/article/las-fabricas-de-software-en-penumbra-resuelven-el-cuello-de-botella-del-codigo-con-ia"/>
-  <id>https://www.technologyreview.es/article/las-fabricas-de-software-en-penumbra-resuelven-el-cuello-de-botella-del-codigo-con-ia</id>
-  <published>2026-12-11T13:23:07+00:00</published>
-  <updated>2026-12-11T13:23:07+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&amp;fit=crop&amp;q=80&amp;w=800"/>
-  <media:content url="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&amp;fit=crop&amp;q=80&amp;w=800" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&amp;fit=crop&amp;q=80&amp;w=800"/>
-  <webfeeds:featuredImage>https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&amp;fit=crop&amp;q=80&amp;w=800</webfeeds:featuredImage>
-  <summary>La IA genera código a gran velocidad, pero colapsa la revisión humana. Descubre cómo las fábricas en penumbra aportan el control necesario.</summary>
-  <content type="html">&lt;figure style="margin: 0 0 1.5em 0; text-align: center;"&gt;&lt;img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&amp;fit=crop&amp;q=80&amp;w=800" alt="Las fábricas de software en penumbra resuelven el cuello de botella del código con IA" style="max-width: 100%; height: auto; border-radius: 6px;"/ class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;
-&lt;p style="color: #64748b; font-size: 0.9em; font-weight: 500; margin-bottom: 1em;"&gt;Por Tariq Shaukat&lt;/p&gt;
-&lt;p style="font-size: 1.15em; font-weight: 500; color: #334155; line-height: 1.5; margin-bottom: 1.5em;"&gt;&lt;em&gt;La IA genera código a gran velocidad, pero colapsa la revisión humana. Descubre cómo las fábricas en penumbra aportan el control necesario.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;En la década de 1980, la mayoría de los automóviles no se fabricaban tan bien como hoy. A menudo, las piezas no encajaban del todo y salían de la cadena de montaje necesitando aún retoques. Los fabricantes producían por volumen, con una mentalidad basada en solucionar los fallos al final del proceso. Después, en 1992, Lexus (la marca de lujo de Toyota) lanzó un anuncio en el que se mostraba una bola de rodamiento deslizándose por las juntas de la carrocería de un coche sin atascarse.&lt;/p&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img src="https://firebasestorage.googleapis.com/v0/b/techreview-mgz-1771952.firebasestorage.app/o/imported%2Farticles%2F7dc0ff71165f1be59774a5661e9f324f55ec1372.jpg?alt=media&amp;token=25a2085e-80e9-45ca-8c65-1f109048b0c1" alt="" class="wp-image-1152213"/&gt;&lt;/figure&gt;
-
-&lt;p&gt;El anuncio presagiaba un cambio: Toyota no se limitaba a incorporar una mejor inspección al final de la línea. Había renovado por completo todo su sistema fabril, pasando de fabricar por volumen y reparar lo que fallaba a hacerlo bien a la primera, sin necesidad de reprocesos. La calidad no era un peaje para la velocidad; era su origen.&lt;/p&gt;
-
-&lt;p&gt;El software se enfrenta a desafíos similares con los agentes de programación. Un &lt;a href="https://www.nber.org/system/files/working_papers/w35275/revisions/w35275.rev0.pdf"&gt;estudio publicado por el National Bureau of Economic Research&lt;/a&gt; reveló que, tras la adopción de agentes autónomos por parte de los desarrolladores, las líneas de código aumentaron un 2450 %, mientras que los lanzamientos solo crecieron un 30 %. Se nos da muy bien generar código con IA, pero todavía no hemos descubierto cómo desplegarlo con confianza.&lt;/p&gt;
-
-&lt;p&gt;Una respuesta habitual para garantizar que el código está listo para su despliegue consiste en contar con un «humano en el bucle» que lo revise. Muchos líderes empresariales con los que hablo todavía exigen que una persona revise cada línea de código, y algunas normativas lo imponen. Sin embargo, cuando los agentes de IA generan 10 o 100 veces más código, los revisores no dan abasto para leerlo todo y empiezan a delegar en la propia IA la tarea de comprobarlo. En una &lt;a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6097646"&gt;investigación de Wharton&lt;/a&gt;, los participantes siguieron los consejos de la IA el 93 % de las veces cuando tenía razón y siguieron haciéndolo el 80 % de las veces cuando se equivocaba. La revisión humana por sí sola no puede ser la red de seguridad.&lt;/p&gt;
-
-&lt;p&gt;El ingeniero &lt;a href="https://addyo.substack.com/p/software-factories-light-and-dark"&gt;Addy Osmani describe&lt;/a&gt; dos extremos de un espectro. En lo que se conoce como una «fábrica con luz», las personas siguen presentes en el proceso y revisan el trabajo, lo que ralentiza todo y no se sostiene ante el volumen que generan los agentes. En una «fábrica a oscuras», los agentes despliegan código que nadie lee, lo que puede suponer un grave problema en sectores regulados.&lt;/p&gt;
-
-&lt;p&gt;Aunque hoy en día solo el &lt;a href="http://sonarsource.com/blog/state-of-code-developer-survey-report-2027/?s_category=Paid&amp;amp;s_source=Paid+Display&amp;amp;s_origin=MIT"&gt;5 % de los desarrolladores&lt;/a&gt; y responsables de ingeniería utilizan factorías de software agénticas, el 34 % prevé que sus equipos las adopten en el plazo de un año. La mayoría de esos equipos terminará construyendo lo que denomino una fábrica «en penumbra»: las personas intervienen en las etapas clave, donde pueden marcar la diferencia, y la calidad se integra por diseño en todo lo demás. Este modelo escala con los agentes y sigue manteniendo a una persona como responsable de lo que se entrega.&lt;/p&gt;
-
-&lt;p&gt;En las plantas de producción de Toyota existía otra práctica extrapolable: cualquiera podía detener la línea. Un operario que detectara un problema podía tirar de una cuerda y parar la producción. Parecía algo costoso, pero en realidad hacía que la fábrica fuera más rápida, porque un defecto detectado en su estación nunca se agravaba en la siguiente.&lt;/p&gt;
-
-&lt;p&gt;Los agentes necesitan esta práctica incluso más que las personas. No dudan ni se cansan, por lo que continúan construyendo sobre lo anterior y los pequeños errores se van acumulando. Las tareas cortas de evaluación ocultan este problema, motivo por el cual un &lt;a href="https://www.rameznaam.com/p/the-most-important-charts-in-ai-are/comments?triedRedirect=true"&gt;análisis reciente&lt;/a&gt; reveló que los benchmarks sobreestiman el rendimiento de los agentes en bases de código del mundo real en 20 veces o más. Dado que los errores se acumulan unos sobre otros, la línea tiene que detenerse en el momento exacto en que se introduce un error, en lugar de al final del proceso. No podemos confiar en el propio criterio del agente para detectar estos fallos.&lt;/p&gt;
-
-&lt;p&gt;En una fábrica en penumbra, las personas deciden de antemano qué debe hacer el software y qué está autorizado a modificar un agente. A medida que el agente trabaja, una serie de controles verifican que se mantenga dentro de esos límites, y cualquier comprobación fallida puede detener la línea. Tres factores hacen que esto funcione.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;1. Sé explícito sobre qué detiene la línea.&lt;/strong&gt; Define desencadenantes claros desde el principio: un cambio incompatible que afecte a otros equipos o clientes, un intento de modificar algo que el agente no esté autorizado a tocar o una comprobación fallida que no sea capaz de solucionar. Esos son los momentos clave en los que debe intervenir un humano, porque se trata de decisiones sobre el riesgo, no sobre el código.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;2. Asegúrate de que las comprobaciones sean creíbles.&lt;/strong&gt; Utilizar otra IA para confirmar la comprobación no es fiable: los investigadores han descubierto que &lt;a href="https://aclanthology.org/2026.aacl-long.207/"&gt;los jueces de IA cambian sus veredictos entre un 7 % y un 17 %&lt;/a&gt; de las veces en ejecuciones idénticas. En su lugar, utiliza comprobaciones deterministas —que siguen reglas fijas y ofrecen el mismo veredicto cada vez— para todo aquello que una regla pueda detectar. Reserva la revisión mediante agentes para lo que las reglas no puedan evaluar, como la intención y la lógica de negocio, y utiliza un modelo distinto al que escribió el código. Y lo más importante: mantén las comprobaciones fuera del alcance del agente; un agente que pueda editar las pruebas puede superarlas sin solucionar el problema de fondo.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;3. Deja un registro de auditoría para el revisor.&lt;/strong&gt; Cuando se detenga la línea, proporciona al revisor humano un registro claro de qué se comprobó, qué falló y qué intentó el agente. Esto le permitirá tomar una decisión fundamentada en cuestión de minutos en lugar de releer el código. Mientras tanto, los consejos de administración, los auditores y los reguladores obtienen pruebas de que la fábrica funciona según lo previsto.&lt;/p&gt;
-
-&lt;p&gt;Hasta qué punto puedes operar una fábrica en penumbra depende de lo que esté en juego. Donde un fallo resulte costoso o la actividad esté regulada, añade más paradas y mantén encendidas más luces.&lt;/p&gt;
-
-&lt;p&gt;En el panorama actual de la programación agéntica, el código abunda y la confianza escasea. Un líder puede fiarse del ingeniero que asegura que un cambio está listo, pero la confianza proviene de ver qué ha verificado la factoría y por qué el riesgo residual es aceptable. Esa es una respuesta mucho mejor a «¿Quién está en el bucle?» que el nombre de la última persona que hizo clic en aprobar.&lt;/p&gt;
-
-&lt;p&gt;&lt;em&gt;Para obtener más información sobre Sonar y la plataforma SonarQube, visita&lt;/em&gt; &lt;a href="http://sonarsource.com/?s_category=Paid&amp;amp;s_source=Paid+Display&amp;amp;s_origin=MIT"&gt;&lt;em&gt;sonar.com&lt;/em&gt;&lt;/a&gt;&lt;em&gt;.&lt;/em&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;em&gt;Este contenido ha sido elaborado por Sonar. No ha sido redactado por el equipo editorial de MIT Technology Review.&lt;/em&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
   <title>La IA se extiende en la fecundación in vitro sin pruebas de que mejore los resultados</title>
