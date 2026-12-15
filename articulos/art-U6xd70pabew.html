@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skydive de OpenAI: ChatGPT ya maneja tu ordenador por voz, pero aún comete errores peligrosos en tareas de precisión — Frame &amp; Prompt</title>
+  <meta name="description" content="Skydive, la nueva función de ChatGPT que controla el ordenador por voz o texto, es hasta 17 veces más rápida que el sistema anterior basado en capturas, pero su precisión no ha mejorado. En pruebas reales, brilló en tareas cortas y bien definidas como subir archivos o exportar documentos, pero fraca">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Skydive de OpenAI: ChatGPT ya maneja tu ordenador por voz, pero aún comete errores peligrosos en tareas de precisión">
+  <meta property="og:description" content="Skydive, la nueva función de ChatGPT que controla el ordenador por voz o texto, es hasta 17 veces más rápida que el sistema anterior basado en capturas, pero su precisión no ha mejorado. En pruebas reales, brilló en tareas cortas y bien definidas como subir archivos o exportar documentos, pero fraca">
+  <meta property="og:image" content="https://i.ytimg.com/vi/U6xd70pabew/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-U6xd70pabew.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Skydive de OpenAI: ChatGPT ya maneja tu ordenador por voz, pero aún comete errores peligrosos en tareas de precisión">
+  <meta name="twitter:description" content="Skydive, la nueva función de ChatGPT que controla el ordenador por voz o texto, es hasta 17 veces más rápida que el sistema anterior basado en capturas, pero su precisión no ha mejorado. En pruebas reales, brilló en tareas cortas y bien definidas como subir archivos o exportar documentos, pero fraca">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/U6xd70pabew/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-U6xd70pabew.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Skydive de OpenAI: ChatGPT ya maneja tu ordenador por voz, pero aún comete errores peligrosos en tareas de precisión</h1>
+        <div class="metadata">
+          <span>Por <strong>Xavier Mitjana</strong></span>
+          <time datetime='2026-12-15T17:09:26.059594-05:00'>2026-12-15</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/U6xd70pabew" title="Skydive de OpenAI: ChatGPT ya maneja tu ordenador por voz, pero aún comete errores peligrosos en tareas de precisión" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=U6xd70pabew" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Skydive, la nueva función de ChatGPT que controla el ordenador por voz o texto, es hasta 17 veces más rápida que el sistema anterior basado en capturas, pero su precisión no ha mejorado. En pruebas reales, brilló en tareas cortas y bien definidas como subir archivos o exportar documentos, pero fracasó al esculpir en 3D o dibujar, donde la precisión continua del ratón es esencial. Requiere plan Pro o Business Premium, solo funciona en Mac y aún no está disponible en Europa con el plan Pro. Es una herramienta prometedora para accesibilidad y para quienes no dominan un programa, pero no está lista para dejarla sola en tareas importantes.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Xavier Mitjana</strong>: <a href="https://www.youtube.com/watch?v=U6xd70pabew" target="_blank" rel="noopener">El «momento iPhone» de ChatGPT: probamos Skydive</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Qué es Skydive y por qué se compara con el iPhone</h3>
+<p>OpenAI ha lanzado <strong>Skydive</strong>, una función de ChatGPT que permite controlar el ordenador mediante voz o texto. El sistema ve la pantalla en directo y ejecuta acciones como clics, escritura y cambio de aplicaciones, como si un asistente invisible se sentara a tu lado. Según la compañía, es hasta <strong>17 veces más rápido</strong> que el sistema anterior basado en capturas de pantalla, aunque la precisión se mantiene similar. La comparación con el «momento iPhone» no es casual: Skydive promete una interacción más natural con el ordenador, pero, como veremos, aún está lejos de ser perfecta.</p>
+<p>La función requiere el plan <strong>Pro de ChatGPT o Business Premium</strong>. Con el plan Pro más barato, se puede usar apenas unas <strong>5 horas a la semana</strong>. Además, solo funciona en <strong>Mac</strong> y, en España y casi toda Europa, no está disponible aún con el plan Pro; en Latinoamérica sí. Para acceder desde Europa, el autor recurrió a una VPN (ProtonVPN) para conectarse a Estados Unidos. La activación es sencilla: actualizar la app de ChatGPT, pulsar el nuevo icono abajo a la izquierda o usar el atajo <strong>Opción + Espacio</strong>. Para detenerla, basta con pulsar <strong>Escape dos veces</strong>.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Pruebas reales: de publicar una web a esculpir en 3D</h3>
+<p>La primera prueba consistió en publicar una página web. Skydive subió un archivo HTML a Hostinger, creó la carpeta, subió el archivo y abrió la página para comprobar que cargaba, todo en <strong>menos de 20 segundos</strong> desde la última palabra. Es el mejor tipo de uso actual: tareas cortas de varios pasos que ya sabes hacer. En GarageBand, Skydive abrió el programa, creó una pista de piano, escribió una melodía de 15 segundos nota a nota, exportó la canción y la abrió; luego añadió batería en un minuto. Cuando tiene que colocar notas una a una, va tan rápido como le permite el programa, pero no es tan impresionante como otras tareas.</p>
+<p>En Photoshop, Skydive analizó una miniatura de YouTube, cambió el título a «IA imparable», eligió fondo violeta y agrupó capas. Cometió un error: movió la capa de color del jersey contaminando la cara; necesitó dos instrucciones concretas para corregirlo y finalmente usó el pincel para modificar la máscara. Propuso un halo detrás del retrato y comprobó la legibilidad en móvil. Ejecuta rápido y propone mejoras con criterio, pero debes estar muy pendiente para detectar errores.</p>
+<p>El lado oscuro llegó con Blender. Skydive creó un perro Golden Retriever juntando esferas (parecía un juguete), lo pintó y añadió ojos y hocico, pero al esculpir avanzó trazo a trazo y tras <strong>5 minutos</strong> el autor lo detuvo por lentitud. En una app de dibujo, Skydive se dibujó como un robot en medio minuto y respondió que «no tengo cuerpo, este robot es una metáfora amistosa». Al pedirle un perro realista, trazó la silueta pero estropeó el dibujo al colorear y borró lo pintado. El patrón se repite: Skydive va rápido con botones, menús y campos, pero pierde ventaja cuando hay que mover el ratón con precisión continua.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Pruebas externas y el veredicto de los expertos</h3>
+<p>Nicolás Bustamante, de Microsoft, comprobó que Skydive puede clonar la app de notas de Apple usando Claude Code en <strong>50 minutos</strong>. Skydive no programó, sino que dio instrucciones a otra IA y revisó su trabajo. Es decir, puede funcionar como puente entre herramientas. Idir, ingeniero de OpenAI, encontró un McDonald&#x27;s en Google Maps Street View en poco más de <strong>20 segundos</strong>. Matt Schumer, sin embargo, señala tres pegas: errores tontos o rodeos, a veces no hace caso de lo que hay en pantalla (abrió una versión antigua de un programa ya abierto) y tuvo que pararlo varias veces antes de errores graves. A alta velocidad, hay menos margen para detectar errores; no es para dejarla sola en tareas importantes o irreversibles.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Diez consejos para usar Skydive sin sustos</h3>
+<p>Para exprimir Skydive con seguridad, conviene empezar asignándole tareas cortas y de varios pasos bien establecidos, como subir un archivo o exportar un documento. Deja para más adelante las tareas que dependen de usar con precisión el ratón (esculpir, dibujar). Para activarla, actualiza la app de ChatGPT, pulsa el nuevo icono abajo a la izquierda o usa el atajo Opción + Espacio; para detenerla, pulsa Escape dos veces. Puedes corregir a Skydive sobre la marcha, como si hablaras con una persona sentada a tu lado. Si mueves el ratón, recuperas el control manual inmediatamente. Antes de enviar un mensaje o borrar un archivo, Skydive se detiene unos segundos y pide revisión. Para tareas delicadas, supervisa siempre: a alta velocidad, un error puede ocurrir antes de que puedas corregirlo. Usa Skydive como puente entre aplicaciones o entre una aplicación y otra IA (por ejemplo, dar instrucciones a Claude Code). Y para tareas que requieren precisión continua, considera usar conectores MCP o generar código directamente en lugar de simular clics.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Comparativa con Claude, Gemini y Mammouth AI</h3>
+<p>Skydive no es la única opción para automatizar tareas. <strong>Claude</strong> y <strong>Gemini</strong> ofrecen capacidades agénticas, pero ninguna controla el escritorio de forma nativa como Skydive. <strong>Mammouth AI</strong> es una plataforma que reúne múltiples modelos (GPT, Gemini, Mistral, Grok, DeepSeek, Perplexity) en un solo sitio, con modo agéntico y generación de imágenes y vídeos. Cuesta desde <strong>10€ al mes</strong>, tiene servidores en Alemania y sede en París, y ya la usan más de <strong>1500 empresas y administraciones públicas</strong>. Frente a Skydive, Mammouth no maneja el ratón, pero ofrece un ecosistema más amplio y con mejor relación calidad-precio para quienes no necesitan control visual del escritorio.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Conclusión: el futuro no es manejar el ordenador como humanos</h3>
+<p>Skydive es espectacular y ayuda a quien no domina un programa, pero el futuro de la IA no pasa por manejar el ordenador como humanos. Es más rápido trabajar dentro de la aplicación vía <strong>MCP</strong> o generando código directamente. Skydive es el comodín para pasos fuera de conectores. La interacción por voz tiene dudas (ruido, confidencialidad, precisión). Aunque la velocidad es 17 veces mayor, la precisión no ha mejorado, y en tareas de precisión continua el sistema se pierde. Por ahora, es una herramienta útil para tareas cortas y bien definidas, pero no está lista para dejarla sola en tareas importantes. El «momento iPhone» tendrá que esperar.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Skydive: 17 veces más rápido que el sistema anterior, pero misma precisión. Solo Mac. Requiere plan Pro o Business Premium (5 horas semanales en el plan más barato).</li>
+<li>Atajos: activar con Opción + Espacio; detener con Escape dos veces; mover el ratón recupera el control manual.</li>
+<li>Para tareas de precisión continua (esculpir, dibujar), usar conectores MCP o generar código en lugar de simular clics.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Skydive</strong> — Función de ChatGPT que controla el ordenador por voz o texto, viendo la pantalla en directo y ejecutando acciones como clics, escritura y cambio de aplicaciones.</li>
+<li><a href="https://mammouth.ai" target="_blank" rel="noopener"><strong>Mammouth AI</strong></a> — Plataforma que reúne múltiples modelos de IA (GPT, Gemini, Mistral, Grok, DeepSeek, Perplexity) en un solo sitio, con modo agéntico y generación de imágenes y vídeos.</li>
+<li><strong>ProtonVPN</strong> — VPN usada para conectarse a Estados Unidos y acceder a Skydive desde Europa, donde aún no está disponible.</li>
+<li><strong>Hostinger</strong> — Panel de alojamiento web usado en la prueba de publicación de una página HTML.</li>
+<li><strong>GarageBand</strong> — Programa de Apple para componer música, usado en la prueba de creación de una canción con piano y batería.</li>
+<li><strong>Photoshop</strong> — Editor de imágenes usado en la prueba de edición de una miniatura de YouTube (capas, fondo, título).</li>
+<li><strong>Blender</strong> — Programa de modelado 3D usado en la prueba de esculpir un perro Golden Retriever.</li>
+<li><strong>Premiere</strong> — Editor de vídeo usado en la demostración de accesibilidad para editar solo con voz.</li>
+<li><strong>Claude Code</strong> — Herramienta de IA para programar, usada en la prueba de clonar la app de notas de Apple con instrucciones de Skydive.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-U6xd70pabew.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
