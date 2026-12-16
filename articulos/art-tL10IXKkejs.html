@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guía avanzada de Skills en Claude y ChatGPT: Cómo eliminar la repetición de prompts y estandarizar tareas con IA — Frame &amp; Prompt</title>
+  <meta name="description" content="La repetición de instrucciones a la IA es un lastre que lastra la productividad. La solución son los Skills: recetas estructuradas que encapsulan reglas, ejemplos y activos para que Claude y ChatGPT ejecuten tareas complejas de forma consistente. Aztec Lab detalla tres métodos para crearlos —manual,">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Guía avanzada de Skills en Claude y ChatGPT: Cómo eliminar la repetición de prompts y estandarizar tareas con IA">
+  <meta property="og:description" content="La repetición de instrucciones a la IA es un lastre que lastra la productividad. La solución son los Skills: recetas estructuradas que encapsulan reglas, ejemplos y activos para que Claude y ChatGPT ejecuten tareas complejas de forma consistente. Aztec Lab detalla tres métodos para crearlos —manual,">
+  <meta property="og:image" content="https://i.ytimg.com/vi/tL10IXKkejs/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-tL10IXKkejs.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Guía avanzada de Skills en Claude y ChatGPT: Cómo eliminar la repetición de prompts y estandarizar tareas con IA">
+  <meta name="twitter:description" content="La repetición de instrucciones a la IA es un lastre que lastra la productividad. La solución son los Skills: recetas estructuradas que encapsulan reglas, ejemplos y activos para que Claude y ChatGPT ejecuten tareas complejas de forma consistente. Aztec Lab detalla tres métodos para crearlos —manual,">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/tL10IXKkejs/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-tL10IXKkejs.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Guía avanzada de Skills en Claude y ChatGPT: Cómo eliminar la repetición de prompts y estandarizar tareas con IA</h1>
+        <div class="metadata">
+          <span>Por <strong>Aztec Lab</strong></span>
+          <time datetime='2026-12-16T17:05:40.177035-05:00'>2026-12-16</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/tL10IXKkejs" title="Guía avanzada de Skills en Claude y ChatGPT: Cómo eliminar la repetición de prompts y estandarizar tareas con IA" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=tL10IXKkejs" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">La repetición de instrucciones a la IA es un lastre que lastra la productividad. La solución son los Skills: recetas estructuradas que encapsulan reglas, ejemplos y activos para que Claude y ChatGPT ejecuten tareas complejas de forma consistente. Aztec Lab detalla tres métodos para crearlos —manual, por ejemplos y grabando pantalla— y muestra cómo combinarlos con conectores como Composio y Monid para automatizar flujos empresariales sin programar. El veredicto es claro: los modelos comerciales de frontera siguen siendo superiores en costo-beneficio para la mayoría de casos de uso.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Aztec Lab</strong>: <a href="https://www.youtube.com/watch?v=tL10IXKkejs" target="_blank" rel="noopener">Deja de repetirle lo mismo a Claude y ChatGPT: usa Skills</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Qué es un Skill y por qué cambia las reglas del juego</h3>
+<p>Un <strong>Skill</strong> es, en esencia, un <em>prompt en esteroides</em>: un paquete estructurado que agrupa instrucciones en texto plano, activos de diseño (logos, tipografías, códigos de color), scripts ejecutables y ejemplos históricos de resultados deseados. Su propósito es eliminar la necesidad de explicar a la IA el formato, el tono y las reglas de negocio en cada nueva conversación. En lugar de repetir decenas de líneas de contexto, se invoca la habilidad y el modelo aplica automáticamente el estándar corporativo.</p>
+<p>La diferencia práctica es notable. Al pedir una propuesta comercial sin Skill, la IA genera diseños y estructuras inconsistentes o caóticas. Al invocar un Skill corporativo como <em>Astec Proposals</em>, el resultado respeta la identidad visual, los colores, los logos y la estructura exacta de la empresa. Esta consistencia es crítica para equipos que producen documentos recurrentes: contratos, informes, publicaciones en redes o respuestas a clientes. Además, los Skills son portables entre chats y modelos, lo que facilita la estandarización de procesos sin depender de una única herramienta.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Tres metodologías para crear Skills sin programar</h3>
+<p>La primera vía es la <strong>creación manual asistida</strong>. Se invoca al asistente con el prompt <em>«Ayúdame a crear un skill para [tu tarea]»</em> o se utiliza el comando <em>/skill creator</em> para definir paso a paso las reglas y restricciones del proceso. Un truco para refinar el resultado es finalizar la instrucción pidiendo al modelo: <em>«Hazme todas las preguntas que consideres necesarias para entender a fondo mi solicitud y darme la mejor respuesta posible»</em>. Responder a esas preguntas mediante transcripción de voz —con herramientas gratuitas como <strong>Masterpiece Voice</strong>— acelera el proceso hasta cuatro veces.</p>
+<p>La segunda metodología se basa en <strong>ejemplos</strong>. Se proporciona al modelo un conjunto de archivos de ejemplo (por ejemplo, 20 contratos o propuestas anteriores) junto con el resultado final deseado, y se le pide que extraiga el patrón para generar el Skill automáticamente. Esta vía es ideal cuando ya existe un histórico de documentos que reflejan el estándar de la organización.</p>
+<p>La tercera es la más avanzada: <strong>grabación de pantalla</strong>. En la aplicación de escritorio de Codex o ChatGPT se utiliza la opción <em>Record and Replay</em> o el comando <em>/record</em>. El usuario realiza el proceso una sola vez en su navegador o app de escritorio —por ejemplo, extraer métricas de LinkedIn y volcarlas en Google Sheets— y la IA observa y aprende los pasos para transformarlos en una habilidad reutilizable. Esta técnica permite automatizar flujos que involucran interfaces gráficas sin escribir una línea de código.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Conectores y automatización: el ecosistema que multiplica el valor</h3>
+<p>Los Skills ganan verdadero poder cuando se combinan con <strong>conectores</strong> que enlazan la IA con las herramientas de trabajo diario. <strong>Composio</strong> es un megaconector gratuito que permite enlazar múltiples cuentas de correo, calendarios y CRMs (Gmail, Outlook, Notion, HubSpot, Jira) con agentes de IA, y ofrece la ventaja de cambiar de modelo sin romper las conexiones. <strong>Monid</strong>, por su parte, es una herramienta de consumo por llamada —con opción instant y pago por uso— ideal para extraer información de redes sociales (Instagram, LinkedIn) o páginas web difíciles de navegar para las IA.</p>
+<p>Para flujos más robustos y agentes agénticos autohospedados, <strong>N8N</strong> se posiciona como plataforma de automatización, mientras que servicios de VPS como <strong>Hostinger</strong> o <strong>DigitalOcean</strong> permiten alojar agentes en producción. En cuanto a costos, Composio es 100% gratuito para cuentas y conexiones básicas; las suscripciones a modelos de IA (ChatGPT Plus o Claude Pro) se sitúan entre <strong>20 y 100+ USD mensuales</strong> según el nivel de consumo; y la infraestructura VPS varía según el proveedor, siendo accesible para escalar proyectos a clientes.</p>
+<p>La conclusión de Aztec Lab sobre modelos locales frente a comerciales es que, aunque los open-source avanzan rápido, la relación costo-beneficio de las herramientas de frontera (Claude, ChatGPT y Gemini integradas en herramientas de productividad) sigue siendo superior para la gran mayoría de casos de uso empresariales. El dato que respalda esta apuesta: el <strong>76% de los cargos empresariales</strong> serán transformados por la IA en el corto plazo, y las ofertas laborales que explicitan habilidades de inteligencia artificial pagan hasta un <strong>62% más</strong> que las tradicionales para el mismo puesto.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Instrucciones globales: el pegamento que mantiene el tono profesional</h3>
+<p>Más allá de los Skills específicos, configurar <strong>instrucciones globales personalizadas</strong> (Custom Instructions) en Claude o ChatGPT es una práctica complementaria que garantiza consistencia en todas las respuestas. Por ejemplo, se pueden establecer reglas estrictas como prohibir el uso de emojis para separar secciones o vetar los guiones largos (<em>m-dashes</em>) para mantener un tono profesional constante. Estas directrices actúan como el marco general que los Skills luego especializan según la tarea.</p>
+<p>La combinación de Skills bien diseñados, conectores potentes e instrucciones globales configura un sistema operativo personal para la IA: menos repetición, más resultados consistentes y una base sólida para escalar la automatización en equipos y empresas.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Prompt clave para refinar un Skill: «Hazme todas las preguntas que consideres necesarias para entender a fondo mi solicitud y darme la mejor respuesta posible».</li>
+<li>Comando para crear un Skill manualmente: /skill creator. Para grabar pantalla: /record o Record and Replay en la app de escritorio.</li>
+<li>Regla de estilo global: prohibir emojis y guiones largos (m-dashes) en Custom Instructions para un tono profesional uniforme.</li>
+<li>Dato de mercado: las ofertas laborales con habilidades de IA pagan hasta un 62% más; el 76% de los cargos empresariales se transformarán en el corto plazo.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://composio.dev" target="_blank" rel="noopener"><strong>Composio</strong></a> — Megaconector gratuito para enlazar correo, calendarios y CRMs con agentes de IA.</li>
+<li><a href="https://monid.ai" target="_blank" rel="noopener"><strong>Monid</strong></a> — Herramienta de pago por uso para extraer datos de redes sociales y webs complejas.</li>
+<li><strong>Masterpiece Voice</strong> — Transcripción de voz a texto gratuita para redactar cuatro veces más rápido.</li>
+<li><strong>N8N</strong> — Plataforma de automatización de flujos de trabajo y agentes autohospedados.</li>
+<li><strong>Hostinger / DigitalOcean</strong> — Servicios de VPS para alojar agentes de IA y bots en producción.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-tL10IXKkejs.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

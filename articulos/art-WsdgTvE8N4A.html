@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeepSeek V4.1 Flash 1214: el modelo que acerca la mejora recursiva (RSI) y desafía el dominio de Nvidia CUDA — Frame &amp; Prompt</title>
+  <meta name="description" content="DeepSeek ha lanzado V4.1 Flash 1214, el primer modelo entrenado específicamente para usar computadoras, mantener consistencia en tareas largas y ejecutar llamadas paralelas a herramientas. Con pesos abiertos y benchmarks internos que muestran saltos extraordinarios en pocos meses, el modelo sugiere ">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="DeepSeek V4.1 Flash 1214: el modelo que acerca la mejora recursiva (RSI) y desafía el dominio de Nvidia CUDA">
+  <meta property="og:description" content="DeepSeek ha lanzado V4.1 Flash 1214, el primer modelo entrenado específicamente para usar computadoras, mantener consistencia en tareas largas y ejecutar llamadas paralelas a herramientas. Con pesos abiertos y benchmarks internos que muestran saltos extraordinarios en pocos meses, el modelo sugiere ">
+  <meta property="og:image" content="https://i.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-WsdgTvE8N4A.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DeepSeek V4.1 Flash 1214: el modelo que acerca la mejora recursiva (RSI) y desafía el dominio de Nvidia CUDA">
+  <meta name="twitter:description" content="DeepSeek ha lanzado V4.1 Flash 1214, el primer modelo entrenado específicamente para usar computadoras, mantener consistencia en tareas largas y ejecutar llamadas paralelas a herramientas. Con pesos abiertos y benchmarks internos que muestran saltos extraordinarios en pocos meses, el modelo sugiere ">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-WsdgTvE8N4A.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">DeepSeek V4.1 Flash 1214: el modelo que acerca la mejora recursiva (RSI) y desafía el dominio de Nvidia CUDA</h1>
+        <div class="metadata">
+          <span>Por <strong>Two Minute Papers</strong></span>
+          <time datetime='2026-12-16T17:05:20.177035-05:00'>2026-12-16</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/WsdgTvE8N4A" title="DeepSeek V4.1 Flash 1214: el modelo que acerca la mejora recursiva (RSI) y desafía el dominio de Nvidia CUDA" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=WsdgTvE8N4A" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">DeepSeek ha lanzado V4.1 Flash 1214, el primer modelo entrenado específicamente para usar computadoras, mantener consistencia en tareas largas y ejecutar llamadas paralelas a herramientas. Con pesos abiertos y benchmarks internos que muestran saltos extraordinarios en pocos meses, el modelo sugiere que la mejora recursiva (RSI) está dejando de ser teoría. El veredicto: DeepSeek cierra la brecha con los laboratorios frontera, pero exige salvaguardas estrictas para un despliegue seguro.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Two Minute Papers</strong>: <a href="https://www.youtube.com/watch?v=WsdgTvE8N4A" target="_blank" rel="noopener">DeepSeek’s New AI: This Is Where It Gets Insane</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Un salto cualitativo en la autonomía de los modelos</h3>
+<p>DeepSeek ha presentado <strong>V4.1 Flash 1214</strong>, su primer modelo entrenado específicamente para <em>usar computadoras</em>, mantener la consistencia en tareas prolongadas y realizar llamadas paralelas a herramientas. A diferencia de versiones anteriores, este modelo no se limita a generar texto: puede ver la pantalla, operar aplicaciones como Photoshop o construir escenas en Blender, y mostrar la evolución de su propio proceso. Esta capacidad de interacción visual y operativa marca un paso hacia agentes autónomos capaces de ejecutar flujos de trabajo complejos sin supervisión constante.</p>
+<p>La llamada paralela a herramientas es otro avance clave. En lugar de ejecutar tareas de forma secuencial, el modelo puede lanzar múltiples búsquedas web independientes de forma simultánea, reduciendo el tiempo de espera total al de la tarea más larga. Según las pruebas mostradas, V4.1 Flash 1214 es mucho más rápido que la versión de octubre, a pesar de mantener una longitud de salida similar, gracias a esta capacidad de paralelización. Para los desarrolladores, esto se traduce en una mejora drástica en la latencia de aplicaciones que requieren consultas externas o procesamiento distribuido.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">RSI: la mejora recursiva como motor del avance</h3>
+<p>El concepto que subyace a estos avances es la <strong>mejora recursiva (RSI)</strong>, un paradigma en el que la IA se mejora a sí misma. DeepSeek ha internalizado este enfoque en su proceso de entrenamiento, y los resultados se reflejan en benchmarks internos como <em>InfraBench</em> y <em>Ascend Kernel Bench</em>. Estas pruebas miden la capacidad del modelo para optimizar la infraestructura de entrenamiento y escribir kernels eficientes para chips no Nvidia, lo que podría acelerar el ciclo de mejora y reducir la dependencia de CUDA. Los datos muestran un salto increíble en capacidades en solo unos meses, lo que sugiere que DeepSeek está avanzando rápidamente en la implementación de RSI.</p>
+<p>La comparación con otros laboratorios frontera es inevitable. Mientras que muchos mantienen sus modelos cerrados, DeepSeek ofrece <strong>pesos abiertos</strong>, permitiendo su ejecución local o en la nube. Esta apertura, combinada con el enfoque en RSI, está cerrando la brecha que se había ampliado entre los modelos abiertos y los propietarios. El caso de Claude, que según su S1 filing tenía más del 80% de su código escrito por IA en mayo y más del 90% en septiembre, ilustra cómo la automatización del desarrollo ya es una realidad en los laboratorios líderes. DeepSeek parece estar siguiendo una trayectoria similar, pero con la transparencia como diferenciador.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Seguridad y supervisión: el precio de la autonomía</h3>
+<p>A pesar del entusiasmo, el análisis advierte que la RSI requiere <strong>salvaguardas muy fuertes</strong> y verificaciones detalladas para garantizar un comportamiento seguro y correcto. La capacidad de un modelo para modificarse a sí mismo o para operar computadoras sin supervisión introduce riesgos que deben mitigarse con métricas claras de &#x27;mejor&#x27; y pruebas exhaustivas. DeepSeek no ha escatimado en este aspecto: el entrenamiento incluye mecanismos de consistencia en tareas largas, lo que ayuda a mantener la coherencia en flujos de trabajo complejos y reduce la probabilidad de errores acumulativos.</p>
+<p>Para los practitioners, la recomendación es definir métricas explícitas de éxito y establecer una supervisión estricta durante el despliegue. La llamada paralela a herramientas, si bien acelera las operaciones, también multiplica los puntos de fallo, por lo que es crucial monitorear cada rama de ejecución. En entornos de producción, esto implica implementar sistemas de registro y validación que permitan detectar y corregir desviaciones antes de que se conviertan en problemas mayores.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Disponibilidad y casos de uso práctico</h3>
+<p>DeepSeek V4.1 Flash 1214 está disponible a través de su <strong>API</strong> de forma económica, o puede descargarse para ejecutarse en hardware propio o en GPUs alquiladas como <em>Lambda GPU Cloud</em>. Esta flexibilidad lo hace accesible tanto para desarrolladores individuales como para empresas que necesitan escalar sus aplicaciones de IA. Los casos de uso van desde la automatización de tareas creativas, como la edición de imágenes o la construcción de escenas 3D, hasta la optimización de infraestructura de entrenamiento y la escritura de kernels para chips alternativos.</p>
+<p>La combinación de pesos abiertos, capacidades de uso de computadora y llamadas paralelas a herramientas posiciona a DeepSeek V4.1 Flash 1214 como un candidato sólido para proyectos que requieren autonomía y eficiencia. Sin embargo, su adopción masiva dependerá de cómo evolucionen las salvaguardas y de la confianza que genere en la comunidad. Por ahora, el modelo demuestra que la mejora recursiva está más cerca de lo que muchos anticipaban, y que la brecha entre los laboratorios frontera y los modelos abiertos podría cerrarse más rápido de lo esperado.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>La llamada paralela a herramientas reduce el tiempo de espera total al de la tarea más larga, no a la suma de todas.</li>
+<li>Para aprovechar RSI, define métricas claras de &#x27;mejor&#x27; y establece supervisión estricta con pruebas detalladas.</li>
+<li>DeepSeek V4.1 Flash 1214 ofrece pesos abiertos, a diferencia de otros laboratorios frontera que mantienen sus modelos cerrados.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://api-docs.deepseek.com/news/news261214/" target="_blank" rel="noopener"><strong>DeepSeek V4.1 Flash 1214</strong></a> — Modelo de IA con uso de computadora, llamadas paralelas a herramientas y consistencia en tareas largas; disponible en API y con pesos abiertos.</li>
+<li><a href="https://lambda.com/papers" target="_blank" rel="noopener"><strong>Lambda GPU Cloud</strong></a> — Servicio de GPUs en la nube para entrenar, ajustar y ejecutar modelos de IA, incluido DeepSeek.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-WsdgTvE8N4A.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

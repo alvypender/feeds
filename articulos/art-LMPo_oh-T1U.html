@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenAI Skydive: la IA que controla tu Mac con la voz y ve tu pantalla en tiempo real, probada en Blender, juegos y edición de video — Frame &amp; Prompt</title>
+  <meta name="description" content="OpenAI Skydive convierte a ChatGPT en un asistente que ve tu pantalla y ejecuta acciones por voz o gestos, desde modelar en Blender hasta jugar a StarCraft II. Las pruebas reales muestran avances notables en tareas guiadas y automatización, pero los límites de uso (5 horas semanales en el plan de $1">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="OpenAI Skydive: la IA que controla tu Mac con la voz y ve tu pantalla en tiempo real, probada en Blender, juegos y edición de video">
+  <meta property="og:description" content="OpenAI Skydive convierte a ChatGPT en un asistente que ve tu pantalla y ejecuta acciones por voz o gestos, desde modelar en Blender hasta jugar a StarCraft II. Las pruebas reales muestran avances notables en tareas guiadas y automatización, pero los límites de uso (5 horas semanales en el plan de $1">
+  <meta property="og:image" content="https://i.ytimg.com/vi/LMPo_oh-T1U/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-LMPo_oh-T1U.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OpenAI Skydive: la IA que controla tu Mac con la voz y ve tu pantalla en tiempo real, probada en Blender, juegos y edición de video">
+  <meta name="twitter:description" content="OpenAI Skydive convierte a ChatGPT en un asistente que ve tu pantalla y ejecuta acciones por voz o gestos, desde modelar en Blender hasta jugar a StarCraft II. Las pruebas reales muestran avances notables en tareas guiadas y automatización, pero los límites de uso (5 horas semanales en el plan de $1">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/LMPo_oh-T1U/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-LMPo_oh-T1U.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">OpenAI Skydive: la IA que controla tu Mac con la voz y ve tu pantalla en tiempo real, probada en Blender, juegos y edición de video</h1>
+        <div class="metadata">
+          <span>Por <strong>Matt Wolfe (mreflow)</strong></span>
+          <time datetime='2026-12-16T17:05:50.177035-05:00'>2026-12-16</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/LMPo_oh-T1U" title="OpenAI Skydive: la IA que controla tu Mac con la voz y ve tu pantalla en tiempo real, probada en Blender, juegos y edición de video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=LMPo_oh-T1U" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">OpenAI Skydive convierte a ChatGPT en un asistente que ve tu pantalla y ejecuta acciones por voz o gestos, desde modelar en Blender hasta jugar a StarCraft II. Las pruebas reales muestran avances notables en tareas guiadas y automatización, pero los límites de uso (5 horas semanales en el plan de $100) y la falta de reflejos para juegos de acción frenan su adopción masiva. La experiencia se acerca al Jarvis de Iron Man, pero aún es un producto caro y con restricciones.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Matt Wolfe (mreflow)</strong>: <a href="https://www.youtube.com/watch?v=LMPo_oh-T1U" target="_blank" rel="noopener">ChatGPT Just Changed How I Use My Computer</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Skydive: el asistente que ve y actúa en tu Mac</h3>
+<p>OpenAI ha lanzado Skydive, una función de la aplicación de ChatGPT para Mac que permite controlar el ordenador mediante voz y gestos mientras la IA observa la pantalla en tiempo real. Para activarla, basta con hacer clic en el icono junto al perfil, conceder permisos de visualización y control, y aparecerá una barra superior donde se puede escribir o hablar. Skydive no responde con voz por defecto, lo que evita interrupciones, y requiere macOS 26 o superior y una suscripción ChatGPT Pro de $100 al mes para el acceso inicial.</p>
+<p>La capacidad de Skydive para interpretar la pantalla y ejecutar acciones la convierte en una suerte de copiloto digital. Puede dibujar flechas y círculos sobre la pantalla para guiar al usuario, crear atajos personalizados por gestos (como abrir Chrome al chasquear los dedos) y realizar tareas repetitivas en lote, como cambiar una configuración en cien videos de YouTube tras mostrarle el primer ejemplo. Además, puede controlar dispositivos externos si estos tienen una interfaz digital en pantalla, como luces de estudio o un brazo robótico.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">De Blender a StarCraft: pruebas de fuego en tareas reales</h3>
+<p>Matt Wolfe, creador de contenido tecnológico, ha probado Skydive en un amplio espectro de aplicaciones. En Blender, la IA modeló un lobo en 3 minutos y 22 segundos, y luego guió al autor paso a paso para añadir color y pelo, señalando en pantalla los elementos clave. La experiencia resultó excelente para aprender software complejo con instrucciones personalizadas, y el autor pudo delegar después tareas repetitivas. En edición de video, Skydive realizó cortes y exportó un proyecto en Final Cut Pro, aunque el autor prefiere métodos más directos para algunas tareas. También ajustó el contraste de una foto en Lightroom y la envió por AirDrop, y ayudó a editar un video en Premiere a Steve Way, una persona con discapacidad, lo que demuestra su potencial para la accesibilidad.</p>
+<p>En el terreno de los juegos, Skydive mostró habilidades desiguales. En Slay the Spire 2, un juego de cartas por turnos, explicó cada movimiento en pantalla y eligió estrategias, comportándose como un coach estratégico. En StarCraft II, ganó una partida contra la IA en dificultad muy fácil con el autor como coach. Sin embargo, en Dead Cells, un juego de acción en tiempo real, murió rápidamente, y en Cyberpunk 2077 su intento de conducir un coche fue mediocre. La conclusión es clara: Skydive es útil para juegos que requieren planificación y reconocimiento, pero no está optimizado para aquellos que exigen reflejos rápidos. En GeoGuessr, obtuvo 24,827 puntos de 25,000 posibles, utilizando Google para identificar letreros, lo que evidencia su eficacia en tareas de búsqueda y reconocimiento.</p>
+<p>Otras pruebas incluyeron el control de luces de estudio a través de la app Amaran, que Skydive cambió a naranja y verde y luego restauró, todo por voz y sin usar las manos. Aunque hacerlo manualmente es más rápido, la experiencia de manos libres resulta valiosa. También controló un tutorial de origami en YouTube, retrocediendo y pausando para que el autor pudiera seguir los pasos, y manejó un brazo robótico a través de una interfaz en pantalla, moviendo un bloque a una caja. Estos experimentos demuestran que Skydive puede interactuar con dispositivos físicos siempre que exista una interfaz digital.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Precios y límites: el talón de Aquiles de Skydive</h3>
+<p>El entusiasmo por Skydive se topa con una realidad económica restrictiva. El plan ChatGPT Pro de $100 al mes incluye aproximadamente 5 horas semanales de uso de Skydive, mientras que el plan de $200 al mes ofrece unas 10 horas semanales. Existe un plan de $500 al mes que amplía la cuota a 25 horas semanales a velocidad predeterminada, con opción de velocidad máxima. Además, el uso de Skydive comparte cuota con ChatGPT y Codex, de modo que si se consume mucho uno, se reduce la disponibilidad de los otros. Incluso el tiempo de escucha pasiva, mientras el usuario piensa qué decir, consume cuota, lo que puede llevar a un agotamiento rápido de las horas disponibles.</p>
+<p>Estos límites plantean serias dudas sobre la adopción masiva. Para un usuario profesional que desee integrar Skydive en su flujo de trabajo diario, las 5 horas semanales del plan de $100 pueden resultar insuficientes, y el salto a $200 o $500 no está al alcance de todos. La comparación con un asistente tipo Jarvis es inevitable, pero el Jarvis de ficción no tenía que preocuparse por cuotas mensuales. OpenAI deberá reducir costos y aumentar los límites si quiere que Skydive se convierta en una herramienta cotidiana en lugar de un juguete para entusiastas con bolsillo amplio.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Impacto en accesibilidad y automatización</h3>
+<p>Uno de los aspectos más prometedores de Skydive es su capacidad para mejorar la accesibilidad. La experiencia de Steve Way, que pudo volver a editar video en Premiere gracias a la asistencia de la IA, subraya cómo estas herramientas pueden empoderar a personas con discapacidades motoras o visuales. Al permitir el control por voz y gestos, Skydive elimina barreras físicas y ofrece una vía para que más personas participen en tareas creativas y técnicas. Además, la automatización de tareas repetitivas, como la edición en lote o el ajuste de parámetros en múltiples archivos, puede ahorrar tiempo y reducir errores en flujos de trabajo profesionales.</p>
+<p>Sin embargo, la dependencia de la interfaz visual y la necesidad de una conexión constante a la nube plantean interrogantes sobre la privacidad y la seguridad. Skydive ve todo lo que aparece en la pantalla, lo que podría exponer información sensible si no se gestionan adecuadamente los permisos. OpenAI deberá garantizar que los datos se manejen con transparencia y que los usuarios tengan control sobre lo que la IA puede ver y hacer. La promesa de un asistente personal ubicuo es atractiva, pero requiere un equilibrio cuidadoso entre funcionalidad y confianza.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El futuro de los asistentes que actúan: ¿hacia un Jarvis de bolsillo?</h3>
+<p>Skydive representa un paso significativo hacia el asistente personal que actúa en nuestro nombre. La reducción del tiempo de tareas de aproximadamente 11 minutos a 2 minutos por tarea en comparación con modelos anteriores es un indicador del potencial de esta tecnología. La capacidad de aprender y enseñar en tiempo real, de crear atajos personalizados y de controlar dispositivos físicos a través de interfaces digitales sugiere un futuro en el que la IA no solo responde preguntas, sino que ejecuta acciones complejas en nuestro entorno digital.</p>
+<p>No obstante, el camino hacia la adopción masiva está plagado de obstáculos. Los precios elevados, los límites de uso y la falta de optimización para tareas que requieren reflejos rápidos son barreras importantes. Además, la competencia en el espacio de asistentes de IA está creciendo, con alternativas como las funciones de automatización de Apple o Google que podrían ofrecer soluciones más integradas y económicas. Para que Skydive se convierta en el Jarvis de bolsillo que muchos imaginan, OpenAI deberá mejorar la eficiencia, ampliar los límites y demostrar un valor claro que justifique el costo. Mientras tanto, Skydive es una ventana fascinante a lo que está por venir: una IA que no solo ve y escucha, sino que también actúa.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Skydive requiere macOS 26 o superior y una suscripción ChatGPT Pro de $100/mes para acceso inicial.</li>
+<li>Límites de uso: 5 horas semanales en plan $100, 10 horas en plan $200, 25 horas en plan $500; el tiempo de escucha pasiva consume cuota.</li>
+<li>El uso de Skydive comparte cuota con ChatGPT y Codex.</li>
+<li>Skydive no responde con voz por defecto; muestra acciones en pantalla.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener"><strong>OpenAI Skydive</strong></a> — Función de ChatGPT para Mac que permite controlar el ordenador con voz y gestos, viendo la pantalla en tiempo real.</li>
+<li><strong>Amaran</strong> — App de control de luces de estudio que Skydive puede manejar para cambiar colores y ajustes.</li>
+<li><strong>Blender</strong> — Software de modelado 3D; Skydive puede guiar o realizar tareas como modelar un lobo, añadir pelo, etc.</li>
+<li><strong>Final Cut Pro</strong> — Editor de video; Skydive puede realizar cortes y edición básica.</li>
+<li><strong>Descript</strong> — Editor de video con transcripción; Skydive puede ayudar a editar y crear teleprompter.</li>
+<li><strong>Lightroom</strong> — Editor de fotos; Skydive puede ajustar parámetros como contraste y aplicar ediciones.</li>
+<li><strong>Freeform</strong> — App de dibujo de Apple; Skydive puede dibujar y añadir elementos a petición.</li>
+<li><strong>Codex</strong> — Entorno de programación de OpenAI; Skydive puede cambiar entre conversaciones para construir proyectos.</li>
+<li><strong>Canva</strong> — Herramienta de diseño gráfico; Skydive puede crear imágenes y colocarlas en proyectos.</li>
+<li><strong>Premiere</strong> — Editor de video de Adobe; Skydive puede realizar cortes y ajustes de color.</li>
+<li><strong>iPhone Mirroring</strong> — Función de macOS para reflejar el iPhone en el Mac; Skydive puede interactuar con las apps del teléfono.</li>
+<li><strong>Nimvo</strong> — App para usar el iPhone como micrófono inalámbrico para Skydive.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-LMPo_oh-T1U.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
