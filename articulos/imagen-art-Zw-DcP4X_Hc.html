@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cómo se hizo &#x27;Swamp Witch&#x27;: el flujo real para terror con IA, del guion híbrido al truco de la muñeca en Midjourney — Frame &amp; Prompt</title>
+  <meta name="description" content="El creador de AI Video School desglosa la producción de su cortometraje &#x27;Swamp Witch&#x27;, un filme de terror de 47 planos realizado en dos meses. La clave estuvo en un guion híbrido entre prompt y guion cinematográfico, un casting de personajes con referencias consistentes, la generación de planos de c">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Cómo se hizo &#x27;Swamp Witch&#x27;: el flujo real para terror con IA, del guion híbrido al truco de la muñeca en Midjourney">
+  <meta property="og:description" content="El creador de AI Video School desglosa la producción de su cortometraje &#x27;Swamp Witch&#x27;, un filme de terror de 47 planos realizado en dos meses. La clave estuvo en un guion híbrido entre prompt y guion cinematográfico, un casting de personajes con referencias consistentes, la generación de planos de c">
+  <meta property="og:image" content="https://i.ytimg.com/vi/Zw-DcP4X_Hc/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-Zw-DcP4X_Hc.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cómo se hizo &#x27;Swamp Witch&#x27;: el flujo real para terror con IA, del guion híbrido al truco de la muñeca en Midjourney">
+  <meta name="twitter:description" content="El creador de AI Video School desglosa la producción de su cortometraje &#x27;Swamp Witch&#x27;, un filme de terror de 47 planos realizado en dos meses. La clave estuvo en un guion híbrido entre prompt y guion cinematográfico, un casting de personajes con referencias consistentes, la generación de planos de c">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/Zw-DcP4X_Hc/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-Zw-DcP4X_Hc.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Cómo se hizo &#x27;Swamp Witch&#x27;: el flujo real para terror con IA, del guion híbrido al truco de la muñeca en Midjourney</h1>
+        <div class="metadata">
+          <span>Por <strong>AI Video School</strong></span>
+          <time datetime='2026-12-16T17:08:00.260838-05:00'>2026-12-16</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/Zw-DcP4X_Hc" title="Cómo se hizo &#x27;Swamp Witch&#x27;: el flujo real para terror con IA, del guion híbrido al truco de la muñeca en Midjourney" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=Zw-DcP4X_Hc" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">El creador de AI Video School desglosa la producción de su cortometraje &#x27;Swamp Witch&#x27;, un filme de terror de 47 planos realizado en dos meses. La clave estuvo en un guion híbrido entre prompt y guion cinematográfico, un casting de personajes con referencias consistentes, la generación de planos de cobertura con Seedance y la dirección de voces con audio nativo. También revela trucos para sortear sesgos de los modelos, como el inpainting para cambiar el reloj de muñeca o el lenguaje indirecto para generar gore sin filtros.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>AI Video School</strong>: <a href="https://www.youtube.com/watch?v=Zw-DcP4X_Hc" target="_blank" rel="noopener">How I Made an AI Horror Film (Full Movie + Breakdown)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El guion híbrido: cuando la IA necesita más que una historia</h3>
+<p>La producción de &#x27;Swamp Witch&#x27; no comenzó con un guion tradicional, sino con un formato híbrido que combina la estructura de un prompt, un guion cinematográfico y un relato corto. El creador descubrió que los modelos de generación de video necesitan descripciones físicas y de pose muy específicas, pero también las conexiones emocionales que importan a un humano. Por eso, en lugar de escribir &#x27;la bruja seduce a la víctima&#x27;, el guion incluía instrucciones como &#x27;sentada en la pasarela con una rodilla doblada y reclinada sobre un brazo en una pose de sirena seductora que se siente natural y no demasiado forzada&#x27;. Este enfoque permite que la IA entienda tanto la composición visual como la intención narrativa, reduciendo la brecha entre lo que se imagina y lo que se genera.</p>
+<p>El proceso de escritura fue iterativo: el creador escribía escenas, las probaba con prompts y ajustaba el texto según los resultados. Este método híbrido se convirtió en la base para todo el flujo de trabajo, ya que cada plano posterior dependía de una descripción lo suficientemente rica como para guiar a los generadores de imagen y video sin perder la esencia de la historia.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Casting de personajes: la bruja, el hombre y los bebés</h3>
+<p>El casting de la bruja fue un proceso de exploración en Google Flow y Midjourney. El creador buscaba un diseño que no &#x27;delatara&#x27; demasiado que era una bruja, pero que incluyera una cualidad maternal además del aspecto de sirena. Las primeras versiones carecían de ese equilibrio. La imagen que finalmente funcionó se generó en Seedance, y encapsulaba ambos aspectos: una mujer con pelo y ropa mojados, con un aire de seducción natural. Para las agallas, el prompt especificaba &#x27;tres agallas de carne crecidas inmediatamente debajo y detrás de su oreja. Son vieiras carnosas, delgadas y flexibles hechas de su propia piel, siguiendo la curva de su cuello y los bordes frontales se fusionan suavemente con la piel hacia su garganta&#x27;. Este nivel de detalle anatómico fue crucial para que el monstruo resultara creíble.</p>
+<p>Para la transformación intermedia, el creador utilizó una imagen de la mujer y otra de la versión monstruo, y pidió a la IA que creara &#x27;un panel de tres por dos, una cuadrícula que interpole la transformación física de la mujer desde esta hasta esta otra&#x27;. De las seis etapas generadas, descartó las que solo parecían &#x27;piel verde&#x27; y eligió el punto medio que aún se parecía a ella. Luego creó una hoja de referencia con esa cara y manos palmeadas para mantener la consistencia en planos posteriores.</p>
+<p>El personaje masculino requería un rostro con bondad e inocencia. Aquí surgió un problema: el modelo tendía a colocar el reloj en la muñeca izquierda, un sesgo de entrenamiento. Múltiples intentos con prompts de texto en varios generadores fallaron. La solución fue usar el borrador de inpainting de Midjourney para eliminar el reloj de la muñeca derecha y pedir &#x27;coloca un Apple Watch en su muñeca&#x27;. Luego reimportó la imagen a Google Flow como referencia. El creador señala que Nano Banana 3 ahora permite hacer lo que antes requería Midjourney para cambiar el reloj de muñeca.</p>
+<p>Para los bebés, el objetivo era que resultaran adorables, con pelo flotando y algunas burbujas como detalles subacuáticos. Generó un cooler cubierto de algas con hojas en el fondo, y a partir de ahí construyó las criaturas. La localización también se ajustó: bajó la pasarela para que pareciera hundida, evitó que los extremos parecieran simplemente terminar, e iluminó con el sol desde la derecha para crear sombras y profundidad, sugiriendo el inicio o el final del día, las horas de alimentación de animales.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Planos de cobertura: Seedance como cámara virtual</h3>
+<p>Uno de los mayores desafíos fue obtener close-ups consistentes sin perder la referencia del personaje. El creador desarrolló una técnica ingeniosa: primero generaba un plano general y luego usaba Seedance para crear un video silencioso de 8 segundos con clips de 2 segundos en diferentes ángulos, sin diálogo, solo poses. Extraía fotogramas de esos ángulos como referencias para los planos de diálogo. Este método resultó mucho más efectivo que intentar que un generador de imágenes produjera múltiples ángulos consistentes, porque el modelo de video actúa como una cámara virtual que mantiene la coherencia espacial y de personaje.</p>
+<p>El costo es un factor a considerar: Seedance es relativamente caro, pero el creador menciona alternativas más económicas como Magi 2, que es aproximadamente 5 o 6 veces más barato, y Happy Wan, también mucho más económico. Para producciones con presupuesto ajustado, estas opciones permiten generar planos de cobertura sin sacrificar demasiado la calidad.</p>
+<p>En la comparativa entre Kling 4 y Seedance 2.5 para el plano de apertura, Seedance 2.5 era técnicamente superior, pero el creador eligió Kling 4 porque el cráneo que se tambalea y la rana que salta transmitían mejor la narrativa. Esta decisión refleja una conclusión clave: el plano que mejor cuenta la historia se queda, aunque no sea el más pulido técnicamente.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Dirección de voces: referencias de audio y el ritmo humano</h3>
+<p>Para las voces, el creador prefirió usar audio nativo en lugar de ElevenLabs, que a su juicio suena a audiolibro. La técnica consistió en proporcionar referencias de audio de unos 5 segundos para que el modelo mantuviera la consistencia de la voz del personaje. Además, grabó su propia interpretación de las líneas y la usó como referencia de entrega y ritmo, combinada con la referencia de voz del personaje. El resultado fue mixto: a veces la lectura de la IA era mejor que la del creador, lo que llevó a una conclusión humilde: la IA ya actúa mejor que él en algunas lecturas de diálogo.</p>
+<p>Este enfoque de dirección de voces requiere experimentación, pero demuestra que no se necesita un estudio de doblaje para lograr interpretaciones convincentes. La clave está en dar al modelo suficientes pistas sobre la intención emocional y el ritmo, no solo el texto.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Trucos para sortear limitaciones: gore indirecto y ángulos inversos</h3>
+<p>La generación de contenido gore puede activar filtros de seguridad. El creador desarrolló un método para evitarlo: describir la acción de forma casual sin mencionar términos explícitos. Para el brazo amputado, en lugar de pedir &#x27;un brazo cercenado&#x27;, solicitó &#x27;dame una prótesis de Halloween que sea un brazo derecho realista similar a este, pero que parezca haber sido arrancado a la altura del codo o por debajo por un demonio del pantano&#x27;. Esto funcionó para generar una imagen realista. Luego ajustó el tamaño de los huesos; un intento con &#x27;menos huesos&#x27; produjo algo parecido a un embutido de charcutería, lo que muestra la importancia de la precisión en los prompts.</p>
+<p>Para la escena de los bebés comiendo el brazo, describió la acción sin mencionar &#x27;brazo cercenado&#x27;: &#x27;las tres criaturas ciegas se agrupan alrededor de la comida, agarrándola con sus pequeñas manos y mordiéndola con avidez&#x27;. Para la sangre, usó &#x27;jirones rojos flotantes&#x27; en lugar de &#x27;sangre&#x27;. Así logró generar la escena sin activar filtros de contenido gore.</p>
+<p>El plano subacuático presentó otro desafío: la idea original de primera persona y luego tercera no funcionaba. La solución fue un ángulo inverso desde dentro del cooler mirando hacia arriba: &#x27;corta al plano dos, mirando hacia arriba desde el cooler desde el nivel de los ojos de la criatura dentro del cooler. Mira hacia arriba más allá del borde a la mujer flotando encima&#x27;. Este cambio de perspectiva resolvió el problema y añadió un efecto visual inquietante.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Organización de 47 planos: ChatGPT como sala de revisión</h3>
+<p>Con 47 planos y dos meses de trabajo en ratos libres, la organización era crucial. El creador utilizó la pestaña Work de ChatGPT para crear una lista de planos con referencias y prompts, y un &#x27;review room&#x27; visual. Aunque ChatGPT a veces dividía acciones en planos incorrectos (por ejemplo, separar el salto de la rana del rodar del cráneo), sirvió como storyboard y para retomar el trabajo tras semanas de pausa. Esta herramienta permitió mantener la coherencia narrativa y visual a lo largo de un proyecto prolongado.</p>
+<p>El creador concluye que no hay una única forma correcta de hacer una película con IA; el proceso es disfrutable y la adaptación constante mejora al cineasta. De hecho, nunca ha hecho una película de la misma manera dos veces. La experiencia de &#x27;Swamp Witch&#x27; demuestra que, con creatividad y técnicas específicas, es posible producir un cortometraje de terror con IA que, aunque no sea perfecto técnicamente, cuenta una historia efectiva.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Para close-ups consistentes: genera un plano general y luego usa Seedance para crear un video de 8 segundos con clips de 2 segundos en diferentes ángulos; extrae fotogramas como referencias.</li>
+<li>Para gore sin filtros: describe el objeto como &#x27;prop de Halloween&#x27; y la sangre como &#x27;jirones rojos flotantes&#x27;.</li>
+<li>Para cambiar el reloj de muñeca: usa inpainting con borrador en Midjourney para eliminar el reloj de la muñeca derecha y pide &#x27;coloca un Apple Watch en su muñeca&#x27;.</li>
+<li>Para voces consistentes: proporciona 5 segundos de audio de referencia y combínalo con tu propia grabación para el ritmo.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Kling 4</strong> — Generación de video para el plano de apertura; se eligió por su valor narrativo frente a Seedance 2.5.</li>
+<li><strong>Seedance 2.5</strong> — Generación de video para planos de cobertura y para la primera imagen de la bruja que funcionó.</li>
+<li><strong>Google Flow</strong> — Exploración de personajes, generación de referencias y flujo de trabajo con imágenes y videos.</li>
+<li><strong>Midjourney</strong> — Generación de imágenes de personajes y corrección de la muñeca del reloj mediante inpainting con borrador.</li>
+<li><strong>ChatGPT (pestaña Work)</strong> — Organización de la lista de planos, referencias y prompts en un &#x27;review room&#x27; para gestionar 47 planos.</li>
+<li><strong>ElevenLabs</strong> — Diseño de voces; el creador prefiere audio nativo por sonar más natural, pero lo menciona como opción.</li>
+<li><strong>Nano Banana 3</strong> — Mencionado como herramienta que ahora permite hacer lo que antes requería Midjourney (cambiar el reloj de muñeca).</li>
+<li><strong>Magi 2</strong> — Alternativa más económica (5-6 veces más barata que Seedance) para generar planos de cobertura.</li>
+<li><strong>Happy Wan</strong> — Alternativa más económica para generar planos de cobertura.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-Zw-DcP4X_Hc.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
