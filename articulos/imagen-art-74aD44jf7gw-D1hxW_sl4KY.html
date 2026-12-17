@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Midjourney V9 y su nueva web: pruebas reales de bugs en Discord, comparativa con V8.2 y guía completa de la interfaz rediseñada — Frame &amp; Prompt</title>
+  <meta name="description" content="Midjourney V9 no es sistemáticamente más oscuro que V8.2 —la diferencia promedio es menor a 0.5 puntos en 100—, pero las ediciones siguen usando el modelo V8.2 y pueden desaparecer al filtrar por versión. La nueva interfaz web traslada casi todos los controles a Create y al lightbox, con vista previ">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Midjourney V9 y su nueva web: pruebas reales de bugs en Discord, comparativa con V8.2 y guía completa de la interfaz rediseñada">
+  <meta property="og:description" content="Midjourney V9 no es sistemáticamente más oscuro que V8.2 —la diferencia promedio es menor a 0.5 puntos en 100—, pero las ediciones siguen usando el modelo V8.2 y pueden desaparecer al filtrar por versión. La nueva interfaz web traslada casi todos los controles a Create y al lightbox, con vista previ">
+  <meta property="og:image" content="https://i.ytimg.com/vi/74aD44jf7gw/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-74aD44jf7gw-D1hxW_sl4KY.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Midjourney V9 y su nueva web: pruebas reales de bugs en Discord, comparativa con V8.2 y guía completa de la interfaz rediseñada">
+  <meta name="twitter:description" content="Midjourney V9 no es sistemáticamente más oscuro que V8.2 —la diferencia promedio es menor a 0.5 puntos en 100—, pero las ediciones siguen usando el modelo V8.2 y pueden desaparecer al filtrar por versión. La nueva interfaz web traslada casi todos los controles a Create y al lightbox, con vista previ">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/74aD44jf7gw/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-74aD44jf7gw-D1hxW_sl4KY.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Midjourney V9 y su nueva web: pruebas reales de bugs en Discord, comparativa con V8.2 y guía completa de la interfaz rediseñada</h1>
+        <div class="metadata">
+          <span>Por <strong>Thaeyne + Woollyfern</strong></span>
+          <time datetime='2026-12-17T17:04:12.893942-05:00'>2026-12-17</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/74aD44jf7gw" title="Midjourney V9 y su nueva web: pruebas reales de bugs en Discord, comparativa con V8.2 y guía completa de la interfaz rediseñada" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=74aD44jf7gw" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Midjourney V9 no es sistemáticamente más oscuro que V8.2 —la diferencia promedio es menor a 0.5 puntos en 100—, pero las ediciones siguen usando el modelo V8.2 y pueden desaparecer al filtrar por versión. La nueva interfaz web traslada casi todos los controles a Create y al lightbox, con vista previa en tiempo real, sliders para SREF y un modo edición sin capas. Algunos bugs persisten, como el parámetro --end con URL, pero mejoras como Change Style y las carpetas compartidas compensan la confusión inicial.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Thaeyne</strong>: <a href="https://www.youtube.com/watch?v=74aD44jf7gw" target="_blank" rel="noopener">I Tested Midjourney V9 Bug Reports from Discord</a> · <strong>Woollyfern</strong>: <a href="https://www.youtube.com/watch?v=D1hxW_sl4KY" target="_blank" rel="noopener">Midjourney&#x27;s NEW Website | Where Did Everything Go? Prompt Bar, Previews, Folders &amp; More</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El misterio de las ediciones desaparecidas: por qué V9 te juega malas pasadas</h3>
+<p>Thaeyne, creador de contenido especializado en Midjourney, se propuso verificar los reportes de bugs que circulaban por el Discord oficial sobre la versión V9. Uno de los más comentados era la desaparición de imágenes editadas al filtrar por versión. Al probarlo, confirmó que una imagen editada en V9 aparecía bajo la etiqueta V8.2 al aplicar el filtro. La explicación está en la documentación: las ediciones en V9 utilizan el modelo de edición de V8.2, por lo que el resultado se guarda con esa versión. La solución práctica es sencilla: limpiar los filtros de versión en la biblioteca para localizar la imagen, que sigue estando ahí, solo que mal etiquetada.</p>
+<p>Otro reporte hablaba de la pérdida de la opción 4K tras editar. Thaeyne comprobó que él la conservaba antes y después de la edición, por lo que no pudo reproducir el fallo. Sin embargo, sí encontró un problema con las relaciones de aspecto en ediciones: al intentar convertir una imagen de puerto a cuadrado añadiendo un gato y el parámetro <strong>--ar 1:1</strong> en el cuadro de edición, los resultados ya tenían una relación de aspecto incorrecta antes de pulsar el botón <strong>Use prompt</strong>. Es decir, el bug puede ocurrir antes de esa acción, lo que sugiere que el sistema no aplica correctamente el cambio de proporción durante la edición.</p>
+<p>La conclusión de Thaeyne es que algunos de estos bugs podrían estar ya corregidos o ser intermitentes, pero conviene conocerlos para no perder tiempo buscando imágenes que parecen evaporarse. Su consejo: si una edición no aparece, revisa los filtros de versión y prueba a buscar sin restricciones.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">V9 frente a V8.2: ni más oscuro ni más brillante, solo diferente</h3>
+<p>Para zanjar la discusión sobre si V9 produce imágenes más oscuras que V8.2, Thaeyne diseñó un experimento controlado: diez prompts de luz diurna, el mismo seed (777) para ambas versiones y cuatro imágenes por prompt, lo que suma 80 imágenes en total. El resultado fue que V9 generó imágenes más brillantes en 6 de los 10 prompts, con una diferencia promedio inferior a 0.5 puntos en una escala de 100. La percepción de oscuridad, por tanto, no es sistemática, sino que depende de cada prompt y de cómo V9 interpreta la iluminación.</p>
+<p>El creador también observó que el estilo por defecto de V9 parece más pictórico, aunque no lo cuantificó. En otra prueba, buscó un aerógrafo en imágenes de autos vintage probando seis descripciones de medio artístico —incluyendo spray paint e ink pen— y versiones desde V6.1. No encontró ningún aerógrafo, bolígrafo o lata de pintura, por lo que el reporte de que un prompt de ilustración con aerógrafo genera un aerógrafo real no se reprodujo.</p>
+<p>En la prueba de eliminación de objeto, al borrar una lámpara de una escena, notó un ligero cambio en el sofá verde y la alfombra roja, pero demasiado sutil para percibirlo sin comparación lado a lado. El cambio de color existe, pero es mínimo. Estos experimentos refuerzan la idea de que V9 no es una versión radicalmente distinta en cuanto a brillo o interpretación de objetos, sino que introduce matices que pueden confundir a simple vista.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Vary Strong y Reframe: dónde se aplican realmente los cambios</h3>
+<p>Thaeyne probó la combinación de <strong>Reframe</strong> (para ensanchar una imagen) y <strong>Vary Strong</strong> (para generar variaciones). Partió de una cafetería cuadrada, usó Reframe para ampliar el encuadre y luego aplicó Vary Strong. Los cambios más notables ocurrieron en las zonas añadidas por el reframe —el árbol y los lados—, mientras que el centro (la sombrilla, las sillas) apenas se modificó. La conclusión es que Vary Strong parece variar principalmente las partes añadidas, como si variara la edición misma, aunque no está documentado si es intencional.</p>
+<p>En otra prueba, con una imagen de una bailarina no ensanchada, Vary Strong en V9 produjo en dos de cuatro resultados una inversión en la dirección de la pierna levantada; al voltear una de ellas, era casi el mismo salto. En V8.2, la bailarina seguía haciendo el spagat en el aire. Los detalles cambian, pero la pose básica se mantiene muy cercana. Esto sugiere que Vary Strong en V9 es más propenso a alterar la orientación de elementos anatómicos, un comportamiento que los usuarios deben tener en cuenta si necesitan consistencia en la pose.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Estilos que persisten o desaparecen: el comportamiento errático de los códigos de estilo</h3>
+<p>Uno de los hallazgos más prácticos de Thaeyne tiene que ver con la persistencia de los estilos. Al escribir manualmente un código de estilo (por ejemplo, <strong>style reference 15</strong>) junto a un prompt de un faro, el estilo desapareció en la siguiente generación. En cambio, al seleccionar un estilo desde la lista de <strong>liked styles</strong> y pegar un prompt de un zorro durmiendo en la nieve, el estilo permaneció activo. Al añadir un segundo estilo y ajustar los pesos, ambos desaparecieron. La conclusión es que hay una diferencia entre seleccionar un estilo y escribir un código: seleccionar puede hacer que persista, mientras que escribir parece hacer que se elimine; ajustar los pesos también elimina los estilos.</p>
+<p>Este comportamiento puede resultar confuso para quienes esperan que un estilo seleccionado se aplique de forma consistente. El consejo es revisar siempre el prompt resultante y, si se quiere que un estilo no persista, añadir un segundo estilo o ajustar los pesos para forzar su desaparición. Si se desea que permanezca, es más fiable seleccionarlo desde la interfaz que escribirlo manualmente.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La nueva interfaz web: todo gira alrededor de Create y el lightbox</h3>
+<p>Woollyfern, otro creador especializado en Midjourney, explica en su video que la plataforma ha rediseñado por completo su interfaz web, trasladando la mayoría de los controles a la página <strong>Create</strong> y al <strong>lightbox</strong> de imágenes. La barra de prompts ahora muestra una vista previa en tiempo real que se actualiza al cambiar el texto; se puede ampliar haciendo clic y reducir con otro clic. En el menú de tres puntos de la vista previa se puede pedir a Midjourney que genere un prompt descriptivo de la imagen y ejecutarlo, o <strong>Hide preview</strong> para ocultarla; para recuperarla, hay que ir a Settings → Preview → Show.</p>
+<p>El menú de ajustes utiliza botones tipo píldora: <strong>Image</strong> para relación de aspecto, resolución (recomienda HD para casi todo) y <strong>Thinking Mode</strong>, que mejora la adherencia al prompt pero cuesta aproximadamente el doble y puede perder estética, por lo que aconseja activarlo solo cuando un prompt normal no funcione. Para usar una imagen como referencia de edición, se arrastra al cuadro <strong>Edit with prompt</strong> o se pega desde URL y se marca la casilla; para usarla como inspiración (image prompt), se arrastra al mismo cuadro y se marca <strong>Use for inspiration</strong>. Para consistencia de personaje, se suben las imágenes a Attachments y se marca Edit with prompt, luego se dan instrucciones en la barra de prompts.</p>
+<p>Los SREF se pueden seleccionar desde el menú de estilos (píldora <strong>Style</strong>) o escribir directamente el código con el parámetro <strong>--sref</strong>; los moodboards con <strong>--profile</strong>. Al seleccionar múltiples SREF aparecen sliders individuales para controlar la contribución de cada uno, y el slider <strong>Style weight</strong> controla la fuerza total del blend. Los perfiles de personalización de V7 y V8 funcionan con V9; se pueden seleccionar múltiples perfiles y ajustar con sliders. Para extraer estilo de una imagen, se arrastra al cuadro <strong>Extract style</strong> o se pega y luego se arrastra al área de estilos.</p>
+<p>El parámetro <strong>Parameter values</strong> en Settings permite mostrar valores numéricos como porcentaje o como valor; el porcentaje normaliza escalas no lineales como stylize (0-1000). Al arrastrar una imagen a la barra de prompts aparecen cuatro opciones: <strong>Edit with prompt</strong>, <strong>Extract style</strong>, <strong>Animate image</strong> y <strong>Describe</strong>; Describe genera prompts descriptivos y permite ejecutar todos con <strong>Run all prompts</strong>. Hay tres modos de vista en Create: solo imagen (izquierda), vista con información del prompt (centro, recomendada) y miniaturas; el botón de filtro permite filtrar por estilos, fecha, etc.</p>
+<p>Para reutilizar prompts: la flecha hacia arriba en la barra de prompts recupera prompts recientes; el botón <strong>Use text</strong> añade todo el prompt con ajustes; clic en piezas individuales las añade; Ctrl+A muestra <strong>Copy full prompt</strong>; clic derecho en imagen o menú hamburguesa ofrece <strong>Use prompt</strong> y <strong>Copy prompt</strong>. En el lightbox de imagen, el menú de acciones (tres puntos) permite cambiar a vista compacta y mostrar botones ocultos como pan, zoom, remix, HD toggle, use prompt, use image. El botón 4K ejecuta un upscale 4K; también se puede reejecutar el job o reejecutarlo con Thinking Mode.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Edición sin capas, animación y carpetas compartidas: lo que se gana y lo que se pierde</h3>
+<p>En el cuadro de edición del lightbox, Woollyfern detalla las herramientas: <strong>Select</strong> para borrar o cambiar detalles pintando sobre el área; <strong>Reframe</strong> para cambiar relación de aspecto (con opciones predefinidas o arrastrando handles); <strong>Add image</strong> para adjuntar otra imagen y describir cambios; <strong>Change style</strong> para reestilizar con SREF o moodboard, que reemplaza a Retexture y funciona mejor. Para animar desde el lightbox, se describe el movimiento en el menú <strong>Animate</strong>; para usar end frame se recomienda hacerlo desde Create arrastrando start frame a la barra y end frame al campo correspondiente, porque el parámetro <strong>--end</strong> con URL no funciona actualmente (reportado como bug).</p>
+<p>En la pestaña Edit ya no hay capas; el editor avanzado con capas fue eliminado. Woollyfern recomienda pedir que vuelva comentando en el canal <strong>ideas and features</strong> de Discord. En la página <strong>Organize</strong>, para filtrar por SREF se escribe <strong>--sref</strong> y el código en el buscador; para personalización o moodboard se usa <strong>--profile</strong> y el código. Para mover varias imágenes a una carpeta: seleccionar con clic y arrastre o shift+clic, luego clic derecho → <strong>Move to folder</strong>. Para crear un grupo de carpetas: clic derecho en una carpeta existente → <strong>Move to</strong> → <strong>New group</strong>. Dentro de una carpeta se pueden crear imágenes que no aparecen en otras carpetas; la carpeta recuerda los ajustes usados.</p>
+<p>Para compartir una carpeta: clic derecho → <strong>Share</strong> y configurar permisos; se puede añadir colaboradores o viewers por nombre de usuario. Las <strong>Tasks</strong> permiten ganar fast hours, útil para el plan básico. Para ver las fast hours restantes: ir a <strong>Manage subscription</strong>. Woollyfern también menciona que la búsqueda de SREF por nombre en el buscador no encontró resultados, por lo que considera que los nombres asignados a los SREF no son útiles actualmente. Probó arrastrar una imagen a la barra de prompts y usar las cuatro opciones; concluyó que Describe es útil para entender cómo Midjourney interpreta la imagen, aunque no reproduce exactamente. Probó el flujo de edición en el lightbox: variaciones (muy sutil), upscale 4K, reejecutar con Thinking Mode, y usar Select, Reframe, Add image y Change style; concluyó que Change style funciona mucho mejor que el antiguo Retexture. La búsqueda en Organize con --sref y --profile es rápida y responsiva. La creación de carpetas y grupos, y la compartición con colaboradores/viewers, le pareció útil; las carpetas recuerdan los ajustes usados.</p>
+<p>Conclusión general de Woollyfern: la mayoría de los cambios están en la página Create y en el lightbox; algunas funciones son más confusas que antes (como el flujo para image prompts), pero otras como la vista previa en tiempo real y Change style son mejoras notables. Para volver a la interfaz antigua, se puede hacer clic en el nombre de usuario → <strong>Go Back to Previous UI</strong> o visitar <strong>legacy.midjourney.com</strong>.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Para encontrar una edición desaparecida en V9, limpia los filtros de versión: las ediciones usan el modelo V8.2 y se guardan con esa etiqueta.</li>
+<li>V9 no es sistemáticamente más oscuro que V8.2: en 80 imágenes con seed 777, fue más brillante en 6 de 10 prompts, con diferencia promedio &lt;0.5 puntos sobre 100.</li>
+<li>Los estilos seleccionados desde &#x27;liked styles&#x27; pueden persistir tras pegar un nuevo prompt; los escritos manualmente (ej. &#x27;style reference 15&#x27;) tienden a desaparecer. Añadir un segundo estilo o ajustar pesos elimina ambos.</li>
+<li>Thinking Mode cuesta aproximadamente el doble que un job regular; actívalo solo cuando un prompt normal no funcione.</li>
+<li>El parámetro --end con URL para end frame en animación no funciona actualmente (bug reportado).</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://www.midjourney.com" target="_blank" rel="noopener"><strong>Midjourney</strong></a> — Plataforma de generación de imágenes por IA; cubre V9, ediciones, estilos y nueva interfaz web.</li>
+<li><a href="https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version" target="_blank" rel="noopener"><strong>Documentación de Midjourney - Versiones y modelos de edición</strong></a> — Referencia oficial sobre versiones y modelos de edición (V8.2 para ediciones en V9).</li>
+<li><a href="https://docs.midjourney.com/hc/en-us/articles/32692978437005-Variations" target="_blank" rel="noopener"><strong>Documentación de Midjourney - Variaciones</strong></a> — Referencia oficial sobre variaciones (Vary Strong, etc.).</li>
+<li><a href="https://docs.midjourney.com/hc/en-us/articles/33329329805581-Modifying-Your-Creations" target="_blank" rel="noopener"><strong>Documentación de Midjourney - Modificar creaciones</strong></a> — Referencia oficial sobre edición y modificación de imágenes.</li>
+<li><a href="https://legacy.midjourney.com" target="_blank" rel="noopener"><strong>Interfaz legacy de Midjourney</strong></a> — Acceso a la interfaz anterior para quienes prefieran el diseño previo.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-74aD44jf7gw-D1hxW_sl4KY.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
