@@ -3,7 +3,91 @@
 <title>Rest of World (Completo)</title>
 <link href="https://restofworld.org/"/>
 <id>https://restofworld.org/</id>
-<updated>2026-12-14T11:00:00+00:00</updated>
+<updated>2026-12-17T11:00:00+00:00</updated>
+<entry>
+  <title>This is how smaller nations can check the AI superpowers</title>
+  <link href="https://restofworld.org/2026/ai-safety-verification-smaller-nations/"/>
+  <id>https://restofworld.org/2026/ai-safety-verification-smaller-nations/</id>
+  <published>2026-12-17T11:00:00+00:00</published>
+  <updated>2026-12-17T11:00:00+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://restofworld.org/wp-content/uploads/2026/12/illo_ai_verification_sketch_final.jpg"/>
+  <media:content url="https://restofworld.org/wp-content/uploads/2026/12/illo_ai_verification_sketch_final.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://restofworld.org/wp-content/uploads/2026/12/illo_ai_verification_sketch_final.jpg"/>
+  <webfeeds:featuredImage>https://restofworld.org/wp-content/uploads/2026/12/illo_ai_verification_sketch_final.jpg</webfeeds:featuredImage>
+  <summary>An independent international organization could help governments in Asia, Africa and Latin America verify the AI systems they buy from U.S. and Chinese companies.</summary>
+  <content type="html">&lt;figure style="margin: 0 0 1.5em 0; text-align: center;"&gt;&lt;img src="https://restofworld.org/wp-content/uploads/2026/12/illo_ai_verification_sketch_final.jpg" alt="This is how smaller nations can check the AI superpowers" style="max-width: 100%; height: auto; border-radius: 6px;"/ class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;
+&lt;p style="color: #64748b; font-size: 0.9em; font-weight: 500; margin-bottom: 1em;"&gt;By Vivian Leung&lt;/p&gt;
+&lt;p style="font-size: 1.15em; font-weight: 500; color: #334155; line-height: 1.5; margin-bottom: 1.5em;"&gt;&lt;em&gt;An independent international organization could help governments in Asia, Africa and Latin America verify the AI systems they buy from U.S. and Chinese companies.&lt;/em&gt;&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;Every time U.S. President Donald Trump and Chinese President Xi Jinping met this year, there was some expectation that collaboration on artificial intelligence would be among the outcomes. But there has been little progress on that front. At their White House summit in September, the two leaders agreed to launch a “&lt;a href="https://www.axios.com/2026/09/26/us-china-ai-si-deal"&gt;Super Intelligence Dialogue&lt;/a&gt;” and a bilateral channel for serious AI incidents, which some have likened to the Cold War-era “red telephone.”&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;But a hotline is only as useful as what each side believes when it rings. If one side reports that an incident has been contained, or that a model was not deployed, the other has no way to check. Neither does anyone else. No government or international body can independently confirm what AI companies say about their models, such as whether &lt;a href="https://restofworld.org/2026/ai-safety-bias/"&gt;safety testing&lt;/a&gt; has happened, or about their data centers, such as how much computing power went into a training run, or whether a facility is training a new model.&lt;/p&gt;
+
+
+&lt;figure class='pullquote--right-rail pullquote'&gt;&lt;blockquote&gt;&lt;p&gt;The countries with the most at stake in any AI agreement between the two dominant nations are the ones least able to check them.&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;Right now, the only assurances we have are pledges from frontier AI companies to police themselves. Anthropic — which listed its shares after a record public offering — has called for the option to slow or pause frontier development, while OpenAI has backed an international body that can coordinate such a slowdown. Neither is possible if &lt;a href="https://restofworld.org/2026/african-leaders-un-security-council-ai-safety/"&gt;no one can check&lt;/a&gt; what the other is doing and if neither side will accept checks designed by the other.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;For the rest of the world, this is a serious problem: Even if Washington and Beijing were to reach an agreement, governments elsewhere would have to take their word, and that of their companies. That leaves room for a neutral party, a role that the &lt;a href="https://www.un.org/scientific-advisory-board/sites/default/files/2025-06/verification_of_frontier_ai.pdf"&gt;United Nations&lt;/a&gt; or another independent international organization can fill, to enable the technical layer of trust that verification depends on.&lt;/p&gt;
+
+
+
+&lt;h2 id='what-verification-can-and' class="wp-block-heading"&gt;&lt;strong&gt;What verification can and can’t do&lt;/strong&gt;&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Verification means gathering enough evidence to confirm a claim without full access to the thing the claim is about. It comes in two forms: &lt;a href="https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/"&gt;Model verification&lt;/a&gt; checks claims about a specific AI system. For example, that it passed a given safety evaluation. Compute verification checks what a data center’s chips are doing, such as running an approved model rather than secretly training a new one. Companies and buyers mostly need the first, while governments need both to know that a rival is not breaking an agreement to pace development, for instance.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The tools for verification are closer than most policymakers assume. Security features built into AI chips can confirm that a test was run on a particular system. A cryptographic technique called zero-knowledge proofs can show that an answer came from an approved model without revealing its weights.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Verification has limits, though. It confirms whether a specific claim is true. It doesn’t decide whether a model is safe, write the rules, or punish anyone when a check fails.&lt;/p&gt;
+
+
+
+&lt;h2 id='custodian-of-trust' class="wp-block-heading"&gt;&lt;strong&gt;Custodian of trust&lt;/strong&gt;&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Think about what a U.S.-China deal on AI would mean for everyone else. If the two governments agree to &lt;a href="https://restofworld.org/2026/china-rejects-dario-amodei-anthropic-ai-slowdown-trump-xi/"&gt;limit certain training runs&lt;/a&gt; or report through their new channel that an incident has been contained, other countries would only hear about it secondhand, if at all. An AI-enabled cyberattack or a model released before it is tested will not stop at American or Chinese borders. The countries that &lt;a href="https://restofworld.org/2026/ai-safety-bias/"&gt;feel the effects&lt;/a&gt; currently have no way to confirm anything.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;This dependence already shows up in procurement. Governments across Asia, &lt;a href="https://restofworld.org/2026/china-moonshot-kimi-k3-free-sovereign-ai/"&gt;Africa&lt;/a&gt;, and Latin America are adopting American and Chinese AI models for critical public services. OpenAI is giving about &lt;a href="https://www.gov.kz/memleket/entities/maidd/press/news/details/1100709?lang=en"&gt;165,000 educators and staff&lt;/a&gt; in Kazakhstan access to ChatGPT Edu for three years. Pakistan is pushing &lt;a href="https://dawn.com/news/2040579"&gt;a partnership with Alibaba&lt;/a&gt; that includes a proposed pilot of AI-assisted early cancer detection. When a vendor says its model has been tested for bias or that citizens’ data is not used for training, the government agency buying it largely has to accept that assurance.&lt;/p&gt;
+
+
+&lt;figure class='pullquote--right-rail pullquote'&gt;&lt;blockquote&gt;&lt;p&gt;No government or international body can independently confirm what AI companies say about their models, such as whether safety testing has happened.&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;Countries that host data centers face a different problem. Malaysia’s Johor state has become one of Asia-Pacific’s &lt;a href="https://restofworld.org/2024/malaysia-data-center-jobs-environment/"&gt;fastest-growing data center hubs&lt;/a&gt;, drawing heavy investment from American and Chinese companies. Where chip verification exists now, it mostly serves Washington’s export controls. It tells Malaysia nothing about what the chips in its own data centers are doing. The tools needed to verify an international agreement could also help governments oversee foreign AI running on their territory, which is why &lt;a href="https://www.aipolicybulletin.org/articles/middle-powers-should-invest-in-ai-verification"&gt;there are calls&lt;/a&gt; for middle powers to invest in verification.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;However, most countries also lack the people to do the work. By some estimates, only about 50 people work on the technology needed to verify an international AI agreement, and almost all verification research happens in North America and Western Europe, leaving officials in Nairobi, Jakarta, or Lima to rely on the designer’s account of how well a verification tool works.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Global healthcare once faced a similar gap, with many low- and middle-income countries lacking the manpower to assess every medicine or vaccine they bought. So they rely on the World Health Organization’s prequalification program, which tests products against international standards. AI has no equivalent institution. That is why more than 20 countries backed a &lt;a href="https://www.presidentti.fi/en/a-call-for-control-of-frontier-ai-models/"&gt;recent call&lt;/a&gt; for an international body that can enable verification.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;That body can start by accrediting &lt;a href="https://restofworld.org/2026/ai-safety-independent-evaluation/"&gt;independent experts&lt;/a&gt; from national safety institutes, universities, and research organizations to assess verification tools. The tools could go through open public competitions, so that experts in Asia, Africa, and Latin America can test the tools their governments rely on. The U.N.’s data centers could host early trials on a small cluster of chips monitored by all sides.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Over time, such a body could certify verification tools and data centers to a common standard, so that governments can rely on one assessment instead of each repeating the work. The U.N.’s agencies have been checking everything from drugs to nuclear material for decades. Its greatest contribution can be to hold the trust, leaving states to write the rules and researchers to build the tools, while offering the neutral ground where both can be checked.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The countries with the most at stake in any AI agreements between the two dominant nations are the ones least able to check them; an international verification effort can start giving them the means to do so. That work can begin without a treaty, and it should not wait for another U.S.-China summit.&lt;/p&gt;</content>
+</entry>
 <entry>
   <title>Apple’s iPhone makers are fighting over talent in India</title>
   <link href="https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/"/>
@@ -1366,103 +1450,5 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;Huang’s departure is also creating uncertainty around Nvidia’s supply chain relationship with Asian companies. But several executives at Nvidia’s Taiwanese suppliers &lt;a href="https://www.ctee.com.tw/news/20261113700969-430501"&gt;said&lt;/a&gt; they still expected steady orders from Nvidia in the coming years because of the sustained demand from the AI industry, according to Taiwan’s Central News Agency.&amp;nbsp;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>The promise and peril of AI in government</title>
-  <link href="https://restofworld.org/2026/ai-government-ethics-bias-risk/"/>
-  <id>https://restofworld.org/2026/ai-government-ethics-bias-risk/</id>
-  <published>2026-11-12T11:00:00+00:00</published>
-  <updated>2026-11-12T11:00:00+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://restofworld.org/wp-content/uploads/2026/11/illo_ai_democracy_sketch.jpg"/>
-  <media:content url="https://restofworld.org/wp-content/uploads/2026/11/illo_ai_democracy_sketch.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://restofworld.org/wp-content/uploads/2026/11/illo_ai_democracy_sketch.jpg"/>
-  <webfeeds:featuredImage>https://restofworld.org/wp-content/uploads/2026/11/illo_ai_democracy_sketch.jpg</webfeeds:featuredImage>
-  <summary>In her new book “Reboot: AI and the Race to Save Democracy,” writer Beth Simone Noveck warns that while AI can increase efficiency, predictive models pose significant ethical and societal risks.</summary>
-  <content type="html">&lt;figure style="margin: 0 0 1.5em 0; text-align: center;"&gt;&lt;img src="https://restofworld.org/wp-content/uploads/2026/11/illo_ai_democracy_sketch.jpg" alt="The promise and peril of AI in government" style="max-width: 100%; height: auto; border-radius: 6px;"/ class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;
-&lt;p style="color: #64748b; font-size: 0.9em; font-weight: 500; margin-bottom: 1em;"&gt;By Beth Simone Noveck&lt;/p&gt;
-&lt;p style="font-size: 1.15em; font-weight: 500; color: #334155; line-height: 1.5; margin-bottom: 1.5em;"&gt;&lt;em&gt;In her new book “Reboot: AI and the Race to Save Democracy,” writer Beth Simone Noveck warns that while AI can increase efficiency, predictive models pose significant ethical and societal risks.&lt;/em&gt;&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;In Taoyuan, Taiwan’s bustling industrial hub where 200 &lt;a href="https://restofworld.org/2025/taiwan-semiconductor-migrant-labor/"&gt;semiconductor manufacturing&lt;/a&gt; facilities are based, Mayor San-Cheng Chang is using AI to orchestrate an ambitious transformation. He brings a unique blend of technical expertise and government experience to the challenge of running the country’s fastest-growing city. Before becoming mayor, he served as Taiwan’s first nonpartisan premier and held leadership positions at both Google and Acer. As a former director of Taiwan’s National Center for High-Performance Computing, Chang embodies the intersection of technology and governance that helps explain Taoyuan’s embrace of AI.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;As the home of Taiwan’s international airport as well as 2.2 million residents, Taoyuan must manage heavy truck traffic, air pollution, &lt;a href="https://restofworld.org/2024/taiwan-semiconductor-jobs-tech-workers/"&gt;rapid population growth&lt;/a&gt;, and constant construction. Since March 2023, Taoyuan has run an AI-powered lung cancer screening initiative targeting citizens over 40 with risk factors that include occupational exposure and family history. Two years later, Taoyuan’s program had screened over 400,000 residents, detecting 233 lung cancer cases (90% in early stage), and achieving cost savings of NT$500 million ($17 million) through AI-aided diagnostics. To manage this volume without overwhelming local hospitals, the city deployed advanced AI software, which can predict cancer risk from a single low-dose CT scan without requiring additional clinical data, helping doctors to efficiently triage cases and focus resources on those most at risk.&lt;/p&gt;
-
-
-&lt;figure class='pullquote--inline pullquote'&gt;&lt;blockquote&gt;&lt;p&gt;Modern AI-powered predictive models are being dangerously relied on in more decision-making arenas, including the delivery of government services, without justification.&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
-
-
-&lt;p class="wp-block-paragraph"&gt;When residents complained about noise from illegally modified vehicle exhaust pipes, Taoyuan developed an AI system that analyzes exhaust pipe images and matches them against a database of legal configurations. Patrol cars equipped with cameras can now identify violations on sight, and complaints are down 20% over last year. Other AI-powered cameras monitor construction sites and factory chimneys for pollution, automatically triggering water sprays when dust levels rise too high, or alerting inspectors when chimney emissions change suspiciously. AI now optimizes traffic-light cycles at busy intersections, shaving about 10 seconds off each wait. More dramatically, when ambulances approach, electronic fences detect their presence and create green-light corridors, cutting the ambulances’ average travel times from four minutes to just over two — a difference that can save lives.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;While Taoyuan exemplifies the opportunities to use AI to develop practical solutions to &lt;a href="https://restofworld.org/2025/taiwan-birth-rate-hsinchu-semiconductor-hub/"&gt;urban problems&lt;/a&gt;, Mayor Chang is circumspect in his choice of projects. He will not sanction the use of generative AI chatbots that could hallucinate, and he carefully distinguishes between using machine learning to detect existing conditions and employing it to predict future outcomes. His administration embraces AI tools that can spot patterns — like identifying an existing cancer or finding vehicles with illegal modifications. Taoyuan uses AI to pinpoint potholes for faster road maintenance or identify train station elevator passengers in wheelchairs so that assistance can await them when the doors open. In these cases, AI sees what is already there faster than human eyes can, but it does not automate away human decision making.&lt;/p&gt;
-
-
-
-&lt;h2 id='black-box-of-algorithms' class="wp-block-heading"&gt;&lt;strong&gt;“Black box” of algorithms&lt;/strong&gt;&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Unfortunately, governments and companies are increasingly turning to machine learning algorithms to anticipate future occurrences such as the risk of recidivism and relying on these predictive algorithms for life-changing decisions, from sentencing and parole to credit scoring and &lt;a href="https://restofworld.org/2026/ai-jobs-economy-impact/"&gt;access to employment&lt;/a&gt;. In some cases, institutions are automating decision making. Almost all large companies have adopted AI in hiring to predict who will succeed on the job. Without recourse, AI itself eliminates candidates from consideration. Princeton University’s Arvind Narayanan thinks there are grave risks to using AI like a Magic 8 ball. “When you started a job,” he says, “there were so many things that were not known at the time about what was going to happen in your personal life that would have affected whether or not you would have performed well.”&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Pattern recognition is already risky. By creating categories and sorting data, we necessarily risk oversimplification. For example, government agencies using AI to detect fraud may misclassify individuals based on income patterns. A struggling single parent whose irregular gig work makes their income fluctuate might be unfairly flagged as a fraud risk. When institutions move from using AI for pattern recognition to making predictive judgments, the &lt;a href="https://restofworld.org/2026/ai-safety-bias/"&gt;potential for discrimination&lt;/a&gt; and error grows significantly. Using AI to forecast individual futures raises both technical and ethical concerns.&lt;/p&gt;
-
-
-&lt;figure class='pullquote'&gt;&lt;blockquote&gt;&lt;p&gt;Even accurate predictions can lead to bad decisions when models fail to capture crucial context.&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
-
-
-&lt;p class="wp-block-paragraph"&gt;With medical conditions like lung cancer or diabetes screening, Narayanan notes, the illness is already present, and machine learning simply helps us develop better models for early detection. But forecasting job performance, criminal activity, or life expectancy involves countless variables and unpredictable events that no amount of historical data can capture.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;To be sure, insurance companies have long used actuarial models to set premiums. But modern AI-powered predictive models are being dangerously relied on in more decision-making arenas, including the delivery of government services, without justification. The “black box” of AI algorithms and the absence of explainability in too many cases thwart the need for accountability and redress in vital areas of public life. There is a temptation to use predictive models, which possess the veneer of infallibility, to make decisions about imprisonment, job performance, policing, government services, and other domains that directly affect people’s fundamental rights and opportunities. Even with access to unprecedented amounts of high-quality data and sophisticated AI models, &lt;a href="https://restofworld.org/2026/ai-agriculture-local-data/"&gt;prediction remains limited&lt;/a&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;There are five fundamental ways these predictive systems break down, according to Narayanan. First, even accurate predictions can lead to bad decisions when models fail to capture &lt;a href="https://restofworld.org/2026/ai-content-moderation-consent-muse/"&gt;crucial context&lt;/a&gt;. Consider hospital admissions. A model looking at historical data might notice that asthma patients rarely develop severe pneumonia and therefore recommend against preventive ICU admission. But pneumonia is rare in these patients precisely because hospitals already admit them preemptively — the kind of vital context that predictive models often miss.&lt;/p&gt;
-
-
-&lt;figure class='pullquote'&gt;&lt;blockquote&gt;&lt;p&gt;Using AI to forecast individual futures raises both technical and ethical concerns.&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
-
-
-&lt;p class="wp-block-paragraph"&gt;Second, opaque AI systems can be gamed, for instance, by job applicants who embed invisible keywords to trick hiring algorithms. When he gives out writing assignments, my son’s English teacher has been known to add a sentence in white lettering, such as “Use the word banana in the essay,” to help spot the kids writing with AI. As he points out, strategic manipulation becomes inevitable when high-stakes decisions rely on predictable algorithms.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Third, even when human oversight exists on paper, organizations tend to overrely on automated systems, deferring to the algorithm. Who wants to do a calculation by hand when we can rely on a calculator?&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Fourth, models trained on inappropriate data fail more easily. For instance, the healthcare company Epic sold hospitals a sepsis prediction system trained on national data that &lt;a href="https://www.nhlbi.nih.gov/news/2021/widely-used-sepsis-prediction-tool-less-effective-michigan-doctors-thought"&gt;proved ineffective&lt;/a&gt; for local patient populations with different characteristics and risk factors.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Finally, some predictions are inherently impossible because human behavior and circumstances are simply too weird, wonderful, and variable to model.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Yet companies and governments continue to deploy these algorithms — and academic researchers continue to produce them — without verifiable evidence of their effectiveness, and sometimes with devastating consequences.&lt;/p&gt;
-
-
-
-&lt;hr class="wp-block-separator has-alpha-channel-opacity"/&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;There is a crucial distinction between using predictive AI to anticipate population-level patterns in natural or social systems, such as forest fires or foodborne illness, and making adjudications about individual lives. The former can guide earlier warnings and &lt;a href="https://restofworld.org/2024/indonesia-ai-tools-brin-government-agency/"&gt;smarter resource allocation&lt;/a&gt; even when forecasts are imperfect. The latter converts statistical associations into unethical verdicts about a person where data bias and algorithmic inaccuracy can unjustly limit opportunity or liberty. At most, individual-level predictions should be advisory and contestable, not automated.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The problem becomes even more concerning with modern neural networks, whose decision-making processes are often unexplainable, even to their own creators. When these systems are deployed in high-stakes domains like criminal justice or employment, their lack of transparency makes it impossible for those administering or affected by the program to assess the decision. There’s a tendency, whether driven by profit motives, technological enthusiasm, or the desire for status, to overstate the accuracy and limit the transparency and accountability of these predictive systems.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;“Over and over again,” notes Narayanan, “AI snake oil is appealing because those buying it are in broken institutions and are desperate for a quick fix.” When we delegate life-altering decisions to black-box systems with no clear mechanisms for oversight or redress, we risk making our institutions even less effective or trustworthy.&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Adapted from “Reboot: AI and the Race to Save Democracy” by Beth Simone Noveck published by Yale University Press © 2026 by Beth Simone Noveck, and reprinted with permission.&lt;/em&gt;&lt;br&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
