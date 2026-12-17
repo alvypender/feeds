@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nano Banana 3 + HappyWan: el método para crear animaciones IA largas y consistentes con un skill gratuito de Claude — Frame &amp; Prompt</title>
+  <meta name="description" content="Generar un video de 40 segundos de una sola vez con IA produce escenas mezcladas y personajes inconsistentes. La solución es un flujo por lotes: storyboards en 2K con Nano Banana 3, animación en clips cortos con HappyWan y extensión progresiva usando los últimos segundos como referencia. Todo el pro">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Nano Banana 3 + HappyWan: el método para crear animaciones IA largas y consistentes con un skill gratuito de Claude">
+  <meta property="og:description" content="Generar un video de 40 segundos de una sola vez con IA produce escenas mezcladas y personajes inconsistentes. La solución es un flujo por lotes: storyboards en 2K con Nano Banana 3, animación en clips cortos con HappyWan y extensión progresiva usando los últimos segundos como referencia. Todo el pro">
+  <meta property="og:image" content="https://i.ytimg.com/vi/R8cxfWt8Kd0/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-R8cxfWt8Kd0.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nano Banana 3 + HappyWan: el método para crear animaciones IA largas y consistentes con un skill gratuito de Claude">
+  <meta name="twitter:description" content="Generar un video de 40 segundos de una sola vez con IA produce escenas mezcladas y personajes inconsistentes. La solución es un flujo por lotes: storyboards en 2K con Nano Banana 3, animación en clips cortos con HappyWan y extensión progresiva usando los últimos segundos como referencia. Todo el pro">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/R8cxfWt8Kd0/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-R8cxfWt8Kd0.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Nano Banana 3 + HappyWan: el método para crear animaciones IA largas y consistentes con un skill gratuito de Claude</h1>
+        <div class="metadata">
+          <span>Por <strong>Tao Prompts</strong></span>
+          <time datetime='2026-12-17T17:02:52.941881-05:00'>2026-12-17</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/R8cxfWt8Kd0" title="Nano Banana 3 + HappyWan: el método para crear animaciones IA largas y consistentes con un skill gratuito de Claude" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=R8cxfWt8Kd0" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Generar un video de 40 segundos de una sola vez con IA produce escenas mezcladas y personajes inconsistentes. La solución es un flujo por lotes: storyboards en 2K con Nano Banana 3, animación en clips cortos con HappyWan y extensión progresiva usando los últimos segundos como referencia. Todo el proceso se automatiza con un skill gratuito de Claude instalado en OpenArt, que además permite editar imágenes con precisión quirúrgica. El resultado: duraciones ilimitadas sin perder coherencia visual.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Tao Prompts</strong>: <a href="https://www.youtube.com/watch?v=R8cxfWt8Kd0" target="_blank" rel="noopener">Nano Banana 3 + Happy WAN Just Unlocked AI Animation (Free Claude Skill)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El problema de las animaciones largas y la solución por lotes</h3>
+<p>La tentación de pedirle a un modelo de video IA que genere una secuencia larga de una sola vez es fuerte, pero los resultados suelen ser decepcionantes. En una prueba con <strong>HappyWan</strong>, el autor generó un clip de 40 segundos en resolución 480p usando múltiples paneles de storyboard y assets de referencia. El resultado fue detallado y mapeó bien colores y texturas, pero aparecieron inconsistencias graves: una cadena de esposas quedó adherida a la mano de la protagonista en una escena posterior, la espada no parecía golpear los cables al cortarlos y la katana de la mujer apareció en la escena del hombre rompiendo las esposas. El modelo se confunde cuando debe mezclar muchas escenas en una sola generación.</p>
+<p>La solución es animar por lotes pequeños y extender sucesivamente. En lugar de pedir 40 segundos de golpe, se animan primero los primeros cinco paneles del storyboard en 1080p. El resultado es mucho más nítido, detallado y consistente entre escenas, con menos mezclas erróneas. Luego, para continuar la historia, se toma el clip anterior y se le pide a HappyWan que extienda la animación usando los últimos 5 a 10 segundos como referencia. El video extendido repite idénticos esos primeros segundos y continúa con los siguientes paneles. Repitiendo el proceso se logran duraciones ilimitadas sin perder coherencia. El autor señala que probablemente basten 5 segundos de referencia para mantener el hilo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Preparación del entorno: OpenArt, Claude y el skill gratuito</h3>
+<p>Todo el flujo se ejecuta dentro de <strong>OpenArt</strong>, una plataforma que integra modelos de imagen y video como Nano Banana 3, HappyWan y Seedream 5.5. Para automatizar el proceso se utiliza un <strong>skill gratuito de Claude</strong> que contiene instrucciones para diseñar personajes, escribir prompts y animar videos. Se instala desde el menú de Claude en <em>Plugins &gt; Skills</em>. Para verificar que quedó correctamente instalado, se escribe una barra invertida (<code>\</code>) y se indica que use el skill de animación; si aparece la respuesta esperada, está listo.</p>
+<p>Un paso crítico es permitir que Claude descargue imágenes directamente desde OpenArt. Para ello se debe ir a <em>File &gt; Settings &gt; Capabilities</em> y añadir el servidor de descarga de OpenArt en la lista de sitios web permitidos. Esta configuración puede variar según el país, por lo que conviene preguntar a Claude si no aparece la opción. Una vez configurado, Claude puede generar y descargar los assets sin intervención manual.</p>
+<p>El skill incluye una <strong>hoja de referencia con 30 estilos de animación IA</strong> que se puede consultar gratuitamente. Para definir el estilo visual del proyecto, se le pide a Claude que use esa hoja y se elige una referencia concreta, por ejemplo <em>2D gritty inked graphic novel</em>. Esta decisión condiciona todo el resultado posterior.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Generación de assets base: personajes, props y entornos</h3>
+<p>Antes de pensar en video, hay que construir los assets base: diseños de personajes, props y entornos. A mayor calidad de estos elementos, mejor será el resultado final. Para los diseños de personajes, el autor recomienda usar el modelo <strong>Seedream 5.5</strong>, que considera el más estético visualmente. Estos assets se usarán luego como referencia de color y estilo durante la animación.</p>
+<p>La generación de imágenes IA es más económica que la de video, por lo que conviene invertir tiempo en validar los assets antes de gastar en animación. Claude puede encargarse de generar estos diseños siguiendo las instrucciones del skill y el estilo visual definido previamente.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Storyboards en 2K con Nano Banana 3 y edición precisa</h3>
+<p>Con los assets listos, el siguiente paso es crear los storyboards en blanco y negro con <strong>Nano Banana 3</strong> en resolución 2K. Estos storyboards permiten controlar el encuadre y la composición antes de gastar en video. Al ser en blanco y negro, se centran en la estructura narrativa y la dirección de cámara, dejando el color para la fase de animación.</p>
+<p>Una de las ventajas más potentes de Nano Banana 3 es su capacidad de edición precisa. El autor demuestra cómo corregir errores menores simplemente indicándolo en Claude: eliminó un par de esposas duplicado en la mano de la mujer y agrandó una puerta que había salido demasiado pequeña. Estas correcciones se hacen con instrucciones en lenguaje natural y el resultado es preciso, sin necesidad de herramientas de edición manual. Esta capacidad de edición permite refinar los storyboards antes de animar, ahorrando costos y evitando arrastrar errores a la fase de video.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Animación por lotes con HappyWan y extensión progresiva</h3>
+<p>Para animar, se usa <strong>HappyWan</strong>, un modelo de video IA capaz de generar clips de hasta 45 segundos. Se le proporcionan los assets de personajes y entornos como referencia de color y estilo, y los storyboards para dirigir ángulos y movimientos de cámara. El autor recomienda generar primero en resolución baja (480p) para ahorrar costo y tiempo, corregir errores, y luego regenerar en 1080p para mayor calidad. Esta estrategia de bajo riesgo permite iterar sin gastar demasiado.</p>
+<p>La clave para mantener consistencia es no generar videos largos de una sola vez. En su lugar, se anima un lote pequeño de paneles, por ejemplo los primeros cinco, y luego se extiende. Para extender, se toma el clip anterior y se le pide a HappyWan que continúe con los siguientes paneles usando los últimos 5 a 10 segundos como referencia. El video extendido repetirá idénticos esos primeros segundos y continuará la historia. El autor sugiere que 5 segundos suelen ser suficientes como referencia, aunque usó 10 en su demostración.</p>
+<p>En el editor de video, para unir los segmentos sin cortes, se superpone el primer segmento con el segmento extendido. El primer tramo del extendido será idéntico al final del anterior, por lo que la transición es invisible. Repitiendo este proceso de animar lotes pequeños y extender sucesivamente se logran duraciones ilimitadas manteniendo la consistencia visual. El método es aplicable a diversos estilos de animación, no solo al que se muestra en el video.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Costos, promociones y conclusión</h3>
+<p>OpenArt ofrece un <strong>37% de descuento</strong> en el enlace de la descripción del video. Además, hay una promoción del <strong>50% de descuento en el modelo HappyWan</strong> para usuarios de los planes Pro y WonderClan. El skill de Claude es gratuito, y la hoja de referencia de 30 estilos también se puede consultar sin costo. La generación de imágenes IA es más económica que la de video, por lo que conviene validar con storyboards antes de animar, y generar en 480p es más barato y rápido que en 1080p.</p>
+<p>En conclusión, el flujo completo combina lo mejor de cada herramienta: Nano Banana 3 para storyboards precisos y editables, HappyWan para animación de alta calidad con extensión progresiva, y Claude como orquestador que automatiza la generación de prompts, personajes y animación. La clave está en animar por lotes pequeños y extender usando los últimos segundos como referencia, lo que permite superar las limitaciones de una generación única larga y lograr animaciones IA de duración ilimitada con consistencia visual.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Para extender un video, usa los últimos 5-10 segundos del clip anterior como referencia; 5 segundos suelen bastar.</li>
+<li>Genera primero en 480p para ahorrar costo y tiempo, corrige errores y luego regenera en 1080p.</li>
+<li>Nano Banana 3 genera storyboards en 2K; HappyWan puede generar clips de hasta 45 segundos.</li>
+<li>OpenArt ofrece 37% de descuento general y 50% en HappyWan para planes Pro y WonderClan.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://go.taoprompts.com/openart-animation" target="_blank" rel="noopener"><strong>OpenArt</strong></a> — Plataforma que integra Nano Banana 3, HappyWan y Seedream 5.5, y se conecta con Claude para automatizar el flujo.</li>
+<li><strong>Nano Banana 3</strong> — Modelo de generación y edición de imágenes para storyboards en 2K y correcciones precisas.</li>
+<li><strong>HappyWan</strong> — Modelo de video IA para clips de hasta 45 segundos y extensión mediante referencias.</li>
+<li><a href="https://tutorials.taoprompts.com/ai-animation/" target="_blank" rel="noopener"><strong>Claude Skill (AI Animation Skill)</strong></a> — Skill gratuito para Claude que automatiza diseño de personajes, prompts y animación.</li>
+<li><strong>Seedream 5.5</strong> — Modelo de generación de imágenes para diseños de personajes con alta calidad estética.</li>
+<li><a href="https://tutorials.taoprompts.com/" target="_blank" rel="noopener"><strong>Hoja de referencia de 30 estilos de animación IA</strong></a> — Guía gratuita con estilos visuales para usar en los prompts del skill de Claude.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-R8cxfWt8Kd0.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
