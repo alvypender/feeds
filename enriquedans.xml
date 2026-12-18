@@ -3,7 +3,59 @@
 <title>El Blog de Enrique Dans</title>
 <link href="https://www.enriquedans.com/"/>
 <id>https://www.enriquedans.com/</id>
-<updated>2026-12-17T09:14:14+00:00</updated>
+<updated>2026-12-18T09:51:31+00:00</updated>
+<entry>
+  <title>Y si los datos no confirman mis hipótesis, me los invento…</title>
+  <link href="https://www.enriquedans.com/2026/12/y-si-los-datos-no-confirman-mis-hipotesis-me-los-invento.html"/>
+  <id>https://www.enriquedans.com/2026/12/y-si-los-datos-no-confirman-mis-hipotesis-me-los-invento.html#v1</id>
+  <published>2026-12-18T09:51:31+00:00</published>
+  <updated>2026-12-18T09:51:31+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://alvypender.github.io/feeds/posters/aud_y-si-los-datos-no-confirman-mis-hi_505781.jpg"/>
+  <media:content url="https://alvypender.github.io/feeds/posters/aud_y-si-los-datos-no-confirman-mis-hi_505781.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://alvypender.github.io/feeds/posters/aud_y-si-los-datos-no-confirman-mis-hi_505781.jpg"/>
+  <webfeeds:featuredImage>https://alvypender.github.io/feeds/posters/aud_y-si-los-datos-no-confirman-mis-hi_505781.jpg</webfeeds:featuredImage>
+  <summary>En un artículo sobre la esclerosis lateral amiotrófica publicado en Nature Communications, una de las gráficas reflejaba números generados al azar. Según la explicación del investigador Ole Kiehn, alguien del equipo había sobrescrito por error los datos reales con los que había generado para preparar la figura. A mí, francamente, me parece que si u</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/aud_y-si-los-datos-no-confirman-mis-hi_505781.jpg" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/enriquedans_y-si-los-datos-no-confirman-mis-hipotesis-me-.jpg" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+
+
+&lt;div class="wp-block-image"&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/AI-in-science-DallE.jpg"&gt;&lt;img fetchpriority="high" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/AI-in-science-DallE-1024x1024.jpg" alt="Alt text: A scientist pours red dice into an AI printer that produces a perfect rising graph, while a skeptical colleague holds up a notebook showing scattered measurements." class="wp-image-59392" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/AI-in-science-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-in-science-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-in-science-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-in-science-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-in-science-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;/div&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;En un artículo sobre la esclerosis lateral amiotrófica publicado en Nature Communications, una de las gráficas reflejaba números generados al azar. Según la explicación del investigador Ole Kiehn, &lt;a href="https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html" target="_blank" rel="noopener"&gt;alguien del equipo había sobrescrito por error los datos reales con los que había generado para preparar la figura&lt;/a&gt;. A mí, francamente, me parece que si una revista publica una gráfica como resultado de un experimento, lo mínimo que se puede pedir es que quien la firma pueda volver a generarla con los datos originales. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;El caso salió a la luz porque &lt;a href="https://blacklight.science/posts/papers-report-rng-data/" target="_blank" rel="noopener"&gt;Blacklight Science examinó los datos de más de un millón de artículos&lt;/a&gt; y encontró quinientos en los que algunas de las cifras presentadas como mediciones coincidían con secuencias aleatorias generadas por ordenador (un generador de números pseudoaleatorios devuelve la misma secuencia cada vez que parte del mismo número, &lt;a href="https://engineering.mit.edu/ask-an-engineer/can-a-computer-generate-a-truly-random-number" target="_blank" rel="noopener"&gt;por muy aleatoria que parezca&lt;/a&gt;). La búsqueda de coincidencias se hizo con código convencional, cribando las alertas con Claude. Otro investigador, Dan Elton, &lt;a href="https://www.smithsonianmag.com/smart-news/a-startup-founder-used-ai-to-identify-500-scienific-papers-that-may-have-relied-on-made-up-data-including-one-by-a-nobel-laureate-180990063/" target="_blank" rel="noopener"&gt;encontró unos 380 artículos con indicios similares&lt;/a&gt;, de los que 147 ya estaban en la lista de Blacklight.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Entre los casos identificados por Elton hay &lt;a href="https://moreisdifferent.blog/p/detecting-random-number-generator" target="_blank" rel="noopener"&gt;un metaanálisis sobre un tratamiento para el cáncer de hígado&lt;/a&gt; en el que varias columnas de la tabla que describía los cuarenta estudios supuestamente incluidos se podían reproducir con un generador de números aleatorios. Ninguno de los cuarenta estudios citados aparecía en la bibliografía, porque eran simples alucinaciones. La revista &lt;a href="https://www.frontiersin.org/journals/nuclear-medicine/articles/10.3389/fnume.2026.2083326/full" target="_blank" rel="noopener"&gt;retiró el artículo&lt;/a&gt; después de que los autores no fuesen capaces de aportar ni los datos originales, ni una explicación mínimamente satisfactoria. Simplemente, los datos eran de pega. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Estamos heredando una situación que nació con el origen de unos &lt;em&gt;chatbots&lt;/em&gt; orientados al mercado de consumo: con el fin de lograr posicionar a herramientas como ChatGPT o Claude como virales, para poder así obtener más datos para su entrenamiento, se buscó que ofreciesen una impresión de omnisciencia (lo sé todo y jamás respondo &amp;#8220;no lo sé&amp;#8221;, aunque las correlaciones que use para obtener la respuesta sean una basura, porque mi función de recompensa no lo premia), y que, además, intentasen siempre dar la razón al usuario (&lt;a href="https://arxiv.org/pdf/2502.08177" target="_blank" rel="noopener"&gt;sicofancia&lt;/a&gt;). Ahora, simplemente, estamos pagando esos errores. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Desde 2023 tenemos perfectamente claro que se le puede pedir a ChatGPT que fabrique datos a la medida de una hipótesis, porque &lt;a href="https://pubmed.ncbi.nlm.nih.gov/37943569/" target="_blank" rel="noopener"&gt;unos oftalmólogos lo hicieron como experimento&lt;/a&gt;. Sergei Pond, de Temple University, plantea otra posibilidad para algunos de los casos actuales: alguien le pide a un &lt;em&gt;chatbot&lt;/em&gt; que dibuje una gráfica con datos reales y da por buena la figura, sin darse cuenta de que el programa se ha inventado los números. De momento es una hipótesis: ahora toca averiguar, investigando cada caso, si hubo un descuido, una simulación sin declarar o una decisión consciente de engañar. Una gráfica puede corregirse si se conservan las mediciones y, al repetir el análisis, las conclusiones se sostienen. Pero claro, si todo el resultado dependía de números inventados, el problema sigue siendo grave aunque nadie tuviera intención de engañar. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://science.caseyhandmer.com/alzheimers/" target="_blank" rel="noopener"&gt;Casey Handmer hizo algo parecido con las imágenes de estudios sobre el alzhéimer&lt;/a&gt; y se encontró con imágenes repetidas en trabajos de diecisiete de los doscientos grupos que examinó. En algunos casos, la misma imagen aparecía como prueba de dos experimentos distintos. A partir de ahí toca mirar los originales y hablar seriamente con quienes hicieron el trabajo. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Me parece especialmente revelador que &lt;a href="https://cen.acs.org/policy/publishing/Randomly-generated-numbers-reported-data/104/web/2026/12" target="_blank" rel="noopener"&gt;muchas alertas procedan de revistas que sí piden a sus autores que compartan los datos&lt;/a&gt;. Son las revistas en las que este tipo de problemas se han podido investigar. Si de esto sale alguna lección para mi gremio, espero que sea que publicar los datos y el código, dar tiempo para revisarlos y reconocer el trabajo de quien reproduce un resultado importa tanto como la métrica que nos lleva a intentar desesperadamente añadir otro &lt;em&gt;paper&lt;/em&gt; al currículum. La transparencia y los &lt;a href="https://en.wikipedia.org/wiki/Open_data" target="_blank" rel="noopener"&gt;datos abiertos&lt;/a&gt; es fundamental. ¿Cuánto vale un artículo si nadie puede comprobar de dónde salieron sus números? &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+</content>
+</entry>
 <entry>
   <title>Para descargar un modelo, identifíquese</title>
   <link href="https://www.enriquedans.com/2026/12/para-descargar-un-modelo-identifiquese.html"/>
@@ -21,7 +73,7 @@
 
 
 &lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE.jpg"&gt;&lt;img fetchpriority="high" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE-1024x1024.jpg" alt="Alt text: People queue to show ID before downloading an AI model, while a customer taps a credit card to rent one." class="wp-image-59388" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE.jpg"&gt;&lt;img decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE-1024x1024.jpg" alt="Alt text: People queue to show ID before downloading an AI model, while a customer taps a credit card to rent one." class="wp-image-59388" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
 &lt;/div&gt;
 
 
@@ -147,7 +199,7 @@
 
 
 &lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE.jpg"&gt;&lt;img decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE-1024x1024.jpg" alt="Alt text: A web contributor hands a startled AI executive an enormous invoice stretching across a data center." class="wp-image-59374" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE.jpg"&gt;&lt;img loading="lazy" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE-1024x1024.jpg" alt="Alt text: A web contributor hands a startled AI executive an enormous invoice stretching across a data center." class="wp-image-59374" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE.jpg 1254w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
 &lt;/div&gt;
 
 
@@ -572,62 +624,6 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;&lt;em&gt;In English on Medium, &amp;#8220;&lt;a href="https://medium.com/enrique-dans/why-we-need-an-ai-meltdown-now-8d1e0ba0e872?sk=f79666cb9c3b9865c1791d5050fdb33d" data-type="link" data-id="https://medium.com/enrique-dans/why-we-need-an-ai-meltdown-now-8d1e0ba0e872?sk=f79666cb9c3b9865c1791d5050fdb33d" target="_blank" rel="noopener"&gt;Why we need an AI meltdown, now&lt;/a&gt;&amp;#8221; &lt;/em&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-</content>
-</entry>
-<entry>
-  <title>Cariño, que han abierto un Nasdaq…</title>
-  <link href="https://www.enriquedans.com/2026/12/carino-que-han-abierto-un-nasdaq.html"/>
-  <id>https://www.enriquedans.com/2026/12/carino-que-han-abierto-un-nasdaq.html#v1</id>
-  <published>2026-12-08T09:02:49+00:00</published>
-  <updated>2026-12-08T09:02:49+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://alvypender.github.io/feeds/posters/aud_carino-que-han-abierto-un-nasdaq-h_958800.jpg"/>
-  <media:content url="https://alvypender.github.io/feeds/posters/aud_carino-que-han-abierto-un-nasdaq-h_958800.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://alvypender.github.io/feeds/posters/aud_carino-que-han-abierto-un-nasdaq-h_958800.jpg"/>
-  <webfeeds:featuredImage>https://alvypender.github.io/feeds/posters/aud_carino-que-han-abierto-un-nasdaq-h_958800.jpg</webfeeds:featuredImage>
-  <summary>Desde ayer lunes, se puede operar en varios mercados estadounidenses veintitrés horas al día y cinco días a la semana, y para celebrarlo, la Bolsa de Nueva York se ha ido a tocar la campana nada menos que a Hong Kong. Dado que las nueve de la noche del domingo en Nueva York son las …</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/aud_carino-que-han-abierto-un-nasdaq-h_958800.jpg" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/enriquedans_carino-que-han-abierto-un-nasdaq.jpg" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Markets-opening-23-hours-DallE.jpg"&gt;&lt;img loading="lazy" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Markets-opening-23-hours-DallE-1024x1024.jpg" alt="Alt text: On a sunny Hong Kong street, a couple smiles as a banker rings a bell outside an empty Nasdaq shop next to the busy local stock exchange." class="wp-image-59336" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Markets-opening-23-hours-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Markets-opening-23-hours-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Markets-opening-23-hours-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Markets-opening-23-hours-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Markets-opening-23-hours-DallE.jpg 1254w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-
-&lt;p class="wp-block-paragraph"&gt;Desde ayer lunes, se puede operar en varios mercados estadounidenses veintitrés horas al día y cinco días a la semana, y para celebrarlo, &lt;a href="https://www.reuters.com/business/us-stocks-step-toward-era-endless-trade-2026-12-06/" target="_blank" rel="noopener"&gt;la Bolsa de Nueva York se ha ido a tocar la campana nada menos que a Hong Kong&lt;/a&gt;. Dado que las nueve de la noche del domingo en Nueva York son las diez de la mañana del lunes en Hong Kong, está claro que eso de llamarlo “negociación nocturna” depende simplemente de dónde tenga uno el despacho o de dónde pase uno la noche.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;¿Pero supone esto realmente un cambio? Hasta ahora, quien tuviese la pulsión de comprar acciones en un mercado estadounidense en plena madrugada ya podía hacerlo actuando a través de determinados intermediarios. Pero desde este lunes, además, &lt;a href="https://apnews.com/article/overnight-exchanges-trading-stocks-e14dabab1d0cca96a6e87156ead44110" target="_blank" rel="noopener"&gt;entran también Nasdaq, NYSE Arca y otras bolsas, y los inversores pueden ver en tiempo real a qué precios se están cruzando las operaciones&lt;/a&gt;. Para alguien que sigue a Nvidia desde Hong Kong, la ventaja resulta bastante evidente. Pero para la bolsa de Hong Kong, que ahora ve aparecer a Nasdaq en la pantalla de ese mismo señor a media mañana, la cosa puede que tenga bastante menos gracia. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Hace ya veinte años &lt;a href="https://www.enriquedans.com/2006/01/la-bolsa-de-tokio-y-la-planificacion.html" target="_blank" rel="noopener"&gt;comentaba el caso de la bolsa de Tokio&lt;/a&gt;, que se vio obligada a cerrar veinte minutos antes de su hora no por ningún ataque de estos que están tan de moda ahora, sino porque sus sistemas, perfectamente capaces de digerir enormes volúmenes de operaciones, se atragantaron con la multitud de pequeños inversores que enviaban órdenes directamente desde sus ordenadores. Entonces, el problema para quien gestionaba una bolsa era qué hacer con toda aquella gente que acababa de entrar gracias a la caída de las barreras de entrada a la operativa bursátil. Ahora empieza a ser qué hacer para que esa misma gente se quede. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Pensemos en Alibaba, por ejemplo. Un inversor puede comprar sus acciones en Hong Kong, o los títulos que las representan en los Estados Unidos. Cuando los dos mercados están abiertos, su intermediario tiene un buen motivo para mirar ambas pantallas antes de cursar la orden. El pasado jueves, la propia bolsa de Hong Kong &lt;a href="https://www.hkex.com.hk/News/Market-Communications/2026/261203news" target="_blank" rel="noopener"&gt;abrió una consulta sobre la posibilidad de ampliar sus horarios&lt;/a&gt;. Una de las franjas que contempla va de seis de la tarde a una de la madrugada. También en Nueva York hay gente a la que le vendría estupendamente poder comprar en Hong Kong después de desayunar.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Claro que abrir la bolsa es la parte fácil. Según &lt;a href="https://www.sec.gov/files/2026_TM_Overnight_Trading_Roundtable_Memo_090926.pdf#page=2" target="_blank" rel="noopener"&gt;los datos de la SEC para agosto&lt;/a&gt;, de cada mil acciones negociadas en los mercados estadounidenses, unas nueve cambiaban de manos durante la noche, y los diez valores más activos concentraban el 43.4% de ese volumen frente al 10.3% que reunían los diez primeros durante el horario habitual. Que uno pueda comprar Nvidia a cualquier hora dice más bien poco acerca de sus posibilidades de vender dos mil acciones de una compañía pequeña a un precio razonable.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Un &lt;a href="https://admba.utk.edu/wp-content/uploads/2024/11/Eaton-Paper.pdf#page=1" target="_blank" rel="noopener"&gt;estudio sobre esas operaciones nocturnas&lt;/a&gt; encontró que, aunque los precios ya incorporaban información nueva mientras Nueva York dormía, el inversor pagaba, en promedio, un diferencial mayor al operar. Ahí es donde yo creo que hay que mirar dentro de unos meses. Si vivo en Hong Kong y consigo mejor precio en Nueva York, la bolsa de mi ciudad tiene un problema. Si lo consigo en Hong Kong, los de Nueva York pueden tocar la campana donde les dé la gana. &lt;/p&gt;
-
-
-
-&lt;hr class="wp-block-separator has-alpha-channel-opacity"/&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;In English on Medium, &amp;#8220;&lt;a href="https://medium.com/enrique-dans/honey-theyve-opened-a-nasdaq-c5929b6257db?sk=986e839bf3960643d11d1e553c27ad82" target="_blank" rel="noopener"&gt;Honey, they’ve opened a Nasdaq&lt;/a&gt;!&amp;#8221; &lt;/em&gt;&lt;/p&gt;
 
 
 
