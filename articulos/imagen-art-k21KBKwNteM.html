@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GTA 6 sin Rockstar: el pipeline completo para crear una misión jugable desde una selfie con IA y CapCut — Frame &amp; Prompt</title>
+  <meta name="description" content="Un creador demuestra que es posible generar una misión de 85 segundos con estética GTA 6 usando solo una selfie, ChatGPT con el plugin de CapCut y los modelos Seedream 5.5 y Seedance 2.5. El flujo produce hojas de personaje consistentes, clips de gameplay con cámara trasera, HUD y minimapa, y un mon">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="GTA 6 sin Rockstar: el pipeline completo para crear una misión jugable desde una selfie con IA y CapCut">
+  <meta property="og:description" content="Un creador demuestra que es posible generar una misión de 85 segundos con estética GTA 6 usando solo una selfie, ChatGPT con el plugin de CapCut y los modelos Seedream 5.5 y Seedance 2.5. El flujo produce hojas de personaje consistentes, clips de gameplay con cámara trasera, HUD y minimapa, y un mon">
+  <meta property="og:image" content="https://i.ytimg.com/vi/k21KBKwNteM/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-k21KBKwNteM.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GTA 6 sin Rockstar: el pipeline completo para crear una misión jugable desde una selfie con IA y CapCut">
+  <meta name="twitter:description" content="Un creador demuestra que es posible generar una misión de 85 segundos con estética GTA 6 usando solo una selfie, ChatGPT con el plugin de CapCut y los modelos Seedream 5.5 y Seedance 2.5. El flujo produce hojas de personaje consistentes, clips de gameplay con cámara trasera, HUD y minimapa, y un mon">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/k21KBKwNteM/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-k21KBKwNteM.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">GTA 6 sin Rockstar: el pipeline completo para crear una misión jugable desde una selfie con IA y CapCut</h1>
+        <div class="metadata">
+          <span>Por <strong>Youri van Hofwegen</strong></span>
+          <time datetime='2026-12-18T17:14:50.152489-05:00'>2026-12-18</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/k21KBKwNteM" title="GTA 6 sin Rockstar: el pipeline completo para crear una misión jugable desde una selfie con IA y CapCut" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=k21KBKwNteM" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Un creador demuestra que es posible generar una misión de 85 segundos con estética GTA 6 usando solo una selfie, ChatGPT con el plugin de CapCut y los modelos Seedream 5.5 y Seedance 2.5. El flujo produce hojas de personaje consistentes, clips de gameplay con cámara trasera, HUD y minimapa, y un montaje final en CapCut Web. El veredicto: la técnica funciona y es escalable, aunque requiere prompts muy detallados y evitar ciertas acciones que la IA aún no domina.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Youri van Hofwegen</strong>: <a href="https://www.youtube.com/watch?v=k21KBKwNteM" target="_blank" rel="noopener">How to Make GTA 6 Style AI Videos in ChatGPT (CapCut AI)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Del rostro a la hoja de personaje: identidad bloqueada con Seedream 5.5</h3>
+<p>La base de todo el proceso es una <strong>hoja de personaje consistente</strong> generada con <strong>Seedream 5.5</strong> a partir de una selfie común. El truco está en una plantilla fija que el creador denomina &#x27;character sheet&#x27;: cuerpo completo de frente, cuerpo completo de espaldas y primer plano del rostro, todo sobre un fondo gris plano con luz difusa. Al modelo se le indica explícitamente que tome solo el rostro de la selfie e ignore el resto (ropa, fondo, iluminación), y se usa la selfie como imagen 1 para bloquear la identidad. El resultado, según la demostración, mantiene rasgos únicos como un lunar en la mejilla izquierda, y el atuendo se muestra correctamente en el panel frontal, donde la cabeza se omite intencionalmente para que el primer plano sea el que muestre el rostro. Esa hoja se revisa antes de continuar y se convierte en la referencia de estilo para todo lo demás.</p>
+<p>El prompt debe especificar el look <strong>GTA 6</strong>: colores rosa, naranja y verde azulado propios de Vice City, y piel con aspecto de videojuego. Esta hoja no solo fija la apariencia del protagonista, sino que también sirve como &#x27;hoja de estilo&#x27; para convertir otros elementos, como vehículos, al mismo universo visual.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Vehículos y escenas: de lo realista al render GTA 6</h3>
+<p>Para los coches, el proceso es en dos pasos. Primero se genera un coche realista desde tres ángulos sin referencias; luego se convierte a render GTA 6 usando la versión realista como imagen 1 y la hoja de estilo del personaje como imagen 2. Así se preservan la forma, la franja blanca y las ruedas cromadas, mientras la pintura verde azulada refleja el atardecer rosa y naranja. En el caso de coches de policía y furgonetas SWAT, se mantienen sin marcas para evitar texto generado, y se incluye en el prompt &#x27;no hay personas en la imagen&#x27; para que el personaje no aparezca junto al vehículo.</p>
+<p>Para escenas de persecución con múltiples vehículos, el creador recomienda crear primero un <strong>&#x27;style frame&#x27;</strong> con todos los coches juntos para establecer el aspecto, y luego construir el &#x27;start frame&#x27; real a partir de ese style frame y las hojas de los coches. Este método garantiza coherencia visual en planos complejos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Gameplay con cámara trasera: el secreto para parecer un videojuego real</h3>
+<p>La clave para que los clips parezcan gameplay auténtico es que la cámara permanezca detrás del personaje en una toma continua sin cortes. El creador especifica posiciones exactas: <strong>6 metros detrás del coche y sobre el techo al conducir</strong>, o <strong>3 metros detrás y justo sobre la cabeza a pie</strong>. Antes de generar el video, se produce un &#x27;start frame&#x27; para cada momento de gameplay, como una captura de pantalla con la cámara ya colocada detrás del personaje; el video debe comenzar exactamente en esa imagen.</p>
+<p>Con <strong>Seedance 2.5</strong> se generan clips a 1080p, 16:9 y audio activado, hasta 30 segundos por generación. El prompt debe incluir &#x27;GTA 6 gameplay en una sola toma sin cortes&#x27;, que la cámara siga al personaje con un ligero retraso como en un juego, y una línea de audio que solo contenga sonidos del interior del juego. Para escenas de pelea, se añade un recogible de dinero estilo GTA: un fajo de billetes flotando y girando junto al rival caído, que desaparece cuando el personaje camina sobre él sin agacharse. El creador probó nueve momentos de gameplay (montaje de 55 segundos) y todos mantuvieron la perspectiva y la consistencia del personaje.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La misión completa: seis escenas y 85 segundos de historia</h3>
+<p>La misión final dura 85 segundos y se divide en seis partes: briefing (cutscene con cortes), viaje al puerto, pelea contra Rico, pelea contra Vince, revelación del coche y salida conduciendo. El briefing de 15 segundos se divide en cuatro planos con cortes duros y diálogo sincronizado: plano general, sobre el hombro de Kai hacia S, sobre el hombro de S hacia Kai, y primer plano del rostro de Kai. Cada línea de diálogo se escribe en el plano correspondiente y se especifica que todo el habla termine un segundo antes del final del video para evitar cortes. El lipsync coincidió con cada línea y el primer plano final sin diálogo dio sensación de cutscene real.</p>
+<p>Las peleas duran 30 segundos cada una (el máximo de Seedance 2.5) y en el prompt se escribe cada puñetazo en orden. Se añaden detalles narrativos como que Vince salga del almacén, vea la pelea y vuelva a entrar. La escena de revelación del coche (12 segundos) especifica que la puerta del conductor esté orientada hacia Kai, que la otra puerta nunca se abra, que él nunca rodee el coche y que el coche no se mueva. La salida conduciendo (15 segundos) muestra el coche saliendo del almacén hacia la calle neón y luego conduciendo tranquilamente sin policía. Todas las escenas mantuvieron la consistencia del personaje y el estilo de juego.</p>
+<p>El creador advierte que para misiones con historia conviene evitar armas y acciones como abrir bolsas o cargar objetos, ya que suelen fallar en video con IA; las peleas, en cambio, funcionan bien.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Overlays, HUD y montaje final en CapCut Web</h3>
+<p>Los overlays (HUD, tarjeta de misión pasada, títulos de misión y nombres de ubicación) se generan con fondo transparente y cada uno en su relación de aspecto: tarjeta de misión pasada en 16:9, HUD en 3:2. Se usan fuentes arcade naranjas para &#x27;Mission Passed&#x27;, icono de puño para indicar desarmado, barra de salud roja y contador de dinero verde. Para los nombres de ubicación, se crea primero uno (por ejemplo, &#x27;Port District&#x27;) con letra gótica estilo juegos de crimen de principios de los 2000, y se usa como referencia para los demás cambiando solo el texto. Todos los textos quedaron correctamente escritos, incluyendo el apóstrofe en &#x27;Vince&#x27;s Warehouse&#x27;.</p>
+<p>En el montaje final en <strong>CapCut Web</strong>, se colocan los elementos con precisión: el título en la esquina inferior izquierda durante el briefing, el HUD en la esquina superior derecha desde el inicio del viaje hasta el final, y cada nombre de ubicación en la esquina inferior izquierda durante 4 segundos al llegar a cada lugar. La tarjeta de misión pasada aparece en el centro a los 79 segundos, con el efecto de sonido en ese fotograma exacto y un fundido de salida de 0.8 segundos. Para evitar saltos de audio, se separa el audio de cada clip, se coloca en una segunda pista y se superpone 0.5 segundos en cada corte con fundidos de entrada y salida de 0.5 segundos. La música es un tema de conducción amortiguado durante el briefing y la revelación, y a volumen completo durante el viaje y la salida. La exportación final es a 1080p y 24 fps.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas, costos y escalabilidad del método</h3>
+<p>El flujo utiliza <strong>ChatGPT (GPT 6.2 Astra)</strong> como interfaz principal para planificar, escribir prompts y generar imágenes y videos a través del plugin de CapCut. Para generar videos, el plugin requiere la aplicación de escritorio <strong>Codex Desktop</strong>. El plugin notifica si el modelo solicitado no está disponible y recomienda una alternativa, y pide confirmación antes de gastar créditos de CapCut. El enlace de afiliado en la descripción ofrece 7 días extra de CapCut Pro al suscribirse, pero no se detallan precios específicos ni costos por generación.</p>
+<p>La escalabilidad del método radica en la reutilización de hojas de personaje y estilo, y en la posibilidad de generar múltiples misiones siguiendo la misma plantilla. El creador demostró que con seis videos y siete gráficos se puede ensamblar una misión completa de 85 segundos que parece un gameplay real de GTA 6, todo sin footage oficial del juego.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Para clips de gameplay, la cámara debe estar 6 m detrás del coche (sobre el techo) o 3 m detrás y sobre la cabeza a pie, en toma continua sin cortes.</li>
+<li>Seedance 2.5 genera hasta 30 segundos por clip a 1080p, 16:9 con audio; para peleas, escribir cada puñetazo en orden.</li>
+<li>En el montaje, superponer 0.5 s de audio en cada corte con fundidos de 0.5 s para evitar saltos; exportar a 1080p y 24 fps.</li>
+<li>La tarjeta de &#x27;Mission Passed&#x27; aparece en el segundo 79 con efecto de sonido en ese fotograma y fundido de salida de 0.8 s.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://www.capcut.com/tv2/ZSs5XdU96/" target="_blank" rel="noopener"><strong>CapCut</strong></a> — Plataforma de edición con plugin para ChatGPT que incluye los modelos Seedream 5.5 y Seedance 2.5.</li>
+<li><strong>ChatGPT (GPT 6.2 Astra)</strong> — Interfaz principal para planificar, escribir prompts y generar imágenes y videos mediante el plugin de CapCut.</li>
+<li><strong>Codex Desktop</strong> — Aplicación de escritorio requerida para generar videos con el plugin de CapCut dentro de ChatGPT.</li>
+<li><strong>Seedream 5.5</strong> — Modelo de generación de imágenes de CapCut para crear hojas de personaje, vehículos y escenas consistentes en 2K y 16:9.</li>
+<li><strong>Seedance 2.5</strong> — Modelo de generación de video de CapCut para clips de gameplay realistas a 1080p, 16:9 con audio, hasta 30 segundos.</li>
+<li><strong>CapCut Web</strong> — Editor en línea para ensamblar los clips generados, añadir overlays, música y efectos, y exportar el video final.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-k21KBKwNteM.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
