@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Midjourney V9 frente a V8.2: un experimento con 80 imágenes demuestra que el brillo depende del prompt, no de la versión — Frame &amp; Prompt</title>
+  <meta name="description" content="Un experimento controlado con 80 imágenes generadas por Midjourney V9 y V8.2 revela que no hay un ganador claro en brillo: V9 fue más luminoso en 6 de 10 prompts, pero el promedio general difiere en menos de 0.5 puntos sobre 100. La ventaja depende del tipo de escena, no de la versión, y el uso de l">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Midjourney V9 frente a V8.2: un experimento con 80 imágenes demuestra que el brillo depende del prompt, no de la versión">
+  <meta property="og:description" content="Un experimento controlado con 80 imágenes generadas por Midjourney V9 y V8.2 revela que no hay un ganador claro en brillo: V9 fue más luminoso en 6 de 10 prompts, pero el promedio general difiere en menos de 0.5 puntos sobre 100. La ventaja depende del tipo de escena, no de la versión, y el uso de l">
+  <meta property="og:image" content="https://i.ytimg.com/vi/jcT3PxFL2HU/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-jcT3PxFL2HU.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Midjourney V9 frente a V8.2: un experimento con 80 imágenes demuestra que el brillo depende del prompt, no de la versión">
+  <meta name="twitter:description" content="Un experimento controlado con 80 imágenes generadas por Midjourney V9 y V8.2 revela que no hay un ganador claro en brillo: V9 fue más luminoso en 6 de 10 prompts, pero el promedio general difiere en menos de 0.5 puntos sobre 100. La ventaja depende del tipo de escena, no de la versión, y el uso de l">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/jcT3PxFL2HU/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-jcT3PxFL2HU.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Midjourney V9 frente a V8.2: un experimento con 80 imágenes demuestra que el brillo depende del prompt, no de la versión</h1>
+        <div class="metadata">
+          <span>Por <strong>Thaeyne</strong></span>
+          <time datetime='2026-12-20T17:09:47.900073-05:00'>2026-12-20</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/jcT3PxFL2HU" title="Midjourney V9 frente a V8.2: un experimento con 80 imágenes demuestra que el brillo depende del prompt, no de la versión" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=jcT3PxFL2HU" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Un experimento controlado con 80 imágenes generadas por Midjourney V9 y V8.2 revela que no hay un ganador claro en brillo: V9 fue más luminoso en 6 de 10 prompts, pero el promedio general difiere en menos de 0.5 puntos sobre 100. La ventaja depende del tipo de escena, no de la versión, y el uso de la misma semilla demuestra que ambas son prácticamente idénticas en rendimiento general.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Thaeyne</strong> (Short): <a href="https://www.youtube.com/shorts/jcT3PxFL2HU" target="_blank" rel="noopener">Which Apple Is Midjourney V9? Pick A or B</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El método: misma semilla, diez prompts y ochenta imágenes para medir el brillo</h3>
+<p>Para comparar dos versiones de un generador de imágenes con IA sin caer en impresiones subjetivas, el creador Thaeyne diseñó un experimento reproducible: seleccionó <strong>diez prompts de luz diurna</strong> (playa, cocina, girasoles, nieve, oficina, retrato, manzana, parque infantil, mercado y velero) y los ejecutó en <strong>Midjourney V9</strong> y <strong>Midjourney V8.2</strong> utilizando la <strong>misma semilla (seed)</strong> en ambas versiones. Esta decisión metodológica es clave, porque fija el punto de partida aleatorio y permite atribuir las diferencias observadas a la versión del modelo y no al azar. Para cada prompt se generaron <strong>cuatro variaciones</strong> por versión, lo que arroja un total de <strong>80 imágenes</strong> (10 prompts × 4 variaciones × 2 versiones).</p>
+<p>El brillo no se evaluó a ojo: se midió de forma objetiva a partir de la grabación, asignando a cada imagen un valor en una escala de 0 a 100. Este enfoque convierte una percepción difusa en un dato cuantificable y permite comparar promedios entre versiones. La elección de prompts de luz diurna también es deliberada: al tratarse de escenas con iluminación natural, las diferencias en la gestión de la luz entre versiones deberían aflorar con mayor claridad.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Los resultados: V9 gana en seis prompts, pero el promedio es un empate técnico</h3>
+<p>El recuento por prompts mostró una ligera ventaja para V9: fue más brillante en <strong>seis de los diez casos</strong> (playa, cocina, oficina, retrato, manzana y velero), mientras que V8.2 lo superó en <strong>cuatro</strong> (girasoles, nieve, parque infantil y mercado). Sin embargo, al promediar todas las imágenes, la diferencia se desvanece. En una de las mediciones, V9 obtuvo <strong>17.1 sobre 100</strong> frente a <strong>17.2</strong> de V8.2, una brecha de apenas 0.1 puntos. En otra medición, V9 registró <strong>48.6</strong> y V8.2 <strong>49.0</strong>, una diferencia de 0.4 puntos. En ambos casos, la distancia es <strong>menor a medio punto sobre 100</strong>, lo que constituye un empate técnico en brillo general.</p>
+<p>La conclusión es que <strong>el prompt específico influye mucho más que la versión</strong> a la hora de determinar qué modelo produce una imagen más luminosa. No existe una superioridad consistente de V9 sobre V8.2: en escenas como la playa o la oficina V9 tiende a iluminar más, pero en otras como los girasoles o la nieve ocurre lo contrario. Por tanto, afirmar que V9 es “más brillante” en términos absolutos sería incorrecto; la ventaja depende del tipo de escena y de cómo el modelo interpreta la iluminación solicitada.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Pruebas iniciales: la manzana roja y la oficina como termómetro rápido</h3>
+<p>Antes del experimento masivo, el creador realizó dos comparaciones informales con el mismo prompt en ambas versiones. En la primera, una <strong>manzana roja</strong>, V9 produjo la imagen más oscura (la etiquetada como A), lo que ya sugería que la versión más reciente no siempre apuesta por más luz. En la segunda, una <strong>oficina</strong>, V9 generó la habitación más brillante. Estos dos casos aislados anticipaban la conclusión final: la dirección de la diferencia cambia según el prompt, y por eso era necesario ampliar la muestra a ochenta imágenes para obtener una señal estadística fiable.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Consejos prácticos para comparar versiones de Midjourney sin sesgos</h3>
+<p>El experimento deja varias lecciones aplicables a cualquier evaluación de modelos generativos. Primero, <strong>usar la misma semilla</strong> en ambas versiones es imprescindible para una comparación justa, ya que minimiza la variabilidad aleatoria. Segundo, <strong>generar cuatro variaciones por prompt y conservarlas todas</strong> permite luego seleccionar las mejores y reduce el riesgo de basar conclusiones en una sola imagen afortunada o desafortunada. Tercero, <strong>medir el brillo de forma objetiva</strong> desde la grabación evita que la percepción visual, influida por el contraste o el color, distorsione el veredicto. Cuarto, <strong>probar con prompts de luz diurna</strong> es útil para evaluar diferencias de iluminación entre versiones, porque son escenas donde la luz natural es un factor dominante. Y quinto, <strong>considerar que el prompt específico influye significativamente</strong> en qué versión produce una imagen más brillante: no hay una superioridad consistente, por lo que conviene probar con el tipo de escena que realmente interesa antes de decidir qué versión usar.</p>
+<p>En definitiva, Midjourney V9 y V8.2 son <strong>muy similares en rendimiento general</strong> en lo que a brillo se refiere. La diferencia media es inferior a medio punto sobre 100, y la ventaja de una u otra versión depende del prompt. Para quien elija versión, la recomendación es clara: no esperar un salto notable en luminosidad, sino probar con los prompts concretos de su flujo de trabajo y decidir con evidencia propia.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Diferencia promedio de brillo entre V9 y V8.2: menor a 0.5 puntos sobre 100 (17.1 vs 17.2 y 48.6 vs 49.0).</li>
+<li>V9 fue más brillante en 6 de 10 prompts; V8.2 en 4 de 10.</li>
+<li>Para comparar versiones: misma semilla, 4 variaciones por prompt y medición objetiva del brillo.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Midjourney V9</strong> — Generador de imágenes con IA, versión 9, evaluada frente a V8.2 en brillo y detalle.</li>
+<li><strong>Midjourney V8.2</strong> — Versión anterior de Midjourney usada como línea base en la comparativa de brillo.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-jcT3PxFL2HU.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
