@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Probamos a fondo el remix de Geminisland con Gemini 4 Hydrogen: un prompt de 11 minutos mejora la iluminación pero no elimina el estilo voxel — Frame &amp; Prompt</title>
+  <meta name="description" content="El campo de descripción del remix de Geminisland no modifica el juego: los cambios reales se hacen en el chat. Un prompt complejo de 11 minutos mejoró la iluminación y la atmósfera, pero no pudo cambiar la estética de bloques voxel. Los prompts simples de color y clima funcionaron, aunque el largo e">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Probamos a fondo el remix de Geminisland con Gemini 4 Hydrogen: un prompt de 11 minutos mejora la iluminación pero no elimina el estilo voxel">
+  <meta property="og:description" content="El campo de descripción del remix de Geminisland no modifica el juego: los cambios reales se hacen en el chat. Un prompt complejo de 11 minutos mejoró la iluminación y la atmósfera, pero no pudo cambiar la estética de bloques voxel. Los prompts simples de color y clima funcionaron, aunque el largo e">
+  <meta property="og:image" content="https://i.ytimg.com/vi/-ksAcxXJlXA/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art--ksAcxXJlXA.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Probamos a fondo el remix de Geminisland con Gemini 4 Hydrogen: un prompt de 11 minutos mejora la iluminación pero no elimina el estilo voxel">
+  <meta name="twitter:description" content="El campo de descripción del remix de Geminisland no modifica el juego: los cambios reales se hacen en el chat. Un prompt complejo de 11 minutos mejoró la iluminación y la atmósfera, pero no pudo cambiar la estética de bloques voxel. Los prompts simples de color y clima funcionaron, aunque el largo e">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/-ksAcxXJlXA/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art--ksAcxXJlXA.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Probamos a fondo el remix de Geminisland con Gemini 4 Hydrogen: un prompt de 11 minutos mejora la iluminación pero no elimina el estilo voxel</h1>
+        <div class="metadata">
+          <span>Por <strong>Thaeyne</strong></span>
+          <time datetime='2026-12-21T17:08:06.431505-05:00'>2026-12-21</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/-ksAcxXJlXA" title="Probamos a fondo el remix de Geminisland con Gemini 4 Hydrogen: un prompt de 11 minutos mejora la iluminación pero no elimina el estilo voxel" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=-ksAcxXJlXA" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">El campo de descripción del remix de Geminisland no modifica el juego: los cambios reales se hacen en el chat. Un prompt complejo de 11 minutos mejoró la iluminación y la atmósfera, pero no pudo cambiar la estética de bloques voxel. Los prompts simples de color y clima funcionaron, aunque el largo eliminó el color púrpura no solicitado. La conclusión es que se puede embellecer un poco, pero para gráficos realistas conviene crear un juego propio desde cero.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Thaeyne</strong>: <a href="https://www.youtube.com/watch?v=-ksAcxXJlXA" target="_blank" rel="noopener">I Tried to Make Google&#x27;s AI Game Prettier (Geminisland)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Geminisland y el remix: qué es y cómo se experimenta</h3>
+<p>Geminisland es un juego colaborativo lanzado por Google el 12 de noviembre, construido con <strong>Gemini 4 Hydrogen</strong>, el modelo que genera código 3D en tiempo real. Cualquier usuario puede añadir edificios a la isla escribiendo un prompt, y el sistema los construye al instante. Para experimentar con mejoras visuales, el creador Thaeyne utilizó la opción <em>Remix and make this app your own</em>, que permite clonar el proyecto y modificarlo. El proceso exige asignar un nombre y vincular una <strong>clave API de Gemini de pago</strong>, aunque el uso del creador apareció en el nivel gratuito, por lo que no le costó nada según sus paneles.</p>
+<p>La primera sorpresa llegó con el campo de descripción del remix: el creador introdujo allí un prompt complejo para embellecer el juego, pero el resultado fue exactamente la misma isla blocky sin cambios. La conclusión es clara: <strong>ese campo es solo una etiqueta</strong> y no solicita modificaciones a Gemini. Los cambios reales deben hacerse en el <em>chat de la izquierda</em>, donde el modelo interpreta las instrucciones y edita el código. Esta distinción es fundamental para cualquiera que quiera personalizar el juego.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Primeros experimentos: edificios, color y clima</h3>
+<p>Antes de intentar embellecer el juego, el creador probó añadir un edificio con el prompt <em>«neon tower with flashing lights and fireworks in purple, violet, and neon green, cyberpunk themed»</em>. La torre se construyó correctamente y, al hacer clic en ella, se lanzaban fuegos artificiales. Sin embargo, apareció en una ubicación distinta a la clicada, un detalle a tener en cuenta: los edificios pueden surgir en otro punto de la isla y hay que buscarlos.</p>
+<p>El siguiente paso fue un prompt simple para cambiar el color: <em>«make it purple»</em>. Tardó <strong>3 minutos y 14 segundos</strong> y editó 8 archivos. El suelo, el mar y los botones se volvieron púrpuras, pero los edificios de otros usuarios conservaron sus colores originales. Después probó un sistema meteorológico con <em>«a weather system that changes between sunny, rainy, and snowy»</em>. Tardó <strong>4 minutos y 5 segundos</strong> y editó 6 archivos; añadió botones para auto, sol, lluvia y nieve. La lluvia oscurece el cielo con rayas y la nieve vuelve el suelo blanco helado. Un juego de tres en raya que ya existía siguió funcionando, lo que demuestra que los cambios no rompen necesariamente el contenido previo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El prompt de 11 minutos: iluminación sí, voxel no</h3>
+<p>El experimento central fue un prompt complejo para embellecer el juego. El creador conservó la primera frase de Google y añadió: <em>«rounded shapes, beveled edges, realistic materials, soft shadows, a sunset sky, light fog, glowing lights, and a sea that reflects the sky»</em>. El proceso tardó <strong>11 minutos y 17 segundos</strong> y editó 6 archivos. El resultado mejoró la iluminación, la niebla y el brillo general, y el sistema meteorológico sobrevivió. Sin embargo, los edificios siguieron siendo bloques voxel, y además se perdió el color púrpura que no se había solicitado en este prompt. También apareció un punto central demasiado brillante.</p>
+<p>La conclusión es que <strong>Geminisland se puede embellecer un poco</strong>, especialmente en lo que respecta a la iluminación y la atmósfera, pero la estética de cubos permanece. El creador planea ahora hacer un juego propio con gráficos primero, lo que sugiere que para resultados realistas conviene partir de una base visual más flexible. Los prompts completos y notas del creador están disponibles en <strong>Patreon</strong> (https://patreon.com/ThaeyneAI).</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Consejos prácticos y herramientas utilizadas</h3>
+<p>A lo largo del video se acumularon ocho consejos útiles. Para remezclar Geminisland, pulsa el botón <em>«Remix and make this app your own»</em>, asigna un nombre y vincula una clave API de Gemini de pago. Recuerda que el campo de descripción del remix es solo una etiqueta; los cambios reales se hacen en el chat de la izquierda. Al añadir un edificio, ten en cuenta que puede aparecer en una ubicación distinta a la clicada. Los prompts simples como <em>«make it purple»</em> funcionan para cambios de color, pero no afectan a los edificios de otros usuarios. El sistema meteorológico se puede añadir con <em>«a weather system that changes between sunny, rainy, and snowy»</em> y añade botones de control. Para embellecer, conserva la primera frase de Google y añade detalles como formas redondeadas, bordes biselados, materiales realistas, sombras suaves, cielo al atardecer, niebla ligera, luces brillantes y un mar que refleje el cielo. Ten en cuenta que un prompt largo puede eliminar colores no solicitados y crear puntos de luz demasiado intensos. Por último, si añades una foto en la ventana de creación, las subidas pueden usarse para mejorar los productos de Google.</p>
+<p>Las herramientas empleadas en la producción del video incluyen <strong>Geminisland</strong> (https://aistudio.google.com/apps/bundled/geminisland), <strong>Gemini 4 Hydrogen</strong> (https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/), <strong>Google AI Studio</strong> (https://aistudio.google.com/apps/bundled/geminisland), <strong>HeyGen</strong> para la generación de avatar AI (https://app.heygen.com/invite/ce7411c8) y <strong>ElevenLabs</strong> para la síntesis de voz (https://try.elevenlabs.io/roop8ie4d4d2).</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>El campo de descripción del remix no modifica el juego; los cambios se hacen en el chat de la izquierda.</li>
+<li>Prompt de color: «make it purple» (3 min 14 s, 8 archivos). Prompt de clima: «a weather system that changes between sunny, rainy, and snowy» (4 min 5 s, 6 archivos).</li>
+<li>Prompt de embellecimiento: conservar la primera frase de Google y añadir «rounded shapes, beveled edges, realistic materials, soft shadows, a sunset sky, light fog, glowing lights, and a sea that reflects the sky» (11 min 17 s, 6 archivos).</li>
+<li>Los edificios pueden aparecer en una ubicación distinta a la clicada; hay que buscarlos en la isla.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://aistudio.google.com/apps/bundled/geminisland" target="_blank" rel="noopener"><strong>Geminisland</strong></a> — Juego colaborativo de Google AI Studio donde cualquiera puede añadir edificios con un prompt; sirve para probar la generación de código 3D en vivo con Gemini 4 Hydrogen.</li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/" target="_blank" rel="noopener"><strong>Gemini 4 Hydrogen</strong></a> — Modelo de Google que genera código 3D en tiempo real para Geminisland y para los remixes.</li>
+<li><a href="https://aistudio.google.com/apps/bundled/geminisland" target="_blank" rel="noopener"><strong>Google AI Studio</strong></a> — Plataforma donde se ejecuta Geminisland y se gestionan los remixes con clave API de Gemini.</li>
+<li><a href="https://app.heygen.com/invite/ce7411c8" target="_blank" rel="noopener"><strong>HeyGen</strong></a> — Generación de avatar AI para el presentador del video (enlace de referido).</li>
+<li><a href="https://try.elevenlabs.io/roop8ie4d4d2" target="_blank" rel="noopener"><strong>ElevenLabs</strong></a> — Síntesis de voz para la locución del video (enlace de afiliado).</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art--ksAcxXJlXA.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

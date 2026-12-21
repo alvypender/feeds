@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curso completo: cómo crear videos virales de animación estilo PS2 con Claude y Higgsfield, con prompts y comparativa Seedance 2.5 vs Happy Wan — Frame &amp; Prompt</title>
+  <meta name="description" content="La fórmula para viralizar animación IA estilo PS2 no es solo generar imágenes bonitas: exige branding consistente, análisis forense de competidores y un flujo de trabajo que combine Claude para diseñar assets y prompts con modelos de video como Seedance 2.5 o Happy Wan. El veredicto es claro: Seedan">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Curso completo: cómo crear videos virales de animación estilo PS2 con Claude y Higgsfield, con prompts y comparativa Seedance 2.5 vs Happy Wan">
+  <meta property="og:description" content="La fórmula para viralizar animación IA estilo PS2 no es solo generar imágenes bonitas: exige branding consistente, análisis forense de competidores y un flujo de trabajo que combine Claude para diseñar assets y prompts con modelos de video como Seedance 2.5 o Happy Wan. El veredicto es claro: Seedan">
+  <meta property="og:image" content="https://i.ytimg.com/vi/FIBjaWuGSI8/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-FIBjaWuGSI8.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Curso completo: cómo crear videos virales de animación estilo PS2 con Claude y Higgsfield, con prompts y comparativa Seedance 2.5 vs Happy Wan">
+  <meta name="twitter:description" content="La fórmula para viralizar animación IA estilo PS2 no es solo generar imágenes bonitas: exige branding consistente, análisis forense de competidores y un flujo de trabajo que combine Claude para diseñar assets y prompts con modelos de video como Seedance 2.5 o Happy Wan. El veredicto es claro: Seedan">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/FIBjaWuGSI8/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-FIBjaWuGSI8.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Curso completo: cómo crear videos virales de animación estilo PS2 con Claude y Higgsfield, con prompts y comparativa Seedance 2.5 vs Happy Wan</h1>
+        <div class="metadata">
+          <span>Por <strong>Dan Kieft</strong></span>
+          <time datetime='2026-12-21T17:08:26.431505-05:00'>2026-12-21</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/FIBjaWuGSI8" title="Curso completo: cómo crear videos virales de animación estilo PS2 con Claude y Higgsfield, con prompts y comparativa Seedance 2.5 vs Happy Wan" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=FIBjaWuGSI8" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">La fórmula para viralizar animación IA estilo PS2 no es solo generar imágenes bonitas: exige branding consistente, análisis forense de competidores y un flujo de trabajo que combine Claude para diseñar assets y prompts con modelos de video como Seedance 2.5 o Happy Wan. El veredicto es claro: Seedance 2.5 gana en fidelidad al estilo PS2 y adherencia al prompt, aunque cuesta más créditos; Happy Wan es la alternativa económica con mejores rostros y voz, pero más lenta y menos obediente. El tutorial completo incluye 15 tips, 11 herramientas y técnicas de edición como el filtro lowpass para audio auténtico de la era PlayStation 2.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Dan Kieft</strong>: <a href="https://www.youtube.com/watch?v=FIBjaWuGSI8" target="_blank" rel="noopener">How to Make Viral AI Animation Videos with Claude (Full Course)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Branding y consistencia: la base de un canal sin rostro que convierte</h3>
+<p>Antes de tocar un generador de imágenes, Dan Kieft insiste en definir el <strong>look, comportamiento y branding del personaje</strong>. La consistencia visual y narrativa es el factor que convierte espectadores en suscriptores, especialmente en canales sin rostro donde el personaje animado es la única identidad reconocible. El autor recomienda estudiar canales exitosos como <em>unkn.trdr</em> (unos 4.500 seguidores), <em>lucamaxim</em> (598.000) y <em>3ddamien.off</em> (258.000) para identificar patrones de branding, formatos de historias cortas y hábitos de publicación.</p>
+<p>El análisis no debe ser superficial: Kieft propone descargar y transcribir los reels de la competencia, medir su duración y estructura con <strong>ffmpeg</strong>, leer los guiones para detectar hooks, builds, reveals y callbacks, y comparar vistas y frecuencia de publicación. Con esos datos, Claude puede generar un punto de partida sólido, pero el autor advierte: <em>no sigas ciegamente a Claude</em>; usa su salida como base y añade tu propio estilo para diferenciarte.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Claude como director de arte: skills para hojas de personaje y localizaciones</h3>
+<p>El flujo de trabajo se apoya en dos skills personalizadas de Claude. La primera, <strong>ps2-style-assets</strong>, genera hojas de personaje, localizaciones y props con estética PS2. El prompt de ejemplo para un personaje es: <em>&#x27;@image1 - Dan. Use his face, hair, moustache and skin tone. Low poly PS2 character, early-2000s PlayStation 2 game character model...&#x27;</em>. Para una localización, el autor sugiere: <em>&#x27;/ps2-style-assets create a location sheet of a simple bedroom of the 23 year old guy with a desk and a pc on it. No people in the prompt.&#x27;</em></p>
+<p>La segunda skill, <strong>seedance-2-5-prompter.skill</strong>, transforma esos assets en prompts de video detallados. Kieft recomienda usar <strong>GPT Image 2.6 Sunburst</strong> para generar los assets con estilo PS2, y destaca que las hojas de personaje son esenciales para mantener la consistencia en cada escena. Los prompts y assets del tutorial están disponibles gratuitamente en <em>viral-ai-animation-videos.vercel.app</em>.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Seedance 2.5 vs Happy Wan: calidad, costo y adherencia al prompt</h3>
+<p>La comparativa práctica entre los dos modelos de video es el corazón del curso. <strong>Seedance 2.5</strong> produce un look PS2 más fuerte, animación más entrecortada y mejor adherencia al prompt, pero consume más créditos: los costos ilustrativos en Higgsfield van de <strong>$1 a $21 por generación</strong>. <strong>Happy Wan</strong> es más económico y ofrece mejores expresiones faciales y una voz más natural, pero su generación es más lenta y obedece menos las instrucciones detalladas.</p>
+<p>El veredicto de Kieft es que, para el estilo PS2, <em>Seedance 2.5 es la mejor opción a pesar del costo</em>, mientras que Happy Wan queda como alternativa económica para otros estilos visuales. Para maximizar la consistencia, el autor recomienda incluir referencias a imágenes (<strong>@image1, @image2</strong>, etc.) y audio (<strong>@audio1</strong>) en el prompt de video, y especificar estilo visual, cámara, actuación, audio, objetivo, continuidad y reglas de consistencia.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Edición y audio: cómo simular la era PS2 con lowpass y subtítulos amarillos</h3>
+<p>La edición es donde se cierra la ilusión. Kieft aplica el efecto <strong>Lowpass</strong> en Adobe Premiere Pro a las referencias de voz para lograr un audio auténtico de la era PS2. La configuración de edición incluye <strong>frame 4:3 a 960x720</strong>, un plano por línea, planos mayormente de pecho hacia arriba, cortes rápidos, luz cálida de hora dorada y colores apagados.</p>
+<p>Los subtítulos deben usar fuente sans-serif en negrita, color amarillo brillante (<strong>#FAFOOO</strong>), contorno negro fino y centrado; las líneas gritadas van en mayúsculas. Todos los reels se normalizan a <strong>-14 LUFS</strong>. Para mantener consistencia, el autor exige exactamente dos personas en toda la escena, mismo vestuario y localización en cada plano.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Los 15 tips y las 11 herramientas del flujo completo</h3>
+<p>El tutorial condensa 15 consejos prácticos: desde definir el branding y analizar competidores con ffmpeg hasta usar las skills de Claude, elegir el modelo según el estilo, aplicar lowpass, configurar el frame 4:3, los subtítulos amarillos y los niveles de audio. También recomienda incluir referencias visuales y de audio en los prompts, especificar reglas de consistencia y no depender ciegamente de la IA.</p>
+<p>Las 11 herramientas mencionadas abarcan <strong>Claude</strong> (análisis y generación de assets), <strong>Higgsfield</strong> (plataforma de generación), <strong>Seedance 2.5</strong> y <strong>Happy Wan</strong> (modelos de video), <strong>GPT Image 2.6 Sunburst</strong> (imágenes), <strong>Adobe Premiere Pro</strong> (edición y lowpass), <strong>ffmpeg</strong> (análisis de video), las skills <em>ps2-style-assets</em> y <em>seedance-2-5-prompter.skill</em>, la página de prompts y assets, y la comunidad <strong>NextGenAI</strong> en Skool.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Monetización y conclusión: un sistema replicable</h3>
+<p>Kieft cierra con estrategias de monetización para canales de animación IA sin rostro, aunque el énfasis está en que el sistema completo —branding, análisis, assets, prompts, edición y audio— es replicable. La conclusión práctica es que <strong>Seedance 2.5</strong> justifica su mayor costo por la fidelidad al estilo PS2, mientras que <strong>Happy Wan</strong> sirve para experimentar con menor presupuesto. El autor recomienda usar los prompts y assets gratuitos como punto de partida y adaptarlos con estilo propio para destacar en un nicho cada vez más competitivo.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Configuración de edición PS2: frame 4:3 a 960x720, un plano por línea, audio a -14 LUFS, subtítulos amarillo #FAFOOO con contorno negro.</li>
+<li>Efecto Lowpass en Adobe Premiere Pro sobre las referencias de voz para simular audio de la era PS2.</li>
+<li>Costos de generación en Higgsfield: entre $1 y $21 por video; Seedance 2.5 es más caro pero más fiel al estilo PS2 que Happy Wan.</li>
+<li>Regla de consistencia: exactamente dos personas en toda la escena, mismo vestuario y localización en cada plano.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Claude</strong> — Asistente de IA para analizar competidores, generar hojas de personaje y prompts de video.</li>
+<li><a href="https://dankieft.com/higgsfield" target="_blank" rel="noopener"><strong>Higgsfield</strong></a> — Plataforma de generación de imágenes y videos con IA.</li>
+<li><strong>Seedance 2.5</strong> — Modelo de video recomendado para estilo PS2, mayor costo pero mejor adherencia al prompt.</li>
+<li><strong>Happy Wan</strong> — Modelo de video económico, mejores expresiones faciales y voz natural, pero más lento.</li>
+<li><strong>GPT Image 2.6 Sunburst</strong> — Modelo de generación de imágenes para assets con estilo PS2.</li>
+<li><strong>Adobe Premiere Pro</strong> — Software de edición usado para aplicar el efecto Lowpass y lograr audio tipo PS2.</li>
+<li><strong>ffmpeg</strong> — Herramienta de línea de comandos para medir y analizar videos de competidores.</li>
+<li><strong>ps2-style-assets (skill de Claude)</strong> — Skill para generar hojas de personaje, localizaciones y props con estilo PS2.</li>
+<li><strong>seedance-2-5-prompter.skill (skill de Claude)</strong> — Skill para generar prompts de video detallados para Seedance 2.5.</li>
+<li><a href="https://viral-ai-animation-videos.vercel.app/" target="_blank" rel="noopener"><strong>Prompts y assets del video</strong></a> — Página web con los prompts y assets utilizados en el tutorial, disponibles gratuitamente.</li>
+<li><a href="https://www.skool.com/nextgenai" target="_blank" rel="noopener"><strong>Comunidad NextGenAI</strong></a> — Comunidad gratuita para compartir prompts y discutir sobre IA.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-FIBjaWuGSI8.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

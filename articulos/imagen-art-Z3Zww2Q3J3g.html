@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cortometraje de 90 segundos con IA: el flujo completo en Higgsfield para personajes consistentes, voces y escenas de diálogo — Frame &amp; Prompt</title>
+  <meta name="description" content="Crear un cortometraje de 90 segundos con inteligencia artificial ya es posible para principiantes, y el costo es sorprendentemente bajo si se corrige en la etapa de imagen. Con GPT Image 2.6 Sunburst, Seed Audio 1.0 y Seedance 2.5, el creador Youri van Hofwegen demuestra que un conjunto de ocho acti">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Cortometraje de 90 segundos con IA: el flujo completo en Higgsfield para personajes consistentes, voces y escenas de diálogo">
+  <meta property="og:description" content="Crear un cortometraje de 90 segundos con inteligencia artificial ya es posible para principiantes, y el costo es sorprendentemente bajo si se corrige en la etapa de imagen. Con GPT Image 2.6 Sunburst, Seed Audio 1.0 y Seedance 2.5, el creador Youri van Hofwegen demuestra que un conjunto de ocho acti">
+  <meta property="og:image" content="https://i.ytimg.com/vi/Z3Zww2Q3J3g/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-Z3Zww2Q3J3g.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cortometraje de 90 segundos con IA: el flujo completo en Higgsfield para personajes consistentes, voces y escenas de diálogo">
+  <meta name="twitter:description" content="Crear un cortometraje de 90 segundos con inteligencia artificial ya es posible para principiantes, y el costo es sorprendentemente bajo si se corrige en la etapa de imagen. Con GPT Image 2.6 Sunburst, Seed Audio 1.0 y Seedance 2.5, el creador Youri van Hofwegen demuestra que un conjunto de ocho acti">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/Z3Zww2Q3J3g/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-Z3Zww2Q3J3g.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Cortometraje de 90 segundos con IA: el flujo completo en Higgsfield para personajes consistentes, voces y escenas de diálogo</h1>
+        <div class="metadata">
+          <span>Por <strong>Youri van Hofwegen</strong></span>
+          <time datetime='2026-12-21T17:08:16.431505-05:00'>2026-12-21</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/Z3Zww2Q3J3g" title="Cortometraje de 90 segundos con IA: el flujo completo en Higgsfield para personajes consistentes, voces y escenas de diálogo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=Z3Zww2Q3J3g" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Crear un cortometraje de 90 segundos con inteligencia artificial ya es posible para principiantes, y el costo es sorprendentemente bajo si se corrige en la etapa de imagen. Con GPT Image 2.6 Sunburst, Seed Audio 1.0 y Seedance 2.5, el creador Youri van Hofwegen demuestra que un conjunto de ocho activos cuesta apenas 86.4 créditos, mientras que un solo video de 30 segundos consume 480. La clave está en construir hojas de personaje, utilería y ubicaciones vacías antes de generar video, y en adjuntar la escena anterior como referencia para mantener la continuidad.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Youri van Hofwegen</strong>: <a href="https://www.youtube.com/watch?v=Z3Zww2Q3J3g" target="_blank" rel="noopener">How to Start Making AI Videos in 2027 (Beginner Friendly)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La economía de créditos: por qué corregir en imagen y no en video</h3>
+<p>El primer obstáculo para cualquier principiante que se lanza a producir video con IA no es técnico, sino económico. En plataformas como Higgsfield, cada generación tiene un costo en créditos que puede dispararse si se cometen errores en la etapa equivocada. Youri van Hofwegen lo deja claro desde el inicio: una imagen generada con la configuración de máxima calidad, resolución 4K y relación de aspecto 16:9 cuesta <strong>12 créditos</strong>, mientras que un video de 30 segundos con Seedance 2.5 cuesta <strong>480 créditos</strong>. La diferencia es de cuarenta a uno, y eso cambia por completo la estrategia de producción.</p>
+<p>Por eso, el flujo de trabajo que propone el creador para su cortometraje <em>Last Season</em> —la historia de un cazador de tormentas y su aprendiz— comienza siempre por la imagen. Antes de tocar el generador de video, construye un conjunto de ocho activos: hojas de personaje para los dos protagonistas, hojas de utilería para la camioneta y la videocámara, dos ubicaciones vacías y dos muestras de voz. Todo ello le costó <strong>86.4 créditos</strong>, menos de una quinta parte de lo que cuesta un solo video de 30 segundos. Los tres videos que componen el cortometraje final sumaron 1,440 créditos, para un total de <strong>1,526.4 créditos</strong>. La lección es simple: cada minuto invertido en refinar una imagen ahorra una fortuna en video.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Hojas de personaje: el rostro es la referencia que el video copiará</h3>
+<p>Para que los personajes mantengan su apariencia a lo largo de las tres escenas, el creador utiliza GPT Image 2.6 Sunburst dentro de Higgsfield para generar una <strong>character sheet</strong> de tres paneles. La estructura es siempre la misma: cuerpo completo de frente (sin cabeza, solo la ropa), cuerpo completo de espaldas y primer plano del rostro. El fondo debe ser gris plano con luz completamente plana, sin sombras, para evitar que el modelo de video reproduzca sombras inconsistentes en las escenas. El primer plano del rostro es la pieza más crítica: es la referencia que Seedance 2.5 copiará en cada toma, así que conviene dedicarle más esfuerzo y regenerarla si es necesario.</p>
+<p>La consistencia entre personajes se logra manteniendo la misma estructura de prompt y cambiando únicamente la descripción física y de vestuario. Así, Ray y Joe obtienen hojas coherentes en las tres vistas, y el modelo de video replica sus rostros sin dificultad. Para la utilería, el proceso es análogo: una <strong>prop sheet</strong> de tres paneles (frente, lado y espalda) con el mismo fondo gris y luz plana. La camioneta se generó dos veces, una versión limpia y otra destruida por el tornado, pero la segunda se creó adjuntando la hoja original como referencia y especificando en el prompt <em>at image 1</em> para conservar la identidad del vehículo. Este truco de referenciar por orden de adjunto es fundamental: el primer archivo adjunto se convierte en <em>at image 1</em>, el segundo en <em>at image 2</em>, y así sucesivamente; las voces se referencian como <em>at audio 1</em>, <em>at audio 2</em>.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Ubicaciones vacías y geografía explícita para evitar inversiones</h3>
+<p>Las ubicaciones se generan como una sola imagen ancha y completamente vacía, sin personas ni autos, porque el modelo de video se encargará de añadirlos después. La relación de aspecto debe ser <strong>21:9</strong> para que coincida con el formato final del video. Pero lo más importante es describir en el prompt los detalles espaciales clave que el modelo debe respetar en escenas posteriores. Por ejemplo, el creador especifica que <em>el volante está a la derecha del encuadre</em> o que hay <em>exactamente dos postes de luz, uno cerca a la izquierda y otro más lejos a la derecha</em>. Esta precisión geográfica es la que permite que, en la segunda escena, el modelo no invierta la orientación de la carretera o de los elementos del entorno.</p>
+<p>Cuando una escena incluye un giro espacial, como el vehículo dando la vuelta, el prompt debe describir qué lado de la ubicación corresponde a cada dirección. El creador emplea términos como <em>extremo tormenta</em> y <em>extremo atardecer</em> para indicar qué elemento cae en cada lado, evitando que el modelo confunda la orientación. En escenas de acción compleja, como un tornado, limita los tipos de toma a dos: el tornado solo y primeros planos extremos de los rostros. Esta restricción evita que aparezcan objetos o direcciones incorrectas que rompan la continuidad.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Voces consistentes con Seed Audio 1.0: muestras que no se usan en el video</h3>
+<p>La consistencia vocal entre escenas se logra con Seed Audio 1.0, el modelo de síntesis de voz de Higgsfield. El proceso es sencillo: se describe al personaje por escrito (edad, acento, tono) y se ajusta la velocidad, por ejemplo a <strong>1.1x</strong> para un personaje que habla rápido. Se genera una línea de muestra por personaje, pero esas líneas no se utilizan en el video final; su única función es servir como referencia de voz para Seedance 2.5. En el prompt de video, el creador incluye una línea de estilo y acción de la escena, luego describe cada referencia adjunta (<em>at image 1 es el conductor</em>, <em>at image 4 es la videocámara en manos de Joe</em>) y aclara explícitamente que las muestras de voz son solo para igualar la voz y nunca deben reproducirse. Esta instrucción es clave para que el modelo no inserte las muestras como diálogo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Seedance 2.5: prompts estructurados para tres escenas de 30 segundos</h3>
+<p>Con todos los activos listos, el creador genera la primera escena de 30 segundos con Seedance 2.5, utilizando las seis imágenes y dos voces como referencias. El prompt se divide en tomas numeradas, indicando para cada una la posición de cámara y la acción. Para el diálogo, enumera las líneas en orden y deja los últimos dos segundos sin habla para que el corte a la siguiente escena no interrumpa una frase. El resultado incluye seis tomas con diálogo y los personajes mantienen la apariencia de las hojas de personaje.</p>
+<p>Para la segunda escena, el creador adjunta la primera escena como <em>at video 1</em> y especifica en el prompt que es la escena inmediatamente anterior, que debe igualar personas, vehículo, tormenta y luz, pero con tomas nuevas y sin el diálogo previo. Esta referencia de video es la que garantiza la continuidad visual entre escenas generadas por separado. Para la tercera escena, sustituye la hoja de la camioneta limpia por la destruida y omite la imagen de la carretera; además, limita las tomas a tornado solo y primeros planos extremos para evitar errores de orientación. Entre escenas de alto impacto, el creador utiliza una transición a negro con silencio total para facilitar el corte.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Montaje final y paquete de bonos para principiantes</h3>
+<p>Las tres escenas de 30 segundos se montan en <strong>CapCut</strong> en orden, se añade música de fondo y se exporta el cortometraje de 90 segundos. El resultado es <em>Last Season</em>, una pieza completa creada íntegramente con herramientas de IA. Para quienes quieran replicar el flujo, el creador ofrece un paquete de bonos que incluye un generador de prompts, un creador de hojas de personaje y una biblioteca de prompts. Se obtiene gratis al registrarse en Higgsfield a través de su enlace de afiliado, que no cambia el precio de la plataforma. El enlace al paquete de bonos es <em>higgsbonuspackage.com</em>, y el registro en Higgsfield se realiza en <em>youricreates.com/Higgsfield</em>.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Costo de una imagen 4K 16:9: 12 créditos; costo de un video de 30 segundos con Seedance 2.5: 480 créditos.</li>
+<li>Conjunto de 8 activos (personajes, utilería, ubicaciones y voces): 86.4 créditos; tres videos: 1,440 créditos; total del cortometraje: 1,526.4 créditos.</li>
+<li>Orden de adjuntos: primer archivo = at image 1, segundo = at image 2; las voces se referencian como at audio 1, at audio 2.</li>
+<li>Para continuidad entre escenas, adjunta la escena anterior como at video 1 y describe explícitamente cada referencia en el prompt.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://youricreates.com/Higgsfield" target="_blank" rel="noopener"><strong>Higgsfield</strong></a> — Plataforma todo en uno que da acceso a GPT Image 2.6 Sunburst, Seed Audio 1.0 y Seedance 2.5 para generar imágenes, voces y video en una sola cuenta.</li>
+<li><strong>GPT Image 2.6 Sunburst</strong> — Modelo de generación de imágenes dentro de Higgsfield para crear hojas de personaje, hojas de utilería y ubicaciones vacías con calidad fotorrealista.</li>
+<li><strong>Seed Audio 1.0</strong> — Modelo de síntesis de voz que genera muestras de voz a partir de una descripción escrita para mantener consistencia vocal entre escenas.</li>
+<li><strong>Seedance 2.5</strong> — Modelo de generación de video con audio integrado y capacidad de incluir múltiples tomas y diálogo en una sola generación de hasta 30 segundos.</li>
+<li><strong>CapCut</strong> — Editor de video para unir las tres escenas generadas, añadir música y exportar el cortometraje final.</li>
+<li><a href="https://higgsbonuspackage.com" target="_blank" rel="noopener"><strong>Bonus package del autor (prompt generator, character sheet maker, prompt library)</strong></a> — Herramientas y biblioteca de prompts para generar hojas de personaje, hojas de utilería y prompts de video estructurados; se obtiene gratis al registrarse en Higgsfield mediante el enlace de afiliado.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-Z3Zww2Q3J3g.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
