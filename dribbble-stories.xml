@@ -360,6 +360,122 @@
                 &lt;/em&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
+  <title>Why Great E-commerce UX Starts Before the Checkout</title>
+  <link href="https://dribbble.com/stories/2026/12/18/why-great-e-commerce-ux-starts-before-the-checkout"/>
+  <id>https://dribbble.com/stories/2026/12/18/why-great-e-commerce-ux-starts-before-the-checkout</id>
+  <published>2026-12-18T05:00:00+00:00</published>
+  <updated>2026-12-18T05:00:00+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://cdn.dribbble.com/uploads/74075/original/7458b6572b05fe0a8ccbc9b3eebf38a8.jpg?1797703077"/>
+  <media:content url="https://cdn.dribbble.com/uploads/74075/original/7458b6572b05fe0a8ccbc9b3eebf38a8.jpg?1797703077" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://cdn.dribbble.com/uploads/74075/original/7458b6572b05fe0a8ccbc9b3eebf38a8.jpg?1797703077"/>
+  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/74075/original/7458b6572b05fe0a8ccbc9b3eebf38a8.jpg?1797703077</webfeeds:featuredImage>
+  <summary>Most e-commerce UX work focuses on the checkout. Klym Yevtushenko of VibeStyle explains why the TireDeals redesign started much earlier, with one question: will this fit my car?</summary>
+  <content type="html">&lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;Most e-commerce UX work focuses on the checkout. Klym Yevtushenko of VibeStyle explains why the TireDeals redesign started much earlier, with one question: will this fit my car?&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;By Klym Yevtushenko, Founder &amp;amp; CEO, VibeStyle&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;&lt;em&gt;About the Author:&lt;/em&gt;&lt;/strong&gt; &lt;em&gt;Klym Yevtushenko is the Founder &amp;amp; CEO of VibeStyle, a studio that designs and builds websites for startups and growing B2B companies, from strategy and UX/UI to Webflow, Framer and WordPress development.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Most conversations about e-commerce UX end up at the checkout. It makes sense: that’s where the money changes hands, and it’s where abandonment shows up in the numbers. Baymard Institute’s benchmark, an average of 50 studies, puts the average online cart abandonment rate at 70.22%.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;But a lot of the work that decides whether someone buys happens much earlier. In Baymard’s survey of U.S. shoppers who abandoned an order, 17% blamed a long or complicated checkout, while 19% said they didn’t trust the site with their credit card information. Trust is built, or lost, long before the payment screen.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Our team at &lt;a href="https://vibestyleagency.com" rel="nofollow noopener" target="_blank"&gt;VibeStyle&lt;/a&gt; saw this clearly while redesigning the shopping experience for TireDeals, a U.S. online tire retailer. Customers there find tires by vehicle, size, brand and driving needs, then choose delivery or installation, financing and support in the same journey. Here’s what we learned about designing everything that comes before the checkout.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74075/original/7458b6572b05fe0a8ccbc9b3eebf38a8.jpg?1797703077" alt="" loading="lazy" / class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;The redesigned TireDeals homepage by VibeStyle&lt;/em&gt;&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;1. Treat a technical purchase as a series of questions&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Buying tires is rarely an impulse purchase. Most customers arrive with practical questions: Will these tires fit my vehicle? What’s the difference between these options? Am I getting a good price? Where can I have them installed? What happens after I order?&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The same product also meets very different levels of knowledge. An experienced driver might search for a specific size, brand or performance rating. Another customer only knows, “I drive a Toyota Camry, and I need new tires.” If the site leans too heavily on specifications, the second customer struggles. If it oversimplifies, the first one feels restricted.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;So instead of treating TireDeals as a catalog, we mapped the full purchasing journey:&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Find compatible tires → Compare suitable options → Choose delivery or installation → Review the order → Complete the purchase&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Each stage answers one customer question before introducing the next decision. Customers understand compatibility before they worry about installation, and installation choices and extra costs are clear before they confirm the order.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;2. Start product discovery with what customers already know&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Early in the project, we were reviewing ways to search for tires, and searching by tire size seemed like the obvious starting point. Then someone on the team asked, “Okay, but what if I have no idea what tire size my car needs?”&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;That question shifted the discussion toward people who know their car but not much about tires, and made vehicle-based search central to the experience. TireDeals lets customers start with vehicle details, tire size or brand, and offers recommendations based on vehicle and driving needs. Someone who knows their size searches directly. Someone who only knows their car starts with familiar information.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;In our design, search opens as a full-screen takeover with four entry points, by vehicle, brand, type or size, so customers choose their own path before typing a single character. It also asks for a ZIP code up front, so results are personalized before anyone picks a tire.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74076/original/33602d9cbddd62ad92cef9ae9070588e.jpg?1797703496" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;The Tire Smart Search, with four entry points and the delivery ZIP code captured up front.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The lesson I’d give any team doing an &lt;a href="https://dribbble.com/hire/ecommerce-web-designers" rel="nofollow noopener" target="_blank"&gt;e-commerce website&lt;/a&gt; redesign: start with what customers know, not what you expect them to know.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;3. Design filters that narrow choices without hiding detail&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Tire shopping involves size, load rating, speed rating, brand and performance characteristics. There were plenty of useful specifications, and it was tempting to show all of them. At one point, our &lt;a href="https://dribbble.com/hire/ui-ux-designers" rel="nofollow noopener" target="_blank"&gt;UX designer&lt;/a&gt; joked, “We might need a filter just to help people understand the filters.”&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;It was a funny way to describe a real problem. The question wasn’t whether technical details mattered. It was how to present them without forcing everyone to understand every specification at once. For an everyday driver, compatibility and price come first. Advanced specifications should still be there for the customers who need them, one step further in.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Effective filtering isn’t about showing every option at once. It’s about helping customers narrow their choices while keeping important information within reach.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;4. Answer “Will this fit my car?” on every product card&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;During one product page review, the design looked polished. The imagery was clear, the typography was balanced and the layout felt modern. Then our marketing manager pointed out that the most important customer question wasn’t answered right away: “Will this fit my car?”&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;That moved the conversation from visual presentation to practical information. The goal wasn’t to add more details everywhere. It was to make the most important answer easier to find. The best visual hierarchy is built around the questions customers actually ask.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;5. Design past the payment screen&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;When our review of the journey reached checkout, the product was selected, the order reviewed and payment complete. Our UI designer joked, “Great, we’ve sold the tires. Job done.” Then someone asked, “Sure, but who’s putting them on the car?”&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;For a tire retailer, a completed order doesn’t solve the customer’s problem. TireDeals supports delivery to a local installer, delivery to the customer’s address and mobile installation where available, and customers can choose an installer as part of the purchase. Even when someone finds the right tires at a good price, uncertainty about installation can make the whole purchase feel harder.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74077/original/e646552b4f5fe1baeefb1eac1ffdb496.jpg?1797703556" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;On mobile, customers can find certified installers near them by address or location.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The same applies to any product that needs installation, setup or another service after the sale, from furniture and electronics to specialized equipment. Design around the customer’s complete problem, not just the transaction.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;6. Place trust signals where decisions happen&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Customers buying automotive products want reassurance about compatibility, pricing, delivery, support and what happens if something goes wrong. TireDeals offers price matching, payment options, support from tire experts and return or coverage policies, subject to their terms. Those only work as trust signals if customers see them at the right moment:&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;•  Compatibility information next to product selection&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;•  Clear pricing near purchase decisions&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;•  Installation details before order confirmation&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;•  Support and return information where questions come up&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;A customer shouldn’t need to search through several pages to find essential information.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74078/original/b9debe88f4f38a78770943289f0d3537.jpg?1797703587" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;The Tire Financing page, with a payment calculator and Affirm and Klarna options.&lt;/em&gt;&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;7. Give mobile its own priorities&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Many customers start researching on their phones: comparing prices, browsing options or looking up specifications. That needs more than a smaller version of the desktop site. On mobile, we prioritized simple vehicle-based search, easy filters, readable product details, clear prices and purchase actions, accessible installation options and as few unnecessary steps as possible.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Responsive design isn’t only about screen size. It’s about adapting the experience to how customers actually use the site.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Make complex products feel simple to buy&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Product complexity doesn’t have to create a complicated shopping experience. When search, comparison, installation and checkout feel like one connected journey, customers buy with more confidence, and that work starts long before the checkout.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;If your store sells products that customers need help choosing, &lt;a href="https://vibestyleagency.com" rel="nofollow noopener" target="_blank"&gt;our team at VibeStyle&lt;/a&gt; designs e-commerce experiences that guide them from the first search to the final order.&lt;/p&gt;
+&lt;p&gt; ⁠&lt;/p&gt;
+
+
+
+                &lt;p class="find-more-prompt"&gt;&lt;em&gt;
+                  Find more &lt;a href="/stories/categories/community"&gt;Community&lt;/a&gt; stories on our blog &lt;a href="/stories"&gt;Courtside&lt;/a&gt;.
+                  Have a suggestion? Contact &lt;a href="mailto:stories@dribbble.com"&gt;stories@dribbble.com&lt;/a&gt;.
+                &lt;/em&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
   <title>Healthcare Website Redesign vs. Refresh: How To Choose the Right Project</title>
   <link href="https://dribbble.com/stories/2026/12/18/healthcare-website-redesign-vs-refresh-how-to-choose-the-right-project"/>
   <id>https://dribbble.com/stories/2026/12/18/healthcare-website-redesign-vs-refresh-how-to-choose-the-right-project</id>
@@ -595,122 +711,6 @@
 &lt;h2 class="wp-block-heading"&gt;A U.S. launch is a brand project and a logistics project&lt;/h2&gt;
 
 &lt;p class="wp-block-paragraph"&gt;The brands that land well in the U.S. keep what made them special at home and adapt everything around it: the message, the name, the packaging, the website and the route to market. If you’re planning to bring your food or beverage brand to the U.S., &lt;a href="https://mavrk.studio" rel="nofollow noopener" target="_blank"&gt;let’s talk about your launch plan&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt; ⁠&lt;/p&gt;
-
-
-
-                &lt;p class="find-more-prompt"&gt;&lt;em&gt;
-                  Find more &lt;a href="/stories/categories/community"&gt;Community&lt;/a&gt; stories on our blog &lt;a href="/stories"&gt;Courtside&lt;/a&gt;.
-                  Have a suggestion? Contact &lt;a href="mailto:stories@dribbble.com"&gt;stories@dribbble.com&lt;/a&gt;.
-                &lt;/em&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>Why Great E-commerce UX Starts Before the Checkout</title>
-  <link href="https://dribbble.com/stories/2026/12/18/why-great-e-commerce-ux-starts-before-the-checkout"/>
-  <id>https://dribbble.com/stories/2026/12/18/why-great-e-commerce-ux-starts-before-the-checkout</id>
-  <published>2026-12-18T05:00:00+00:00</published>
-  <updated>2026-12-18T05:00:00+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://cdn.dribbble.com/uploads/74075/original/7458b6572b05fe0a8ccbc9b3eebf38a8.jpg?1797703077"/>
-  <media:content url="https://cdn.dribbble.com/uploads/74075/original/7458b6572b05fe0a8ccbc9b3eebf38a8.jpg?1797703077" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://cdn.dribbble.com/uploads/74075/original/7458b6572b05fe0a8ccbc9b3eebf38a8.jpg?1797703077"/>
-  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/74075/original/7458b6572b05fe0a8ccbc9b3eebf38a8.jpg?1797703077</webfeeds:featuredImage>
-  <summary>Most e-commerce UX work focuses on the checkout. Klym Yevtushenko of VibeStyle explains why the TireDeals redesign started much earlier, with one question: will this fit my car?</summary>
-  <content type="html">&lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;Most e-commerce UX work focuses on the checkout. Klym Yevtushenko of VibeStyle explains why the TireDeals redesign started much earlier, with one question: will this fit my car?&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;By Klym Yevtushenko, Founder &amp;amp; CEO, VibeStyle&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;&lt;em&gt;About the Author:&lt;/em&gt;&lt;/strong&gt; &lt;em&gt;Klym Yevtushenko is the Founder &amp;amp; CEO of VibeStyle, a studio that designs and builds websites for startups and growing B2B companies, from strategy and UX/UI to Webflow, Framer and WordPress development.&lt;/em&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Most conversations about e-commerce UX end up at the checkout. It makes sense: that’s where the money changes hands, and it’s where abandonment shows up in the numbers. Baymard Institute’s benchmark, an average of 50 studies, puts the average online cart abandonment rate at 70.22%.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;But a lot of the work that decides whether someone buys happens much earlier. In Baymard’s survey of U.S. shoppers who abandoned an order, 17% blamed a long or complicated checkout, while 19% said they didn’t trust the site with their credit card information. Trust is built, or lost, long before the payment screen.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Our team at &lt;a href="https://vibestyleagency.com" rel="nofollow noopener" target="_blank"&gt;VibeStyle&lt;/a&gt; saw this clearly while redesigning the shopping experience for TireDeals, a U.S. online tire retailer. Customers there find tires by vehicle, size, brand and driving needs, then choose delivery or installation, financing and support in the same journey. Here’s what we learned about designing everything that comes before the checkout.&lt;/p&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74075/original/7458b6572b05fe0a8ccbc9b3eebf38a8.jpg?1797703077" alt="" loading="lazy" / class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;The redesigned TireDeals homepage by VibeStyle&lt;/em&gt;&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;1. Treat a technical purchase as a series of questions&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Buying tires is rarely an impulse purchase. Most customers arrive with practical questions: Will these tires fit my vehicle? What’s the difference between these options? Am I getting a good price? Where can I have them installed? What happens after I order?&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The same product also meets very different levels of knowledge. An experienced driver might search for a specific size, brand or performance rating. Another customer only knows, “I drive a Toyota Camry, and I need new tires.” If the site leans too heavily on specifications, the second customer struggles. If it oversimplifies, the first one feels restricted.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;So instead of treating TireDeals as a catalog, we mapped the full purchasing journey:&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Find compatible tires → Compare suitable options → Choose delivery or installation → Review the order → Complete the purchase&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Each stage answers one customer question before introducing the next decision. Customers understand compatibility before they worry about installation, and installation choices and extra costs are clear before they confirm the order.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;2. Start product discovery with what customers already know&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Early in the project, we were reviewing ways to search for tires, and searching by tire size seemed like the obvious starting point. Then someone on the team asked, “Okay, but what if I have no idea what tire size my car needs?”&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;That question shifted the discussion toward people who know their car but not much about tires, and made vehicle-based search central to the experience. TireDeals lets customers start with vehicle details, tire size or brand, and offers recommendations based on vehicle and driving needs. Someone who knows their size searches directly. Someone who only knows their car starts with familiar information.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;In our design, search opens as a full-screen takeover with four entry points, by vehicle, brand, type or size, so customers choose their own path before typing a single character. It also asks for a ZIP code up front, so results are personalized before anyone picks a tire.&lt;/p&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74076/original/33602d9cbddd62ad92cef9ae9070588e.jpg?1797703496" alt="" loading="lazy" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;The Tire Smart Search, with four entry points and the delivery ZIP code captured up front.&lt;/em&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The lesson I’d give any team doing an &lt;a href="https://dribbble.com/hire/ecommerce-web-designers" rel="nofollow noopener" target="_blank"&gt;e-commerce website&lt;/a&gt; redesign: start with what customers know, not what you expect them to know.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;3. Design filters that narrow choices without hiding detail&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Tire shopping involves size, load rating, speed rating, brand and performance characteristics. There were plenty of useful specifications, and it was tempting to show all of them. At one point, our &lt;a href="https://dribbble.com/hire/ui-ux-designers" rel="nofollow noopener" target="_blank"&gt;UX designer&lt;/a&gt; joked, “We might need a filter just to help people understand the filters.”&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;It was a funny way to describe a real problem. The question wasn’t whether technical details mattered. It was how to present them without forcing everyone to understand every specification at once. For an everyday driver, compatibility and price come first. Advanced specifications should still be there for the customers who need them, one step further in.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Effective filtering isn’t about showing every option at once. It’s about helping customers narrow their choices while keeping important information within reach.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;4. Answer “Will this fit my car?” on every product card&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;During one product page review, the design looked polished. The imagery was clear, the typography was balanced and the layout felt modern. Then our marketing manager pointed out that the most important customer question wasn’t answered right away: “Will this fit my car?”&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;That moved the conversation from visual presentation to practical information. The goal wasn’t to add more details everywhere. It was to make the most important answer easier to find. The best visual hierarchy is built around the questions customers actually ask.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;5. Design past the payment screen&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;When our review of the journey reached checkout, the product was selected, the order reviewed and payment complete. Our UI designer joked, “Great, we’ve sold the tires. Job done.” Then someone asked, “Sure, but who’s putting them on the car?”&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;For a tire retailer, a completed order doesn’t solve the customer’s problem. TireDeals supports delivery to a local installer, delivery to the customer’s address and mobile installation where available, and customers can choose an installer as part of the purchase. Even when someone finds the right tires at a good price, uncertainty about installation can make the whole purchase feel harder.&lt;/p&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74077/original/e646552b4f5fe1baeefb1eac1ffdb496.jpg?1797703556" alt="" loading="lazy" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;On mobile, customers can find certified installers near them by address or location.&lt;/em&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The same applies to any product that needs installation, setup or another service after the sale, from furniture and electronics to specialized equipment. Design around the customer’s complete problem, not just the transaction.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;6. Place trust signals where decisions happen&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Customers buying automotive products want reassurance about compatibility, pricing, delivery, support and what happens if something goes wrong. TireDeals offers price matching, payment options, support from tire experts and return or coverage policies, subject to their terms. Those only work as trust signals if customers see them at the right moment:&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;•  Compatibility information next to product selection&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;•  Clear pricing near purchase decisions&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;•  Installation details before order confirmation&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;•  Support and return information where questions come up&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A customer shouldn’t need to search through several pages to find essential information.&lt;/p&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74078/original/b9debe88f4f38a78770943289f0d3537.jpg?1797703587" alt="" loading="lazy" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;The Tire Financing page, with a payment calculator and Affirm and Klarna options.&lt;/em&gt;&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;7. Give mobile its own priorities&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Many customers start researching on their phones: comparing prices, browsing options or looking up specifications. That needs more than a smaller version of the desktop site. On mobile, we prioritized simple vehicle-based search, easy filters, readable product details, clear prices and purchase actions, accessible installation options and as few unnecessary steps as possible.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Responsive design isn’t only about screen size. It’s about adapting the experience to how customers actually use the site.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;Make complex products feel simple to buy&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Product complexity doesn’t have to create a complicated shopping experience. When search, comparison, installation and checkout feel like one connected journey, customers buy with more confidence, and that work starts long before the checkout.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;If your store sells products that customers need help choosing, &lt;a href="https://vibestyleagency.com" rel="nofollow noopener" target="_blank"&gt;our team at VibeStyle&lt;/a&gt; designs e-commerce experiences that guide them from the first search to the final order.&lt;/p&gt;
 &lt;p&gt; ⁠&lt;/p&gt;
 
 
