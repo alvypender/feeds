@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seedance 2.6 a prueba: multicámara 4K con referencias y su integración en un curso completo de animación viral con Claude y Higgsfield — Frame &amp; Prompt</title>
+  <meta name="description" content="Seedance 2.6 se confirma como el único modelo de video AI capaz de generar 4K nativo con referencias, pero su multicámara aún no es perfecta: de cuatro ángulos sincronizados, solo tres resultan utilizables. Mientras tanto, un curso completo demuestra que Seedance 2.5, integrado con Claude y Higgsfie">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Seedance 2.6 a prueba: multicámara 4K con referencias y su integración en un curso completo de animación viral con Claude y Higgsfield">
+  <meta property="og:description" content="Seedance 2.6 se confirma como el único modelo de video AI capaz de generar 4K nativo con referencias, pero su multicámara aún no es perfecta: de cuatro ángulos sincronizados, solo tres resultan utilizables. Mientras tanto, un curso completo demuestra que Seedance 2.5, integrado con Claude y Higgsfie">
+  <meta property="og:image" content="https://i.ytimg.com/vi/jjt2N9i9mKk/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-jjt2N9i9mKk-FIBjaWuGSI8.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Seedance 2.6 a prueba: multicámara 4K con referencias y su integración en un curso completo de animación viral con Claude y Higgsfield">
+  <meta name="twitter:description" content="Seedance 2.6 se confirma como el único modelo de video AI capaz de generar 4K nativo con referencias, pero su multicámara aún no es perfecta: de cuatro ángulos sincronizados, solo tres resultan utilizables. Mientras tanto, un curso completo demuestra que Seedance 2.5, integrado con Claude y Higgsfie">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/jjt2N9i9mKk/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-jjt2N9i9mKk-FIBjaWuGSI8.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Seedance 2.6 a prueba: multicámara 4K con referencias y su integración en un curso completo de animación viral con Claude y Higgsfield</h1>
+        <div class="metadata">
+          <span>Por <strong>AI Video School + Dan Kieft</strong></span>
+          <time datetime='2026-12-21T17:05:38.831342-05:00'>2026-12-21</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/jjt2N9i9mKk" title="Seedance 2.6 a prueba: multicámara 4K con referencias y su integración en un curso completo de animación viral con Claude y Higgsfield" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=jjt2N9i9mKk" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Seedance 2.6 se confirma como el único modelo de video AI capaz de generar 4K nativo con referencias, pero su multicámara aún no es perfecta: de cuatro ángulos sincronizados, solo tres resultan utilizables. Mientras tanto, un curso completo demuestra que Seedance 2.5, integrado con Claude y Higgsfield, permite crear animaciones virales estilo PS2 con costos de $1 a $21 por generación, superando a Happy Wan en adherencia al prompt aunque a mayor precio.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>AI Video School</strong>: <a href="https://www.youtube.com/watch?v=jjt2N9i9mKk" target="_blank" rel="noopener">Does 4K Multicam Actually Work in Seedance 2.6?</a> · <strong>Dan Kieft</strong>: <a href="https://www.youtube.com/watch?v=FIBjaWuGSI8" target="_blank" rel="noopener">How to Make Viral AI Animation Videos with Claude (Full Course)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Multicámara 4K: el experimento que revela el potencial y los límites de Seedance 2.6</h3>
+<p>La promesa de Seedance 2.6 es ambiciosa: generar un video en 4K (3840x2160) que contenga cuatro ángulos de cámara sincronizados de una misma escena, permitiendo editar múltiples versiones en 1080p a partir de una sola generación. Para probarlo, AI Video School diseñó tres experimentos que evalúan la consistencia de la acción, la sincronización de movimiento y la utilidad de las previsualizaciones. El primer experimento, una escena de época en París 1786 con diálogo, generó 28 segundos de video con cuatro cámaras; el resultado fue que tres de las cuatro cámaras resultaron utilizables, con una sincronización de movimiento buena pero no perfecta. La conclusión es clara: el flujo es posible, pero aún no es práctico para producción profesional; sin embargo, ofrece información valiosa sobre cómo Seedance maneja referencias e imágenes previas a 4K.</p>
+<p>El segundo experimento, una escena de acción con un jinete que se acerca a un tren y es subido a bordo, utilizó referencias de imagen generadas con Muse Image 2, Seedream 5.5 y Nano Banana 3. La acción de extender el brazo fue consistente, pero la instrucción de un &#x27;high five&#x27; fue omitida en algunos ángulos. Aun así, se obtuvieron tomas utilizables y se pudieron hacer dos ediciones de cámara única. El tercer experimento, una escena de diner con un hombre entrando y acercándose a una pareja, empleó una previsualización en Blender y una imagen de referencia generada con IA. En una vista, la pareja quedó fuera de cuadro; en otra, no estaban en su asiento. Sin embargo, se obtuvieron tres vistas utilizables para editar la escena de diferentes maneras.</p>
+<p>La técnica tiene raíces en el video tradicional y vale la pena explorarla, pero el creador destaca que la clave está en el diseño de la previsualización: usar cilindros simples en Blender en lugar de personajes detallados produce movimientos más naturales, ya que cuanto más detallado es el personaje en el pre-viz, más rígido será el movimiento que Seedance generará. Para obtener mejores resultados, recomienda el prompt &#x27;expertly implement the best practices for Seedance based on official documentation&#x27;, que ejecuta las mejores prácticas, mientras que &#x27;Optimize&#x27; reescribe y editorializa lo que se quiere lograr. Además, sugiere especificar la duración exacta y la composición en el prompt, por ejemplo: &#x27;Generate a continuous 28-second live-action cinematic scene presented in a fixed four-way split screen, following the exact composition and timing of provided video @Video1...&#x27;. Para transformar una imagen de previsualización en un fotograma fotorrealista, el prompt es: &#x27;Transform this image into a photorealistic film still from a 1980s American independent crime drama. Preserve the exact camera position, composition, architectural layout and furniture placement.&#x27;</p>
+<p>En cuanto al audio, el creador prefiere el audio nativo generado por Seedance sobre el text-to-speech, ya que suena más natural y adecuado al entorno. La resolución 4K permite recortar y reencuadrar en una línea de tiempo 1080p, obteniendo así múltiples ángulos de cámara de una sola generación. Añadir detalles específicos en el prompt, como un &#x27;high five&#x27;, guía la acción, aunque Seedance puede omitir algunos elementos; aun así, el material resultante puede ser utilizable. Seedance 2.6 está disponible a través de OpenArt, plataforma que ofrece conexión MCP para prompting asistido por ChatGPT, y el código AIVS15 otorga un 15% de descuento.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Claude como cerebro creativo: análisis de competencia y generación de assets estilo PS2</h3>
+<p>El curso de Dan Kieft para crear un canal de YouTube de animación IA sin rostro se centra en el estilo visual PS1/PS2. La primera etapa es el branding: definir el look, comportamiento y branding del personaje, ya que la consistencia es clave para la conversión. Para ello, el autor analiza canales exitosos como unkn.trdr (~4,500 seguidores), lucamaxim (598K) y 3ddamien.off (258K), descargando y transcribiendo reels, midiendo con ffmpeg, leyendo guiones (hooks, builds, reveals, callbacks), comparando vistas y observando hábitos de publicación. Claude actúa como asistente para este análisis, pero el autor advierte: no sigas ciegamente a Claude, usa su salida como punto de partida y añade tu propio estilo.</p>
+<p>Una vez definido el branding, Claude se utiliza para generar hojas de personaje, localizaciones y props con estilo PS2 mediante la skill &#x27;ps2-style-assets&#x27;. Un prompt de ejemplo para hoja de personaje es: &#x27;@image1 - Dan. Use his face, hair, moustache and skin tone. Low poly PS2 character, early-2000s PlayStation 2 game character model...&#x27;. Para localizaciones, el prompt es: &#x27;/ps2-style-assets create a location sheet of a simple bedroom of the 23 year old guy with a desk and a pc on it. No people in the prompt.&#x27; Estas hojas de personaje son fundamentales para mantener la consistencia en cada escena. Además, la skill &#x27;seedance-2-5-prompter.skill&#x27; genera prompts de video detallados a partir de los assets de Claude.</p>
+<p>El autor recomienda usar GPT Image 2.6 Sunburst para generar assets con estilo PS2, y destaca que los prompts y assets del video están disponibles gratuitamente en una página web. La integración de Claude con Higgsfield, plataforma de generación de imágenes y videos con IA, permite crear los assets y videos finales. Higgsfield consume créditos, con costos ilustrativos de $1 a $21 por generación.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Seedance 2.5 vs. Happy Wan: calidad, costo y adherencia al prompt</h3>
+<p>La comparación directa entre Seedance 2.5 y Happy Wan revela diferencias clave. Seedance 2.5 produce un look PS2 más fuerte, animación más entrecortada y mejor adherencia al prompt, pero a mayor costo en créditos. Happy Wan es una opción más económica, con mejores expresiones faciales y voz más natural, pero generación más lenta y menor adherencia al prompt. El veredicto del autor es que para el estilo PS2, Seedance 2.5 es la mejor opción a pesar del costo, mientras que Happy Wan es una alternativa económica para otros estilos.</p>
+<p>Para lograr un audio auténtico de la era PS2, el autor aplica el efecto &#x27;Lowpass&#x27; en Adobe Premiere Pro a las referencias de voz. La configuración de edición incluye un frame 4:3 a 960x720, un plano por línea, planos mayormente de pecho hacia arriba, cortes rápidos, luz cálida de hora dorada y colores apagados. Los subtítulos usan una fuente sans-serif en negrita, color amarillo brillante (#FAFOOO), contorno negro fino, centrados; las líneas gritadas van en mayúsculas. Todos los reels se nivelan a -14 LUFS.</p>
+<p>La consistencia es fundamental: exactamente dos personas en toda la escena, mismo vestuario y localización en cada plano. En el prompt de video se incluyen referencias a imágenes (@image1, @image2, etc.) y audio (@audio1) para mantener la consistencia. Se especifica el estilo visual, cámara, actuación, audio, objetivo, continuidad y reglas de consistencia. El autor concluye que este flujo de trabajo permite crear videos virales de animación IA de manera eficiente, y ofrece una comunidad gratuita en Skool para compartir prompts y discutir sobre IA.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Seedance 2.6: único modelo de video AI con 4K nativo y referencias; multicámara 4K genera hasta 3 ángulos utilizables de 4.</li>
+<li>Previsualización en Blender: usar cilindros simples, no personajes detallados, para evitar rigidez en el movimiento.</li>
+<li>Prompt clave para Seedance: &#x27;expertly implement the best practices for Seedance based on official documentation&#x27;.</li>
+<li>Seedance 2.5 vs. Happy Wan: Seedance 2.5 mejor para estilo PS2 (mayor adherencia, animación entrecortada) pero más costoso; Happy Wan más económico y con mejores expresiones faciales.</li>
+<li>Audio tipo PS2: aplicar efecto Lowpass en Adobe Premiere Pro a las referencias de voz.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Seedance 2.6</strong> — Modelo de generación de video AI con 4K nativo y referencias; multicámara.</li>
+<li><a href="https://tolt.link/aivideoschool-seedance26" target="_blank" rel="noopener"><strong>OpenArt</strong></a> — Plataforma con acceso a Seedance 2.6 y conexión MCP para ChatGPT; código AIVS15 para 15% de descuento.</li>
+<li><strong>Blender</strong> — Software 3D para previsualización con geometría simple.</li>
+<li><strong>ChatGPT</strong> — Asistente para generar y optimizar prompts; conexión MCP con OpenArt.</li>
+<li><strong>Muse Image 2</strong> — Modelo de generación de imágenes para hojas de referencia de personajes.</li>
+<li><strong>Seedream 5.5</strong> — Modelo de generación de imágenes para hojas de referencia de personajes.</li>
+<li><strong>Nano Banana 3</strong> — Modelo de generación de imágenes para referencias de personajes y animales.</li>
+<li><strong>Claude</strong> — Asistente de IA para análisis de canales, generación de assets y prompts.</li>
+<li><a href="https://dankieft.com/higgsfield" target="_blank" rel="noopener"><strong>Higgsfield</strong></a> — Plataforma de generación de imágenes y videos con IA; costos de $1 a $21 por generación.</li>
+<li><strong>Seedance 2.5</strong> — Modelo de video recomendado para estilo PS2; mayor costo pero mejor adherencia.</li>
+<li><strong>Happy Wan</strong> — Modelo de video económico; mejores expresiones faciales pero menor adherencia al prompt.</li>
+<li><strong>GPT Image 2.6 Sunburst</strong> — Modelo de generación de imágenes para assets estilo PS2.</li>
+<li><strong>Adobe Premiere Pro</strong> — Software de edición para efecto Lowpass y montaje.</li>
+<li><strong>ffmpeg</strong> — Herramienta para medir y analizar videos de competidores.</li>
+<li><strong>ps2-style-assets (skill de Claude)</strong> — Skill para generar hojas de personaje, localizaciones y props estilo PS2.</li>
+<li><strong>seedance-2-5-prompter.skill (skill de Claude)</strong> — Skill para generar prompts de video detallados para Seedance 2.5.</li>
+<li><a href="https://viral-ai-animation-videos.vercel.app/" target="_blank" rel="noopener"><strong>Prompts y assets del video</strong></a> — Página web con prompts y assets gratuitos del tutorial.</li>
+<li><a href="https://www.skool.com/nextgenai" target="_blank" rel="noopener"><strong>Comunidad NextGenAI</strong></a> — Comunidad gratuita para compartir prompts y discutir sobre IA.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-jjt2N9i9mKk-FIBjaWuGSI8.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
