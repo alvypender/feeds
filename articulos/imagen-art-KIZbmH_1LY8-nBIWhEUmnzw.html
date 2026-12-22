@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude Opus 5.6 y Duet: el modelo que domina el código visual y el asistente proactivo que lo cambia todo — Frame &amp; Prompt</title>
+  <meta name="description" content="Anthropic ha lanzado Claude Opus 5.6 y Sonnet 5.6, dos modelos que mantienen los precios por token pero elevan el listón en visión espacial, generación de código visual y razonamiento agéntico. Opus 5.6 impresiona con animaciones 3D, retratos realistas y simulaciones físicas creadas desde cero, aunq">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Claude Opus 5.6 y Duet: el modelo que domina el código visual y el asistente proactivo que lo cambia todo">
+  <meta property="og:description" content="Anthropic ha lanzado Claude Opus 5.6 y Sonnet 5.6, dos modelos que mantienen los precios por token pero elevan el listón en visión espacial, generación de código visual y razonamiento agéntico. Opus 5.6 impresiona con animaciones 3D, retratos realistas y simulaciones físicas creadas desde cero, aunq">
+  <meta property="og:image" content="https://i.ytimg.com/vi/KIZbmH_1LY8/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-KIZbmH_1LY8-nBIWhEUmnzw.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude Opus 5.6 y Duet: el modelo que domina el código visual y el asistente proactivo que lo cambia todo">
+  <meta name="twitter:description" content="Anthropic ha lanzado Claude Opus 5.6 y Sonnet 5.6, dos modelos que mantienen los precios por token pero elevan el listón en visión espacial, generación de código visual y razonamiento agéntico. Opus 5.6 impresiona con animaciones 3D, retratos realistas y simulaciones físicas creadas desde cero, aunq">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/KIZbmH_1LY8/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-KIZbmH_1LY8-nBIWhEUmnzw.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Claude Opus 5.6 y Duet: el modelo que domina el código visual y el asistente proactivo que lo cambia todo</h1>
+        <div class="metadata">
+          <span>Por <strong>Paul J Lipsky</strong></span>
+          <time datetime='2026-12-22T17:11:57.031591-05:00'>2026-12-22</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/KIZbmH_1LY8" title="Claude Opus 5.6 y Duet: el modelo que domina el código visual y el asistente proactivo que lo cambia todo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=KIZbmH_1LY8" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Anthropic ha lanzado Claude Opus 5.6 y Sonnet 5.6, dos modelos que mantienen los precios por token pero elevan el listón en visión espacial, generación de código visual y razonamiento agéntico. Opus 5.6 impresiona con animaciones 3D, retratos realistas y simulaciones físicas creadas desde cero, aunque se muestra más lento en trabajo de conocimiento. Claude Duet, el asistente proactivo siempre activo, transforma la organización personal al conectar Notion, Slack y Gmail, automatizando tareas sin rutinas manuales. El veredicto: Opus 5.6 es una herramienta creativa excepcional; Duet, un salto cualitativo en productividad si se configura bien.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Paul J Lipsky</strong>: <a href="https://www.youtube.com/watch?v=KIZbmH_1LY8" target="_blank" rel="noopener">Claude Duet Finally Clicked When I Learned This</a> · <strong>Paul J Lipsky</strong>: <a href="https://www.youtube.com/watch?v=nBIWhEUmnzw" target="_blank" rel="noopener">Opus 5.6 Is Blowing My Mind (Tested)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Opus 5.6: un salto en inteligencia visual y código generativo</h3>
+<p>Anthropic ha actualizado su familia de modelos con Claude Opus 5.6 y Sonnet 5.6, manteniendo los precios por token de sus predecesores. Opus 5.6, el buque insignia, eleva las capacidades de visión espacial y razonamiento visual hasta un 91,4% en el benchmark de razonamiento visual, frente al 82,0% de Sonnet 5.6. En robótica alcanza el 82,2%, y en investigación científica agéntica y codificación agéntica registra un 79,3% y un 73,0%, respectivamente. Sonnet 5.6, por su parte, se posiciona como la opción económica: cuesta la mitad por token que Opus 5.6, obtiene un 74,9% en investigación científica agéntica y un 67,9% en codificación agéntica, y corrige un 34% más de errores de diseño que Sonnet 5.5. Además, Sonnet 5.6 es el modelo por defecto en el plan gratuito de claude.ai.</p>
+<p>Las pruebas prácticas confirman que Opus 5.6 no solo mejora en métricas, sino en creatividad y control. Al pedirle que resolviera un rompecabezas, lo completó en 16 minutos y 8 segundos, frente a los 24 minutos y 14 segundos de Opus 5.5. En tareas de generación de imágenes mediante código, un prompt como <em>&#x27;Create an image of a sad old man. Use code only, do not create a real image. Portrait.&#x27;</em> produjo un retrato escultórico de gran realismo y carga emotiva, mientras que Opus 5.5 generó una versión más caricaturesca y menos detallada. La capacidad de forzar al modelo a construir la imagen con código, en lugar de generarla directamente, otorga un control y un nivel de detalle superiores.</p>
+<p>La generación de animaciones 3D también da un salto cualitativo. Con instrucciones como <em>&#x27;Create a 3d animation video featuring a yellow bouncy ball that rolls off a table and then starts bouncing - out the door, down the stairs, into the street - it&#x27;s going on an adventure. 1:30 long&#x27;</em>, Opus 5.6 produjo un video de 90 segundos en 1080p, con música y efectos de sonido, y múltiples estilos de animación (3D, pincel y tinta, pop-up de papel, pixel art, anime pintado a mano) y física realista. La clave está en incluir narrativa y duración para obtener resultados coherentes. En simulaciones físicas, el modelo construyó desde cero su propio simulador de fluidos y renderizador de luz para un comercial de 23 segundos de sirope sobre panqueques, sin archivos externos. También generó videos en cámara lenta de un globo de agua explotando, leche salpicando, una cerilla encendiéndose y palomitas explotando, escribiendo las simulaciones y usando software 3D.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">De la tienda online al planificador de jardín: versatilidad creativa</h3>
+<p>Opus 5.6 demuestra una capacidad notable para construir sitios web completos y funcionales. Con el prompt <em>&#x27;Build a complete, working online store for Switchback Coffee Roasters. Fill in all the details, no placeholders. Wow me.&#x27;</em>, generó una tienda online con homepage, mapa de sabores, páginas de producto, guía de preparación, historia y flujo de suscripción, sin secciones vacías. La instrucción explícita de rellenar todos los detalles evita que el modelo deje placeholders. En el ámbito del diseño de apps, Sonnet 5.6 corrigió un 34% más de errores de diseño que Sonnet 5.5, lo que lo convierte en una opción eficiente para tareas cotidianas de alto volumen.</p>
+<p>Otra prueba interesante fue el planificador de jardín: Opus 5.6 mostró un enfoque más detallado y creativo que Opus 5.5, visualizando el crecimiento de plantas durante semanas. También destacó en la creación de un zoom continuo desde un bosque de secuoyas hasta los átomos en una aguja, con barra de escala, usando código para renderizar la escena. Sin embargo, el autor señala debilidades en trabajo de conocimiento: Opus 5.6 es más lento en ese ámbito y aún no está a la altura de las expectativas. En el benchmark de negocios, Gemini Hifi superó a Opus 5.6 (71,0% frente a 63,0%), lo que indica que, aunque Opus 5.6 es impresionante en tareas creativas y de código, no es el mejor en todas las áreas.</p>
+<p>Anthropic ha lanzado también Claude 3D Builds, un nuevo tipo de artefacto que permite a Claude crear y refinar modelos 3D a partir de instrucciones del usuario. Esta funcionalidad se suma a las capacidades de generación de código visual y animación, ampliando el conjunto de herramientas para creadores. Durante la temporada navideña, la compañía ofreció límites de uso aumentados hasta 2x en planes de pago elegibles del 21 de diciembre al 3 de enero, una promoción que muchos usuarios aprovecharon para probar estas nuevas capacidades.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Claude Duet: el asistente proactivo que trabaja en segundo plano</h3>
+<p>Claude Duet es la apuesta de Anthropic por un asistente de trabajo proactivo y siempre activo, potenciado por Opus 5.6. A diferencia de un chatbot tradicional, Duet opera en segundo plano incluso cuando el ordenador está apagado, revisando las herramientas conectadas para adelantarse a las necesidades del usuario. El creador Paul J Lipsky confiesa que inicialmente odiaba Duet cuando se lanzó, pero que tras las recientes actualizaciones y la integración con Opus 5.6, la experiencia cambió radicalmente al entender que funciona de manera proactiva en segundo plano. El sistema de memoria y conectores configurados previamente en Claude se sincronizan automáticamente al activar Duet.</p>
+<p>La interfaz de Duet se organiza en torno a la pestaña <em>&#x27;Everything&#x27;</em>, un hilo centralizado (mono-thread) donde se gestionan todas las interacciones y se ven los resúmenes y alertas proactivas del asistente. La jerarquía de organización es clave: canales como áreas de trabajo principales, tareas dentro de los canales y chats específicos vinculados a cada tarea. Para maximizar el contexto, es fundamental conectar todas las herramientas de trabajo diarias: Notion, Slack, Gmail, Calendario, Vimeo y otras. Cuantas más fuentes de información estén conectadas, más conexiones proactivas podrá realizar Duet.</p>
+<p>La automatización de tareas repetitivas es una de las grandes promesas de Duet. El creador demuestra cómo, al introducir solo el nombre de un sponsor, Duet puede buscar el anuncio en Vimeo, encontrar el hilo de correo en Gmail y redactar un borrador de respuesta adaptado al tono del usuario. También es capaz de revisar contratos de forma autónoma, recordar fechas límite de analíticas de YouTube y detectar remitentes de correo sospechosos sin requerir la programación de rutinas complejas. La clave está en dar instrucciones directas y concisas, dejando que el asistente haga el trabajo pesado.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Precios, planes y cómo empezar a usar Duet</h3>
+<p>Claude Duet está incluido actualmente en los planes Pro, Max, Ultra y Team de Claude, descontando de los límites de uso regular. Además, ciertas cuentas elegibles están recibiendo créditos semanales de $500 en Duet por tiempo limitado (hasta el 8 de enero). Para quienes deseen probar el asistente sin compromiso, esta promoción representa una oportunidad interesante. En cuanto a los modelos, Opus 5.6 mantiene el mismo precio que Opus 5.5 por token, y Sonnet 5.6 mantiene el precio de Sonnet 5.5, costando la mitad por token que Opus 5.6. Sonnet 5.6 es el modelo por defecto en el plan gratuito de claude.ai, lo que lo convierte en una puerta de entrada accesible a las nuevas capacidades.</p>
+<p>Para aprovechar al máximo Duet, se recomienda estructurar los proyectos con la jerarquía de canales, tareas y chats. Conectar herramientas como Notion, Slack, Gmail, Calendario y Vimeo es esencial para que el asistente tenga contexto suficiente. Una vez configurado, Duet puede encargarse de tareas como revisar contratos, recordar fechas límite o redactar borradores de correo, todo sin intervención manual. La experiencia mejora a medida que se le proporcionan más datos y se le dan instrucciones claras y concisas. El veredicto del creador es claro: Duet funciona mejor cuando se entiende que es un asistente proactivo que trabaja en segundo plano, no un simple chat al que hay que pedirle cosas constantemente.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Para forzar generación de imágenes por código: &#x27;Use code only, do not create a real image. Portrait.&#x27;</li>
+<li>Para animaciones 3D coherentes: incluir narrativa y duración en el prompt (ej. &#x27;1:30 long&#x27;).</li>
+<li>Para sitios web completos: pedir explícitamente &#x27;Fill in all the details, no placeholders. Wow me.&#x27;</li>
+<li>Duet: conectar Notion, Slack, Gmail, Calendario y Vimeo; organizar en canales &gt; tareas &gt; chats; dar instrucciones concisas.</li>
+<li>Precios: Opus 5.6 igual que Opus 5.5; Sonnet 5.6 cuesta la mitad por token que Opus 5.6 y es el modelo por defecto en plan gratuito.</li>
+<li>Promoción navideña: límites de uso hasta 2x en planes de pago elegibles (21 dic - 3 ene).</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Claude Opus 5.6</strong> — Modelo de IA de Anthropic para tareas complejas de codificación, visión espacial, generación de imágenes y videos mediante código, y simulaciones 3D.</li>
+<li><strong>Claude Sonnet 5.6</strong> — Modelo optimizado para tareas cotidianas de alto volumen, con mejor corrección de errores de diseño y menor costo por token.</li>
+<li><strong>Claude Duet</strong> — Asistente proactivo y siempre activo para gestión de tareas y flujos automatizados, incluido en planes Pro, Max, Ultra y Team.</li>
+<li><strong>Claude 3D Builds</strong> — Nuevo tipo de artefacto que permite crear y refinar modelos 3D a partir de instrucciones.</li>
+<li><a href="https://clickhubspot.com/ff42" target="_blank" rel="noopener"><strong>HubSpot Smart CRM</strong></a> — Herramienta complementaria de CRM mencionada para gestión de relaciones con clientes.</li>
+<li><strong>Notion</strong> — Base de datos y espacio de trabajo conectado para seguimiento de contenidos y proyectos.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-KIZbmH_1LY8-nBIWhEUmnzw.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
