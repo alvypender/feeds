@@ -15,9 +15,9 @@
   <media:thumbnail url="https://cabaret.com.co/wp-content/uploads/2026/12/CABARET_Bogota_navidad_estrellada_princ.webp"/>
   <webfeeds:featuredImage>https://cabaret.com.co/wp-content/uploads/2026/12/CABARET_Bogota_navidad_estrellada_princ.webp</webfeeds:featuredImage>
   <summary>× Noche Estrellada Sinópsis SIN INFORMACIÓN DEL EVENTO Disponibilidad del evento Comprar Boletas Navidad Estrellada NO DISPONIBLE ESTA SEMANA NO DISPONIBLE ESTA SEMANA NO DISPONIBLE ESTA SEMANA NO DISPONIBLE ESTA SEMANA NO DISPONIBLE ESTA SEMANA NO DISPONIBLE ESTA SEMANA NO DISPONIBLE ESTA SEMANA NO DISPONIBLE ESTA SEMANA Información espectáculo Sinópsis Comprar Boletas La entrada Navidad estrella</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://cabaret.com.co/wp-content/uploads/2026/12/CABARET_Bogota_navidad_estrellada_princ.webp#foto" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
+  <content type="html">&lt;p&gt;&lt;img src="https://cabaret.com.co/wp-content/uploads/2026/12/CABARET_Bogota_navidad_estrellada_princ.webp#foto" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
 		&lt;div data-elementor-type="wp-post" data-elementor-id="2513" class="elementor elementor-2513" data-elementor-post-type="post"&gt;
-				&lt;div class="elementor-element elementor-element-1fbd25f e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="1fbd25f" data-element_type="container" data-e-type="container" data-settings="{&amp;quot;background_background&amp;quot;:&amp;quot;classic&amp;quot;}"&gt;
+				&lt;div class="elementor-element elementor-element-1fbd25f e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="1fbd25f" data-element_type="container" data-e-type="container"&gt;
 				&lt;div class="elementor-element elementor-element-0816fac elementor-widget elementor-widget-html" data-id="0816fac" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div id="modal-boletas"&gt;
 
@@ -60,73 +60,10 @@
 
 &lt;/div&gt;
 
-    &lt;script&gt;
-document.addEventListener("DOMContentLoaded", function () {
-
-    const abrir = document.getElementById("abrir-boletas");
-    const modal = document.getElementById("modal-boletas");
-    const cerrar = document.getElementById("cerrar-boletas");
-
-    /* Comprobamos que existen */
-    if (!abrir || !modal) {
-        console.log("No se encontró el botón o el modal.");
-        return;
-    }
-
-    /* ABRIR */
-
-    abrir.addEventListener("click", function (e) {
-        e.preventDefault();
-        modal.classList.add("activo");
-        document.body.style.overflow = "hidden";
-
-    });
-
-
-    /* CERRAR */
-
-    if (cerrar) {
-
-        cerrar.addEventListener("click", function (e) {
-            e.preventDefault();
-            cerrarModal();
-
-        });
-
-    }
-
-    /* CERRAR AL PULSAR FUERA */
-
-    modal.addEventListener("click", function (e) {
-        if (e.target === modal) {
-            cerrarModal();
-        }
-    });
-
-    /* CERRAR CON ESC */
-    document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape") {
-            cerrarModal();
-        }
-    });
-
-
-    /* FUNCIÓN CERRAR */
-
-    function cerrarModal() {
-
-        modal.classList.remove("activo");
-
-        document.body.style.overflow = "";
-
-    }
-
-});
-
-&lt;/script&gt;				&lt;/div&gt;
+    				&lt;/div&gt;
 				&lt;div class="elementor-element elementor-element-ceae2c7 elementor-widget elementor-widget-heading" data-id="ceae2c7" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default"&gt;
 					&lt;h1 class="elementor-heading-title elementor-size-default"&gt;Navidad Estrellada&lt;/h1&gt;				&lt;/div&gt;
-				&lt;div class="elementor-element elementor-element-14de32a elementor-absolute elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-html" data-id="14de32a" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;_position&amp;quot;:&amp;quot;absolute&amp;quot;}" data-widget_type="html.default"&gt;
+				&lt;div class="elementor-element elementor-element-14de32a elementor-absolute elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-html" data-id="14de32a" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div class="texto-marquee"&gt;
     &lt;div class="marquee-contenido"&gt;
 
@@ -194,9 +131,9 @@ document.addEventListener("DOMContentLoaded", function () {
   <media:thumbnail url="https://cabaret.com.co/wp-content/uploads/2026/11/BRODWAY_A_PARIS_IMAGEN_PRINC.webp"/>
   <webfeeds:featuredImage>https://cabaret.com.co/wp-content/uploads/2026/11/BRODWAY_A_PARIS_IMAGEN_PRINC.webp</webfeeds:featuredImage>
   <summary>× 🎩✨ DE BROADWAY A PARÍS ✨🎩 Sinópsis 🌹 ¡La magia, la música, el glamour y la sensualidad se apoderan del escenario! Déjate seducir por un fascinante viaje entre los grandes musicales de Broadway y los legendarios cabarets parisinos. 💃🎶 Voces extraordinarias, deslumbrantes coreografías, vestuarios espectaculares, humor y sorprendentes actos de magia se fusionan en […] La entrada De Broadway a París</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://cabaret.com.co/wp-content/uploads/2026/11/BRODWAY_A_PARIS_IMAGEN_PRINC.webp#foto" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
+  <content type="html">&lt;p&gt;&lt;img src="https://cabaret.com.co/wp-content/uploads/2026/11/BRODWAY_A_PARIS_IMAGEN_PRINC.webp#foto" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
 		&lt;div data-elementor-type="wp-post" data-elementor-id="2498" class="elementor elementor-2498" data-elementor-post-type="post"&gt;
-				&lt;div class="elementor-element elementor-element-1fbd25f e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="1fbd25f" data-element_type="container" data-e-type="container" data-settings="{&amp;quot;background_background&amp;quot;:&amp;quot;classic&amp;quot;}"&gt;
+				&lt;div class="elementor-element elementor-element-1fbd25f e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="1fbd25f" data-element_type="container" data-e-type="container"&gt;
 				&lt;div class="elementor-element elementor-element-0816fac elementor-widget elementor-widget-html" data-id="0816fac" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div id="modal-boletas"&gt;
 
@@ -247,73 +184,10 @@ Déjate seducir por un fascinante viaje entre los grandes musicales de Broadway 
 
 &lt;/div&gt;
 
-    &lt;script&gt;
-document.addEventListener("DOMContentLoaded", function () {
-
-    const abrir = document.getElementById("abrir-boletas");
-    const modal = document.getElementById("modal-boletas");
-    const cerrar = document.getElementById("cerrar-boletas");
-
-    /* Comprobamos que existen */
-    if (!abrir || !modal) {
-        console.log("No se encontró el botón o el modal.");
-        return;
-    }
-
-    /* ABRIR */
-
-    abrir.addEventListener("click", function (e) {
-        e.preventDefault();
-        modal.classList.add("activo");
-        document.body.style.overflow = "hidden";
-
-    });
-
-
-    /* CERRAR */
-
-    if (cerrar) {
-
-        cerrar.addEventListener("click", function (e) {
-            e.preventDefault();
-            cerrarModal();
-
-        });
-
-    }
-
-    /* CERRAR AL PULSAR FUERA */
-
-    modal.addEventListener("click", function (e) {
-        if (e.target === modal) {
-            cerrarModal();
-        }
-    });
-
-    /* CERRAR CON ESC */
-    document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape") {
-            cerrarModal();
-        }
-    });
-
-
-    /* FUNCIÓN CERRAR */
-
-    function cerrarModal() {
-
-        modal.classList.remove("activo");
-
-        document.body.style.overflow = "";
-
-    }
-
-});
-
-&lt;/script&gt;				&lt;/div&gt;
+    				&lt;/div&gt;
 				&lt;div class="elementor-element elementor-element-ceae2c7 elementor-widget elementor-widget-heading" data-id="ceae2c7" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default"&gt;
 					&lt;h1 class="elementor-heading-title elementor-size-default"&gt;De Broadway a París&lt;/h1&gt;				&lt;/div&gt;
-				&lt;div class="elementor-element elementor-element-14de32a elementor-absolute elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-html" data-id="14de32a" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;_position&amp;quot;:&amp;quot;absolute&amp;quot;}" data-widget_type="html.default"&gt;
+				&lt;div class="elementor-element elementor-element-14de32a elementor-absolute elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-html" data-id="14de32a" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div class="texto-marquee"&gt;
     &lt;div class="marquee-contenido"&gt;
 
@@ -381,9 +255,9 @@ document.addEventListener("DOMContentLoaded", function () {
   <media:thumbnail url="https://cabaret.com.co/wp-content/uploads/2026/10/Imagen_principal_slug_tributo_luismiguel.png"/>
   <webfeeds:featuredImage>https://cabaret.com.co/wp-content/uploads/2026/10/Imagen_principal_slug_tributo_luismiguel.png</webfeeds:featuredImage>
   <summary>× Tributo a Luis Miguel Sinópsis Una noche para volver a enamorarse ✨ Los artistas Cabaret llegan con un espectacular tributo a Luis Miguel, recorriendo sus grandes éxitos, sus boleros inolvidables y toda la energía del Sol de México. 🌙🎶 Una experiencia llena de música, elegancia y nostalgia que no te puedes perder. ❤️ ¡Vive […] La entrada Tributo a Luis Miguel se publicó primero en Cabaret.com.co</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://cabaret.com.co/wp-content/uploads/2026/10/Imagen_principal_slug_tributo_luismiguel.png#foto" class="webfeedsFeaturedVisual" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
+  <content type="html">&lt;p&gt;&lt;img src="https://cabaret.com.co/wp-content/uploads/2026/10/Imagen_principal_slug_tributo_luismiguel.png#foto" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
 		&lt;div data-elementor-type="wp-post" data-elementor-id="2390" class="elementor elementor-2390" data-elementor-post-type="post"&gt;
-				&lt;div class="elementor-element elementor-element-1fbd25f e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="1fbd25f" data-element_type="container" data-e-type="container" data-settings="{&amp;quot;background_background&amp;quot;:&amp;quot;classic&amp;quot;}"&gt;
+				&lt;div class="elementor-element elementor-element-1fbd25f e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="1fbd25f" data-element_type="container" data-e-type="container"&gt;
 				&lt;div class="elementor-element elementor-element-0816fac elementor-widget elementor-widget-html" data-id="0816fac" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div id="modal-boletas"&gt;
 
@@ -429,73 +303,10 @@ Una experiencia llena de música, elegancia y nostalgia que no te puedes perder.
 
 &lt;/div&gt;
 
-    &lt;script&gt;
-document.addEventListener("DOMContentLoaded", function () {
-
-    const abrir = document.getElementById("abrir-boletas");
-    const modal = document.getElementById("modal-boletas");
-    const cerrar = document.getElementById("cerrar-boletas");
-
-    /* Comprobamos que existen */
-    if (!abrir || !modal) {
-        console.log("No se encontró el botón o el modal.");
-        return;
-    }
-
-    /* ABRIR */
-
-    abrir.addEventListener("click", function (e) {
-        e.preventDefault();
-        modal.classList.add("activo");
-        document.body.style.overflow = "hidden";
-
-    });
-
-
-    /* CERRAR */
-
-    if (cerrar) {
-
-        cerrar.addEventListener("click", function (e) {
-            e.preventDefault();
-            cerrarModal();
-
-        });
-
-    }
-
-    /* CERRAR AL PULSAR FUERA */
-
-    modal.addEventListener("click", function (e) {
-        if (e.target === modal) {
-            cerrarModal();
-        }
-    });
-
-    /* CERRAR CON ESC */
-    document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape") {
-            cerrarModal();
-        }
-    });
-
-
-    /* FUNCIÓN CERRAR */
-
-    function cerrarModal() {
-
-        modal.classList.remove("activo");
-
-        document.body.style.overflow = "";
-
-    }
-
-});
-
-&lt;/script&gt;				&lt;/div&gt;
+    				&lt;/div&gt;
 				&lt;div class="elementor-element elementor-element-ceae2c7 elementor-widget elementor-widget-heading" data-id="ceae2c7" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default"&gt;
 					&lt;h1 class="elementor-heading-title elementor-size-default"&gt;Tributo a Luis Miguel&lt;/h1&gt;				&lt;/div&gt;
-				&lt;div class="elementor-element elementor-element-14de32a elementor-absolute elementor-widget elementor-widget-html" data-id="14de32a" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;_position&amp;quot;:&amp;quot;absolute&amp;quot;}" data-widget_type="html.default"&gt;
+				&lt;div class="elementor-element elementor-element-14de32a elementor-absolute elementor-widget elementor-widget-html" data-id="14de32a" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div class="texto-marquee"&gt;
     &lt;div class="marquee-contenido"&gt;
 
@@ -564,7 +375,7 @@ document.addEventListener("DOMContentLoaded", function () {
   <webfeeds:featuredImage>https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_divorciadas_pickSlide_2.webp</webfeeds:featuredImage>
   <summary>× El Show de las Divorciadas Sinópsis Actrices: Sandra Guzmán, Yolanda Rayo, Marcela Rojas, Ana Jaraba y María Irene Toro Cinco mujeres se reúnen para ensayar un número musical mientras comparten sus historias de amor, rupturas y soledades. Entre el humor, los conflictos y las confesiones, salen a la luz las diferentes razones que llevaron […] La entrada El Show de las Divorciadas se publicó prime</summary>
   <content type="html">		&lt;div data-elementor-type="wp-post" data-elementor-id="1461" class="elementor elementor-1461" data-elementor-post-type="post"&gt;
-				&lt;div class="elementor-element elementor-element-1fbd25f e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="1fbd25f" data-element_type="container" data-e-type="container" data-settings="{&amp;quot;background_background&amp;quot;:&amp;quot;classic&amp;quot;}"&gt;
+				&lt;div class="elementor-element elementor-element-1fbd25f e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="1fbd25f" data-element_type="container" data-e-type="container"&gt;
 				&lt;div class="elementor-element elementor-element-0816fac elementor-widget elementor-widget-html" data-id="0816fac" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div id="modal-boletas"&gt;
 
@@ -611,73 +422,10 @@ Una historia de mujeres que, después del dolor, aprenden nuevamente a vivir, a 
 
 &lt;/div&gt;
 
-    &lt;script&gt;
-document.addEventListener("DOMContentLoaded", function () {
-
-    const abrir = document.getElementById("abrir-boletas");
-    const modal = document.getElementById("modal-boletas");
-    const cerrar = document.getElementById("cerrar-boletas");
-
-    /* Comprobamos que existen */
-    if (!abrir || !modal) {
-        console.log("No se encontró el botón o el modal.");
-        return;
-    }
-
-    /* ABRIR */
-
-    abrir.addEventListener("click", function (e) {
-        e.preventDefault();
-        modal.classList.add("activo");
-        document.body.style.overflow = "hidden";
-
-    });
-
-
-    /* CERRAR */
-
-    if (cerrar) {
-
-        cerrar.addEventListener("click", function (e) {
-            e.preventDefault();
-            cerrarModal();
-
-        });
-
-    }
-
-    /* CERRAR AL PULSAR FUERA */
-
-    modal.addEventListener("click", function (e) {
-        if (e.target === modal) {
-            cerrarModal();
-        }
-    });
-
-    /* CERRAR CON ESC */
-    document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape") {
-            cerrarModal();
-        }
-    });
-
-
-    /* FUNCIÓN CERRAR */
-
-    function cerrarModal() {
-
-        modal.classList.remove("activo");
-
-        document.body.style.overflow = "";
-
-    }
-
-});
-
-&lt;/script&gt;				&lt;/div&gt;
+    				&lt;/div&gt;
 				&lt;div class="elementor-element elementor-element-ceae2c7 elementor-widget elementor-widget-heading" data-id="ceae2c7" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default"&gt;
 					&lt;h1 class="elementor-heading-title elementor-size-default"&gt;El Show de las Divorciadas&lt;/h1&gt;				&lt;/div&gt;
-				&lt;div class="elementor-element elementor-element-14de32a elementor-absolute elementor-widget elementor-widget-html" data-id="14de32a" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;_position&amp;quot;:&amp;quot;absolute&amp;quot;}" data-widget_type="html.default"&gt;
+				&lt;div class="elementor-element elementor-element-14de32a elementor-absolute elementor-widget elementor-widget-html" data-id="14de32a" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div class="texto-marquee"&gt;
     &lt;div class="marquee-contenido"&gt;
 
@@ -763,10 +511,10 @@ document.addEventListener("DOMContentLoaded", function () {
 		&lt;div class="elementor-element elementor-element-2dba7ec e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="2dba7ec" data-element_type="container" data-e-type="container"&gt;
 					&lt;div class="e-con-inner"&gt;
 		&lt;div class="elementor-element elementor-element-9d2ba41 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="9d2ba41" data-element_type="container" data-e-type="container"&gt;
-				&lt;div class="elementor-element elementor-element-3169495 elementor-arrows-position-inside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel" data-id="3169495" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;slides_to_show&amp;quot;:&amp;quot;1&amp;quot;,&amp;quot;navigation&amp;quot;:&amp;quot;both&amp;quot;,&amp;quot;autoplay&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;pause_on_hover&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;pause_on_interaction&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;autoplay_speed&amp;quot;:5000,&amp;quot;infinite&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;effect&amp;quot;:&amp;quot;slide&amp;quot;,&amp;quot;speed&amp;quot;:500}" data-widget_type="image-carousel.default"&gt;
+				&lt;div class="elementor-element elementor-element-3169495 elementor-arrows-position-inside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel" data-id="3169495" data-element_type="widget" data-e-type="widget" data-widget_type="image-carousel.default"&gt;
 							&lt;div class="elementor-image-carousel-wrapper swiper" role="region" aria-roledescription="carousel" aria-label="Carrusel de imágenes" dir="ltr"&gt;
 			&lt;div class="elementor-image-carousel swiper-wrapper" aria-live="off"&gt;
-								&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 de 5"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_divorciadas_pickSlide_2.webp#foto" alt="Cabaret_Espectaculos_divorciadas_pickSlide_2" / class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 de 5"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_divorciadas_pickSlide_4.webp" alt="Cabaret_Espectaculos_divorciadas_pickSlide_4" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 de 5"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_divorciadas_pickSlide_6.webp" alt="Cabaret_Espectaculos_divorciadas_pickSlide_6" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 de 5"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_divorciadas_pickSlide_3.webp" alt="Cabaret_Espectaculos_divorciadas_pickSlide_3" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 de 5"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_divorciadas_pickSlide_1.webp" alt="Cabaret_Espectaculos_divorciadas_pickSlide_1" /&gt;&lt;/figure&gt;&lt;/div&gt;			&lt;/div&gt;
+								&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 de 5"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_divorciadas_pickSlide_2.webp#foto" alt="Cabaret_Espectaculos_divorciadas_pickSlide_2" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 de 5"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_divorciadas_pickSlide_4.webp" alt="Cabaret_Espectaculos_divorciadas_pickSlide_4" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 de 5"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_divorciadas_pickSlide_6.webp" alt="Cabaret_Espectaculos_divorciadas_pickSlide_6" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 de 5"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_divorciadas_pickSlide_3.webp" alt="Cabaret_Espectaculos_divorciadas_pickSlide_3" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 de 5"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_divorciadas_pickSlide_1.webp" alt="Cabaret_Espectaculos_divorciadas_pickSlide_1" /&gt;&lt;/figure&gt;&lt;/div&gt;			&lt;/div&gt;
 												&lt;div class="elementor-swiper-button elementor-swiper-button-prev" role="button" tabindex="0"&gt;
 						&lt;svg aria-hidden="true" class="e-font-icon-svg e-eicon-chevron-left" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M646 125C629 125 613 133 604 142L308 442C296 454 292 471 292 487 292 504 296 521 308 533L604 854C617 867 629 875 646 875 663 875 679 871 692 858 704 846 713 829 713 812 713 796 708 779 692 767L438 487 692 225C700 217 708 204 708 187 708 171 704 154 692 142 675 129 663 125 646 125Z"&gt;&lt;/path&gt;&lt;/svg&gt;					&lt;/div&gt;
 					&lt;div class="elementor-swiper-button elementor-swiper-button-next" role="button" tabindex="0"&gt;
@@ -777,7 +525,7 @@ document.addEventListener("DOMContentLoaded", function () {
 						&lt;/div&gt;
 				&lt;/div&gt;
 		&lt;div class="elementor-element elementor-element-fedfc17 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="fedfc17" data-element_type="container" data-e-type="container"&gt;
-				&lt;div class="elementor-element elementor-element-2bddf18 elementor-widget elementor-widget-video" data-id="2bddf18" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;video_type&amp;quot;:&amp;quot;hosted&amp;quot;,&amp;quot;loop&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;controls&amp;quot;:&amp;quot;yes&amp;quot;}" data-widget_type="video.default"&gt;
+				&lt;div class="elementor-element elementor-element-2bddf18 elementor-widget elementor-widget-video" data-id="2bddf18" data-element_type="widget" data-e-type="widget" data-widget_type="video.default"&gt;
 							&lt;div class="e-hosted-video elementor-wrapper elementor-open-inline"&gt;
 					&lt;video class="elementor-video" src="https://res.cloudinary.com/na1y0q84/video/upload/v1791838285/ShowDivorciadas_1.mov" loop="" controls="" preload="metadata" controlsList="nodownload"&gt;&lt;/video&gt;
 				&lt;/div&gt;
@@ -801,7 +549,7 @@ document.addEventListener("DOMContentLoaded", function () {
   <webfeeds:featuredImage>https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_13.webp</webfeeds:featuredImage>
   <summary>× Aguanilé Escrita y dirigida: Juan Carlos Mazo Reparto: Karoll Marquez, Andrea Guzmán, Sandra Guzmán y Felipe Guzmán Producción ejecutiva: Sandra Guzmán Director musical: Felipe Guzmán Dirección de arte: Odina Volpotti Libreto: Lina Montoya y Héctor Ibarguen Sinópsis ”Aguanilé” el musical está ambientado en la Cali de los años 70, en los años de la […] La entrada Aguanilé se publicó primero en Ca</summary>
   <content type="html">		&lt;div data-elementor-type="wp-post" data-elementor-id="295" class="elementor elementor-295" data-elementor-post-type="post"&gt;
-				&lt;div class="elementor-element elementor-element-a0c50ed e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="a0c50ed" data-element_type="container" data-e-type="container" data-settings="{&amp;quot;background_background&amp;quot;:&amp;quot;classic&amp;quot;}"&gt;
+				&lt;div class="elementor-element elementor-element-a0c50ed e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="a0c50ed" data-element_type="container" data-e-type="container"&gt;
 				&lt;div class="elementor-element elementor-element-361eee9 elementor-widget elementor-widget-html" data-id="361eee9" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div id="modal-boletas"&gt;
 
@@ -847,73 +595,10 @@ Libreto: Lina Montoya y Héctor Ibarguen&lt;br&gt;
 
 &lt;/div&gt;
 
-    &lt;script&gt;
-document.addEventListener("DOMContentLoaded", function () {
-
-    const abrir = document.getElementById("abrir-boletas");
-    const modal = document.getElementById("modal-boletas");
-    const cerrar = document.getElementById("cerrar-boletas");
-
-    /* Comprobamos que existen */
-    if (!abrir || !modal) {
-        console.log("No se encontró el botón o el modal.");
-        return;
-    }
-
-    /* ABRIR */
-
-    abrir.addEventListener("click", function (e) {
-        e.preventDefault();
-        modal.classList.add("activo");
-        document.body.style.overflow = "hidden";
-
-    });
-
-
-    /* CERRAR */
-
-    if (cerrar) {
-
-        cerrar.addEventListener("click", function (e) {
-            e.preventDefault();
-            cerrarModal();
-
-        });
-
-    }
-
-    /* CERRAR AL PULSAR FUERA */
-
-    modal.addEventListener("click", function (e) {
-        if (e.target === modal) {
-            cerrarModal();
-        }
-    });
-
-    /* CERRAR CON ESC */
-    document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape") {
-            cerrarModal();
-        }
-    });
-
-
-    /* FUNCIÓN CERRAR */
-
-    function cerrarModal() {
-
-        modal.classList.remove("activo");
-
-        document.body.style.overflow = "";
-
-    }
-
-});
-
-&lt;/script&gt;				&lt;/div&gt;
+    				&lt;/div&gt;
 				&lt;div class="elementor-element elementor-element-28569c3 elementor-widget elementor-widget-heading" data-id="28569c3" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default"&gt;
 					&lt;h1 class="elementor-heading-title elementor-size-default"&gt;Aguanilé&lt;/h1&gt;				&lt;/div&gt;
-				&lt;div class="elementor-element elementor-element-43e7d19 elementor-absolute elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-html" data-id="43e7d19" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;_position&amp;quot;:&amp;quot;absolute&amp;quot;}" data-widget_type="html.default"&gt;
+				&lt;div class="elementor-element elementor-element-43e7d19 elementor-absolute elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-html" data-id="43e7d19" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div class="texto-marquee"&gt;
     &lt;div class="marquee-contenido"&gt;
 
@@ -999,10 +684,10 @@ document.addEventListener("DOMContentLoaded", function () {
 		&lt;div class="elementor-element elementor-element-2651df3 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="2651df3" data-element_type="container" data-e-type="container"&gt;
 					&lt;div class="e-con-inner"&gt;
 		&lt;div class="elementor-element elementor-element-a3ec440 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="a3ec440" data-element_type="container" data-e-type="container"&gt;
-				&lt;div class="elementor-element elementor-element-5d9014b elementor-arrows-position-inside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel" data-id="5d9014b" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;slides_to_show&amp;quot;:&amp;quot;1&amp;quot;,&amp;quot;navigation&amp;quot;:&amp;quot;both&amp;quot;,&amp;quot;autoplay&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;pause_on_hover&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;pause_on_interaction&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;autoplay_speed&amp;quot;:5000,&amp;quot;infinite&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;effect&amp;quot;:&amp;quot;slide&amp;quot;,&amp;quot;speed&amp;quot;:500}" data-widget_type="image-carousel.default"&gt;
+				&lt;div class="elementor-element elementor-element-5d9014b elementor-arrows-position-inside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel" data-id="5d9014b" data-element_type="widget" data-e-type="widget" data-widget_type="image-carousel.default"&gt;
 							&lt;div class="elementor-image-carousel-wrapper swiper" role="region" aria-roledescription="carousel" aria-label="Carrusel de imágenes" dir="ltr"&gt;
 			&lt;div class="elementor-image-carousel swiper-wrapper" aria-live="off"&gt;
-								&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_13.webp#foto" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_13" / class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_12.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_12" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_11.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_11" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_10.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_10" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_9.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_9" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_8.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_8" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="7 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_7.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_7" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="8 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_6.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_6" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="9 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_5.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_5" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="10 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_4.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_4" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="11 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_3.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_3" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="12 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_2.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_2" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="13 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_1.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_1" /&gt;&lt;/figure&gt;&lt;/div&gt;			&lt;/div&gt;
+								&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_13.webp#foto" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_13" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_12.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_12" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_11.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_11" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_10.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_10" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_9.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_9" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_8.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_8" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="7 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_7.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_7" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="8 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_6.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_6" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="9 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_5.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_5" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="10 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_4.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_4" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="11 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_3.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_3" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="12 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_2.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_2" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="13 de 13"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_AGUANILE_pickSlide_1.webp" alt="Cabaret_Espectaculos_AGUANILE_pickSlide_1" /&gt;&lt;/figure&gt;&lt;/div&gt;			&lt;/div&gt;
 												&lt;div class="elementor-swiper-button elementor-swiper-button-prev" role="button" tabindex="0"&gt;
 						&lt;svg aria-hidden="true" class="e-font-icon-svg e-eicon-chevron-left" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M646 125C629 125 613 133 604 142L308 442C296 454 292 471 292 487 292 504 296 521 308 533L604 854C617 867 629 875 646 875 663 875 679 871 692 858 704 846 713 829 713 812 713 796 708 779 692 767L438 487 692 225C700 217 708 204 708 187 708 171 704 154 692 142 675 129 663 125 646 125Z"&gt;&lt;/path&gt;&lt;/svg&gt;					&lt;/div&gt;
 					&lt;div class="elementor-swiper-button elementor-swiper-button-next" role="button" tabindex="0"&gt;
@@ -1013,7 +698,7 @@ document.addEventListener("DOMContentLoaded", function () {
 						&lt;/div&gt;
 				&lt;/div&gt;
 		&lt;div class="elementor-element elementor-element-adb6451 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="adb6451" data-element_type="container" data-e-type="container"&gt;
-				&lt;div class="elementor-element elementor-element-2d976d0 elementor-widget elementor-widget-video" data-id="2d976d0" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;video_type&amp;quot;:&amp;quot;hosted&amp;quot;,&amp;quot;loop&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;controls&amp;quot;:&amp;quot;yes&amp;quot;}" data-widget_type="video.default"&gt;
+				&lt;div class="elementor-element elementor-element-2d976d0 elementor-widget elementor-widget-video" data-id="2d976d0" data-element_type="widget" data-e-type="widget" data-widget_type="video.default"&gt;
 							&lt;div class="e-hosted-video elementor-wrapper elementor-open-inline"&gt;
 					&lt;video class="elementor-video" src="https://res.cloudinary.com/na1y0q84/video/upload/v1792906063/IMG_2793.mov" loop="" controls="" preload="metadata" controlsList="nodownload"&gt;&lt;/video&gt;
 				&lt;/div&gt;
@@ -1037,7 +722,7 @@ document.addEventListener("DOMContentLoaded", function () {
   <webfeeds:featuredImage>https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_6.webp</webfeeds:featuredImage>
   <summary>× Título: Amores de Cabaret 💔 Sinópsis Reparto: Sandra Guzmán y Camilo Cifuentes. Sandra Guzmán y Camilo Cifuentes llegan con un show cómico-musical lleno de música, humor y cabaret. Camilo nos hará reír interpretando esos amores fallidos que toda mujer se cruza en el camino, mientras Sandra nos llevará por un recorrido a través de […] La entrada Amores de Cabaret se publicó primero en Cabaret.com</summary>
   <content type="html">		&lt;div data-elementor-type="wp-post" data-elementor-id="297" class="elementor elementor-297" data-elementor-post-type="post"&gt;
-				&lt;div class="elementor-element elementor-element-ecdf8ae e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="ecdf8ae" data-element_type="container" data-e-type="container" data-settings="{&amp;quot;background_background&amp;quot;:&amp;quot;classic&amp;quot;}"&gt;
+				&lt;div class="elementor-element elementor-element-ecdf8ae e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="ecdf8ae" data-element_type="container" data-e-type="container"&gt;
 				&lt;div class="elementor-element elementor-element-578e720 elementor-widget elementor-widget-html" data-id="578e720" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div id="modal-boletas"&gt;
 
@@ -1083,73 +768,10 @@ Un viaje lleno de amores absurdos, pasiones inesperadas y situaciones divertidas
 
 &lt;/div&gt;
 
-    &lt;script&gt;
-document.addEventListener("DOMContentLoaded", function () {
-
-    const abrir = document.getElementById("abrir-boletas");
-    const modal = document.getElementById("modal-boletas");
-    const cerrar = document.getElementById("cerrar-boletas");
-
-    /* Comprobamos que existen */
-    if (!abrir || !modal) {
-        console.log("No se encontró el botón o el modal.");
-        return;
-    }
-
-    /* ABRIR */
-
-    abrir.addEventListener("click", function (e) {
-        e.preventDefault();
-        modal.classList.add("activo");
-        document.body.style.overflow = "hidden";
-
-    });
-
-
-    /* CERRAR */
-
-    if (cerrar) {
-
-        cerrar.addEventListener("click", function (e) {
-            e.preventDefault();
-            cerrarModal();
-
-        });
-
-    }
-
-    /* CERRAR AL PULSAR FUERA */
-
-    modal.addEventListener("click", function (e) {
-        if (e.target === modal) {
-            cerrarModal();
-        }
-    });
-
-    /* CERRAR CON ESC */
-    document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape") {
-            cerrarModal();
-        }
-    });
-
-
-    /* FUNCIÓN CERRAR */
-
-    function cerrarModal() {
-
-        modal.classList.remove("activo");
-
-        document.body.style.overflow = "";
-
-    }
-
-});
-
-&lt;/script&gt;				&lt;/div&gt;
+    				&lt;/div&gt;
 				&lt;div class="elementor-element elementor-element-f903bee elementor-widget elementor-widget-heading" data-id="f903bee" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default"&gt;
 					&lt;h1 class="elementor-heading-title elementor-size-default"&gt;Amores de Cabaret&lt;/h1&gt;				&lt;/div&gt;
-				&lt;div class="elementor-element elementor-element-0747e58 elementor-absolute elementor-widget elementor-widget-html" data-id="0747e58" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;_position&amp;quot;:&amp;quot;absolute&amp;quot;}" data-widget_type="html.default"&gt;
+				&lt;div class="elementor-element elementor-element-0747e58 elementor-absolute elementor-widget elementor-widget-html" data-id="0747e58" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div class="texto-marquee"&gt;
     &lt;div class="marquee-contenido"&gt;
 
@@ -1235,10 +857,10 @@ document.addEventListener("DOMContentLoaded", function () {
 		&lt;div class="elementor-element elementor-element-a07a476 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="a07a476" data-element_type="container" data-e-type="container"&gt;
 					&lt;div class="e-con-inner"&gt;
 		&lt;div class="elementor-element elementor-element-25390e1 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="25390e1" data-element_type="container" data-e-type="container"&gt;
-				&lt;div class="elementor-element elementor-element-5348ef5 elementor-arrows-position-inside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel" data-id="5348ef5" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;slides_to_show&amp;quot;:&amp;quot;1&amp;quot;,&amp;quot;navigation&amp;quot;:&amp;quot;both&amp;quot;,&amp;quot;autoplay&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;pause_on_hover&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;pause_on_interaction&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;autoplay_speed&amp;quot;:5000,&amp;quot;infinite&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;effect&amp;quot;:&amp;quot;slide&amp;quot;,&amp;quot;speed&amp;quot;:500}" data-widget_type="image-carousel.default"&gt;
+				&lt;div class="elementor-element elementor-element-5348ef5 elementor-arrows-position-inside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel" data-id="5348ef5" data-element_type="widget" data-e-type="widget" data-widget_type="image-carousel.default"&gt;
 							&lt;div class="elementor-image-carousel-wrapper swiper" role="region" aria-roledescription="carousel" aria-label="Carrusel de imágenes" dir="ltr"&gt;
 			&lt;div class="elementor-image-carousel swiper-wrapper" aria-live="off"&gt;
-								&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_6.webp#foto" alt="Cabaret_Espectaculos_amorescabaret_pickSlide_6" / class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_8.webp" alt="Cabaret_Espectaculos_amorescabaret_pickSlide_8" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_9.webp" alt="Cabaret_Espectaculos_amorescabaret_pickSlide_9" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_2.webp" alt="Cabaret_Espectaculos_amorescabaret_pickSlide_2" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_1.webp" alt="Cabaret_Espectaculos_amorescabaret_pickSlide_1" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_7.webp" alt="Cabaret_Espectaculos_amorescabaret_pickSlide_7" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="7 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_5.webp" alt="Cabaret_Espectaculos_amorescabaret_pickSlide_5" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="8 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_4.webp" alt="Cabaret_Espectaculos_amorescabaret_pickSlide_4" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="9 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_3.webp" alt="Cabaret_Espectaculos_amorescabaret_pickSlide_3" /&gt;&lt;/figure&gt;&lt;/div&gt;			&lt;/div&gt;
+								&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_6.webp#foto" alt="Cabaret_Espectaculos_amorescabaret_pickSlide_6" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_8.webp" alt="Cabaret_Espectaculos_amorescabaret_pickSlide_8" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_9.webp" alt="Cabaret_Espectaculos_amorescabaret_pickSlide_9" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_2.webp" alt="Cabaret_Espectaculos_amorescabaret_pickSlide_2" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_1.webp" alt="Cabaret_Espectaculos_amorescabaret_pickSlide_1" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_7.webp" alt="Cabaret_Espectaculos_amorescabaret_pickSlide_7" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="7 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_5.webp" alt="Cabaret_Espectaculos_amorescabaret_pickSlide_5" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="8 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_4.webp" alt="Cabaret_Espectaculos_amorescabaret_pickSlide_4" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="9 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_amorescabaret_pickSlide_3.webp" alt="Cabaret_Espectaculos_amorescabaret_pickSlide_3" /&gt;&lt;/figure&gt;&lt;/div&gt;			&lt;/div&gt;
 												&lt;div class="elementor-swiper-button elementor-swiper-button-prev" role="button" tabindex="0"&gt;
 						&lt;svg aria-hidden="true" class="e-font-icon-svg e-eicon-chevron-left" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M646 125C629 125 613 133 604 142L308 442C296 454 292 471 292 487 292 504 296 521 308 533L604 854C617 867 629 875 646 875 663 875 679 871 692 858 704 846 713 829 713 812 713 796 708 779 692 767L438 487 692 225C700 217 708 204 708 187 708 171 704 154 692 142 675 129 663 125 646 125Z"&gt;&lt;/path&gt;&lt;/svg&gt;					&lt;/div&gt;
 					&lt;div class="elementor-swiper-button elementor-swiper-button-next" role="button" tabindex="0"&gt;
@@ -1249,7 +871,7 @@ document.addEventListener("DOMContentLoaded", function () {
 						&lt;/div&gt;
 				&lt;/div&gt;
 		&lt;div class="elementor-element elementor-element-fb89794 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="fb89794" data-element_type="container" data-e-type="container"&gt;
-				&lt;div class="elementor-element elementor-element-f69e5dc elementor-widget elementor-widget-video" data-id="f69e5dc" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;video_type&amp;quot;:&amp;quot;hosted&amp;quot;,&amp;quot;loop&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;controls&amp;quot;:&amp;quot;yes&amp;quot;}" data-widget_type="video.default"&gt;
+				&lt;div class="elementor-element elementor-element-f69e5dc elementor-widget elementor-widget-video" data-id="f69e5dc" data-element_type="widget" data-e-type="widget" data-widget_type="video.default"&gt;
 							&lt;div class="e-hosted-video elementor-wrapper elementor-open-inline"&gt;
 					&lt;video class="elementor-video" src="https://res.cloudinary.com/na1y0q84/video/upload/v1791536111/IMG_0576.mov" loop="" controls="" preload="metadata" controlsList="nodownload"&gt;&lt;/video&gt;
 				&lt;/div&gt;
@@ -1273,7 +895,7 @@ document.addEventListener("DOMContentLoaded", function () {
   <webfeeds:featuredImage>https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_tributo_pickSlide_4.webp</webfeeds:featuredImage>
   <summary>× Tributo Willie Colón Sinópsis La función tributo a Willie Colón en Cabaret Bogotá es un espectáculo en vivo de música, teatro y baile que homenajea al legendario salsero. Ofrece una experiencia íntima de bar-restaurante donde se reviven los grandes éxitos del artista con alta energía y puesta en escena. Disfruta una noche llena de […] La entrada Tributo a Willie Colón se publicó primero en Cabar</summary>
   <content type="html">		&lt;div data-elementor-type="wp-post" data-elementor-id="309" class="elementor elementor-309" data-elementor-post-type="post"&gt;
-				&lt;div class="elementor-element elementor-element-1fbd25f e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="1fbd25f" data-element_type="container" data-e-type="container" data-settings="{&amp;quot;background_background&amp;quot;:&amp;quot;classic&amp;quot;}"&gt;
+				&lt;div class="elementor-element elementor-element-1fbd25f e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="1fbd25f" data-element_type="container" data-e-type="container"&gt;
 				&lt;div class="elementor-element elementor-element-0816fac elementor-widget elementor-widget-html" data-id="0816fac" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div id="modal-boletas"&gt;
 
@@ -1327,73 +949,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
 &lt;/div&gt;
 
-    &lt;script&gt;
-document.addEventListener("DOMContentLoaded", function () {
-
-    const abrir = document.getElementById("abrir-boletas");
-    const modal = document.getElementById("modal-boletas");
-    const cerrar = document.getElementById("cerrar-boletas");
-
-    /* Comprobamos que existen */
-    if (!abrir || !modal) {
-        console.log("No se encontró el botón o el modal.");
-        return;
-    }
-
-    /* ABRIR */
-
-    abrir.addEventListener("click", function (e) {
-        e.preventDefault();
-        modal.classList.add("activo");
-        document.body.style.overflow = "hidden";
-
-    });
-
-
-    /* CERRAR */
-
-    if (cerrar) {
-
-        cerrar.addEventListener("click", function (e) {
-            e.preventDefault();
-            cerrarModal();
-
-        });
-
-    }
-
-    /* CERRAR AL PULSAR FUERA */
-
-    modal.addEventListener("click", function (e) {
-        if (e.target === modal) {
-            cerrarModal();
-        }
-    });
-
-    /* CERRAR CON ESC */
-    document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape") {
-            cerrarModal();
-        }
-    });
-
-
-    /* FUNCIÓN CERRAR */
-
-    function cerrarModal() {
-
-        modal.classList.remove("activo");
-
-        document.body.style.overflow = "";
-
-    }
-
-});
-
-&lt;/script&gt;				&lt;/div&gt;
+    				&lt;/div&gt;
 				&lt;div class="elementor-element elementor-element-ceae2c7 elementor-widget elementor-widget-heading" data-id="ceae2c7" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default"&gt;
 					&lt;h1 class="elementor-heading-title elementor-size-default"&gt;Tributo a Willie Colón&lt;/h1&gt;				&lt;/div&gt;
-				&lt;div class="elementor-element elementor-element-481561b elementor-absolute elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-html" data-id="481561b" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;_position&amp;quot;:&amp;quot;absolute&amp;quot;}" data-widget_type="html.default"&gt;
+				&lt;div class="elementor-element elementor-element-481561b elementor-absolute elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-html" data-id="481561b" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div class="texto-marquee"&gt;
     &lt;div class="marquee-contenido"&gt;
 
@@ -1478,10 +1037,10 @@ document.addEventListener("DOMContentLoaded", function () {
 		&lt;div class="elementor-element elementor-element-c2cec2d e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="c2cec2d" data-element_type="container" data-e-type="container"&gt;
 					&lt;div class="e-con-inner"&gt;
 		&lt;div class="elementor-element elementor-element-6ce05e7 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="6ce05e7" data-element_type="container" data-e-type="container"&gt;
-				&lt;div class="elementor-element elementor-element-7285ced elementor-arrows-position-inside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel" data-id="7285ced" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;slides_to_show&amp;quot;:&amp;quot;1&amp;quot;,&amp;quot;navigation&amp;quot;:&amp;quot;both&amp;quot;,&amp;quot;autoplay&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;pause_on_hover&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;pause_on_interaction&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;autoplay_speed&amp;quot;:5000,&amp;quot;infinite&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;effect&amp;quot;:&amp;quot;slide&amp;quot;,&amp;quot;speed&amp;quot;:500}" data-widget_type="image-carousel.default"&gt;
+				&lt;div class="elementor-element elementor-element-7285ced elementor-arrows-position-inside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel" data-id="7285ced" data-element_type="widget" data-e-type="widget" data-widget_type="image-carousel.default"&gt;
 							&lt;div class="elementor-image-carousel-wrapper swiper" role="region" aria-roledescription="carousel" aria-label="Carrusel de imágenes" dir="ltr"&gt;
 			&lt;div class="elementor-image-carousel swiper-wrapper" aria-live="off"&gt;
-								&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 de 7"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_tributo_pickSlide_4.webp#foto" alt="Cabaret_Espectaculos_tributo_pickSlide_4" / class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 de 7"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_tributo_pickSlide_5.webp" alt="Cabaret_Espectaculos_tributo_pickSlide_5" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 de 7"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_tributo_pickSlide_1.webp" alt="Cabaret_Espectaculos_tributo_pickSlide_1" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 de 7"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_tributo_pickSlide_8.webp" alt="Cabaret_Espectaculos_tributo_pickSlide_8" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 de 7"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_tributo_pickSlide_2.webp" alt="Cabaret_Espectaculos_tributo_pickSlide_2" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 de 7"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_tributo_pickSlide_7.webp" alt="Cabaret_Espectaculos_tributo_pickSlide_7" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="7 de 7"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_tributo_pickSlide_3.webp" alt="Cabaret_Espectaculos_tributo_pickSlide_3" /&gt;&lt;/figure&gt;&lt;/div&gt;			&lt;/div&gt;
+								&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 de 7"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_tributo_pickSlide_4.webp#foto" alt="Cabaret_Espectaculos_tributo_pickSlide_4" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 de 7"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_tributo_pickSlide_5.webp" alt="Cabaret_Espectaculos_tributo_pickSlide_5" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 de 7"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_tributo_pickSlide_1.webp" alt="Cabaret_Espectaculos_tributo_pickSlide_1" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 de 7"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_tributo_pickSlide_8.webp" alt="Cabaret_Espectaculos_tributo_pickSlide_8" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 de 7"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_tributo_pickSlide_2.webp" alt="Cabaret_Espectaculos_tributo_pickSlide_2" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 de 7"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_tributo_pickSlide_7.webp" alt="Cabaret_Espectaculos_tributo_pickSlide_7" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="7 de 7"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_tributo_pickSlide_3.webp" alt="Cabaret_Espectaculos_tributo_pickSlide_3" /&gt;&lt;/figure&gt;&lt;/div&gt;			&lt;/div&gt;
 												&lt;div class="elementor-swiper-button elementor-swiper-button-prev" role="button" tabindex="0"&gt;
 						&lt;svg aria-hidden="true" class="e-font-icon-svg e-eicon-chevron-left" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M646 125C629 125 613 133 604 142L308 442C296 454 292 471 292 487 292 504 296 521 308 533L604 854C617 867 629 875 646 875 663 875 679 871 692 858 704 846 713 829 713 812 713 796 708 779 692 767L438 487 692 225C700 217 708 204 708 187 708 171 704 154 692 142 675 129 663 125 646 125Z"&gt;&lt;/path&gt;&lt;/svg&gt;					&lt;/div&gt;
 					&lt;div class="elementor-swiper-button elementor-swiper-button-next" role="button" tabindex="0"&gt;
@@ -1492,7 +1051,7 @@ document.addEventListener("DOMContentLoaded", function () {
 						&lt;/div&gt;
 				&lt;/div&gt;
 		&lt;div class="elementor-element elementor-element-cfccc83 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="cfccc83" data-element_type="container" data-e-type="container"&gt;
-				&lt;div class="elementor-element elementor-element-cfe3e96 elementor-widget elementor-widget-video" data-id="cfe3e96" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;video_type&amp;quot;:&amp;quot;hosted&amp;quot;,&amp;quot;loop&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;controls&amp;quot;:&amp;quot;yes&amp;quot;}" data-widget_type="video.default"&gt;
+				&lt;div class="elementor-element elementor-element-cfe3e96 elementor-widget elementor-widget-video" data-id="cfe3e96" data-element_type="widget" data-e-type="widget" data-widget_type="video.default"&gt;
 							&lt;div class="e-hosted-video elementor-wrapper elementor-open-inline"&gt;
 					&lt;video class="elementor-video" src="https://res.cloudinary.com/na1y0q84/video/upload/v1791838285/WillieColo_2.mov" loop="" controls="" preload="metadata" controlsList="nodownload"&gt;&lt;/video&gt;
 				&lt;/div&gt;
@@ -1516,7 +1075,7 @@ document.addEventListener("DOMContentLoaded", function () {
   <webfeeds:featuredImage>https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_SELD_pickSlide_9.png</webfeeds:featuredImage>
   <summary>× Sueño en la Disco Sinópsis Michel Camacho un chico que quiere ser bailarín y cuando sueña su mundo se transforma en un show con músicos, bailarines y los hits de la música disco de los años 70’s. Disponibilidad del evento Comprar Boletas Sueño en la Disco NO DISPONIBLE ESTA SEMANA NO DISPONIBLE ESTA SEMANA […] La entrada Sueño en la Disco se publicó primero en Cabaret.com.co .</summary>
   <content type="html">		&lt;div data-elementor-type="wp-post" data-elementor-id="307" class="elementor elementor-307" data-elementor-post-type="post"&gt;
-				&lt;div class="elementor-element elementor-element-7514e3e e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="7514e3e" data-element_type="container" data-e-type="container" data-settings="{&amp;quot;background_background&amp;quot;:&amp;quot;classic&amp;quot;}"&gt;
+				&lt;div class="elementor-element elementor-element-7514e3e e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="7514e3e" data-element_type="container" data-e-type="container"&gt;
 				&lt;div class="elementor-element elementor-element-979b52d elementor-widget elementor-widget-html" data-id="979b52d" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div id="modal-boletas"&gt;
 
@@ -1559,89 +1118,10 @@ Michel Camacho un chico que quiere ser bailarín y cuando sueña su mundo se tra
 
 &lt;/div&gt;
 
-    &lt;script&gt;
-document.addEventListener("DOMContentLoaded", function () {
-
-    const abrir = document.getElementById("abrir-boletas");
-    const modal = document.getElementById("modal-boletas");
-    const cerrar = document.getElementById("cerrar-boletas");
-
-    /* Comprobamos que existen */
-    if (!abrir || !modal) {
-        console.log("No se encontró el botón o el modal.");
-        return;
-    }
-
-    /* ABRIR */
-
-    abrir.addEventListener("click", function (e) {
-
-        e.preventDefault();
-
-        modal.classList.add("activo");
-
-        document.body.style.overflow = "hidden";
-
-    });
-
-
-    /* CERRAR */
-
-    if (cerrar) {
-
-        cerrar.addEventListener("click", function (e) {
-
-            e.preventDefault();
-
-            cerrarModal();
-
-        });
-
-    }
-
-
-    /* CERRAR AL PULSAR FUERA */
-
-    modal.addEventListener("click", function (e) {
-
-        if (e.target === modal) {
-
-            cerrarModal();
-
-        }
-
-    });
-
-
-    /* CERRAR CON ESC */
-
-    document.addEventListener("keydown", function (e) {
-
-        if (e.key === "Escape") {
-
-            cerrarModal();
-
-        }
-
-    });
-
-
-    /* FUNCIÓN CERRAR */
-
-    function cerrarModal() {
-
-        modal.classList.remove("activo");
-
-        document.body.style.overflow = "";
-
-    }
-
-});
-
-&lt;/script&gt;				&lt;/div&gt;
+    				&lt;/div&gt;
 				&lt;div class="elementor-element elementor-element-5368f4b elementor-widget elementor-widget-heading" data-id="5368f4b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default"&gt;
 					&lt;h1 class="elementor-heading-title elementor-size-default"&gt;Sueño en la Disco&lt;/h1&gt;				&lt;/div&gt;
-				&lt;div class="elementor-element elementor-element-5927a06 elementor-absolute elementor-widget elementor-widget-html" data-id="5927a06" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;_position&amp;quot;:&amp;quot;absolute&amp;quot;}" data-widget_type="html.default"&gt;
+				&lt;div class="elementor-element elementor-element-5927a06 elementor-absolute elementor-widget elementor-widget-html" data-id="5927a06" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div class="texto-marquee"&gt;
     &lt;div class="marquee-contenido"&gt;
 
@@ -1727,10 +1207,10 @@ document.addEventListener("DOMContentLoaded", function () {
 		&lt;div class="elementor-element elementor-element-5cb6305 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="5cb6305" data-element_type="container" data-e-type="container"&gt;
 					&lt;div class="e-con-inner"&gt;
 		&lt;div class="elementor-element elementor-element-cec47da e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="cec47da" data-element_type="container" data-e-type="container"&gt;
-				&lt;div class="elementor-element elementor-element-9e97397 elementor-arrows-position-inside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel" data-id="9e97397" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;slides_to_show&amp;quot;:&amp;quot;1&amp;quot;,&amp;quot;navigation&amp;quot;:&amp;quot;both&amp;quot;,&amp;quot;autoplay&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;pause_on_hover&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;pause_on_interaction&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;autoplay_speed&amp;quot;:5000,&amp;quot;infinite&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;effect&amp;quot;:&amp;quot;slide&amp;quot;,&amp;quot;speed&amp;quot;:500}" data-widget_type="image-carousel.default"&gt;
+				&lt;div class="elementor-element elementor-element-9e97397 elementor-arrows-position-inside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel" data-id="9e97397" data-element_type="widget" data-e-type="widget" data-widget_type="image-carousel.default"&gt;
 							&lt;div class="elementor-image-carousel-wrapper swiper" role="region" aria-roledescription="carousel" aria-label="Carrusel de imágenes" dir="ltr"&gt;
 			&lt;div class="elementor-image-carousel swiper-wrapper" aria-live="off"&gt;
-								&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_SELD_pickSlide_9.png#foto" alt="Cabaret_Espectaculos_SELD_pickSlide_9" / class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_SELD_pickSlide_8.png" alt="Cabaret_Espectaculos_SELD_pickSlide_8" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_SELD_pickSlide_6.png" alt="Cabaret_Espectaculos_SELD_pickSlide_6" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_SELD_pickSlide_5.png" alt="Cabaret_Espectaculos_SELD_pickSlide_5" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_SELD_pickSlide_4.png" alt="Cabaret_Espectaculos_SELD_pickSlide_4" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_SELD_pickSlide_3.png" alt="Cabaret_Espectaculos_SELD_pickSlide_3" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="7 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_SELD_pickSlide_2.png" alt="Cabaret_Espectaculos_SELD_pickSlide_2" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="8 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_SELD_pickSlide_1.png" alt="Cabaret_Espectaculos_SELD_pickSlide_1" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="9 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_tributo_pickSlide_1.png" alt="Cabaret_Espectaculos_tributo_pickSlide_1" /&gt;&lt;/figure&gt;&lt;/div&gt;			&lt;/div&gt;
+								&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_SELD_pickSlide_9.png#foto" alt="Cabaret_Espectaculos_SELD_pickSlide_9" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_SELD_pickSlide_8.png" alt="Cabaret_Espectaculos_SELD_pickSlide_8" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_SELD_pickSlide_6.png" alt="Cabaret_Espectaculos_SELD_pickSlide_6" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_SELD_pickSlide_5.png" alt="Cabaret_Espectaculos_SELD_pickSlide_5" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_SELD_pickSlide_4.png" alt="Cabaret_Espectaculos_SELD_pickSlide_4" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_SELD_pickSlide_3.png" alt="Cabaret_Espectaculos_SELD_pickSlide_3" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="7 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_SELD_pickSlide_2.png" alt="Cabaret_Espectaculos_SELD_pickSlide_2" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="8 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_SELD_pickSlide_1.png" alt="Cabaret_Espectaculos_SELD_pickSlide_1" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="9 de 9"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_tributo_pickSlide_1.png" alt="Cabaret_Espectaculos_tributo_pickSlide_1" /&gt;&lt;/figure&gt;&lt;/div&gt;			&lt;/div&gt;
 												&lt;div class="elementor-swiper-button elementor-swiper-button-prev" role="button" tabindex="0"&gt;
 						&lt;svg aria-hidden="true" class="e-font-icon-svg e-eicon-chevron-left" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M646 125C629 125 613 133 604 142L308 442C296 454 292 471 292 487 292 504 296 521 308 533L604 854C617 867 629 875 646 875 663 875 679 871 692 858 704 846 713 829 713 812 713 796 708 779 692 767L438 487 692 225C700 217 708 204 708 187 708 171 704 154 692 142 675 129 663 125 646 125Z"&gt;&lt;/path&gt;&lt;/svg&gt;					&lt;/div&gt;
 					&lt;div class="elementor-swiper-button elementor-swiper-button-next" role="button" tabindex="0"&gt;
@@ -1741,7 +1221,7 @@ document.addEventListener("DOMContentLoaded", function () {
 						&lt;/div&gt;
 				&lt;/div&gt;
 		&lt;div class="elementor-element elementor-element-0286d91 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="0286d91" data-element_type="container" data-e-type="container"&gt;
-				&lt;div class="elementor-element elementor-element-ab6b429 elementor-widget elementor-widget-video" data-id="ab6b429" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;video_type&amp;quot;:&amp;quot;hosted&amp;quot;,&amp;quot;loop&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;controls&amp;quot;:&amp;quot;yes&amp;quot;}" data-widget_type="video.default"&gt;
+				&lt;div class="elementor-element elementor-element-ab6b429 elementor-widget elementor-widget-video" data-id="ab6b429" data-element_type="widget" data-e-type="widget" data-widget_type="video.default"&gt;
 							&lt;div class="e-hosted-video elementor-wrapper elementor-open-inline"&gt;
 					&lt;video class="elementor-video" src="https://res.cloudinary.com/na1y0q84/video/upload/v1791838760/Reel_SELD_2.mov" loop="" controls="" preload="metadata" controlsList="nodownload"&gt;&lt;/video&gt;
 				&lt;/div&gt;
@@ -1765,7 +1245,7 @@ document.addEventListener("DOMContentLoaded", function () {
   <webfeeds:featuredImage>https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_HDLS_pickSlide_4.png</webfeeds:featuredImage>
   <summary>× Historias de la salsa Sinópsis El musical que celebra la alegría y diversidad de un país que enamora. Un extranjero viaja a Colombia para reencontrarse con su amor virtual, pero termina viviendo una aventura que lo lleva por los carnavales y fiestas más alegres del país —desde la Feria de las Flores hasta el […] La entrada Historias de la Salsa se publicó primero en Cabaret.com.co .</summary>
   <content type="html">		&lt;div data-elementor-type="wp-post" data-elementor-id="305" class="elementor elementor-305" data-elementor-post-type="post"&gt;
-				&lt;div class="elementor-element elementor-element-aca5929 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="aca5929" data-element_type="container" data-e-type="container" data-settings="{&amp;quot;background_background&amp;quot;:&amp;quot;classic&amp;quot;}"&gt;
+				&lt;div class="elementor-element elementor-element-aca5929 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="aca5929" data-element_type="container" data-e-type="container"&gt;
 				&lt;div class="elementor-element elementor-element-b8b7dbc elementor-widget elementor-widget-html" data-id="b8b7dbc" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div id="modal-boletas"&gt;
 
@@ -1807,73 +1287,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
 &lt;/div&gt;
 
-    &lt;script&gt;
-document.addEventListener("DOMContentLoaded", function () {
-
-    const abrir = document.getElementById("abrir-boletas");
-    const modal = document.getElementById("modal-boletas");
-    const cerrar = document.getElementById("cerrar-boletas");
-
-    /* Comprobamos que existen */
-    if (!abrir || !modal) {
-        console.log("No se encontró el botón o el modal.");
-        return;
-    }
-
-    /* ABRIR */
-
-    abrir.addEventListener("click", function (e) {
-        e.preventDefault();
-        modal.classList.add("activo");
-        document.body.style.overflow = "hidden";
-
-    });
-
-
-    /* CERRAR */
-
-    if (cerrar) {
-
-        cerrar.addEventListener("click", function (e) {
-            e.preventDefault();
-            cerrarModal();
-
-        });
-
-    }
-
-    /* CERRAR AL PULSAR FUERA */
-
-    modal.addEventListener("click", function (e) {
-        if (e.target === modal) {
-            cerrarModal();
-        }
-    });
-
-    /* CERRAR CON ESC */
-    document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape") {
-            cerrarModal();
-        }
-    });
-
-
-    /* FUNCIÓN CERRAR */
-
-    function cerrarModal() {
-
-        modal.classList.remove("activo");
-
-        document.body.style.overflow = "";
-
-    }
-
-});
-
-&lt;/script&gt;				&lt;/div&gt;
+    				&lt;/div&gt;
 				&lt;div class="elementor-element elementor-element-d2a53b0 elementor-widget elementor-widget-heading" data-id="d2a53b0" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default"&gt;
 					&lt;h1 class="elementor-heading-title elementor-size-default"&gt;Historias de la Salsa&lt;/h1&gt;				&lt;/div&gt;
-				&lt;div class="elementor-element elementor-element-53b3560 elementor-absolute elementor-widget elementor-widget-html" data-id="53b3560" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;_position&amp;quot;:&amp;quot;absolute&amp;quot;}" data-widget_type="html.default"&gt;
+				&lt;div class="elementor-element elementor-element-53b3560 elementor-absolute elementor-widget elementor-widget-html" data-id="53b3560" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div class="texto-marquee"&gt;
     &lt;div class="marquee-contenido"&gt;
 
@@ -1989,70 +1406,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 &lt;/div&gt;
 
-    &lt;script&gt;
-document.addEventListener("DOMContentLoaded", function () {
-
-    const abrir = document.getElementById("abrir-boletas");
-    const modal = document.getElementById("modal-boletas");
-    const cerrar = document.getElementById("cerrar-boletas");
-
-    /* Comprobamos que existen */
-    if (!abrir || !modal) {
-        console.log("No se encontró el botón o el modal.");
-        return;
-    }
-
-    /* ABRIR */
-
-    abrir.addEventListener("click", function (e) {
-        e.preventDefault();
-        modal.classList.add("activo");
-        document.body.style.overflow = "hidden";
-
-    });
-
-
-    /* CERRAR */
-
-    if (cerrar) {
-
-        cerrar.addEventListener("click", function (e) {
-            e.preventDefault();
-            cerrarModal();
-
-        });
-
-    }
-
-    /* CERRAR AL PULSAR FUERA */
-
-    modal.addEventListener("click", function (e) {
-        if (e.target === modal) {
-            cerrarModal();
-        }
-    });
-
-    /* CERRAR CON ESC */
-    document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape") {
-            cerrarModal();
-        }
-    });
-
-
-    /* FUNCIÓN CERRAR */
-
-    function cerrarModal() {
-
-        modal.classList.remove("activo");
-
-        document.body.style.overflow = "";
-
-    }
-
-});
-
-&lt;/script&gt;				&lt;/div&gt;
+    				&lt;/div&gt;
 				&lt;/div&gt;
 		&lt;div class="elementor-element elementor-element-3ed5d92 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="3ed5d92" data-element_type="container" data-e-type="container"&gt;
 					&lt;div class="e-con-inner"&gt;
@@ -2064,10 +1418,10 @@ document.addEventListener("DOMContentLoaded", function () {
 		&lt;div class="elementor-element elementor-element-c1cf9a5 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="c1cf9a5" data-element_type="container" data-e-type="container"&gt;
 					&lt;div class="e-con-inner"&gt;
 		&lt;div class="elementor-element elementor-element-055c3d5 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="055c3d5" data-element_type="container" data-e-type="container"&gt;
-				&lt;div class="elementor-element elementor-element-1166a19 elementor-arrows-position-inside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel" data-id="1166a19" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;slides_to_show&amp;quot;:&amp;quot;1&amp;quot;,&amp;quot;navigation&amp;quot;:&amp;quot;both&amp;quot;,&amp;quot;autoplay&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;pause_on_hover&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;pause_on_interaction&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;autoplay_speed&amp;quot;:5000,&amp;quot;infinite&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;effect&amp;quot;:&amp;quot;slide&amp;quot;,&amp;quot;speed&amp;quot;:500}" data-widget_type="image-carousel.default"&gt;
+				&lt;div class="elementor-element elementor-element-1166a19 elementor-arrows-position-inside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel" data-id="1166a19" data-element_type="widget" data-e-type="widget" data-widget_type="image-carousel.default"&gt;
 							&lt;div class="elementor-image-carousel-wrapper swiper" role="region" aria-roledescription="carousel" aria-label="Carrusel de imágenes" dir="ltr"&gt;
 			&lt;div class="elementor-image-carousel swiper-wrapper" aria-live="off"&gt;
-								&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 de 8"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_HDLS_pickSlide_4.png#foto" alt="Cabaret_Espectaculos_HDLS_pickSlide_4" / class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 de 8"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_HDLS_pickSlide_6.png" alt="Cabaret_Espectaculos_HDLS_pickSlide_6" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 de 8"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_HDLS_pickSlide_7.png" alt="Cabaret_Espectaculos_HDLS_pickSlide_7" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 de 8"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_HDLS_pickSlide_5.png" alt="Cabaret_Espectaculos_HDLS_pickSlide_5" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 de 8"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_HDLS_pickSlide_8.png" alt="Cabaret_Espectaculos_HDLS_pickSlide_8" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 de 8"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_HDLS_pickSlide_1.png" alt="Cabaret_Espectaculos_HDLS_pickSlide_1" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="7 de 8"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_HDLS_pickSlide_3.png" alt="Cabaret_Espectaculos_HDLS_pickSlide_3" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="8 de 8"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_HDLS_pickSlide_2.png" alt="Cabaret_Espectaculos_HDLS_pickSlide_2" /&gt;&lt;/figure&gt;&lt;/div&gt;			&lt;/div&gt;
+								&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 de 8"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_HDLS_pickSlide_4.png#foto" alt="Cabaret_Espectaculos_HDLS_pickSlide_4" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 de 8"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_HDLS_pickSlide_6.png" alt="Cabaret_Espectaculos_HDLS_pickSlide_6" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 de 8"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_HDLS_pickSlide_7.png" alt="Cabaret_Espectaculos_HDLS_pickSlide_7" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 de 8"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_HDLS_pickSlide_5.png" alt="Cabaret_Espectaculos_HDLS_pickSlide_5" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 de 8"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_HDLS_pickSlide_8.png" alt="Cabaret_Espectaculos_HDLS_pickSlide_8" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 de 8"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_HDLS_pickSlide_1.png" alt="Cabaret_Espectaculos_HDLS_pickSlide_1" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="7 de 8"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_HDLS_pickSlide_3.png" alt="Cabaret_Espectaculos_HDLS_pickSlide_3" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="8 de 8"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_HDLS_pickSlide_2.png" alt="Cabaret_Espectaculos_HDLS_pickSlide_2" /&gt;&lt;/figure&gt;&lt;/div&gt;			&lt;/div&gt;
 												&lt;div class="elementor-swiper-button elementor-swiper-button-prev" role="button" tabindex="0"&gt;
 						&lt;svg aria-hidden="true" class="e-font-icon-svg e-eicon-chevron-left" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M646 125C629 125 613 133 604 142L308 442C296 454 292 471 292 487 292 504 296 521 308 533L604 854C617 867 629 875 646 875 663 875 679 871 692 858 704 846 713 829 713 812 713 796 708 779 692 767L438 487 692 225C700 217 708 204 708 187 708 171 704 154 692 142 675 129 663 125 646 125Z"&gt;&lt;/path&gt;&lt;/svg&gt;					&lt;/div&gt;
 					&lt;div class="elementor-swiper-button elementor-swiper-button-next" role="button" tabindex="0"&gt;
@@ -2078,7 +1432,7 @@ document.addEventListener("DOMContentLoaded", function () {
 						&lt;/div&gt;
 				&lt;/div&gt;
 		&lt;div class="elementor-element elementor-element-3f669d7 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="3f669d7" data-element_type="container" data-e-type="container"&gt;
-				&lt;div class="elementor-element elementor-element-e86efa8 elementor-widget elementor-widget-video" data-id="e86efa8" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;video_type&amp;quot;:&amp;quot;hosted&amp;quot;,&amp;quot;loop&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;controls&amp;quot;:&amp;quot;yes&amp;quot;}" data-widget_type="video.default"&gt;
+				&lt;div class="elementor-element elementor-element-e86efa8 elementor-widget elementor-widget-video" data-id="e86efa8" data-element_type="widget" data-e-type="widget" data-widget_type="video.default"&gt;
 							&lt;div class="e-hosted-video elementor-wrapper elementor-open-inline"&gt;
 					&lt;video class="elementor-video" src="https://res.cloudinary.com/na1y0q84/video/upload/v1791840925/Comp_1.mp4" loop="" controls="" preload="metadata" controlsList="nodownload"&gt;&lt;/video&gt;
 				&lt;/div&gt;
@@ -2102,7 +1456,7 @@ document.addEventListener("DOMContentLoaded", function () {
   <webfeeds:featuredImage>https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_13.webp</webfeeds:featuredImage>
   <summary>× Colombia en Carnaval Sinópsis El musical que celebra la alegría y diversidad de un país que enamora. Un extranjero viaja a Colombia para reencontrarse con su amor virtual, pero termina viviendo una aventura que lo lleva por los carnavales y fiestas más alegres del país: desde la Feria de las Flores hasta el Carnaval […] La entrada Colombia en Carnaval se publicó primero en Cabaret.com.co .</summary>
   <content type="html">		&lt;div data-elementor-type="wp-post" data-elementor-id="301" class="elementor elementor-301" data-elementor-post-type="post"&gt;
-				&lt;div class="elementor-element elementor-element-51a9894 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="51a9894" data-element_type="container" data-e-type="container" data-settings="{&amp;quot;background_background&amp;quot;:&amp;quot;classic&amp;quot;}"&gt;
+				&lt;div class="elementor-element elementor-element-51a9894 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="51a9894" data-element_type="container" data-e-type="container"&gt;
 				&lt;div class="elementor-element elementor-element-eb22ce2 elementor-widget elementor-widget-html" data-id="eb22ce2" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div id="modal-boletas"&gt;
 
@@ -2144,89 +1498,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
 &lt;/div&gt;
 
-    &lt;script&gt;
-document.addEventListener("DOMContentLoaded", function () {
-
-    const abrir = document.getElementById("abrir-boletas");
-    const modal = document.getElementById("modal-boletas");
-    const cerrar = document.getElementById("cerrar-boletas");
-
-    /* Comprobamos que existen */
-    if (!abrir || !modal) {
-        console.log("No se encontró el botón o el modal.");
-        return;
-    }
-
-    /* ABRIR */
-
-    abrir.addEventListener("click", function (e) {
-
-        e.preventDefault();
-
-        modal.classList.add("activo");
-
-        document.body.style.overflow = "hidden";
-
-    });
-
-
-    /* CERRAR */
-
-    if (cerrar) {
-
-        cerrar.addEventListener("click", function (e) {
-
-            e.preventDefault();
-
-            cerrarModal();
-
-        });
-
-    }
-
-
-    /* CERRAR AL PULSAR FUERA */
-
-    modal.addEventListener("click", function (e) {
-
-        if (e.target === modal) {
-
-            cerrarModal();
-
-        }
-
-    });
-
-
-    /* CERRAR CON ESC */
-
-    document.addEventListener("keydown", function (e) {
-
-        if (e.key === "Escape") {
-
-            cerrarModal();
-
-        }
-
-    });
-
-
-    /* FUNCIÓN CERRAR */
-
-    function cerrarModal() {
-
-        modal.classList.remove("activo");
-
-        document.body.style.overflow = "";
-
-    }
-
-});
-
-&lt;/script&gt;				&lt;/div&gt;
+    				&lt;/div&gt;
 				&lt;div class="elementor-element elementor-element-3321511 elementor-widget elementor-widget-heading" data-id="3321511" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default"&gt;
 					&lt;h1 class="elementor-heading-title elementor-size-default"&gt;Colombia en Carnaval&lt;/h1&gt;				&lt;/div&gt;
-				&lt;div class="elementor-element elementor-element-ec546dd elementor-absolute elementor-widget elementor-widget-html" data-id="ec546dd" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;_position&amp;quot;:&amp;quot;absolute&amp;quot;}" data-widget_type="html.default"&gt;
+				&lt;div class="elementor-element elementor-element-ec546dd elementor-absolute elementor-widget elementor-widget-html" data-id="ec546dd" data-element_type="widget" data-e-type="widget" data-widget_type="html.default"&gt;
 					&lt;div class="texto-marquee"&gt;
     &lt;div class="marquee-contenido"&gt;
 
@@ -2311,10 +1586,10 @@ document.addEventListener("DOMContentLoaded", function () {
 		&lt;div class="elementor-element elementor-element-f7e4d16 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="f7e4d16" data-element_type="container" data-e-type="container"&gt;
 					&lt;div class="e-con-inner"&gt;
 		&lt;div class="elementor-element elementor-element-53b20bc e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="53b20bc" data-element_type="container" data-e-type="container"&gt;
-				&lt;div class="elementor-element elementor-element-1460c74 elementor-arrows-position-inside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel" data-id="1460c74" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;slides_to_show&amp;quot;:&amp;quot;1&amp;quot;,&amp;quot;navigation&amp;quot;:&amp;quot;both&amp;quot;,&amp;quot;autoplay&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;pause_on_hover&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;pause_on_interaction&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;autoplay_speed&amp;quot;:5000,&amp;quot;infinite&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;effect&amp;quot;:&amp;quot;slide&amp;quot;,&amp;quot;speed&amp;quot;:500}" data-widget_type="image-carousel.default"&gt;
+				&lt;div class="elementor-element elementor-element-1460c74 elementor-arrows-position-inside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel" data-id="1460c74" data-element_type="widget" data-e-type="widget" data-widget_type="image-carousel.default"&gt;
 							&lt;div class="elementor-image-carousel-wrapper swiper" role="region" aria-roledescription="carousel" aria-label="Carrusel de imágenes" dir="ltr"&gt;
 			&lt;div class="elementor-image-carousel swiper-wrapper" aria-live="off"&gt;
-								&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_13.webp#foto" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_13" / class="webfeedsFeaturedVisual"&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_6.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_6" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_12.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_12" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_15.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_15" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_14.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_14" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_11.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_11" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="7 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_10.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_10" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="8 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_9.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_9" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="9 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_8.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_8" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="10 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_7.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_7" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="11 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_5.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_5" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="12 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_3.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_3" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="13 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_2.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_2" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="14 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_1.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_1" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="15 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_4.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_4" /&gt;&lt;/figure&gt;&lt;/div&gt;			&lt;/div&gt;
+								&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_13.webp#foto" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_13" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_6.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_6" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_12.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_12" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_15.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_15" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_14.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_14" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_11.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_11" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="7 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_10.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_10" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="8 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_9.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_9" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="9 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_8.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_8" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="10 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_7.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_7" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="11 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_5.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_5" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="12 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_3.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_3" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="13 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_2.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_2" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="14 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_1.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_1" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="15 de 15"&gt;&lt;figure class="swiper-slide-inner"&gt;&lt;img decoding="async" class="swiper-slide-image" src="https://cabaret.com.co/wp-content/uploads/2026/10/Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_4.webp" alt="Cabaret_Espectaculos_ColombiaCarnaval_pickSlide_4" /&gt;&lt;/figure&gt;&lt;/div&gt;			&lt;/div&gt;
 												&lt;div class="elementor-swiper-button elementor-swiper-button-prev" role="button" tabindex="0"&gt;
 						&lt;svg aria-hidden="true" class="e-font-icon-svg e-eicon-chevron-left" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M646 125C629 125 613 133 604 142L308 442C296 454 292 471 292 487 292 504 296 521 308 533L604 854C617 867 629 875 646 875 663 875 679 871 692 858 704 846 713 829 713 812 713 796 708 779 692 767L438 487 692 225C700 217 708 204 708 187 708 171 704 154 692 142 675 129 663 125 646 125Z"&gt;&lt;/path&gt;&lt;/svg&gt;					&lt;/div&gt;
 					&lt;div class="elementor-swiper-button elementor-swiper-button-next" role="button" tabindex="0"&gt;
@@ -2325,7 +1600,7 @@ document.addEventListener("DOMContentLoaded", function () {
 						&lt;/div&gt;
 				&lt;/div&gt;
 		&lt;div class="elementor-element elementor-element-20c1b83 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="20c1b83" data-element_type="container" data-e-type="container"&gt;
-				&lt;div class="elementor-element elementor-element-a617f4b elementor-widget elementor-widget-video" data-id="a617f4b" data-element_type="widget" data-e-type="widget" data-settings="{&amp;quot;video_type&amp;quot;:&amp;quot;hosted&amp;quot;,&amp;quot;loop&amp;quot;:&amp;quot;yes&amp;quot;,&amp;quot;controls&amp;quot;:&amp;quot;yes&amp;quot;}" data-widget_type="video.default"&gt;
+				&lt;div class="elementor-element elementor-element-a617f4b elementor-widget elementor-widget-video" data-id="a617f4b" data-element_type="widget" data-e-type="widget" data-widget_type="video.default"&gt;
 							&lt;div class="e-hosted-video elementor-wrapper elementor-open-inline"&gt;
 					&lt;video class="elementor-video" src="https://res.cloudinary.com/na1y0q84/video/upload/v1791841532/ColombiaUltimas2.mp4" loop="" controls="" preload="metadata" controlsList="nodownload"&gt;&lt;/video&gt;
 				&lt;/div&gt;
