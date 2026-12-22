@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude + Nano Banana 3 + Kling 4.5: el flujo completo para animar peleas de anime con IA sin dibujar ni animar — Frame &amp; Prompt</title>
+  <meta name="description" content="La combinación de Claude como orquestador, Nano Banana 3 para diseño de personajes y Kling 4.5 Reference to Video para animación permite crear escenas de acción anime complejas sin intervención manual. El proceso exige una &#x27;ley de velocidad&#x27;, cámara dinámica y una revisión cuadro a cuadro que en una">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Claude + Nano Banana 3 + Kling 4.5: el flujo completo para animar peleas de anime con IA sin dibujar ni animar">
+  <meta property="og:description" content="La combinación de Claude como orquestador, Nano Banana 3 para diseño de personajes y Kling 4.5 Reference to Video para animación permite crear escenas de acción anime complejas sin intervención manual. El proceso exige una &#x27;ley de velocidad&#x27;, cámara dinámica y una revisión cuadro a cuadro que en una">
+  <meta property="og:image" content="https://i.ytimg.com/vi/JgI3keDoGxU/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-JgI3keDoGxU.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude + Nano Banana 3 + Kling 4.5: el flujo completo para animar peleas de anime con IA sin dibujar ni animar">
+  <meta name="twitter:description" content="La combinación de Claude como orquestador, Nano Banana 3 para diseño de personajes y Kling 4.5 Reference to Video para animación permite crear escenas de acción anime complejas sin intervención manual. El proceso exige una &#x27;ley de velocidad&#x27;, cámara dinámica y una revisión cuadro a cuadro que en una">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/JgI3keDoGxU/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-JgI3keDoGxU.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Claude + Nano Banana 3 + Kling 4.5: el flujo completo para animar peleas de anime con IA sin dibujar ni animar</h1>
+        <div class="metadata">
+          <span>Por <strong>CyberJungle</strong></span>
+          <time datetime='2026-12-22T17:06:56.946196-05:00'>2026-12-22</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/JgI3keDoGxU" title="Claude + Nano Banana 3 + Kling 4.5: el flujo completo para animar peleas de anime con IA sin dibujar ni animar" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=JgI3keDoGxU" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">La combinación de Claude como orquestador, Nano Banana 3 para diseño de personajes y Kling 4.5 Reference to Video para animación permite crear escenas de acción anime complejas sin intervención manual. El proceso exige una &#x27;ley de velocidad&#x27;, cámara dinámica y una revisión cuadro a cuadro que en una prueba con 385 frames detectó 66 errores, reparados con repintado selectivo. El costo es de 1 crédito por segundo en 480p y 2.5 en 1080p, y seis trucos adicionales elevan la calidad de las peleas.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>CyberJungle</strong>: <a href="https://www.youtube.com/watch?v=JgI3keDoGxU" target="_blank" rel="noopener">AI Animation Just Got INSANE: Anime Fights with Nano Banana 3 + Kling 4.5</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El flujo de trabajo: de Claude a Higgsfield</h3>
+<p>La primera decisión es conectar <strong>Claude</strong> con <strong>Higgsfield</strong> desde Configuración &gt; Conectores &gt; Higgsfield &gt; Conectar. Esta integración convierte a Claude en el centro de mando: desde ahí se generan los prompts, se lanzan las generaciones de imagen y video, y se gestiona todo el pipeline sin salir de la interfaz. Higgsfield actúa como la plataforma que aloja los modelos <strong>Nano Banana 3</strong> (generación de imágenes) y <strong>Kling 4.5 Reference to Video</strong> (animación con consistencia de personajes hasta 45 segundos).</p>
+<p>El flujo comienza con el diseño de los personajes. Para cada luchador se crea una <em>hoja de personaje</em> con vistas frontal, lateral y trasera, más un retrato grande de la cara. Esta hoja será la referencia visual que Kling usará para mantener la apariencia consistente a lo largo de toda la secuencia. En el ejemplo del video, los personajes son <strong>Rin</strong> (cara, pelo, chaqueta, pincel) y <strong>Kage</strong> (máscara, abrigo, lanza), y el escenario es el <em>Planeta de Arena Blanca</em>.</p>
+<p>Una vez definidas las hojas, se asignan referencias numeradas: Imagen 1 para el personaje A, Imagen 2 para el personaje B, Imagen 3 para el lugar y la luz, e Imagen 4 para el estilo de dibujo. El prompt base que se utiliza es: <em>&#x27;Make me a Japanese anime sword fight on a white sand planet. Fast, close combat, with ink as a weapon.&#x27;</em> A partir de ahí, el prompt se estructura por tomas numeradas con acciones concretas: por ejemplo, Paso 1: Kage lanza tres estocadas; Paso 2: Rin esquiva y se agacha; Paso 3: Rin blande el pincel hacia arriba creando una hoja de tinta negra; Paso 4: Kage bloquea, gira y barre con la lanza; Paso 5: Rin salta sobre la lanza. Esta estructura garantiza que el modelo de video entienda la coreografía y no improvise movimientos incoherentes.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La ley de velocidad y la cámara como luchador</h3>
+<p>Para que la pelea se sienta real y no como una sucesión de poses, el autor aplica la <strong>&#x27;Ley de Velocidad&#x27;</strong>: la acción debe ser más rápida que el tiempo real, sin cámara lenta, con movimiento constante, y cada toma debe empezar a mitad de la acción y cortar en el pico del movimiento. Esta regla evita el efecto de &#x27;poses estáticas&#x27; y mantiene la tensión. Además, se define la <strong>&#x27;Vida de la Cámara&#x27;</strong>: la cámara no es un observador pasivo, sino un operador vivo dentro de la pelea que vuela bajo, orbita rápido, hace <em>whip-pan</em>, <em>crash-zoom</em> en las caras y tiembla en cada golpe. Esta combinación de velocidad y cámara dinámica es lo que diferencia una animación genérica de una secuencia de acción cinematográfica.</p>
+<p>El proceso de generación se hace en dos fases. Primero se renderiza en <strong>480p</strong> a un costo de <strong>1 crédito por segundo</strong>, lo que permite iterar rápido y barato. Una vez que la coreografía y los movimientos son satisfactorios, se genera la versión final en <strong>1080p</strong> a <strong>2.5 créditos por segundo</strong>. Esta estrategia de &#x27;borrador barato y render final&#x27; es clave para no desperdiciar créditos en tomas que no funcionan. Opcionalmente, se puede crear un <em>storyboard</em> con 36 poses clave para planificar la coreografía y los ángulos de cámara antes de lanzar la generación.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Revisión cuadro a cuadro y reparación con Nano Banana 3</h3>
+<p>El punto crítico del flujo es la revisión. En la prueba del video, se generaron <strong>385 frames</strong> y se revisaron uno por uno comparando con las hojas de personaje. El resultado: <strong>66 frames marcados con errores</strong> en la última toma. Los errores típicos fueron el pincel de Rin dibujado como una daga y la media máscara de Kage dibujada como máscara completa. Estos fallos son comunes en modelos de video que pierden detalles finos en movimientos rápidos.</p>
+<p>La reparación se hace con <strong>Nano Banana 3</strong> mediante repintado selectivo. Los <strong>17 cuadros en movimiento</strong> se repintaron individualmente, mientras que los <strong>49 cuadros bloqueados</strong> (aquellos en los que la cámara está fija o el personaje no se mueve) se repintaron con un solo trabajo, ya que comparten la misma composición. El resultado es un <em>review artifact</em> con comparaciones antes/después que permite verificar la corrección. Este método de reparación por lotes ahorra tiempo y créditos, y es una de las claves para lograr consistencia sin animar manualmente.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Seis trucos para elevar la calidad de las peleas</h3>
+<p>El video demuestra seis peleas adicionales, cada una con un truco específico. El primero es <strong>&#x27;Deja que el lugar pelee&#x27;</strong>: integrar bloques de piedra, pilares y cadenas que los luchadores empujan, tiran o manipulan según el prompt. Esto convierte el entorno en un participante activo y añade dinamismo. El segundo es <strong>&#x27;Dale una regla a la pelea&#x27;</strong>: establecer reglas claras para los poderes, como que un monstruo solo puede detener el tiempo tres segundos. Las reglas añaden profundidad estratégica y hacen que los poderes se sientan creíbles.</p>
+<p>El tercer truco es <strong>&#x27;Mueve la cámara como un luchador&#x27;</strong>: ángulos dinámicos, primeros planos y <em>whip pans</em> para que el espectador sienta la acción en primera persona. El cuarto es <strong>&#x27;Repinta las hojas para un look pictórico&#x27;</strong>: usar las hojas de personaje y la imagen de estilo como referencias para repintar los cuadros con un estilo grueso y pintado, lo que da una textura más artística y menos &#x27;plástica&#x27;. El quinto es <strong>&#x27;Un poder necesita una regla y un costo&#x27;</strong>: limitaciones y consecuencias, como que detener el tiempo tenga una duración corta o un costo físico, para que los poderes no sean gratuitos. El sexto es <strong>&#x27;Vende la escala&#x27;</strong>: enfatizar la diferencia de tamaño entre personajes, por ejemplo un héroe diminuto contra un monstruo gigante, con un primer plano amplio que establezca la escala antes de la acción.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Costos, herramientas y conclusión</h3>
+<p>El costo del flujo se calcula en créditos de Higgsfield: <strong>480p cuesta 1 crédito por segundo</strong> y <strong>1080p cuesta 2.5 créditos por segundo</strong>. Para una pelea de 45 segundos (el máximo de consistencia de Kling 4.5), el costo en 480p sería de 45 créditos, y en 1080p de 112.5 créditos. A esto se suman los créditos consumidos por Nano Banana 3 para las hojas de personaje y los repintados. El autor recomienda generar primero en 480p para iterar y luego en 1080p para la versión final, lo que reduce el gasto en pruebas.</p>
+<p>Las herramientas involucradas son <strong>Claude</strong> (interfaz y orquestación), <strong>Higgsfield</strong> (plataforma de generación), <strong>Nano Banana 3</strong> (imágenes y repintado), <strong>Kling 4.5 Reference to Video</strong> (animación con consistencia) y <strong>HeyGen</strong> (mencionado en el video, posiblemente para doblaje o avatares). Todos los prompts utilizados están disponibles en un <strong>Google Doc gratuito</strong> enlazado en la descripción del video. La conclusión es que este flujo permite crear animaciones de acción complejas sin dibujar ni animar manualmente, siempre que se aplique una revisión rigurosa y reparación de cuadros, y se sigan las reglas de velocidad, cámara y narrativa visual.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Costo de generación: 480p = 1 crédito/segundo; 1080p = 2.5 créditos/segundo.</li>
+<li>Kling 4.5 Reference to Video mantiene consistencia de personajes hasta 45 segundos.</li>
+<li>Regla de reparación: cuadros en movimiento se repintan individualmente; cuadros bloqueados se repintan en lote.</li>
+<li>Ley de velocidad: acción más rápida que el tiempo real, sin cámara lenta, tomas que empiezan a mitad de acción y cortan en el pico.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Claude</strong> — Interfaz principal para gestionar el flujo de trabajo y conectar con Higgsfield.</li>
+<li><a href="https://higgsfield.ai/ab/uvzqmf" target="_blank" rel="noopener"><strong>Higgsfield</strong></a> — Plataforma de generación de imágenes y videos con IA; aloja Nano Banana 3 y Kling 4.5.</li>
+<li><strong>Nano Banana 3</strong> — Modelo de generación de imágenes para hojas de personaje y repintado de cuadros.</li>
+<li><strong>Kling 4.5 Reference to Video</strong> — Modelo de video que mantiene consistencia de personajes hasta 45 segundos.</li>
+<li><strong>HeyGen</strong> — Mencionado en el video, posiblemente para doblaje o avatares.</li>
+<li><a href="https://docs.google.com/document/d/1zd39RapB6VI5mYY3HKseo7eqOSBxz6FQzZO-DFMtw_A" target="_blank" rel="noopener"><strong>Google Doc con todos los prompts</strong></a> — Documento gratuito con los prompts utilizados en el video.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-JgI3keDoGxU.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
