@@ -451,115 +451,6 @@
                 &lt;/em&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
-  <title>5 Things AI-Written Project Briefs Get Wrong (and What We Learned From 100+ Requests)</title>
-  <link href="https://dribbble.com/stories/2026/12/18/5-things-ai-written-project-briefs-get-wrong-and-what-we-learned-from-100-requests"/>
-  <id>https://dribbble.com/stories/2026/12/18/5-things-ai-written-project-briefs-get-wrong-and-what-we-learned-from-100-requests</id>
-  <published>2026-12-18T05:00:00+00:00</published>
-  <updated>2026-12-18T05:00:00+00:00</updated>
-  <link rel="enclosure" type="image/png" href="https://cdn.dribbble.com/uploads/74073/original/c06010126ecb33e134c13f37e6884240.png?1797699392"/>
-  <media:content url="https://cdn.dribbble.com/uploads/74073/original/c06010126ecb33e134c13f37e6884240.png?1797699392" medium="image" type="image/png"/>
-  <media:thumbnail url="https://cdn.dribbble.com/uploads/74073/original/c06010126ecb33e134c13f37e6884240.png?1797699392"/>
-  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/74073/original/c06010126ecb33e134c13f37e6884240.png?1797699392</webfeeds:featuredImage>
-  <summary>About 40% of the project requests Arounda reviewed in six months were written by AI. The Arounda Team explains where those briefs break and how to write one a design team can work with.</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://cdn.dribbble.com/uploads/74073/original/c06010126ecb33e134c13f37e6884240.png?1797699392#foto" alt="Portada" style="max-width:100%; height:auto; border-radius:6px;" /&gt;&lt;/p&gt;
-&lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;About 40% of the project requests Arounda reviewed in six months were written by AI. The Arounda Team explains where those briefs break and how to write one a design team can work with.&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;By Arounda Team&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;&lt;em&gt;About the Author:&lt;/em&gt;&lt;/strong&gt; &lt;em&gt;Arounda is an AI product design and engineering studio founded in 2016 and based in Tallinn, Estonia. The team has worked on 350+ product initiatives for clients including Universal Music, WordPress and Chalhoub Group.&lt;/em&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A brief used to take a founder a week. Now it takes ten minutes and a chat window. Over the last six months, our team at &lt;a href="https://arounda.agency/?utm_source=dribbble&amp;amp;utm_medium=article&amp;amp;utm_campaign=bonus_article" rel="nofollow noopener" target="_blank"&gt;Arounda&lt;/a&gt; reviewed more than 100 project requests, and about 40% of them were written by AI.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Those briefs look finished. They are long, well structured and confident. Then the first call starts, and instead of talking about what the product needs to do, we spend it taking the brief apart.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;We use AI every day, and drafting a brief with ChatGPT or Claude is a smart way to collect your thoughts. Below are the five places where we see AI-written briefs break, with examples from our own projects, and what to change before you post your next design project brief on Dribbble.&lt;/p&gt;
-
-&lt;figure class="wp-block-video"&gt;&lt;video controls="" src="https://cdn.dribbble.com/userupload/49861934/file/a14ad99928925885975e74da8bf038d5.mp4"&gt;&lt;/video&gt;&lt;/figure&gt;
-
-&lt;h2 class="wp-block-heading"&gt;1. It agrees with everything you ask for&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Ask an AI assistant whether your app can ship real-time collaboration, an AI copilot and a full admin panel in eight weeks, and it will write you a plan for exactly that. It is built to be helpful, so it rarely says no. &lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;With AI-written requests, scope creep starts before the project does. We often spend the first three meetings stripping the brief back to what the budget and timeline can actually cover. A brief nobody has argued with is how that starts: the first person to question it is the studio you hired, and by then you’re paying for the conversation.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;In practice:&lt;/strong&gt; before you send the brief, ask the AI to argue against it. “What here is unrealistic for this budget and timeline?” gets you further than “Make this brief more professional.”&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;2. It doesn’t know your business&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;AI has never met your users. It doesn’t know which part of your product confuses them, what your compliance team needs to sign off on or how your market differs from the average one in its training data. So it fills the gaps with averages.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;MYSO is a good example of why that fails. It’s a DeFi lending platform from Bern, Switzerland, with separate flows for borrowers, arrangers and lenders. Crypto lending was a new field with heavy documentation and few patterns to copy. No generic brief could have described it.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Our team started by structuring that documentation into one app flow, turned the flow into wireframes the client could test, and only then moved to the redesign and the design system. The project took five months. After launch, MYSO reported an 85% user satisfaction rate, 70% retention and 15% more new users.&lt;/p&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74072/original/93a21b9116ea78e7476686b41ba278f3.webp?1797699337" alt="" loading="lazy" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;MYSO: research, user flow and wireframes came before any UI was drawn.&lt;/em&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;In practice:&lt;/strong&gt; write the context yourself, even as rough notes: who uses the product, what they complain about and what success looks like in numbers. Let AI tidy the wording, not invent the substance.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;3. It turns into a feature salad&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;This is the pattern we see most. The brief lists every feature AI could think of for this kind of product: dashboards, notifications, analytics, an AI assistant, integrations, dark mode. Some contradict each other. Few are tied to a goal. In one project, our team spent about 30% of the planned hours explaining which AI-suggested features the client didn’t need.&lt;/p&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/userupload/49267147/file/b3030e98aeacfe11104d5cef5d1ca7ac.png?resize=2048x1536&amp;amp;vertical=center" alt="" loading="lazy" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Web design for an AI SaaS analytics platform by Arounda.&lt;/em&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;In practice:&lt;/strong&gt; pick the one outcome the project has to move, such as activation, retention or time to complete a task. Every feature on the list should be there because it moves that number. Put that outcome in the first line of your brief before you start &lt;a href="https://dribbble.com/hire/product-designers" rel="nofollow noopener" target="_blank"&gt;hiring product designers&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;4. The budget comes from nowhere&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;AI will give you a number if you ask for one. It doesn’t know what a senior product designer costs in your market, how many review rounds your stakeholders need or whether your backend can support the new flows without rework.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;In the requests we reviewed, the budget AI suggested and the real cost of delivery differed by 50% to 200%. Nobody did anything wrong. The number just wasn’t connected to the work.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;In practice:&lt;/strong&gt; set the budget yourself, as a range you can actually spend, and put it in the brief. Then ask studios what they would keep and what they would cut to fit it. Their answers will tell you more than any AI estimate.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;5. It reads your contract like a word list&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Some clients now run contracts and NDAs through AI before signing. AI flags standard clauses as risky because it reads the words without knowing what is normal in design and development work. When AI was the main legal reviewer, signing took 14 to 21 days longer on average, and most of that time went to clauses both sides would have accepted on day one.&lt;/p&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/userupload/49475902/file/d474638e6358bab5cb298efa48880464.png?resize=2048x1536&amp;amp;vertical=center" alt="" loading="lazy" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Web design for a law firm by Arounda.&lt;/em&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;In practice:&lt;/strong&gt; use AI to summarize a contract so you know what to ask. Leave the decision to a person who has signed agency contracts before.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;How to use AI on your next brief&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;AI is a good editor and a poor decision-maker. The workflow that works for our clients:&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;1. &lt;strong&gt;Write the facts first.&lt;/strong&gt; Budget range, deadline, business goal and who the users are. These come from you.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;2. &lt;strong&gt;Let AI structure it.&lt;/strong&gt; Paste your notes and ask it to turn them into a clear brief without adding features or assumptions.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;3. &lt;strong&gt;Ask AI for questions, not answers.&lt;/strong&gt; “What would a design team need to know that this brief doesn’t say?” gives you a checklist of the gaps.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;4. &lt;strong&gt;Read every line before you send it.&lt;/strong&gt; Delete anything you didn’t decide yourself and anything you can’t explain on a call.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The same logic works after the brief. On a no-code platform where recruiting teams build generative AI workflows, our team tested functionality and &lt;a href="https://dribbble.com/hire/ui-ux-designers" rel="nofollow noopener" target="_blank"&gt;user flows&lt;/a&gt; on wireframes before development started, so the expensive questions got answered while changes were still cheap.&lt;/p&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/userupload/48807910/file/92a5d48b4a7120e59a0f1d99bcd29445.png?resize=2048x1536&amp;amp;vertical=center" alt="" loading="lazy" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Web design for a workflow automation platform by Arounda.&lt;/em&gt;&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;Bring a draft, not a decision&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A brief with gaps is fine. Designers and engineers are good at filling gaps when they can see which ones are open. What slows projects down is a brief that looks finished and isn’t.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;More teams now arrive with a working prototype they built with AI tools. That’s a strong start. Getting it to production, with a real design system, clean code and flows that hold up under real users, is the work our design engineers own from the first screen to shipped code.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;If you’re taking an AI-built prototype to production or planning a SaaS redesign, &lt;a href="https://arounda.agency/contact1?utm_source=dribbble&amp;amp;utm_medium=article&amp;amp;utm_campaign=bonus_article" rel="nofollow noopener" target="_blank"&gt;talk to our team at Arounda&lt;/a&gt; or &lt;a href="https://dribbble.com/arounda" rel="nofollow noopener" target="_blank"&gt;see more of our work&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt; ⁠&lt;/p&gt;
-
-
-
-                &lt;p class="find-more-prompt"&gt;&lt;em&gt;
-                  Find more &lt;a href="/stories/categories/community"&gt;Community&lt;/a&gt; stories on our blog &lt;a href="/stories"&gt;Courtside&lt;/a&gt;.
-                  Have a suggestion? Contact &lt;a href="mailto:stories@dribbble.com"&gt;stories@dribbble.com&lt;/a&gt;.
-                &lt;/em&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
   <title>AI Brand Identity: How We Built a Brand for Hollywood’s AI Pioneer That Works Without the Logo</title>
   <link href="https://dribbble.com/stories/2026/12/18/ai-brand-identity-how-we-built-a-brand-for-hollywoods-ai-pioneer-that-works-without-the-logo"/>
   <id>https://dribbble.com/stories/2026/12/18/ai-brand-identity-how-we-built-a-brand-for-hollywoods-ai-pioneer-that-works-without-the-logo</id>
@@ -796,6 +687,115 @@
 &lt;p class="wp-block-paragraph"&gt;Ask your head of sales, a marketer and a product specialist to independently walk through the same prospective buyer’s journey, with the same task, the same starting information and half an hour each. Have each note the reasons they found to choose you, where doubts arose and what they’d change. Then start with one fix. Take the best answer your sales team gives in that first meeting, for instance, and make it available wherever the question first comes up for the buyer.&lt;/p&gt;
 
 &lt;p class="wp-block-paragraph"&gt;If you’d like a second pair of eyes on your buyer journey before your next &lt;a href="https://dribbble.com/hire/web-designers" rel="nofollow noopener" target="_blank"&gt;B2B website design&lt;/a&gt; project, &lt;a href="https://outcrowd.io/" rel="nofollow noopener" target="_blank"&gt;get in touch with our team at Outcrowd&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt; ⁠&lt;/p&gt;
+
+
+
+                &lt;p class="find-more-prompt"&gt;&lt;em&gt;
+                  Find more &lt;a href="/stories/categories/community"&gt;Community&lt;/a&gt; stories on our blog &lt;a href="/stories"&gt;Courtside&lt;/a&gt;.
+                  Have a suggestion? Contact &lt;a href="mailto:stories@dribbble.com"&gt;stories@dribbble.com&lt;/a&gt;.
+                &lt;/em&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>5 Things AI-Written Project Briefs Get Wrong (and What We Learned From 100+ Requests)</title>
+  <link href="https://dribbble.com/stories/2026/12/18/5-things-ai-written-project-briefs-get-wrong-and-what-we-learned-from-100-requests"/>
+  <id>https://dribbble.com/stories/2026/12/18/5-things-ai-written-project-briefs-get-wrong-and-what-we-learned-from-100-requests</id>
+  <published>2026-12-18T05:00:00+00:00</published>
+  <updated>2026-12-18T05:00:00+00:00</updated>
+  <link rel="enclosure" type="image/png" href="https://cdn.dribbble.com/uploads/74073/original/c06010126ecb33e134c13f37e6884240.png?1797699392"/>
+  <media:content url="https://cdn.dribbble.com/uploads/74073/original/c06010126ecb33e134c13f37e6884240.png?1797699392" medium="image" type="image/png"/>
+  <media:thumbnail url="https://cdn.dribbble.com/uploads/74073/original/c06010126ecb33e134c13f37e6884240.png?1797699392"/>
+  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/74073/original/c06010126ecb33e134c13f37e6884240.png?1797699392</webfeeds:featuredImage>
+  <summary>About 40% of the project requests Arounda reviewed in six months were written by AI. The Arounda Team explains where those briefs break and how to write one a design team can work with.</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://cdn.dribbble.com/uploads/74073/original/c06010126ecb33e134c13f37e6884240.png?1797699392#foto" alt="Portada" style="max-width:100%; height:auto; border-radius:6px;" /&gt;&lt;/p&gt;
+&lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;About 40% of the project requests Arounda reviewed in six months were written by AI. The Arounda Team explains where those briefs break and how to write one a design team can work with.&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;By Arounda Team&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;&lt;em&gt;About the Author:&lt;/em&gt;&lt;/strong&gt; &lt;em&gt;Arounda is an AI product design and engineering studio founded in 2016 and based in Tallinn, Estonia. The team has worked on 350+ product initiatives for clients including Universal Music, WordPress and Chalhoub Group.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;A brief used to take a founder a week. Now it takes ten minutes and a chat window. Over the last six months, our team at &lt;a href="https://arounda.agency/?utm_source=dribbble&amp;amp;utm_medium=article&amp;amp;utm_campaign=bonus_article" rel="nofollow noopener" target="_blank"&gt;Arounda&lt;/a&gt; reviewed more than 100 project requests, and about 40% of them were written by AI.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Those briefs look finished. They are long, well structured and confident. Then the first call starts, and instead of talking about what the product needs to do, we spend it taking the brief apart.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;We use AI every day, and drafting a brief with ChatGPT or Claude is a smart way to collect your thoughts. Below are the five places where we see AI-written briefs break, with examples from our own projects, and what to change before you post your next design project brief on Dribbble.&lt;/p&gt;
+
+&lt;figure class="wp-block-video"&gt;&lt;video controls="" src="https://cdn.dribbble.com/userupload/49861934/file/a14ad99928925885975e74da8bf038d5.mp4"&gt;&lt;/video&gt;&lt;/figure&gt;
+
+&lt;h2 class="wp-block-heading"&gt;1. It agrees with everything you ask for&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Ask an AI assistant whether your app can ship real-time collaboration, an AI copilot and a full admin panel in eight weeks, and it will write you a plan for exactly that. It is built to be helpful, so it rarely says no. &lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;With AI-written requests, scope creep starts before the project does. We often spend the first three meetings stripping the brief back to what the budget and timeline can actually cover. A brief nobody has argued with is how that starts: the first person to question it is the studio you hired, and by then you’re paying for the conversation.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;In practice:&lt;/strong&gt; before you send the brief, ask the AI to argue against it. “What here is unrealistic for this budget and timeline?” gets you further than “Make this brief more professional.”&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;2. It doesn’t know your business&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;AI has never met your users. It doesn’t know which part of your product confuses them, what your compliance team needs to sign off on or how your market differs from the average one in its training data. So it fills the gaps with averages.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;MYSO is a good example of why that fails. It’s a DeFi lending platform from Bern, Switzerland, with separate flows for borrowers, arrangers and lenders. Crypto lending was a new field with heavy documentation and few patterns to copy. No generic brief could have described it.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Our team started by structuring that documentation into one app flow, turned the flow into wireframes the client could test, and only then moved to the redesign and the design system. The project took five months. After launch, MYSO reported an 85% user satisfaction rate, 70% retention and 15% more new users.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74072/original/93a21b9116ea78e7476686b41ba278f3.webp?1797699337" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;MYSO: research, user flow and wireframes came before any UI was drawn.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;In practice:&lt;/strong&gt; write the context yourself, even as rough notes: who uses the product, what they complain about and what success looks like in numbers. Let AI tidy the wording, not invent the substance.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;3. It turns into a feature salad&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;This is the pattern we see most. The brief lists every feature AI could think of for this kind of product: dashboards, notifications, analytics, an AI assistant, integrations, dark mode. Some contradict each other. Few are tied to a goal. In one project, our team spent about 30% of the planned hours explaining which AI-suggested features the client didn’t need.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/userupload/49267147/file/b3030e98aeacfe11104d5cef5d1ca7ac.png?resize=2048x1536&amp;amp;vertical=center" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Web design for an AI SaaS analytics platform by Arounda.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;In practice:&lt;/strong&gt; pick the one outcome the project has to move, such as activation, retention or time to complete a task. Every feature on the list should be there because it moves that number. Put that outcome in the first line of your brief before you start &lt;a href="https://dribbble.com/hire/product-designers" rel="nofollow noopener" target="_blank"&gt;hiring product designers&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;4. The budget comes from nowhere&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;AI will give you a number if you ask for one. It doesn’t know what a senior product designer costs in your market, how many review rounds your stakeholders need or whether your backend can support the new flows without rework.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;In the requests we reviewed, the budget AI suggested and the real cost of delivery differed by 50% to 200%. Nobody did anything wrong. The number just wasn’t connected to the work.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;In practice:&lt;/strong&gt; set the budget yourself, as a range you can actually spend, and put it in the brief. Then ask studios what they would keep and what they would cut to fit it. Their answers will tell you more than any AI estimate.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;5. It reads your contract like a word list&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Some clients now run contracts and NDAs through AI before signing. AI flags standard clauses as risky because it reads the words without knowing what is normal in design and development work. When AI was the main legal reviewer, signing took 14 to 21 days longer on average, and most of that time went to clauses both sides would have accepted on day one.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/userupload/49475902/file/d474638e6358bab5cb298efa48880464.png?resize=2048x1536&amp;amp;vertical=center" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Web design for a law firm by Arounda.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;In practice:&lt;/strong&gt; use AI to summarize a contract so you know what to ask. Leave the decision to a person who has signed agency contracts before.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;How to use AI on your next brief&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;AI is a good editor and a poor decision-maker. The workflow that works for our clients:&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;1. &lt;strong&gt;Write the facts first.&lt;/strong&gt; Budget range, deadline, business goal and who the users are. These come from you.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;2. &lt;strong&gt;Let AI structure it.&lt;/strong&gt; Paste your notes and ask it to turn them into a clear brief without adding features or assumptions.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;3. &lt;strong&gt;Ask AI for questions, not answers.&lt;/strong&gt; “What would a design team need to know that this brief doesn’t say?” gives you a checklist of the gaps.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;4. &lt;strong&gt;Read every line before you send it.&lt;/strong&gt; Delete anything you didn’t decide yourself and anything you can’t explain on a call.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The same logic works after the brief. On a no-code platform where recruiting teams build generative AI workflows, our team tested functionality and &lt;a href="https://dribbble.com/hire/ui-ux-designers" rel="nofollow noopener" target="_blank"&gt;user flows&lt;/a&gt; on wireframes before development started, so the expensive questions got answered while changes were still cheap.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/userupload/48807910/file/92a5d48b4a7120e59a0f1d99bcd29445.png?resize=2048x1536&amp;amp;vertical=center" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Web design for a workflow automation platform by Arounda.&lt;/em&gt;&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Bring a draft, not a decision&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;A brief with gaps is fine. Designers and engineers are good at filling gaps when they can see which ones are open. What slows projects down is a brief that looks finished and isn’t.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;More teams now arrive with a working prototype they built with AI tools. That’s a strong start. Getting it to production, with a real design system, clean code and flows that hold up under real users, is the work our design engineers own from the first screen to shipped code.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;If you’re taking an AI-built prototype to production or planning a SaaS redesign, &lt;a href="https://arounda.agency/contact1?utm_source=dribbble&amp;amp;utm_medium=article&amp;amp;utm_campaign=bonus_article" rel="nofollow noopener" target="_blank"&gt;talk to our team at Arounda&lt;/a&gt; or &lt;a href="https://dribbble.com/arounda" rel="nofollow noopener" target="_blank"&gt;see more of our work&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt; ⁠&lt;/p&gt;
 
 
