@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curso completo para crear animaciones cartoon con IA usando Claude y Seedance: prompts, personajes consistentes y flujo de trabajo — Frame &amp; Prompt</title>
+  <meta name="description" content="La combinación de Claude como cerebro narrativo y Seedance como motor de video permite producir animaciones cartoon con IA de forma coherente y profesional. El método se apoya en tres pilares: ideación de conceptos únicos, desarrollo de historias con diálogos y generación de prompts detallados para ">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Curso completo para crear animaciones cartoon con IA usando Claude y Seedance: prompts, personajes consistentes y flujo de trabajo">
+  <meta property="og:description" content="La combinación de Claude como cerebro narrativo y Seedance como motor de video permite producir animaciones cartoon con IA de forma coherente y profesional. El método se apoya en tres pilares: ideación de conceptos únicos, desarrollo de historias con diálogos y generación de prompts detallados para ">
+  <meta property="og:image" content="https://i.ytimg.com/vi/gZP1wMuvpfg/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-gZP1wMuvpfg.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Curso completo para crear animaciones cartoon con IA usando Claude y Seedance: prompts, personajes consistentes y flujo de trabajo">
+  <meta name="twitter:description" content="La combinación de Claude como cerebro narrativo y Seedance como motor de video permite producir animaciones cartoon con IA de forma coherente y profesional. El método se apoya en tres pilares: ideación de conceptos únicos, desarrollo de historias con diálogos y generación de prompts detallados para ">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/gZP1wMuvpfg/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-gZP1wMuvpfg.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Curso completo para crear animaciones cartoon con IA usando Claude y Seedance: prompts, personajes consistentes y flujo de trabajo</h1>
+        <div class="metadata">
+          <span>Por <strong>Dan Kieft</strong></span>
+          <time datetime='2026-12-23T17:09:02.873103-05:00'>2026-12-23</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/gZP1wMuvpfg" title="Curso completo para crear animaciones cartoon con IA usando Claude y Seedance: prompts, personajes consistentes y flujo de trabajo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=gZP1wMuvpfg" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">La combinación de Claude como cerebro narrativo y Seedance como motor de video permite producir animaciones cartoon con IA de forma coherente y profesional. El método se apoya en tres pilares: ideación de conceptos únicos, desarrollo de historias con diálogos y generación de prompts detallados para mantener la consistencia visual de los personajes. El creador Dan Kieft comparte su flujo de trabajo completo, junto con una comunidad gratuita y una página web con los prompts exactos para replicar el proceso.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Dan Kieft</strong>: <a href="https://www.youtube.com/watch?v=gZP1wMuvpfg" target="_blank" rel="noopener">How To Make AI Cartoon Animation Videos with Seedance 2.6 &amp; Claude</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Claude como cerebro creativo: de la idea al guion</h3>
+<p>El primer paso para crear una animación cartoon con IA no es generar imágenes, sino definir un concepto único y una historia sólida. Dan Kieft utiliza <strong>Claude</strong>, el modelo de lenguaje de Anthropic, para idear el concepto central de la animación, desarrollar la narrativa y estructurar los diálogos escena por escena. Esta fase creativa es clave para que el resultado final tenga coherencia argumental y no sea una simple sucesión de imágenes generadas al azar.</p>
+<p>Claude actúa como un guionista virtual: a partir de una idea inicial, el modelo propone giros argumentales, define el tono y escribe los diálogos de los personajes. Además, Claude puede refinar el guion iterativamente, ajustando el ritmo y la estructura hasta obtener una historia lista para ser animada. Este enfoque permite que el creador se concentre en la dirección creativa mientras la IA se encarga de la parte más laboriosa de la escritura.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Personajes consistentes: el reto de la animación con IA</h3>
+<p>Uno de los mayores desafíos al generar animaciones con IA es mantener la consistencia de los personajes a lo largo de las escenas. Si cada fotograma se genera de forma independiente, el personaje puede cambiar de aspecto, ropa o proporciones. Para evitarlo, el tutorial propone generar <strong>prompts detallados</strong> que describan con precisión las características visuales de cada personaje: forma de la cara, colores, vestimenta, accesorios y estilo de dibujo.</p>
+<p>Estos prompts se utilizan como base para todas las escenas, de modo que el generador de video reciba instrucciones coherentes en cada iteración. Claude puede ayudar a redactar estos prompts descriptivos, asegurando que incluyan todos los detalles relevantes y que se mantengan consistentes entre escenas. El resultado es una animación donde los personajes se reconocen fácilmente a lo largo de toda la historia.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Seedance: el motor de video que da vida a las escenas</h3>
+<p>Con el guion y los prompts de personajes listos, el siguiente paso es la generación de video. <strong>Seedance</strong> actúa como el generador de video con IA que anima las escenas a partir de los prompts e imágenes generadas. El flujo de trabajo consiste en alimentar a Seedance con los prompts detallados y, opcionalmente, con imágenes de referencia de los personajes para mantener la consistencia visual.</p>
+<p>Seedance interpreta las instrucciones y produce clips animados que luego se ensamblan para formar la animación completa. La clave está en la precisión de los prompts: cuanto más detallados sean, mejor será el resultado. El tutorial recomienda revisar y ajustar los prompts según los resultados obtenidos, iterando hasta lograr la calidad deseada. Este proceso de prueba y error es fundamental para dominar la herramienta.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Recursos gratuitos: prompts y comunidad</h3>
+<p>Para facilitar la replicación del método, Dan Kieft pone a disposición de los interesados una <strong>página web</strong> con los prompts exactos utilizados en el tutorial (https://animated-cartoon-videos.vercel.app/). Allí se pueden consultar los textos completos para idear conceptos, desarrollar historias y generar personajes consistentes, lo que ahorra tiempo a quienes quieran empezar sin partir de cero.</p>
+<p>Además, el creador gestiona una <strong>comunidad gratuita en Skool</strong> (https://www.skool.com/nextgenai) donde comparte prompts, resuelve dudas y se discuten técnicas de IA aplicadas a la animación. Participar en la comunidad permite acceder a actualizaciones, ver ejemplos de otros usuarios y mejorar el flujo de trabajo con el feedback colectivo. Estos recursos complementan el tutorial y convierten el proceso en una experiencia más accesible para principiantes.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Flujo de trabajo: Claude (concepto, guion, prompts) → Seedance (generación de video) → ensamblaje final.</li>
+<li>Para mantener la consistencia de personajes, incluye en cada prompt una descripción detallada y fija de sus características visuales.</li>
+<li>Los prompts exactos del curso están disponibles en https://animated-cartoon-videos.vercel.app/</li>
+<li>Comunidad gratuita con prompts y soporte: https://www.skool.com/nextgenai</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Claude</strong> — Modelo de lenguaje para idear conceptos, escribir historias y generar prompts detallados.</li>
+<li><strong>Seedance</strong> — Generador de video con IA para animar escenas cartoon a partir de prompts e imágenes.</li>
+<li><a href="https://animated-cartoon-videos.vercel.app/" target="_blank" rel="noopener"><strong>Página de prompts del curso</strong></a> — Repositorio web con los prompts utilizados en el tutorial.</li>
+<li><a href="https://www.skool.com/nextgenai" target="_blank" rel="noopener"><strong>Comunidad NextGenAI (Skool)</strong></a> — Comunidad gratuita donde el creador comparte prompts y se discute sobre IA.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-gZP1wMuvpfg.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
