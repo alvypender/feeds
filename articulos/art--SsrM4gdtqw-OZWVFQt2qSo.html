@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GPT-Ada: el modelo de OpenAI que genera video y juegos escribiendo código para Blender, Unreal y Houdini, frente a Claude Opus 5.6 y los nuevos modelos de mundo — Frame &amp; Prompt</title>
+  <meta name="description" content="OpenAI ha presentado GPT-Ada, el primer modelo del programa Voyager, que no produce píxeles sino código ejecutable en Blender, Unreal Engine o Houdini para crear video, juegos y simulaciones. Sus demos impresionan: un rally con 480 comprobaciones por segundo, un juego completo en dos semanas, una ci">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="GPT-Ada: el modelo de OpenAI que genera video y juegos escribiendo código para Blender, Unreal y Houdini, frente a Claude Opus 5.6 y los nuevos modelos de mundo">
+  <meta property="og:description" content="OpenAI ha presentado GPT-Ada, el primer modelo del programa Voyager, que no produce píxeles sino código ejecutable en Blender, Unreal Engine o Houdini para crear video, juegos y simulaciones. Sus demos impresionan: un rally con 480 comprobaciones por segundo, un juego completo en dos semanas, una ci">
+  <meta property="og:image" content="https://i.ytimg.com/vi/-SsrM4gdtqw/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art--SsrM4gdtqw-OZWVFQt2qSo.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GPT-Ada: el modelo de OpenAI que genera video y juegos escribiendo código para Blender, Unreal y Houdini, frente a Claude Opus 5.6 y los nuevos modelos de mundo">
+  <meta name="twitter:description" content="OpenAI ha presentado GPT-Ada, el primer modelo del programa Voyager, que no produce píxeles sino código ejecutable en Blender, Unreal Engine o Houdini para crear video, juegos y simulaciones. Sus demos impresionan: un rally con 480 comprobaciones por segundo, un juego completo en dos semanas, una ci">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/-SsrM4gdtqw/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art--SsrM4gdtqw-OZWVFQt2qSo.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">GPT-Ada: el modelo de OpenAI que genera video y juegos escribiendo código para Blender, Unreal y Houdini, frente a Claude Opus 5.6 y los nuevos modelos de mundo</h1>
+        <div class="metadata">
+          <span>Por <strong>CyberJungle + Theoretically Media</strong></span>
+          <time datetime='2026-12-23T17:08:03.813871-05:00'>2026-12-23</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/-SsrM4gdtqw" title="GPT-Ada: el modelo de OpenAI que genera video y juegos escribiendo código para Blender, Unreal y Houdini, frente a Claude Opus 5.6 y los nuevos modelos de mundo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=-SsrM4gdtqw" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">OpenAI ha presentado GPT-Ada, el primer modelo del programa Voyager, que no produce píxeles sino código ejecutable en Blender, Unreal Engine o Houdini para crear video, juegos y simulaciones. Sus demos impresionan: un rally con 480 comprobaciones por segundo, un juego completo en dos semanas, una ciudad de 880.000 objetos desde 24 MB de código y un núcleo RISC-V que arranca Linux. Aunque solo está disponible por invitación para empresas, la generación basada en código se perfila como la dirección dominante frente a los modelos de video tradicionales y los nuevos modelos de mundo de Alibaba y Tencent.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>CyberJungle</strong>: <a href="https://www.youtube.com/watch?v=-SsrM4gdtqw" target="_blank" rel="noopener">This Is Not AI Video. OpenAI&#x27;s GPT-Ada Wrote It as Code</a> · <strong>Theoretically Media</strong>: <a href="https://www.youtube.com/watch?v=OZWVFQt2qSo" target="_blank" rel="noopener">Code Is the New Camera? (GPT-Ada and Opus 5.6) &amp; Seedance 2.6 Hacks</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">GPT-Ada: el código como nuevo lenguaje audiovisual</h3>
+<p>OpenAI ha sorprendido con <strong>GPT-Ada</strong>, el primer modelo del programa <strong>Voyager</strong>, un proyecto de acceso anticipado para empresas y grupos de investigación. A diferencia de los modelos de video convencionales que generan píxeles directamente, GPT-Ada produce <strong>código</strong> que luego se ejecuta en herramientas de creación como <strong>Blender</strong>, <strong>Unreal Engine</strong> o <strong>Houdini</strong> para renderizar el resultado final. Esta aproximación, que el creador de contenido CyberJungle describe como «no es video IA, es código», supone un cambio de paradigma: el modelo no dibuja la escena, sino que escribe el programa que la construye.</p>
+<p>El acceso a GPT-Ada es <strong>solo por invitación</strong>, sin precio público ni fecha de lanzamiento. OpenAI aprueba cada caso de uso individualmente y ya ha nombrado socios estratégicos como <strong>AMD</strong>, <strong>Shopify</strong>, <strong>Higgsfield</strong>, <strong>Epic Games</strong> y <strong>Diode Computers</strong>. La propuesta es radical: en lugar de competir en la generación directa de video, OpenAI apuesta por un modelo que domina la lógica de la programación y la simulación física, dejando el renderizado a los motores gráficos profesionales.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Demos que desafían los límites de la simulación y el diseño</h3>
+<p>Las demostraciones públicas de GPT-Ada abarcan desde videojuegos completos hasta diseño de hardware. En el ámbito del video, un <strong>rally en Blender</strong> generado a partir de una descripción escrita muestra un coche, un conductor y efectos de lluvia, con una simulación física que realiza <strong>480 comprobaciones por segundo por neumático</strong> y codifica <strong>12 pistas de audio</strong>. En Unreal Engine, GPT-Ada creó el juego <strong>CRITTERZ</strong> en aproximadamente dos semanas, incluyendo todos los elementos excepto la música, con bosques, costas, zonas submarinas y cuevas. Otro proyecto, <strong>Bite Size Town</strong> (Unreal Engine 5.9), generó alrededor de <strong>600 objetos rompibles</strong>; un solo asset, un pato de madera, pasó de una semana de trabajo a solo <strong>4 horas</strong>.</p>
+<p>La escalabilidad es otro de los puntos fuertes. La ciudad de <strong>Malé</strong> se construyó con más de <strong>880.000 objetos</strong> y <strong>11.000 edificios</strong> a partir de solo <strong>24 MB de código</strong>. En el terreno del hardware, GPT-Ada generó un <strong>núcleo RISC-V de 64 bits</strong> que arranca Linux en simulación; <strong>9 de cada 10 diseños</strong> cumplieron todos los requisitos y fueron <strong>5 veces más rápidos</strong> que el diseño de referencia, superando a GPT-6.3 Astra. En robótica, programó un robot para tocar el piano: inicialmente falló <strong>12 de 59 notas</strong>, pero aprendió a tocarlas todas correctamente en menos de <strong>20 minutos</strong>. La plataforma <strong>Higgsfield</strong> también probó GPT-Ada: generó una escena de tornado de fuego en Blender, Houdini y Unreal Engine en <strong>40 minutos</strong>, y una secuencia de juego animada en <strong>7 horas</strong>.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Comprensión de video nativa y comparativas con Claude Opus 5.6</h3>
+<p>Más allá de la generación de código, GPT-Ada demuestra una capacidad de <strong>comprensión de video nativa</strong> que va más allá del análisis fotograma a fotograma. En una prueba de Higgsfield, el modelo adivinó un dibujo a partir de los movimientos de una mano con <strong>100% de precisión</strong>, leyendo el movimiento en lugar de dividir el video en imágenes estáticas. Esta habilidad también se observó en GPT-6.3 Astra, que logró adivinar PINs a partir de movimientos de pulgar en una webcam, mientras que Claude Fable 5.2 falló en la tarea.</p>
+<p>La comparación con <strong>Claude Opus 5.6</strong> de Anthropic es inevitable. En una prueba con un prompt para un comercial de zapatillas de 36 segundos, GPT-Ada mostró un «gusto» estético que Opus carecía, según el análisis de CyberJungle. Sin embargo, Theoretically Media destaca a Opus 5.6 como un «arnés de gran cerebro» para simulaciones complejas: más de 100 agentes construyeron una recreación 1:1 de Manhattan (<strong>Bike Around NYC</strong>) usando este modelo. No obstante, advierte limitaciones operativas: restricciones de tokens, fricción con salvaguardas y tendencias de editorialización en extracciones de datos. La conclusión es que GPT-Ada lidera en generación de código a video, mientras que Opus 5.6 sobresale en simulación multiagente, aunque con más fricción.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Flujos de trabajo prácticos: de GPT-6.3 Astra a Seedance 2.6</h3>
+<p>Para quienes no tienen acceso a GPT-Ada, Theoretically Media propone un flujo alternativo: utilizar <strong>GPT-6.3 Astra</strong> para replicar entornos de Blender y luego aplicar una pasada de <strong>video a video con Seedance 2.6</strong> para cerrar la brecha fotorrealista. El creador probó esta combinación y concluyó que, aunque hay ligeras diferencias en iluminación y texturas, la distancia con la demo original de GPT-Ada es «significativamente menor de lo esperado». Seedance 2.6 se presenta como una actualización menor (0.1) que mejora la estabilidad en secuencias de acción de hasta 15 segundos, como columpios de cuerda, a la espera de la versión 3.0.</p>
+<p>Otra técnica destacada es el <strong>storyboard &#x27;Burst&#x27;</strong> de Roope Rainisto: generar tomas de corte rápido en modelos como MiniMax H3, HappyWan o Seedance a resoluciones de <strong>480p o 720p</strong> para extraer fotogramas de referencia altamente coherentes que sirvan de base para un flujo de video a video. Aprovechar estas resoluciones menores en Seedance permite prototipado rápido y ahorro de créditos antes de escalar a producciones finales. Además, el video menciona herramientas de apoyo como <strong>LTX Video</strong> para VFX (conversión SDR a HDR v2, Alpha Gen v2 y compositing vía API).</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Modelos de mundo: Alibaba HappyOyster 1.5 y Tencent HY-World 3</h3>
+<p>La conversación se extiende a los <strong>modelos de mundo</strong>, una categoría emergente que busca generar entornos interactivos en tiempo real. <strong>Alibaba HappyOyster 1.5</strong> se presenta como un modelo estilo Genie 4 capaz de generar hasta <strong>3 minutos a 720p</strong>, con un plan gratuito de 3 minutos por día. Las pruebas de Theoretically Media muestran mejoras notables en la consistencia de personajes, como en el caso de «Jungle Girl», en comparación con iteraciones anteriores. Por su parte, <strong>Tencent HY-World 3</strong> se basa en Hunyuan Scene-to-3D y separa objetos en mallas texturizadas y panoramas 8K, una aproximación más orientada a la reconstrucción 3D que a la generación directa de video.</p>
+<p>Estos modelos de mundo compiten con propuestas como <strong>World Labs</strong> (Marble y Atlas) y plantean un futuro donde la generación de entornos interactivos se acerca a la de video. La especulación sobre una posible discontinuación de <strong>Sora</strong> en marzo de 2026, mencionada en el video de CyberJungle, sugiere que OpenAI podría estar reorientando su estrategia hacia la generación basada en código y los modelos de mundo, dejando atrás los modelos de video puro.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Conclusión: el código como dirección clara para los modelos de video</h3>
+<p>GPT-Ada representa un salto cualitativo: no es un generador de video, sino un <strong>generador de sistemas</strong> que escribe código para motores profesionales. Sus demos —desde el rally con 480 comprobaciones por segundo hasta el núcleo RISC-V que arranca Linux— demuestran una versatilidad que ningún modelo de video tradicional ha igualado. Aunque su acceso restringido limita su adopción inmediata, la dirección es clara: la generación basada en código se perfila como el futuro de la creación audiovisual y de simulaciones complejas. Mientras tanto, alternativas como la combinación de GPT-6.3 Astra con Seedance 2.6 y técnicas como el storyboard &#x27;Burst&#x27; permiten a los creadores acercarse a estos resultados hoy mismo.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>GPT-Ada no genera píxeles: escribe código para Blender, Unreal Engine o Houdini; el renderizado final lo hace el motor.</li>
+<li>Para imitar sus demos sin acceso: usa GPT-6.3 Astra para generar el código de la escena y luego aplica video a video con Seedance 2.6.</li>
+<li>Técnica &#x27;Burst&#x27; de Roope Rainisto: genera tomas rápidas a 480p/720p en Seedance o similares para extraer fotogramas de referencia coherentes.</li>
+<li>Alibaba HappyOyster 1.5 ofrece 3 minutos gratis al día para generar mundos interactivos de hasta 3 minutos a 720p.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://openai.com/index/voyager/" target="_blank" rel="noopener"><strong>GPT-Ada</strong></a> — Modelo de OpenAI que genera código para video, juegos y simulaciones; acceso solo por invitación.</li>
+<li><a href="https://openai.com/form/voyager/" target="_blank" rel="noopener"><strong>Programa Voyager de OpenAI</strong></a> — Programa de acceso anticipado para empresas y grupos de investigación.</li>
+<li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener"><strong>Claude Opus 5.6</strong></a> — Modelo de Anthropic comparado con GPT-Ada en generación de simulaciones complejas.</li>
+<li><strong>Seedance 2.6</strong> — Modelo de video para pases de video a video y consistencia en escenas de acción.</li>
+<li><a href="https://www.happyoyster.com/" target="_blank" rel="noopener"><strong>Alibaba HappyOyster 1.5</strong></a> — Modelo de mundos interactivos en tiempo real de hasta 3 minutos a 720p.</li>
+<li><a href="https://3d.hunyuan.tencent.com/sceneTo3D" target="_blank" rel="noopener"><strong>Tencent HY-World 3</strong></a> — Modelo de generación de mundos basado en Hunyuan Scene-to-3D.</li>
+<li><a href="https://www.worldlabs.ai/" target="_blank" rel="noopener"><strong>World Labs</strong></a> — Plataforma de modelos de mundos tridimensionales (Marble y Atlas).</li>
+<li><a href="https://bikearoundnyc.com/" target="_blank" rel="noopener"><strong>Bike Around New York</strong></a> — Simulación interactiva 1:1 de Manhattan construida con agentes de Claude Opus 5.6.</li>
+<li><a href="https://console.ltx.io/" target="_blank" rel="noopener"><strong>LTX Video</strong></a> — Herramienta de VFX con conversión SDR a HDR v2, Alpha Gen v2 y compositing vía API.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art--SsrM4gdtqw-OZWVFQt2qSo.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
