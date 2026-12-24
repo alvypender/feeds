@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeepSeek multiplica por diez su capacidad de generar código para chips en solo dos meses y avanza hacia la auto-mejora — Frame &amp; Prompt</title>
+  <meta name="description" content="DeepSeek ha pasado de un 6,7% a un 65,3% de acierto en el benchmark Ascend Kernels entre agosto y diciembre, un salto de casi diez veces en solo dos meses. El avance no es solo cuantitativo: el proceso de entrenamiento iterativo entre versiones del modelo (v1 a v4) sugiere que la IA ya puede mejorar">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="DeepSeek multiplica por diez su capacidad de generar código para chips en solo dos meses y avanza hacia la auto-mejora">
+  <meta property="og:description" content="DeepSeek ha pasado de un 6,7% a un 65,3% de acierto en el benchmark Ascend Kernels entre agosto y diciembre, un salto de casi diez veces en solo dos meses. El avance no es solo cuantitativo: el proceso de entrenamiento iterativo entre versiones del modelo (v1 a v4) sugiere que la IA ya puede mejorar">
+  <meta property="og:image" content="https://i.ytimg.com/vi/0m_ksWy_J9c/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-0m_ksWy_J9c.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DeepSeek multiplica por diez su capacidad de generar código para chips en solo dos meses y avanza hacia la auto-mejora">
+  <meta name="twitter:description" content="DeepSeek ha pasado de un 6,7% a un 65,3% de acierto en el benchmark Ascend Kernels entre agosto y diciembre, un salto de casi diez veces en solo dos meses. El avance no es solo cuantitativo: el proceso de entrenamiento iterativo entre versiones del modelo (v1 a v4) sugiere que la IA ya puede mejorar">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/0m_ksWy_J9c/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-0m_ksWy_J9c.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">DeepSeek multiplica por diez su capacidad de generar código para chips en solo dos meses y avanza hacia la auto-mejora</h1>
+        <div class="metadata">
+          <span>Por <strong>Two Minute Papers</strong></span>
+          <time datetime='2026-12-24T17:12:28.247138-05:00'>2026-12-24</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/0m_ksWy_J9c" title="DeepSeek multiplica por diez su capacidad de generar código para chips en solo dos meses y avanza hacia la auto-mejora" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=0m_ksWy_J9c" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">DeepSeek ha pasado de un 6,7% a un 65,3% de acierto en el benchmark Ascend Kernels entre agosto y diciembre, un salto de casi diez veces en solo dos meses. El avance no es solo cuantitativo: el proceso de entrenamiento iterativo entre versiones del modelo (v1 a v4) sugiere que la IA ya puede mejorar su propio código, abriendo la puerta a la auto-mejora en un dominio técnico tan especializado como la generación de kernels para chips.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Two Minute Papers</strong> (Short): <a href="https://www.youtube.com/shorts/0m_ksWy_J9c" target="_blank" rel="noopener">DeepSeek’s New AI: This Is Where It Gets Insane</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Del 6,7% al 65,3%: la evolución que redefine el benchmark</h3>
+<p>En agosto, el modelo de DeepSeek apenas alcanzaba un <strong>6,7%</strong> de rendimiento en el benchmark <em>Ascend Kernels</em>, una prueba que evalúa la capacidad de generar código para kernels de chips, piezas críticas que optimizan la ejecución en hardware especializado. Solo dos meses después, en octubre, la cifra se disparó hasta el <strong>50,0%</strong>, lo que representa una mejora de aproximadamente <strong>diez veces</strong> en un lapso brevísimo. Para diciembre, el porcentaje subió hasta el <strong>65,3%</strong>, consolidando una trayectoria exponencial que pocas veces se ve en un dominio tan técnico y con tan pocos datos de entrenamiento disponibles.</p>
+<p>La relevancia de este salto radica en la naturaleza del problema: escribir kernels para chips Ascend —la arquitectura de aceleración de Huawei— exige un conocimiento profundo de la arquitectura de hardware, los compiladores y las optimizaciones de bajo nivel. No se trata de generar código genérico, sino de producir instrucciones que expriman al máximo el rendimiento del silicio. Que un modelo de lenguaje haya pasado de fallar en casi todos los casos a resolver dos de cada tres en solo cuatro meses indica que DeepSeek ha encontrado una forma eficiente de aprender en un terreno históricamente reservado a especialistas humanos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El ciclo de auto-mejora: cómo v1 engendra a v2 y así hasta v4</h3>
+<p>El mecanismo detrás de este avance es un <strong>ciclo de entrenamiento iterativo</strong> que el video de Two Minute Papers ilustra con claridad. La versión 1 del modelo (v1) genera código para kernels; ese código, aunque imperfecto, se utiliza como base para entrenar una versión 2 (v2) que produce resultados mejores. Con v2 se repite el proceso: su código alimenta el entrenamiento de v3, y este a su vez conduce a v4. Cada iteración no solo mejora la calidad del código generado, sino que refina la capacidad del modelo para entender las reglas implícitas del dominio.</p>
+<p>Lo fascinante es que, al alcanzar cierto nivel de competencia, el sistema puede ser solicitado para <strong>mejorarse a sí mismo</strong>. Es decir, la IA no solo genera código para chips, sino que puede generar el código o los datos necesarios para entrenar a su propia próxima versión. Este bucle de retroalimentación positiva es lo que explica la aceleración observada: cada versión parte de un punto de partida más alto y, además, produce material de entrenamiento de mayor calidad para la siguiente. El resultado es una espiral de mejora que, en principio, podría continuar mientras haya recursos computacionales y datos suficientes.</p>
+<p>El video simplifica el proceso con una animación que muestra cómo el código generado por cada versión se evalúa en el benchmark y se retroalimenta al sistema. Aunque la representación es esquemática, captura la esencia: la auto-mejora no es magia, sino un ciclo disciplinado de generación, evaluación y reentrenamiento que amplifica las capacidades iniciales del modelo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Implicaciones para el desarrollo de hardware y la industria de chips</h3>
+<p>La generación automática de kernels tiene un impacto directo en la industria de semiconductores. Históricamente, optimizar el código para chips específicos —como las unidades de procesamiento gráfico (GPU) o los aceleradores de IA como Ascend— requiere equipos de ingenieros con años de experiencia. Un modelo que alcance el 65,3% en un benchmark de este tipo podría reducir drásticamente el tiempo y el costo de desarrollo, permitiendo que empresas más pequeñas o con menos recursos accedan a optimizaciones que antes eran privilegio de unos pocos.</p>
+<p>Además, la capacidad de auto-mejora plantea un escenario en el que la IA no solo asiste a los ingenieros, sino que participa activamente en la evolución del hardware. Si un modelo puede generar kernels cada vez más eficientes, también puede explorar configuraciones de hardware que optimicen aún más su propio rendimiento. Esto abre la puerta a un desarrollo de chips co-diseñado con IA, donde el software y el silicio se ajustan mutuamente en un ciclo continuo. DeepSeek, con su enfoque en código para chips, se posiciona en la vanguardia de esta tendencia, aunque aún queda camino por recorrer para alcanzar la paridad con expertos humanos en todos los casos.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Rendimiento en Ascend Kernels: 6,7% (agosto) → 50,0% (octubre) → 65,3% (diciembre).</li>
+<li>Mejora de ~10x entre agosto y octubre en solo dos meses.</li>
+<li>Ciclo de auto-mejora: v1 genera código → entrena v2 → v2 genera mejor código → entrena v3 → ... hasta v4.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>DeepSeek</strong> — Modelo de IA especializado en generación de código para chips con capacidad de auto-mejora iterativa.</li>
+<li><strong>Ascend Kernels benchmark</strong> — Benchmark para medir la generación automática de kernels en chips Ascend.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-0m_ksWy_J9c.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
