@@ -3,19 +3,110 @@
 <title>Dribbble Stories – Diseño y Curaduría</title>
 <link href="https://dribbble.com/stories"/>
 <id>https://dribbble.com/stories</id>
-<updated>2026-12-22T21:05:09+00:00</updated>
+<updated>2026-12-24T06:18:46+00:00</updated>
 <entry>
-  <title>EV Charging Brand Design: How We Helped Make ChargePoint the Default Choice</title>
-  <link href="https://dribbble.com/stories/2026/12/22/ev-charging-brand-design-how-we-helped-make-chargepoint-the-default-choice"/>
-  <id>https://dribbble.com/stories/2026/12/22/ev-charging-brand-design-how-we-helped-make-chargepoint-the-default-choice</id>
-  <published>2026-12-22T21:05:09+00:00</published>
-  <updated>2026-12-22T21:05:09+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://cdn.dribbble.com/uploads/74098/original/aa1cc831ab022f520d26e634889c8a37.jpg?1797972098"/>
-  <media:content url="https://cdn.dribbble.com/uploads/74098/original/aa1cc831ab022f520d26e634889c8a37.jpg?1797972098" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://cdn.dribbble.com/uploads/74098/original/aa1cc831ab022f520d26e634889c8a37.jpg?1797972098"/>
-  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/74098/original/aa1cc831ab022f520d26e634889c8a37.jpg?1797972098</webfeeds:featuredImage>
+  <title>How To Design for AI Agent Interactions in HealthTech</title>
+  <link href="https://dribbble.com/stories/2026/12/24/how-to-design-for-ai-agent-interactions-in-healthtech"/>
+  <id>https://dribbble.com/stories/2026/12/24/how-to-design-for-ai-agent-interactions-in-healthtech</id>
+  <published>2026-12-24T06:18:46+00:00</published>
+  <updated>2026-12-24T06:18:46+00:00</updated>
+  <link rel="enclosure" type="image/png" href="https://cdn.dribbble.com/uploads/74164/original/16c8d9b09807ff45442d35ab43013a5d.png?1798092645"/>
+  <media:content url="https://cdn.dribbble.com/uploads/74164/original/16c8d9b09807ff45442d35ab43013a5d.png?1798092645" medium="image" type="image/png"/>
+  <media:thumbnail url="https://cdn.dribbble.com/uploads/74164/original/16c8d9b09807ff45442d35ab43013a5d.png?1798092645"/>
+  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/74164/original/16c8d9b09807ff45442d35ab43013a5d.png?1798092645</webfeeds:featuredImage>
+  <summary>MindSea CEO Reuben Hall shares how to design AI agents for healthcare that care teams trust and patients feel comfortable using, from keeping clinicians in control to telling patients when they're talking to AI.</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://cdn.dribbble.com/uploads/74164/original/16c8d9b09807ff45442d35ab43013a5d.png?1798092645#foto" alt="Portada" style="max-width:100%; height:auto; border-radius:6px;" /&gt;&lt;/p&gt;
+&lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;MindSea CEO Reuben Hall shares how to design AI agents for healthcare that care teams trust and patients feel comfortable using, from keeping clinicians in control to telling patients when they&amp;#x27;re talking to AI.&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;By Reuben Hall, CEO, MindSea&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;&lt;em&gt;About the Author:&lt;/em&gt;&lt;/strong&gt; &lt;em&gt;Reuben Hall is CEO of MindSea, a healthcare app development company building mobile and web apps for U.S. and Canadian healthcare teams since 2007. He started at MindSea in 2008 as a UX designer and became CEO in 2018. He approaches every product from the user’s side, beginning with how patients and clinicians fit technology into their day.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Clinicians are embracing AI. In the American Medical Association’s 2026 physician survey, 81% of physicians said they use AI in their practice, more than double the 38% in 2023, and about three in four said it improves their ability to care for patients.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;They also see the opportunity in patient communication. Agents can help care teams answer questions and follow up faster at a time when patients send more messages than ever. But patients act on what their doctor’s office tells them, so a wrong message costs more than in most AI interactions. In a 2026 JAMA Network Open study of 40 patients, participants were comfortable with AI-drafted portal messages when a clinician reviewed them and the practice disclosed the AI use.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Here are the design considerations we’ve adopted while working on &lt;a href="https://mindsea.com/services/healthcare-ai-development/" rel="nofollow noopener" target="_blank"&gt;AI agent projects&lt;/a&gt; with clients. The main example we’ll use for this article is similar to an AI assistant we recently designed for a primary care clinic’s patient messaging. It answers simple questions from the medical record and drafts replies and follow-up tasks for the care team to review. The images are illustrative mockups with a fictional clinic, since the project is still in development.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;1. Map the communication workflow before adding an agent&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Care teams decide whether staff use an agent at all, so start with their workflow. An agent saves time on routine questions and adds clutter everywhere else. Map how messages arrive and where staff lose the most time, then start with the message types that take the most effort.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;In our build, care navigators juggled conversations across SMS, email and the patient portal, and one thread often held several requests. We placed AI suggestions alongside each patient’s conversation, so staff could review each one in the context of the messages it was responding to. We also allowed several suggestions per conversation, because patients rarely ask for one thing at a time.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;2. Build trust by keeping clinicians in control&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Clinicians trust an agent when they decide what reaches the patient. Sort every agent action into two groups: what it does on its own and what it drafts for approval. For each draft, decide which clinical role can approve it. Then show that split clearly in the interface.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Our assistant answers questions it can look up in the record, like when a patient is due for a screening. When a reply needs staff judgment, it writes a draft that staff can approve or revise with plain-language instructions, and they can always restore the original before sending. Some drafts, like those about prescriptions, can only be approved by a physician.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;3. Show where the AI’s information comes from&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;A provider can’t confidently approve what they can’t verify, so every fact in a draft should trace back to its source in one step. In our build, facts pulled from the patient record or the EHR, like a current medication, appear underlined in the draft. Hovering shows the source, and clicking opens the patient’s profile.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;We also flag only the lines that need a closer look, with the reason right next to the words it explains.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74165/original/58bb2ce5c7a355f1d987b98312002f8a.png?1798092815" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;An AI draft with a source pop-up on a medication pulled from the patient record. Illustrative example.&lt;/em&gt;&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;4. Design for auditability, and turn messages into tasks&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Healthcare teams need a full record of every patient message, including who wrote and approved it. In our build, AI drafts have no discard button. Suggestions staff skip move to a reviewed list, and every sent message shows whether it came from the assistant or a staff member.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Patients also ask for things in passing, like a ride or a test. Our assistant reads incoming messages and suggests editable task cards with a title, priority and owner already filled in. A navigator reviews and adds each one, and every task stays linked to the message that started it.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74166/original/576f2e9d050f66074a378446e082a01f.png?1798092827" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;A patient message with an AI-suggested task, ready for a navigator to add. Illustrative example.&lt;/em&gt;&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;5. Tell patients when they’re talking to AI, in every channel&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;In &lt;a href="https://mindsea.com/services/patient-engagement-software-development/" rel="nofollow noopener" target="_blank"&gt;patient engagement software&lt;/a&gt;, patients want fast answers in the channels they already use, and they trust an agent when they know who they’re talking to. Each channel shows the sender differently, so plan the label for each one, starting with the most limited.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Inside the app, a sparkle icon marks AI messages. SMS can’t show icons, so the AI assistant signs off by name in plain text, while email and the patient portal use the sender field. We also planned which earlier messages a caregiver or family member can see when they join a thread. Disclosure is becoming a legal question too: Texas and California now require AI disclosure in some patient communications.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74167/original/b1114f2dd1034e1c1d74be4edd0bb762.png?1798092858" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;An SMS thread with AI disclosure, an AI answer and a handoff to the care navigator. Illustrative example.&lt;/em&gt;&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;6. Give fast answers, and keep a named person one step away&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Patients use portal messaging to get things done, so they value speed most. For routine questions with answers in the record, an agent can reply in seconds. Our assistant answers questions like “When am I due for a mammogram?” straight from the patient’s record, keeps the answer short and ends with an easy way to ask a person.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;When a request needs a human, the handoff should feel like a colleague taking over. If a patient asks for a ride to an appointment, the assistant names who is taking over: “I’ve asked your care navigator to set up the ride.” The navigator picks up in the same thread, so the patient never repeats themselves. Watch for signs of frustration, route those patients to a person quickly and make it easy to opt out of messaging with the AI.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;7. Make every AI message accessible to every patient&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;AI agents put far more text in front of patients than most features do, and patients differ in age, vision, health literacy and the devices they use. Have the agent write in plain language at a reading level your patient population can follow, with one answer per message.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Pair color and icons with a text label, so people who can’t see those cues still know whether they’re hearing from AI or a person. Our SMS sign-off that illustrates whether a message is sent from the AI Assistant or the care provider works with screen readers for exactly that reason. Test AI conversations with screen readers, enlarged text and high-contrast settings, and meet WCAG 2.1 AA contrast and touch-target sizes everywhere. HHS now requires organizations that receive its funding to make patient-facing websites and apps meet WCAG 2.1 Level AA, with the deadline for organizations with 15 or more employees extended to May 2027. If you’re hiring &lt;a href="https://dribbble.com/hire/ui-ux-designers" rel="nofollow noopener" target="_blank"&gt;UI/UX designers&lt;/a&gt; for a healthcare product, ask how they test with assistive technology.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;Start with the message your team answers most&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Start with the message type your care team answers most often, and design the agent around how your team already handles it. Expand to the next workflow once clinicians trust the first. If your team has already prototyped an agent with an AI coding tool, MindSea’s &lt;a href="https://mindsea.com/prototype-to-launch/" rel="nofollow noopener" target="_blank"&gt;Prototype to Launch&lt;/a&gt; program turns it into a build plan.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Thank you to Shankari Mano, Senior Product Designer at MindSea, whose experience on this project shaped many of the ideas in this article.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt; ⁠&lt;/p&gt;
+
+
+
+                &lt;p class="find-more-prompt"&gt;&lt;em&gt;
+                  Find more &lt;a href="/stories/categories/community"&gt;Community&lt;/a&gt; stories on our blog &lt;a href="/stories"&gt;Courtside&lt;/a&gt;.
+                  Have a suggestion? Contact &lt;a href="mailto:stories@dribbble.com"&gt;stories@dribbble.com&lt;/a&gt;.
+                &lt;/em&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>EV Charging Brand Design: Making ChargePoint the Default Choice</title>
+  <link href="https://dribbble.com/stories/2026/12/22/ev-charging-brand-design-making-chargepoint-the-default-choice"/>
+  <id>https://dribbble.com/stories/2026/12/22/ev-charging-brand-design-making-chargepoint-the-default-choice</id>
+  <published>2026-12-22T05:00:00+00:00</published>
+  <updated>2026-12-22T05:00:00+00:00</updated>
+  <link rel="enclosure" type="image/png" href="https://cdn.dribbble.com/uploads/74131/original/d7e98e8b03c500d0e8393474c9022180.png?1798077735"/>
+  <media:content url="https://cdn.dribbble.com/uploads/74131/original/d7e98e8b03c500d0e8393474c9022180.png?1798077735" medium="image" type="image/png"/>
+  <media:thumbnail url="https://cdn.dribbble.com/uploads/74131/original/d7e98e8b03c500d0e8393474c9022180.png?1798077735"/>
+  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/74131/original/d7e98e8b03c500d0e8393474c9022180.png?1798077735</webfeeds:featuredImage>
   <summary>Afternow Brand &amp; Web Lead Vicente Reyes Montealegre shares how a circle-based brand system and a three-path website helped ChargePoint stand out in a maturing EV charging market.</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://cdn.dribbble.com/uploads/74098/original/aa1cc831ab022f520d26e634889c8a37.jpg?1797972098#foto" alt="Portada" style="max-width:100%; height:auto; border-radius:6px;" /&gt;&lt;/p&gt;
+  <content type="html">&lt;p&gt;&lt;img src="https://cdn.dribbble.com/uploads/74131/original/d7e98e8b03c500d0e8393474c9022180.png?1798077735#foto" alt="Portada" style="max-width:100%; height:auto; border-radius:6px;" /&gt;&lt;/p&gt;
 &lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;Afternow Brand &amp;amp; Web Lead Vicente Reyes Montealegre shares how a circle-based brand system and a three-path website helped ChargePoint stand out in a maturing EV charging market.&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
 &lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;By Vicente Reyes Montealegre, Brand &amp;amp; Web Lead, Afternow&lt;/strong&gt;&lt;/p&gt;
 
@@ -23,47 +114,49 @@
 
 &lt;p class="wp-block-paragraph"&gt;For close to two decades, ChargePoint had to explain what EV charging even was, across homes, workplaces, retail sites and fleets in North America and Europe. Then the category caught up. According to the International Energy Agency, the number of public charging points worldwide grew more than 33% in 2025 to over 7 million. Charging is now familiar, there are several credible providers, and being first carries less weight with a buyer comparing options side by side.&lt;/p&gt;
 
-&lt;p class="wp-block-paragraph"&gt;ChargePoint set a clear goal for this next stage: to become the default choice. Our work at &lt;a href="https://afternow.co/" rel="nofollow noopener" target="_blank"&gt;Afternow&lt;/a&gt; across brand and website focused on closing the gap between the breadth of its ecosystem and how well the people and businesses it serves understand that value. Here’s how we approached it, and what other brands in a maturing category can take from it.&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;ChargePoint set a clear goal for this next stage: to become the default choice. Our work at &lt;a href="https://afternow.co/" rel="nofollow noopener" target="_blank"&gt;Afternow&lt;/a&gt; across brand and website focused on closing the gap between the breadth of its ecosystem and how that value is understood by the people and businesses it serves.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Our approach was to connect the physical world of charging infrastructure, the digital world of software and data, and the energy that enables everyday mobility through one cohesive visual and digital experience.&lt;/p&gt;
 
 &lt;figure class="wp-block-video"&gt;&lt;video controls="" src="https://cdn.dribbble.com/userupload/50034955/file/42c9db35b271e6abb7ba63beac6c932f.mp4"&gt;&lt;/video&gt;&lt;/figure&gt;
 
-&lt;h2 class="wp-block-heading"&gt;1. Stand out when your category starts to look the same&lt;/h2&gt;
+&lt;h2 class="wp-block-heading"&gt;Standing out in a category that started to look the same&lt;/h2&gt;
 
 &lt;p class="wp-block-paragraph"&gt;As EV charging matured, competitors converged on a shared visual language, most often blue-to-green neon over dark backgrounds. ChargePoint’s orange still stood apart, but its identity felt limited in digital, and a website shaped by more than a decade of updates made its comprehensive offering hard to navigate.&lt;/p&gt;
 
-&lt;p class="wp-block-paragraph"&gt;With an established presence across physical and digital touchpoints, the challenge was to build on existing brand equity while developing a more contemporary, flexible visual language that could express the full breadth of ChargePoint’s ecosystem. Our approach was to connect the physical world of charging infrastructure, the digital world of software and data, and the energy that enables everyday mobility through one cohesive visual and digital experience.&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;With an established presence across physical and digital touchpoints, the challenge was to build on existing brand equity while developing a more contemporary, flexible visual language that could express the full breadth of ChargePoint’s ecosystem.&lt;/p&gt;
 
-&lt;h2 class="wp-block-heading"&gt;2. Find the brand idea in what the company already is&lt;/h2&gt;
+&lt;h2 class="wp-block-heading"&gt;The circle that connects the physical and digital&lt;/h2&gt;
 
 &lt;p class="wp-block-paragraph"&gt;The idea came from the name itself. A charge point is a physical place, and the circular geometry of the charging connector offered a starting point for connecting ChargePoint’s physical and digital worlds.&lt;/p&gt;
 
 &lt;p class="wp-block-paragraph"&gt;The circle became the foundation of the graphic system. Rounded forms introduce a sense of physicality, while dotted patterns and custom segment icons evoke data, connectivity and networks. Instrument Sans, with its rounded-dot stylistic set, extends the same geometry into typography, balancing technical precision with approachability.&lt;/p&gt;
 
-&lt;p class="wp-block-paragraph"&gt;We redrew the original brand shapes, positive, negative and bolt, with softer geometry and integrated them more subtly into gradient outlines and patterns. A custom pattern tool with built-in color rules lets ChargePoint’s team extend the system on their own while keeping it visually consistent.&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;The original brand shapes, positive, negative and bolt, were redrawn with softer geometry and integrated more subtly into gradient outlines and patterns. A custom pattern tool with built-in color rules enables ChargePoint’s team to extend the system independently while maintaining visual consistency.&lt;/p&gt;
 
 &lt;figure class="wp-block-video"&gt;&lt;video controls="" src="https://cdn.dribbble.com/userupload/50034960/file/d0b658183876ca0fcc6690c284555a1b.mp4"&gt;&lt;/video&gt;&lt;/figure&gt;
 
-&lt;h2 class="wp-block-heading"&gt;3. Show what the technology makes possible&lt;/h2&gt;
+&lt;h2 class="wp-block-heading"&gt;Connecting technology with everyday life&lt;/h2&gt;
 
 &lt;p class="wp-block-paragraph"&gt;For most ChargePoint customers, charging supports something beyond charging itself, whether that’s running a business, managing a fleet or getting on with their day. The brand needed to communicate the technology alongside the everyday experiences it enables.&lt;/p&gt;
 
-&lt;p class="wp-block-paragraph"&gt;Signature orange remains at the center, while the ChargePoint Sunrise, a family of gradients inspired by the changing colors of the sky, introduces warmth, energy and visual depth. Editorial photography brings everyday charging scenarios, real users, ChargePoint teams and the environments they operate into focus.&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;Signature orange remains at the center, while the ChargePoint Sunrise, a family of gradients inspired by the changing colors of the sky, introduces warmth, energy and visual depth. Editorial photography brings everyday charging scenarios, real users, ChargePoint teams and the environments they operate in into focus.&lt;/p&gt;
 
-&lt;p class="wp-block-paragraph"&gt;Motion-blurred landscapes seen from a vehicle window extend this perspective into product visuals. Combined with dashboards and key software workflows, they connect the digital tools behind charging with the physical world they operate in, bringing a sense of movement to the technology.&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;Motion-blurred landscapes seen from a vehicle window extend this perspective into product visuals. Combined with dashboards and key software workflows, they connect the digital tools behind charging with the physical world in which they operate, bringing a sense of movement and a distinctive visual expression to the technology.&lt;/p&gt;
 
 &lt;figure class="wp-block-video"&gt;&lt;video controls="" src="https://cdn.dribbble.com/userupload/50034979/file/835a5a454f4f74a05c211605ac091e46.mp4"&gt;&lt;/video&gt;&lt;/figure&gt;
 
-&lt;h2 class="wp-block-heading"&gt;4. Give every audience its own way into one ecosystem&lt;/h2&gt;
+&lt;h2 class="wp-block-heading"&gt;Three ways in, one ecosystem&lt;/h2&gt;
 
-&lt;p class="wp-block-paragraph"&gt;The same thinking shaped the website: how do you make one connected ecosystem relevant to people with very different needs?&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;The same thinking shaped the website: how do we make one connected ecosystem relevant to people with very different needs?&lt;/p&gt;
 
-&lt;p class="wp-block-paragraph"&gt;Research made the main tension visible. Business content sat at least three clicks deep, and every audience shared a single contact page, so business buyers had to find their own way to the right conversation. Splitting the site in two had been debated inside ChargePoint for years, but business buyers learn from driver content too.&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;Research made the main tension visible. Business content sat at least three clicks deep, and every audience shared a single contact page. Splitting the site in two had been debated inside ChargePoint for years, but business buyers learn from driver content too.&lt;/p&gt;
 
 &lt;p class="wp-block-paragraph"&gt;We treated these needs as complementary layers. The ecosystem is the promise everyone sees, and Fleet, Industries and Home are the ways in, with shared pages reached from each path. Each journey starts with what charging can do for the user, supports it with evidence such as payback time and available funding, and then reveals the hardware, software and services that make it possible.&lt;/p&gt;
 
 &lt;figure class="wp-block-video"&gt;&lt;video controls="" src="https://cdn.dribbble.com/userupload/50035000/file/83cf938d430836cd26b1aa4197bd4a7e.mp4"&gt;&lt;/video&gt;&lt;/figure&gt;
 
-&lt;h2 class="wp-block-heading"&gt;5. Bring physicality into the digital experience&lt;/h2&gt;
+&lt;h2 class="wp-block-heading"&gt;Bringing physicality into the digital experience&lt;/h2&gt;
 
 &lt;p class="wp-block-paragraph"&gt;ChargePoint lives on steel and glass in a parking lot as much as on a screen. A more tactile interface was a natural extension of the creative direction, one we shaped together with ChargePoint’s team.&lt;/p&gt;
 
@@ -71,15 +164,15 @@
 
 &lt;figure class="wp-block-video"&gt;&lt;video controls="" src="https://cdn.dribbble.com/userupload/50035005/file/fe02f7b70f2127e8d31f803f968484a6.mp4"&gt;&lt;/video&gt;&lt;/figure&gt;
 
-&lt;h2 class="wp-block-heading"&gt;6. Build a website that buyers and AI can both read&lt;/h2&gt;
+&lt;h2 class="wp-block-heading"&gt;Built to evolve with the business&lt;/h2&gt;
 
-&lt;p class="wp-block-paragraph"&gt;The website makes its case with evidence a buyer can take to their finance team, and keeps that information easy to read for people and machines alike: numbers in the text, nothing important hidden behind a click, and questions answered where they’re asked. This creates a foundation for the AI-led discovery ChargePoint sees as its next step.&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;The website makes its case with evidence a buyer can take to their finance team and keeps that information easy to read for people and machines alike: numbers in the text, nothing important hidden behind a click, and questions answered where they are asked. This creates a foundation for the AI-led discovery ChargePoint sees as its next step.&lt;/p&gt;
 
-&lt;p class="wp-block-paragraph"&gt;Launched in nine language versions and built on 20 reusable &lt;a href="https://dribbble.com/hire/wordpress-developers" rel="nofollow noopener" target="_blank"&gt;WordPress templates&lt;/a&gt;, the website gives ChargePoint more flexibility to update content and introduce new products, while the refreshed &lt;a href="https://dribbble.com/hire/brand-designers" rel="nofollow noopener" target="_blank"&gt;brand identity&lt;/a&gt; provides a shared visual foundation across touchpoints.&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;Launched in nine language versions and built on 20 reusable &lt;a href="https://dribbble.com/hire/wordpress-developers" rel="nofollow noopener" target="_blank"&gt;WordPress templates&lt;/a&gt;, the website gives ChargePoint greater flexibility to update content and introduce new products, while the refreshed &lt;a href="https://dribbble.com/hire/brand-designers" rel="nofollow noopener" target="_blank"&gt;brand identity&lt;/a&gt; provides a shared visual foundation across touchpoints.&lt;/p&gt;
 
-&lt;h2 class="wp-block-heading"&gt;Make the default choice easy to recognize&lt;/h2&gt;
+&lt;p class="wp-block-paragraph"&gt;Together, the brand and website make the breadth of ChargePoint’s ecosystem more visible and its value more understandable. A connected experience that reflects not only the technology behind EV charging, but what it makes possible for people and businesses every day.&lt;/p&gt;
 
-&lt;p class="wp-block-paragraph"&gt;Together, the brand and website make the breadth of ChargePoint’s ecosystem more visible and its value easier to understand. If your brand needs to stand out in a market that has caught up, &lt;a href="https://afternow.co/" rel="nofollow noopener" target="_blank"&gt;get in touch with our team at Afternow&lt;/a&gt;.&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;If your brand needs to stand out in a market that has caught up, &lt;a href="https://afternow.co/" rel="nofollow noopener" target="_blank"&gt;get in touch with our team at Afternow&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt; ⁠&lt;/p&gt;
 
 
@@ -300,145 +393,6 @@
                 &lt;/em&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
-  <title>How B2B Buyers Decide Whether To Trust You Before You Ever Meet</title>
-  <link href="https://dribbble.com/stories/2026/12/18/how-b2b-buyers-decide-whether-to-trust-you-before-you-ever-meet"/>
-  <id>https://dribbble.com/stories/2026/12/18/how-b2b-buyers-decide-whether-to-trust-you-before-you-ever-meet</id>
-  <published>2026-12-18T05:00:00+00:00</published>
-  <updated>2026-12-18T05:00:00+00:00</updated>
-  <link rel="enclosure" type="image/png" href="https://cdn.dribbble.com/uploads/74065/original/27fd6a187ad9cb42b57e8ec006d03527.png?1797695023"/>
-  <media:content url="https://cdn.dribbble.com/uploads/74065/original/27fd6a187ad9cb42b57e8ec006d03527.png?1797695023" medium="image" type="image/png"/>
-  <media:thumbnail url="https://cdn.dribbble.com/uploads/74065/original/27fd6a187ad9cb42b57e8ec006d03527.png?1797695023"/>
-  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/74065/original/27fd6a187ad9cb42b57e8ec006d03527.png?1797695023</webfeeds:featuredImage>
-  <summary>Outcrowd Brand Experience Specialist Erik Messaki explains how B2B buyers decide whether to trust you before the first call, and how to audit the buyer journey that gets you on the shortlist.</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://cdn.dribbble.com/uploads/74065/original/27fd6a187ad9cb42b57e8ec006d03527.png?1797695023#foto" alt="Portada" style="max-width:100%; height:auto; border-radius:6px;" /&gt;&lt;/p&gt;
-&lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;Outcrowd Brand Experience Specialist Erik Messaki explains how B2B buyers decide whether to trust you before the first call, and how to audit the buyer journey that gets you on the shortlist.&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;By Erik Messaki, Brand Experience Specialist, Outcrowd&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;&lt;em&gt;About the Author:&lt;/em&gt;&lt;/strong&gt; &lt;em&gt;Erik Messaki studies how companies come across before anyone speaks to them. He works at Outcrowd, a design studio whose brand audits show a company what buyers see first, and what they feel when they see it.&lt;/em&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;When you lose a deal, you can usually find out why. But how do you find out why you never made the shortlist, or that there was a shortlist in the first place?&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Long before buyers speak to you, they’re trying to figure out what it would be like to work with you. All they have to go on is what it’s like to get to know you. Gartner research found that B2B buyers spend only 17% of their buying time meeting with potential suppliers, so if three providers are in the running, each gets roughly 5% or 6%.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;While our team at &lt;a href="https://outcrowd.io/" rel="nofollow noopener" target="_blank"&gt;Outcrowd&lt;/a&gt; was designing a new website for an established B2B software provider, I decided to see how much of what made this company a good choice I could discover as a complete stranger. So I went shopping. Here’s the audit I ran, and how to run it on your own company.&lt;/p&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/userupload/16051636/file/original-e4c19e30927f5082703526dd7d46595b.png?resize=2048x1536&amp;amp;vertical=center" alt="" loading="lazy" /&gt;&lt;/figure&gt;
-
-&lt;figure class="wp-block-video"&gt;&lt;video controls="" src="https://cdn.dribbble.com/userupload/16051637/file/original-842aff3df0de0cc99448ccf1da605b22.mp4"&gt;&lt;/video&gt;&lt;/figure&gt;
-
-&lt;h2 class="wp-block-heading"&gt;1. Define what buyers need to believe before they find you&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;I asked our client’s executives what they wanted to convince a prospective buyer of. Their answer: “With us, they’ll earn more and worry less.”&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;To understand what might reassure a buyer, I started with what was at stake. As a buyer, I was looking for a technology partner for the next several years. I’d have to move a business that was already up and running to a new platform. How much would I stand to gain? What would happen to my customers during the transition? Who would I turn to if something went wrong?&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;For this exercise, answer three questions:&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;•  What do we want the buyer to believe?&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;•  What do they need to learn or experience to believe it?&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;•  How much of that can they find out on their own?&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Every doubt a prospective buyer has tells you which of your strengths to demonstrate and when.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;2. Map every touchpoint before the first conversation&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Ask AI about your company without mentioning its name. Describe a problem you’re particularly good at solving and ask it to recommend a provider. Are you on the list?&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;AI spoke highly of our client but didn’t always think to recommend them. I took two paths. First, I went looking for a new provider. AI put together a shortlist, highlighting our client’s quick launch times while questioning one of their core competencies. Now I had a specific reason to visit the website, but I never found anything there to put my doubts to rest.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The second time, I was looking into the company on a personal recommendation. Right next to the link to its website in the search results sat a rather dismal rating. It took me a while to figure out that the reviews came from end users, while the people who actually bought the product were an entirely different group.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Both paths led to the same homepage with entirely different questions. That’s how a touchpoint map takes shape: for each source, note what you learned and where you went next. Mine included industry publications, independent reviews and social media. Incidentally, it was the executives’ personal LinkedIn profiles that gave me confidence in the team.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;We put a great deal of thought into the &lt;a href="https://dribbble.com/hire/web-design-consultants." rel="nofollow noopener" target="_blank"&gt;first impression a website makes&lt;/a&gt;. But what makes us so sure it’ll be the first?&lt;/p&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74066/original/dd345754e9564b0421ac0ede79ba62bf.png?1797695047" alt="" loading="lazy" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Two buyers reach the same homepage with different impressions already formed.&lt;/em&gt;&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;3. Make the evidence behind your promises easy to find&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The most comprehensive client list was on a site that ranked the company dead last. I found revenue growth figures in the trade press and video testimonials from partners on YouTube. In one of the company’s research reports, I came across an in-depth client interview I would have loved to read much earlier.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Remember the promise to help me earn more? The website was full of impressive numbers, but most of them told me how big my prospective provider’s business was. I was more interested in how much my own would grow.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;At each touchpoint, I asked myself four questions:&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;•  What’s in it for me as a buyer?&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;•  What evidence backs up what I’m being promised?&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;•  How convincing is it?&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;•  Do I understand what happens next?&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;We instinctively fill in the gaps with what we already know. Behind a familiar logo, we see years of successful collaboration. A visitor sees a logo.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Here’s a simple test. Give someone unfamiliar with your business a few minutes on your website, then ask why they’d choose you. Do their reasons match the first two that came to mind for you?&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;4. Close the dead ends in the buyer journey&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Our client had one great advantage. I didn’t have to fill out a form or sit through a sales pitch to try the product. One click, and I was in.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The product was more interesting than I’d expected, with risk management and reporting tools that got all of one sentence on the website. By then, I had a few questions and was ready to discuss them with someone at the company. But the demo offered no way to contact the company or even return to its website. They had an excellent demo and a perfectly good contact form. All that was missing was a link between the two, at the best possible moment for an invitation to talk.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Using my personal email address, I also sent identical test inquiries to several providers. Within a couple of minutes, one had confirmed receipt and invited me to pick a time to meet. Another reply already included questions about my project. I didn’t hear from our client for over 24 hours, not even a confirmation that my message had gone through. Remember how I wanted to worry less?&lt;/p&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74067/original/9f8658e662c7875b573c13dfe8881766.png?1797695061" alt="" loading="lazy" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;What a company promises versus what buyers experience.&lt;/em&gt;&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;5. Build every touchpoint around the buyer’s biggest worry&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Nearly every provider I researched described its product in great detail. Finding out what it was like to work with them after signing the contract proved surprisingly difficult.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Our buyer is worried about switching platforms without losing customers or revenue. Everyone promises a quick launch, but what happens between signing the contract and launch day? Here’s how I’d build the buyer’s introduction to the company around that concern:&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;•  On the website, I find a description of the migration process, with a timeline and who’s responsible for what.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;•  In a case study, I learn how the company handled a similar migration and the challenges along the way.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;•  In the demo, I see how I’ll keep track of what’s happening.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;•  When booking a consultation, I specify which platform I’m switching from.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;•  In the first email, a specialist offers advice tailored to my current platform.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Every touchpoint has two jobs. One is obvious: an inquiry form collects information and a demo introduces the product. The other, easily overlooked, is to let buyers experience the benefits of working with you.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;6. Prioritize fixes across marketing, product and sales&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Our client wanted to convince me that working with them would help me earn more and worry less. Those turned out to be the two least apparent benefits. I had no doubts, however, about how innovative the company was, which its executives saw as a means to both ends.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Two buyers with very different levels of trust can look identical in a sales report. Both booked a call. Unclear migration terms, no information about ongoing support and 24 hours of silence after an inquiry make a buyer more wary by the time they show up for that first meeting, if they show up at all.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;I’d start by removing obstacles that could halt the buyer journey, then address the gaps that undermine the company’s key promises. Of my eight top recommendations, only one directly concerned design, even though this all started with a new website.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Marketing tracks traffic, product tracks demo launches and sales tracks inquiries, so all three can miss the gap between the demo and the inquiry. Once you assign each fix, have someone walk the whole journey again.&lt;/p&gt;
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74068/original/96d87b0421fca8084d7d28533b776b6f.png?1797695088" alt="" loading="lazy" /&gt;&lt;/figure&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;A six-step buyer experience self-audit.&lt;/em&gt;&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;7. Turn the buyer experience into a competitive advantage&lt;/h2&gt;
-
-&lt;p class="wp-block-paragraph"&gt;When three providers make more or less the same promises, buyers are left with one convenient basis for comparison: price. You can find out today how visible your real advantages are.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Ask your head of sales, a marketer and a product specialist to independently walk through the same prospective buyer’s journey, with the same task, the same starting information and half an hour each. Have each note the reasons they found to choose you, where doubts arose and what they’d change. Then start with one fix. Take the best answer your sales team gives in that first meeting, for instance, and make it available wherever the question first comes up for the buyer.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;If you’d like a second pair of eyes on your buyer journey before your next &lt;a href="https://dribbble.com/hire/web-designers" rel="nofollow noopener" target="_blank"&gt;B2B website design&lt;/a&gt; project, &lt;a href="https://outcrowd.io/" rel="nofollow noopener" target="_blank"&gt;get in touch with our team at Outcrowd&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt; ⁠&lt;/p&gt;
-
-
-
-                &lt;p class="find-more-prompt"&gt;&lt;em&gt;
-                  Find more &lt;a href="/stories/categories/community"&gt;Community&lt;/a&gt; stories on our blog &lt;a href="/stories"&gt;Courtside&lt;/a&gt;.
-                  Have a suggestion? Contact &lt;a href="mailto:stories@dribbble.com"&gt;stories@dribbble.com&lt;/a&gt;.
-                &lt;/em&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
   <title>AI Brand Identity: How We Built a Brand for Hollywood’s AI Pioneer That Works Without the Logo</title>
   <link href="https://dribbble.com/stories/2026/12/18/ai-brand-identity-how-we-built-a-brand-for-hollywoods-ai-pioneer-that-works-without-the-logo"/>
   <id>https://dribbble.com/stories/2026/12/18/ai-brand-identity-how-we-built-a-brand-for-hollywoods-ai-pioneer-that-works-without-the-logo</id>
@@ -645,6 +599,145 @@
 &lt;p class="wp-block-paragraph"&gt;More teams now arrive with a working prototype they built with AI tools. That’s a strong start. Getting it to production, with a real design system, clean code and flows that hold up under real users, is the work our design engineers own from the first screen to shipped code.&lt;/p&gt;
 
 &lt;p class="wp-block-paragraph"&gt;If you’re taking an AI-built prototype to production or planning a SaaS redesign, &lt;a href="https://arounda.agency/contact1?utm_source=dribbble&amp;amp;utm_medium=article&amp;amp;utm_campaign=bonus_article" rel="nofollow noopener" target="_blank"&gt;talk to our team at Arounda&lt;/a&gt; or &lt;a href="https://dribbble.com/arounda" rel="nofollow noopener" target="_blank"&gt;see more of our work&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt; ⁠&lt;/p&gt;
+
+
+
+                &lt;p class="find-more-prompt"&gt;&lt;em&gt;
+                  Find more &lt;a href="/stories/categories/community"&gt;Community&lt;/a&gt; stories on our blog &lt;a href="/stories"&gt;Courtside&lt;/a&gt;.
+                  Have a suggestion? Contact &lt;a href="mailto:stories@dribbble.com"&gt;stories@dribbble.com&lt;/a&gt;.
+                &lt;/em&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>How B2B Buyers Decide Whether To Trust You Before You Ever Meet</title>
+  <link href="https://dribbble.com/stories/2026/12/18/how-b2b-buyers-decide-whether-to-trust-you-before-you-ever-meet"/>
+  <id>https://dribbble.com/stories/2026/12/18/how-b2b-buyers-decide-whether-to-trust-you-before-you-ever-meet</id>
+  <published>2026-12-18T05:00:00+00:00</published>
+  <updated>2026-12-18T05:00:00+00:00</updated>
+  <link rel="enclosure" type="image/png" href="https://cdn.dribbble.com/uploads/74065/original/27fd6a187ad9cb42b57e8ec006d03527.png?1797695023"/>
+  <media:content url="https://cdn.dribbble.com/uploads/74065/original/27fd6a187ad9cb42b57e8ec006d03527.png?1797695023" medium="image" type="image/png"/>
+  <media:thumbnail url="https://cdn.dribbble.com/uploads/74065/original/27fd6a187ad9cb42b57e8ec006d03527.png?1797695023"/>
+  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/74065/original/27fd6a187ad9cb42b57e8ec006d03527.png?1797695023</webfeeds:featuredImage>
+  <summary>Outcrowd Brand Experience Specialist Erik Messaki explains how B2B buyers decide whether to trust you before the first call, and how to audit the buyer journey that gets you on the shortlist.</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://cdn.dribbble.com/uploads/74065/original/27fd6a187ad9cb42b57e8ec006d03527.png?1797695023#foto" alt="Portada" style="max-width:100%; height:auto; border-radius:6px;" /&gt;&lt;/p&gt;
+&lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;Outcrowd Brand Experience Specialist Erik Messaki explains how B2B buyers decide whether to trust you before the first call, and how to audit the buyer journey that gets you on the shortlist.&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;By Erik Messaki, Brand Experience Specialist, Outcrowd&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;&lt;em&gt;About the Author:&lt;/em&gt;&lt;/strong&gt; &lt;em&gt;Erik Messaki studies how companies come across before anyone speaks to them. He works at Outcrowd, a design studio whose brand audits show a company what buyers see first, and what they feel when they see it.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;When you lose a deal, you can usually find out why. But how do you find out why you never made the shortlist, or that there was a shortlist in the first place?&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Long before buyers speak to you, they’re trying to figure out what it would be like to work with you. All they have to go on is what it’s like to get to know you. Gartner research found that B2B buyers spend only 17% of their buying time meeting with potential suppliers, so if three providers are in the running, each gets roughly 5% or 6%.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;While our team at &lt;a href="https://outcrowd.io/" rel="nofollow noopener" target="_blank"&gt;Outcrowd&lt;/a&gt; was designing a new website for an established B2B software provider, I decided to see how much of what made this company a good choice I could discover as a complete stranger. So I went shopping. Here’s the audit I ran, and how to run it on your own company.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/userupload/16051636/file/original-e4c19e30927f5082703526dd7d46595b.png?resize=2048x1536&amp;amp;vertical=center" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;figure class="wp-block-video"&gt;&lt;video controls="" src="https://cdn.dribbble.com/userupload/16051637/file/original-842aff3df0de0cc99448ccf1da605b22.mp4"&gt;&lt;/video&gt;&lt;/figure&gt;
+
+&lt;h2 class="wp-block-heading"&gt;1. Define what buyers need to believe before they find you&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;I asked our client’s executives what they wanted to convince a prospective buyer of. Their answer: “With us, they’ll earn more and worry less.”&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;To understand what might reassure a buyer, I started with what was at stake. As a buyer, I was looking for a technology partner for the next several years. I’d have to move a business that was already up and running to a new platform. How much would I stand to gain? What would happen to my customers during the transition? Who would I turn to if something went wrong?&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;For this exercise, answer three questions:&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;•  What do we want the buyer to believe?&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;•  What do they need to learn or experience to believe it?&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;•  How much of that can they find out on their own?&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Every doubt a prospective buyer has tells you which of your strengths to demonstrate and when.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;2. Map every touchpoint before the first conversation&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Ask AI about your company without mentioning its name. Describe a problem you’re particularly good at solving and ask it to recommend a provider. Are you on the list?&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;AI spoke highly of our client but didn’t always think to recommend them. I took two paths. First, I went looking for a new provider. AI put together a shortlist, highlighting our client’s quick launch times while questioning one of their core competencies. Now I had a specific reason to visit the website, but I never found anything there to put my doubts to rest.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The second time, I was looking into the company on a personal recommendation. Right next to the link to its website in the search results sat a rather dismal rating. It took me a while to figure out that the reviews came from end users, while the people who actually bought the product were an entirely different group.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Both paths led to the same homepage with entirely different questions. That’s how a touchpoint map takes shape: for each source, note what you learned and where you went next. Mine included industry publications, independent reviews and social media. Incidentally, it was the executives’ personal LinkedIn profiles that gave me confidence in the team.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;We put a great deal of thought into the &lt;a href="https://dribbble.com/hire/web-design-consultants." rel="nofollow noopener" target="_blank"&gt;first impression a website makes&lt;/a&gt;. But what makes us so sure it’ll be the first?&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74066/original/dd345754e9564b0421ac0ede79ba62bf.png?1797695047" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Two buyers reach the same homepage with different impressions already formed.&lt;/em&gt;&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;3. Make the evidence behind your promises easy to find&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The most comprehensive client list was on a site that ranked the company dead last. I found revenue growth figures in the trade press and video testimonials from partners on YouTube. In one of the company’s research reports, I came across an in-depth client interview I would have loved to read much earlier.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Remember the promise to help me earn more? The website was full of impressive numbers, but most of them told me how big my prospective provider’s business was. I was more interested in how much my own would grow.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;At each touchpoint, I asked myself four questions:&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;•  What’s in it for me as a buyer?&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;•  What evidence backs up what I’m being promised?&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;•  How convincing is it?&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;•  Do I understand what happens next?&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;We instinctively fill in the gaps with what we already know. Behind a familiar logo, we see years of successful collaboration. A visitor sees a logo.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Here’s a simple test. Give someone unfamiliar with your business a few minutes on your website, then ask why they’d choose you. Do their reasons match the first two that came to mind for you?&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;4. Close the dead ends in the buyer journey&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Our client had one great advantage. I didn’t have to fill out a form or sit through a sales pitch to try the product. One click, and I was in.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;The product was more interesting than I’d expected, with risk management and reporting tools that got all of one sentence on the website. By then, I had a few questions and was ready to discuss them with someone at the company. But the demo offered no way to contact the company or even return to its website. They had an excellent demo and a perfectly good contact form. All that was missing was a link between the two, at the best possible moment for an invitation to talk.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Using my personal email address, I also sent identical test inquiries to several providers. Within a couple of minutes, one had confirmed receipt and invited me to pick a time to meet. Another reply already included questions about my project. I didn’t hear from our client for over 24 hours, not even a confirmation that my message had gone through. Remember how I wanted to worry less?&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74067/original/9f8658e662c7875b573c13dfe8881766.png?1797695061" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;What a company promises versus what buyers experience.&lt;/em&gt;&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;5. Build every touchpoint around the buyer’s biggest worry&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Nearly every provider I researched described its product in great detail. Finding out what it was like to work with them after signing the contract proved surprisingly difficult.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Our buyer is worried about switching platforms without losing customers or revenue. Everyone promises a quick launch, but what happens between signing the contract and launch day? Here’s how I’d build the buyer’s introduction to the company around that concern:&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;•  On the website, I find a description of the migration process, with a timeline and who’s responsible for what.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;•  In a case study, I learn how the company handled a similar migration and the challenges along the way.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;•  In the demo, I see how I’ll keep track of what’s happening.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;•  When booking a consultation, I specify which platform I’m switching from.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;•  In the first email, a specialist offers advice tailored to my current platform.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Every touchpoint has two jobs. One is obvious: an inquiry form collects information and a demo introduces the product. The other, easily overlooked, is to let buyers experience the benefits of working with you.&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;6. Prioritize fixes across marketing, product and sales&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Our client wanted to convince me that working with them would help me earn more and worry less. Those turned out to be the two least apparent benefits. I had no doubts, however, about how innovative the company was, which its executives saw as a means to both ends.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Two buyers with very different levels of trust can look identical in a sales report. Both booked a call. Unclear migration terms, no information about ongoing support and 24 hours of silence after an inquiry make a buyer more wary by the time they show up for that first meeting, if they show up at all.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;I’d start by removing obstacles that could halt the buyer journey, then address the gaps that undermine the company’s key promises. Of my eight top recommendations, only one directly concerned design, even though this all started with a new website.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Marketing tracks traffic, product tracks demo launches and sales tracks inquiries, so all three can miss the gap between the demo and the inquiry. Once you assign each fix, have someone walk the whole journey again.&lt;/p&gt;
+
+&lt;figure class="wp-block-image size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/74068/original/96d87b0421fca8084d7d28533b776b6f.png?1797695088" alt="" loading="lazy" /&gt;&lt;/figure&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;A six-step buyer experience self-audit.&lt;/em&gt;&lt;/p&gt;
+
+&lt;h2 class="wp-block-heading"&gt;7. Turn the buyer experience into a competitive advantage&lt;/h2&gt;
+
+&lt;p class="wp-block-paragraph"&gt;When three providers make more or less the same promises, buyers are left with one convenient basis for comparison: price. You can find out today how visible your real advantages are.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;Ask your head of sales, a marketer and a product specialist to independently walk through the same prospective buyer’s journey, with the same task, the same starting information and half an hour each. Have each note the reasons they found to choose you, where doubts arose and what they’d change. Then start with one fix. Take the best answer your sales team gives in that first meeting, for instance, and make it available wherever the question first comes up for the buyer.&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;If you’d like a second pair of eyes on your buyer journey before your next &lt;a href="https://dribbble.com/hire/web-designers" rel="nofollow noopener" target="_blank"&gt;B2B website design&lt;/a&gt; project, &lt;a href="https://outcrowd.io/" rel="nofollow noopener" target="_blank"&gt;get in touch with our team at Outcrowd&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt; ⁠&lt;/p&gt;
 
 
@@ -2449,155 +2542,6 @@
 &lt;p class="wp-block-paragraph"&gt;Before asking for a custom website, name the decision your current website makes unnecessarily difficult. That is where the design work should begin.&lt;/p&gt;
 
 &lt;p class="wp-block-paragraph"&gt;Quincy Samycia is co-founder and Head of Brand &amp;amp; Growth at The Branded Agency, where he works with teams on branding, website strategy and digital experiences across Webflow and Shopify.&lt;/p&gt;
-&lt;p&gt; ⁠&lt;/p&gt;
-
-
-
-                &lt;p class="find-more-prompt"&gt;&lt;em&gt;
-                  Find more &lt;a href="/stories/categories/community"&gt;Community&lt;/a&gt; stories on our blog &lt;a href="/stories"&gt;Courtside&lt;/a&gt;.
-                  Have a suggestion? Contact &lt;a href="mailto:stories@dribbble.com"&gt;stories@dribbble.com&lt;/a&gt;.
-                &lt;/em&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>Brand Architecture: What Should Your Brands Share—and What Should Stay Different?</title>
-  <link href="https://dribbble.com/stories/2026/11/20/brand-architecture-what-should-your-brands-shareand-what-should-stay-different"/>
-  <id>https://dribbble.com/stories/2026/11/20/brand-architecture-what-should-your-brands-shareand-what-should-stay-different</id>
-  <published>2026-11-21T03:31:03+00:00</published>
-  <updated>2026-11-21T03:31:03+00:00</updated>
-  <link rel="enclosure" type="image/png" href="https://cdn.dribbble.com/uploads/73537/original/7e568c91a6516fc44023faf33b8cd030.png?1795231033"/>
-  <media:content url="https://cdn.dribbble.com/uploads/73537/original/7e568c91a6516fc44023faf33b8cd030.png?1795231033" medium="image" type="image/png"/>
-  <media:thumbnail url="https://cdn.dribbble.com/uploads/73537/original/7e568c91a6516fc44023faf33b8cd030.png?1795231033"/>
-  <webfeeds:featuredImage>https://cdn.dribbble.com/uploads/73537/original/7e568c91a6516fc44023faf33b8cd030.png?1795231033</webfeeds:featuredImage>
-  <summary>&lt;%= render_word_press_markup(WordPressArticle.find_by_id!(3569).content) %&gt; ⁠</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://cdn.dribbble.com/uploads/73537/original/7e568c91a6516fc44023faf33b8cd030.png?1795231033#foto" alt="Portada" style="max-width:100%; height:auto; border-radius:6px;" /&gt;&lt;/p&gt;
-&lt;p style="font-size:1.1em; color:#555; line-height:1.5;"&gt;&lt;strong&gt;&amp;lt;%= render_word_press_markup(WordPressArticle.find_by_id!(3569).content) %&amp;gt; ⁠&lt;/strong&gt;&lt;/p&gt;&lt;hr style="border:0; border-top:1px solid #eee; margin:16px 0;" /&gt;
-&lt;p class="wp-block-paragraph"&gt;By Quincy Samycia&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Imagine a company with five specialist businesses. Each has its own name, website and presentation. Some acknowledge the parent company. Others barely mention it. A customer moves between two of them and cannot tell whether they have discovered a related service or an entirely different organization.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Shared ownership alone is a weak reason to make every brand look alike. The relationship between brands should help customers understand the offer. A tidy family of logos cannot do that work on its own.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;This is where &lt;a href="https://www.brandedagency.com/blog/brand-architecture-models-executive-guide" rel="nofollow noopener" target="_blank"&gt;brand architecture becomes a design problem&lt;/a&gt;. Brand architecture defines the relationships between a company, its brands and its offers. Those relationships become visible through names, identity systems, language, navigation and everyday interactions.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;My test is practical: can someone understand how these businesses belong together, and does that understanding help them make a decision? If the connection adds no useful meaning, making it more prominent may simply add noise.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;Start with the relationship the customer needs&lt;/h2&gt;
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="aligncenter size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/73538/original/c4977d32bdd56be13815064600fb13fd.png?1795231254" alt="" loading="lazy" /&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-&lt;p class="wp-block-paragraph"&gt;An organizational chart explains ownership and reporting. It does not necessarily explain how a customer should encounter the business.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Two services may share a finance department while serving unrelated audiences. Two separately managed businesses may solve consecutive parts of the same customer problem. Design has to account for the relationship that matters outside the company.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Before deciding how closely the identities should resemble each other, ask what the connection contributes. Does the parent name provide useful credibility? Would customers benefit from discovering the other services? Does one specialist brand carry recognition that a new group identity should preserve?&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The answers establish the job of the architecture. A shared identity needs a customer-facing purpose. Separate teams still need to explain their connection when their services form part of the same journey.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;Give the parent brand a clear role&lt;/h2&gt;
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="aligncenter size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/73539/original/918ec63eb34f65d2fb030be1a811868a.png?1795231358" alt="" loading="lazy" /&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-&lt;p class="wp-block-paragraph"&gt;There are several ways to make the relationship visible. The parent brand can lead, with individual services described beneath it. A specialist brand can lead, supported by a parent endorsement. Or the businesses can present themselves independently, with the ownership relationship carrying little weight in the customer experience.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Consider a hypothetical group offering workplace training, recruitment and executive coaching. Its leadership wants one name across the portfolio, but the coaching business has an established reputation with senior executives. Replacing that name would make the presentation tidier while asking an existing audience to learn a new identity.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A possible answer is to retain the coaching name and add a clear parent endorsement. Training and recruitment could use the parent name with service descriptors. The trade-off is deliberate: accept some visual variation to preserve recognition, while making the group relationship understandable.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;These choices establish different expectations. A prominent parent name suggests something meaningful is shared. The business needs to decide what that is: expertise, standards, access, service or another credible connection.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A parent endorsement should represent something the business can explain and deliver. A customer should not have to discover that the apparent continuity ends immediately after the enquiry.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;Decide what is shared, variable and distinct&lt;/h2&gt;
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="aligncenter size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/73540/original/ccae4fdae2f6825142ab09631ec96b7a.png?1795231404" alt="" loading="lazy" /&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Once the relationship is agreed, the identity needs to express it consistently.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;That requires more than placing several logos on the same slide. Decide which name leads, how an endorsement appears, what typography is shared, where colour distinguishes an offer, and how imagery reflects each audience.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;I find it useful to separate the decisions into three groups: what is shared, what can vary, and what must remain distinct. Applied to the hypothetical group, that framework produces specific design choices.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Shared:&lt;/strong&gt; Use a consistent parent endorsement, typographic hierarchy and familiar navigation patterns. These elements explain the relationship and make related websites easier to move between.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Variable:&lt;/strong&gt; Allow photography, accent colours and audience-specific language to change. Recruitment may need to speak to candidates and employers; executive coaching needs to address a different conversation. Variation should reflect those needs.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Distinct:&lt;/strong&gt; Preserve the coaching brand’s name and specialist positioning. Keep service promises, credentials and the identity of the business receiving an enquiry explicit. The group connection should not imply that every service has the same expertise.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;These are choices for this example, not universal rules. Another portfolio may need much greater independence. The framework gives the team a way to explain where consistency helps and where it would conceal a meaningful difference.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The rules should explain the reason for each choice. If a specialist colour helps people identify a service, say so. If an endorsement establishes the group relationship, define where it needs to appear and remain legible.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A guideline becomes more useful when the next designer can understand the decision well enough to apply it in a situation the original team never illustrated.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;Make the website explain the connection&lt;/h2&gt;
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="aligncenter size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/73541/original/09f0610cb6c953e4e29f016591be4e61.png?1795231460" alt="" loading="lazy" /&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The website is where an apparently coherent brand family can become confusing.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A visitor selects a service and arrives on another domain. The logo changes, the language shifts, and the form asks them to introduce themselves again. Perhaps that separation is appropriate. But the transition needs to make sense.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Map those transitions before deciding how many websites the business needs. What should the visitor understand before leaving one site? Which context needs to be explained on arrival? Who will respond to the enquiry? Can someone return to the broader offer without starting over?&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A single website can support distinct service journeys. Separate websites can still explain their relationship clearly. Domain structure should follow the audience and operating requirements rather than become a substitute for deciding the architecture.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://www.nngroup.com/articles/consistency-and-standards/" rel="nofollow noopener" target="_blank"&gt;Nielsen Norman Group’s guidance on consistency and standards&lt;/a&gt; explains how familiar patterns help users understand interfaces, including across a family of products. Applied here, the lesson is to keep recurring actions understandable even when related brands have distinct identities.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;That clarity belongs in the small details. Form labels, confirmation messages and contact information should identify the business the person is engaging with. A shared visual system should never obscure that distinction.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;Protect recognition during the transition&lt;/h2&gt;
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="aligncenter size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/73542/original/a2ea5ca0682f4c84fa79b8432adaa2af.png?1795231506" alt="" loading="lazy" /&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Architecture projects often involve brands that already have customers, employees and a history. Their existing names may still be doing useful work.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A presentation of the future system can make immediate uniformity look attractive. The customer may encounter the change through an old bookmark, a familiar sign, a referral or an email from someone they already know.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Include those encounters in the design brief. Explain a changed name where people will look for the old one. Make the relationship between old and new materials understandable. Give staff language they can use to describe the change.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;This is also a question of sequence. The company may need to introduce the relationship before asking customers to recognize an entirely new identity.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A transition is part of the design assignment. It deserves more thought than a launch announcement followed by the assumption that everyone has caught up.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;Test the family beyond the presentation&lt;/h2&gt;
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="aligncenter size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/73543/original/b83123d03ce4c6a31985b162ac595d87.png?1795231561" alt="" loading="lazy" /&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-&lt;p class="wp-block-paragraph"&gt;A row of logos can demonstrate visual harmony while leaving the experience unresolved.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Review the architecture through specific tasks. Ask someone to identify the right service, explain the relationship between two brands, and find out who will handle an enquiry. Show them an individual page or document without first explaining the full portfolio.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Then introduce something the system was not built around: a longer name, a new audience, an acquired business with a familiar identity, or a service that spans two specialties.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;These exercises expose different weaknesses. Customer tasks reveal whether the relationships are understandable. New additions reveal whether the rules can accommodate growth without becoming meaningless.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The team also needs to know who owns those rules. Who approves a new name? Who decides when an endorsement is necessary? What justifies an exception? Without clear responsibility, each new project can quietly create a different architecture.&lt;/p&gt;
-
-&lt;h2 class="wp-block-heading"&gt;Design the relationship people will actually experience&lt;/h2&gt;
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="aligncenter size-large"&gt;&lt;img style="max-width: 100%; height: auto; border-radius: 6px; margin: 12px 0;" decoding="async" src="https://cdn.dribbble.com/uploads/73544/original/109f08b7f308ec7349c5f2b248523e56.png?1795231627" alt="" loading="lazy" /&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-&lt;p class="wp-block-paragraph"&gt;The strongest outcome is a brand family whose structure helps people understand the offer. Sometimes that means putting the parent company forward. Sometimes it means allowing an established specialist to remain prominent.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;For designers, the opportunity is to make those choices tangible: in the first name someone reads, the service they select, the website transition they follow and the message they receive afterward.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Before approving a family of brands, take away the presentation that explains it. Show someone a service page, an enquiry form and a confirmation email. If the relationship is only clear when the designer is in the room, the architecture still has work to do.&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Quincy Samycia is co-founder and Head of Brand &amp;amp; Growth at &lt;a href="https://www.brandedagency.com/" rel="nofollow noopener" target="_blank"&gt;The Branded Agency&lt;/a&gt;, where he works with teams on brand strategy, identity systems, and website experiences.&lt;/p&gt;
 &lt;p&gt; ⁠&lt;/p&gt;
 
 
