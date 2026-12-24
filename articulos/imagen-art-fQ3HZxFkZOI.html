@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude AI y OpenArt permiten crear un documental completo sin edición manual: flujo de trabajo paso a paso con guion, imágenes consistentes, animación y narración — Frame &amp; Prompt</title>
+  <meta name="description" content="Producir un documental de principio a fin sin tocar una sola línea de edición tradicional ya es posible combinando Claude AI con OpenArt. El creador Youri van Hofwegen lo demuestra con el caso D.B. Cooper: Claude genera el guion, los prompts y hasta el código de montaje, mientras OpenArt aporta imág">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Claude AI y OpenArt permiten crear un documental completo sin edición manual: flujo de trabajo paso a paso con guion, imágenes consistentes, animación y narración">
+  <meta property="og:description" content="Producir un documental de principio a fin sin tocar una sola línea de edición tradicional ya es posible combinando Claude AI con OpenArt. El creador Youri van Hofwegen lo demuestra con el caso D.B. Cooper: Claude genera el guion, los prompts y hasta el código de montaje, mientras OpenArt aporta imág">
+  <meta property="og:image" content="https://i.ytimg.com/vi/fQ3HZxFkZOI/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-fQ3HZxFkZOI.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude AI y OpenArt permiten crear un documental completo sin edición manual: flujo de trabajo paso a paso con guion, imágenes consistentes, animación y narración">
+  <meta name="twitter:description" content="Producir un documental de principio a fin sin tocar una sola línea de edición tradicional ya es posible combinando Claude AI con OpenArt. El creador Youri van Hofwegen lo demuestra con el caso D.B. Cooper: Claude genera el guion, los prompts y hasta el código de montaje, mientras OpenArt aporta imág">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/fQ3HZxFkZOI/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-fQ3HZxFkZOI.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Claude AI y OpenArt permiten crear un documental completo sin edición manual: flujo de trabajo paso a paso con guion, imágenes consistentes, animación y narración</h1>
+        <div class="metadata">
+          <span>Por <strong>Youri van Hofwegen</strong></span>
+          <time datetime='2026-12-24T17:17:05.812255-05:00'>2026-12-24</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/fQ3HZxFkZOI" title="Claude AI y OpenArt permiten crear un documental completo sin edición manual: flujo de trabajo paso a paso con guion, imágenes consistentes, animación y narración" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=fQ3HZxFkZOI" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Producir un documental de principio a fin sin tocar una sola línea de edición tradicional ya es posible combinando Claude AI con OpenArt. El creador Youri van Hofwegen lo demuestra con el caso D.B. Cooper: Claude genera el guion, los prompts y hasta el código de montaje, mientras OpenArt aporta imágenes consistentes, clips animados, narración y música. El resultado es un flujo de seis etapas que elimina la necesidad de software de edición y reduce drásticamente los tiempos de producción.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Youri van Hofwegen</strong>: <a href="https://www.youtube.com/watch?v=fQ3HZxFkZOI" target="_blank" rel="noopener">How to Make a Full Documentary With Claude AI (Zero Editing!)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Claude como cerebro orquestador: del guion al código de montaje</h3>
+<p>La piedra angular de este flujo de trabajo es <strong>Claude AI</strong>, que actúa como director y guionista. A partir de un tema histórico —en este caso, el misterioso secuestro de <strong>D.B. Cooper</strong> el 24 de noviembre de 1971—, Claude genera un guion completo para un documental <em>faceless</em> (sin rostro en pantalla), especificando tono, estructura narrativa y ritmo. El prompt inicial debe incluir el tema, el estilo deseado y la duración aproximada; Claude devuelve un texto dividido en escenas con indicaciones visuales y de audio.</p>
+<p>Pero la verdadera innovación está en la capacidad de Claude para <strong>generar scripts de montaje</strong>. En lugar de que el usuario edite manualmente, Claude produce código que ensambla automáticamente las piezas: guion, imágenes, clips, narración y música. Este enfoque convierte a Claude en un <em>editor virtual</em> que conoce la estructura del documental y puede ordenar los assets según el guion. Aunque el video no muestra explícitamente el resultado final del montaje, el autor subraya que el proceso elimina por completo la edición tradicional.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">OpenArt: el taller multimodal que da vida a las escenas</h3>
+<p>La plataforma <strong>OpenArt</strong> integra las herramientas necesarias para materializar las ideas de Claude. Su <strong>AI Script Writer</strong> puede refinar el guion, pero el flujo se apoya en cuatro utilidades clave: <strong>Consistent Character Maker</strong>, <strong>Scene-to-Shots Planner</strong>, <strong>Style Matcher</strong> y el <strong>OpenArt Connector</strong>. La primera permite crear hojas de referencia de personajes con múltiples vistas (frontal, perfil, expresiones) a partir de una descripción detallada, asegurando que las reconstrucciones visuales mantengan coherencia en todo el documental.</p>
+<p>El <strong>Scene-to-Shots Planner</strong> desglosa el guion en planos individuales, asignando a cada toma un prompt específico que Claude puede generar automáticamente. Por su parte, <strong>Style Matcher</strong> replica un estilo visual concreto —en este caso, un collage de papel con fotogramas de los años 70— en todos los assets generados, desde imágenes de archivo hasta clips animados. Finalmente, el <strong>OpenArt Connector</strong> permite que Claude genere directamente imágenes y videos desde su interfaz, sin necesidad de cambiar de herramienta, agilizando el flujo de trabajo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Generación de assets: imágenes de archivo, clips animados y audio</h3>
+<p>Con el guion desglosado, Claude solicita a OpenArt la generación de <strong>imágenes de archivo</strong> con prompts que especifican época, formato (por ejemplo, fotograma de película de 1970), grano y paleta de colores. El modelo <strong>GPT Image 2.6</strong> se encarga de producir estas imágenes con realismo histórico, mientras que <strong>Seedance 2.5</strong> anima escenas de reconstrucción, añadiendo movimientos de cámara y duración según las indicaciones de Claude. Para la narración, se utiliza <strong>Eleven v4</strong> con voces específicas como &#x27;Bill&#x27; y &#x27;Sonilo&#x27;, y el estilo de locución se define en el prompt. La música corre a cargo de <strong>Sonilo</strong>, que genera una banda sonora orquestal cinematográfica estructurada emocionalmente por escenas.</p>
+<p>Cada asset se genera de forma coordinada: Claude no solo produce los prompts, sino que también verifica que el estilo y la época sean consistentes con el conjunto. El autor destaca que la clave está en <em>pedir a Claude que especifique detalles técnicos</em> (como el tipo de plano, la iluminación o la duración) para que OpenArt los interprete correctamente. Este método permite obtener decenas de piezas visuales y sonoras sin intervención manual, listas para el montaje automático.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El flujo de seis etapas y la promesa de cero edición</h3>
+<p>El proceso completo se organiza en seis etapas: <strong>1) generación del guion</strong> con Claude; <strong>2) creación de personajes consistentes</strong> con Consistent Character Maker; <strong>3) desglose de escenas</strong> mediante Scene-to-Shots Planner; <strong>4) generación de assets visuales</strong> (imágenes y clips) con GPT Image 2.6 y Seedance 2.5; <strong>5) generación de audio</strong> (narración con Eleven v4 y música con Sonilo); y <strong>6) compilación final</strong>, donde Claude ensambla todo mediante código. El autor enfatiza que este flujo elimina la necesidad de software de edición tradicional, ya que Claude actúa como editor automatizado.</p>
+<p>Aunque el video no muestra el documental terminado, la demostración práctica evidencia que es posible orquestar todas las herramientas desde Claude, manteniendo la coherencia estética y narrativa. La conclusión es que la combinación de Claude y OpenArt reduce drásticamente los tiempos de producción y permite a creadores sin experiencia en edición producir documentales completos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Costos, promociones y acceso a las herramientas</h3>
+<p>OpenArt ofrece planes mensuales y anuales, con una <strong>oferta navideña</strong> que aplica descuentos de hasta el <strong>37%</strong> en planes anuales. El modelo Seedance 2.6 tiene un <strong>30% de descuento</strong> durante la promoción. Además, el código <strong>&#x27;YOUR10&#x27;</strong> otorga un 10% adicional en OpenArt Pro. Al registrarse a través del enlace de afiliado del creador (&lt;a href=&#x27;https://openartvip.com/&#x27;&gt;https://openartvip.com/&lt;/a&gt;), se obtiene un <strong>paquete VIP gratuito</strong>. Estas condiciones hacen que el flujo sea accesible tanto para profesionales como para aficionados que quieran experimentar con la producción automatizada de documentales.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Flujo de seis etapas: guion → personajes consistentes → desglose de escenas → assets visuales → audio → compilación automática con Claude.</li>
+<li>Usa &#x27;Consistent Character Maker&#x27; para hojas de personaje con múltiples vistas y &#x27;Style Matcher&#x27; para replicar estilos históricos en todos los assets.</li>
+<li>El OpenArt Connector permite generar imágenes y videos directamente desde Claude sin cambiar de interfaz.</li>
+<li>Código &#x27;YOUR10&#x27; para 10% de descuento adicional en OpenArt Pro; Seedance 2.6 con 30% de descuento.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Claude AI</strong> — Orquestador principal: genera guiones, prompts y scripts de montaje automático.</li>
+<li><a href="https://openartvip.com/" target="_blank" rel="noopener"><strong>OpenArt</strong></a> — Plataforma multimodal con herramientas de consistencia y generación de assets.</li>
+<li><strong>GPT Image 2.6</strong> — Generación de imágenes de archivo con realismo histórico.</li>
+<li><strong>Seedance 2.5</strong> — Animación de escenas de reconstrucción para el documental.</li>
+<li><strong>Eleven v4</strong> — Generación de narración con voces específicas (&#x27;Bill&#x27; y &#x27;Sonilo&#x27;).</li>
+<li><strong>Sonilo</strong> — Generación de música instrumental cinematográfica estructurada por escenas.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-fQ3HZxFkZOI.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
