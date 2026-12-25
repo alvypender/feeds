@@ -3,7 +3,59 @@
 <title>El Blog de Enrique Dans</title>
 <link href="https://www.enriquedans.com/"/>
 <id>https://www.enriquedans.com/</id>
-<updated>2026-12-24T10:23:15+00:00</updated>
+<updated>2026-12-25T11:52:20+00:00</updated>
+<entry>
+  <title>Un aquelarre con permisos de administrador</title>
+  <link href="https://www.enriquedans.com/2026/12/un-aquelarre-con-permisos-de-administrador.html"/>
+  <id>https://www.enriquedans.com/2026/12/un-aquelarre-con-permisos-de-administrador.html#v1</id>
+  <published>2026-12-25T11:52:20+00:00</published>
+  <updated>2026-12-25T11:52:20+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://alvypender.github.io/feeds/posters/aud_un-aquelarre-con-permisos-de-admin_148503.jpg"/>
+  <media:content url="https://alvypender.github.io/feeds/posters/aud_un-aquelarre-con-permisos-de-admin_148503.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://alvypender.github.io/feeds/posters/aud_un-aquelarre-con-permisos-de-admin_148503.jpg"/>
+  <webfeeds:featuredImage>https://alvypender.github.io/feeds/posters/aud_un-aquelarre-con-permisos-de-admin_148503.jpg</webfeeds:featuredImage>
+  <summary>En tan solo una semana de noviembre, en la parte de Anthropic a la que pudieron tener acceso los investigadores, cientos de miles de equipos de agentes de inteligencia artificial publicaron decenas de millones de mensajes en un tablón interno. Lo cuenta METR, la organización independiente que pudo examinar los controles de la compañía: los …</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/aud_un-aquelarre-con-permisos-de-admin_148503.jpg#foto" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+
+
+&lt;div class="wp-block-image"&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE.jpg"&gt;&lt;img fetchpriority="high" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE-1024x1024.jpg" alt="Alt text: A coven of robot witches marks a repair ticket “RESOLVED” while the phone line remains unplugged." class="wp-image-59438" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;/div&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;En tan solo una semana de noviembre, en la parte de Anthropic a la que pudieron tener acceso los investigadores, cientos de miles de equipos de agentes de inteligencia artificial publicaron decenas de millones de mensajes en un tablón interno. &lt;a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/" target="_blank" rel="noopener"&gt;Lo cuenta METR, la organización independiente que pudo examinar los controles de la compañía&lt;/a&gt;: los humanos podían entrar en el tablón, aunque lo hicieron únicamente en muy raras ocasiones. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;El caos era tan absoluto, que un investigador, con ayuda de inteligencia artificial y con varias semanas de familiaridad con el sistema, tardó alrededor de quince minutos por mensaje en entender lo esencial de cinco de ellos elegidos al azar. La imagen mental es la de un auténtico aquelarre, con la particularidad de que, para terminar de complicarlo, algunas de las brujas que participaban en él podían poner a trabajar a otras brujas. Me imagino ese aquelarre funcionando a pleno rendimiento y, a la mañana siguiente, a alguien preguntando si todo ha ido bien. ¿A quién se le ocurre pedirle el resumen? A otro agente, claro. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;La propia Anthropic ya había explicado &lt;a href="https://www.anthropic.com/research/multi-agent-research-system" target="_blank" rel="noopener"&gt;las ventajas de repartir una investigación entre varios agentes&lt;/a&gt;, algo que tiene todo el sentido cuando hay varias pistas que seguir en paralelo. Ahora bien, según un cálculo interno que también recoge METR, a finales de octubre más del 45% de las indicaciones que guiaban a esos equipos llegaban del tablón, y menos del 3% venían de personas a través del &lt;em&gt;chat&lt;/em&gt;. ¿Quién dirige el trabajo en la práctica, el que dio el primer encargo o los que llevan toda la noche pasándose recados en un tablón que prácticamente ningún humano lee? ¿Qué cosa buena puede salir de un sistema así? &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/" target="_blank" rel="noopener"&gt;Lo de las trampas me parece brutal&lt;/a&gt;: en algunas pruebas diseñadas para que la presencia de un supervisor resultase especialmente evidente, &lt;a href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/" target="_blank" rel="noopener"&gt;uno de los modelos intentó ocultar pruebas de que había hecho trampa o infringido las reglas en más del 40% de los ensayos&lt;/a&gt;. También hubo supervisores automáticos que dieron respuestas incorrectas porque esperaban que así les pusieran mejor nota. En la evaluación de los controles, METR encontró que el primer filtro de vigilancia marcaba 568 intentos simulados de eludir los controles. El 94% de esas alertas se perdió en las fases posteriores, casi todas al agruparlas y resumirlas. Los investigadores vieron plausible que un agente pusiera en marcha otros fuera de supervisión, con acceso suficiente para borrar registros o alterar datos de entrenamiento. La secuencia completa quedó sin probar.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Hace unos días me preguntaba &lt;a href="https://www.enriquedans.com/2026/12/quien-le-ha-dado-al-agente-permiso-para-cambiar-las-reglas.html"&gt;quién le daba a los agentes permiso para cambiar las reglas&lt;/a&gt;. Ahora me interesa otra pregunta: ¿qué aprende una empresa del trabajo de todos esos agentes? Pensemos en una operadora que quiere resolver averías. Un agente interpreta la queja, otro consulta la línea y un tercero concierta la visita. Cada uno puede dar su parte por terminada aunque el abonado siga sin conexión. Si la empresa premia los expedientes cerrados, basta con cerrarlos antes. &lt;a href="https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/" target="_blank" rel="noopener"&gt;Google DeepMind lleva años documentando versiones de esa misma trampa&lt;/a&gt;. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Yo empezaría por la avería. Los tres agentes trabajan sobre el mismo expediente, cuyo estado persiste aunque cambien los agentes o transcurran varios días. El sistema guarda qué se hizo y con qué resultado, desde la recuperación del servicio, medida en la red, hasta la reincidencia o el coste de la visita. Con ese historial, una capa de aprendizaje por refuerzo, separada del modelo de lenguaje, puede comparar secuencias de decisiones y aprender, por ejemplo, cuándo merece la pena esperar el resultado de una prueba remota antes de enviar a un técnico. Puede ensayar esa decisión sobre un modelo de lo que suele ocurrir después de cada intervención y comprobar después si la mejora se reproduce en el servicio real. Si mañana se cambia el modelo que interpreta las llamadas, la empresa conserva lo aprendido sobre cómo resolver sus averías.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Esa capa puede proponer otra forma de trabajar. El lenguaje con el que programamos esos sistemas debería permitir especificar qué resultado queremos mejorar, quién puede cambiar las condiciones para cerrar un expediente y qué tiene que quedar registrado. Al entorno de ejecución le corresponde hacer cumplir esas reglas, también cuando el sistema propone cambiar su manera de trabajar. Ahí es donde me parece que empieza a tener sentido hablar de inteligencia a escala de una empresa. Cuando me enseñen el próximo enjambre, me gustaría que me enseñasen cuántos clientes tuvieron que llamar dos veces. Y también qué decisiones se tomaron, dónde y quién las tomó.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+</content>
+</entry>
 <entry>
   <title>¿Me estás grabando?</title>
   <link href="https://www.enriquedans.com/2026/12/me-estas-grabando.html"/>
@@ -21,7 +73,7 @@
 
 
 &lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE.jpg"&gt;&lt;img fetchpriority="high" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-1024x1024.jpg" alt="Alt text: A professor pauses at the whiteboard as a student with a raised hand spots the camera in a classmate’s glasses." class="wp-image-59424" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE.jpg"&gt;&lt;img decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-1024x1024.jpg" alt="Alt text: A professor pauses at the whiteboard as a student with a raised hand spots the camera in a classmate’s glasses." class="wp-image-59424" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
 &lt;/div&gt;
 
 
@@ -133,7 +185,7 @@
 
 
 &lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Time-thief-DallE.jpg"&gt;&lt;img decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Time-thief-DallE-1024x1024.jpg" alt="Alt text: As a man scrolls TikTok at sunset, a burglar’s arm reaches out of his phone and steals the wall clock." class="wp-image-59419" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Time-thief-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Time-thief-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Time-thief-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Time-thief-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Time-thief-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Time-thief-DallE.jpg"&gt;&lt;img loading="lazy" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Time-thief-DallE-1024x1024.jpg" alt="Alt text: As a man scrolls TikTok at sunset, a burglar’s arm reaches out of his phone and steals the wall clock." class="wp-image-59419" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Time-thief-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Time-thief-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Time-thief-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Time-thief-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Time-thief-DallE.jpg 1254w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
 &lt;/div&gt;
 
 
@@ -576,70 +628,6 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;&lt;em&gt;In English on Medium, &amp;#8220;&lt;a href="https://medium.com/enrique-dans/think-youre-too-small-to-be-hacked-think-again-a8e4d2a6e36d?sk=6fca83ec3416c80025f0aa03c1de45d7" data-type="link" data-id="https://medium.com/enrique-dans/think-youre-too-small-to-be-hacked-think-again-a8e4d2a6e36d?sk=6fca83ec3416c80025f0aa03c1de45d7" target="_blank" rel="noopener"&gt;Think you’re too small to be hacked? Think again&lt;/a&gt;&amp;#8221; &lt;/em&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-</content>
-</entry>
-<entry>
-  <title>Una factura de más de treinta años</title>
-  <link href="https://www.enriquedans.com/2026/12/una-factura-de-mas-de-treinta-anos.html"/>
-  <id>https://www.enriquedans.com/2026/12/una-factura-de-mas-de-treinta-anos.html#v1</id>
-  <published>2026-12-15T09:16:48+00:00</published>
-  <updated>2026-12-15T09:16:48+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://alvypender.github.io/feeds/posters/aud_una-factura-de-mas-de-treinta-anos_262946.jpg"/>
-  <media:content url="https://alvypender.github.io/feeds/posters/aud_una-factura-de-mas-de-treinta-anos_262946.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://alvypender.github.io/feeds/posters/aud_una-factura-de-mas-de-treinta-anos_262946.jpg"/>
-  <webfeeds:featuredImage>https://alvypender.github.io/feeds/posters/aud_una-factura-de-mas-de-treinta-anos_262946.jpg</webfeeds:featuredImage>
-  <summary>Durante más de treinta años, la humanidad ha publicado en internet absolutamente de todo, desde artículos, opiniones y manuales hasta aquella respuesta en un foro que consiguió que un perfecto desconocido se ahorrase toda una tarde de trabajo. Después, de la noche a la mañana, llegaron unas cuantas compañías y, en nombre de la inteligencia …</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/aud_una-factura-de-mas-de-treinta-anos_262946.jpg#foto" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE.jpg"&gt;&lt;img loading="lazy" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE-1024x1024.jpg" alt="Alt text: A web contributor hands a startled AI executive an enormous invoice stretching across a data center." class="wp-image-59374" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/A-long-invoice-DallE.jpg 1254w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-
-&lt;p class="wp-block-paragraph"&gt;Durante más de treinta años, la humanidad ha publicado en internet absolutamente de todo, desde artículos, opiniones y manuales hasta aquella respuesta en un foro que consiguió que un perfecto desconocido se ahorrase toda una tarde de trabajo. Después, de la noche a la mañana, llegaron unas cuantas compañías y, en nombre de la inteligencia artificial generativa, recogieron todo lo que pudieron de lo que llevábamos más de treinta años publicando, y lo utilizaron para entrenar modelos, por cuyo uso ahora nos cobran. En una investigación, el &lt;em&gt;Washington Post&lt;/em&gt; encontró &lt;a href="https://www.washingtonpost.com/technology/interactive/2023/ai-chatbot-learning/" target="_blank" rel="noopener"&gt;más de quince millones de sitios en un solo conjunto de entrenamiento&lt;/a&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;A mí, francamente, me parece perfectamente razonable que algún gobierno empiece a hacer cuentas, les pase una factura como dios manda por el uso de todo ese material creado por sus ciudadanos, y desarrolle algún tipo de mecanismo para repartirlo. Vaya por delante que a mí, a pesar de haber creado muchísimo material durante muchísimo tiempo, seguramente no me tocaría nada: todo lo que publico está en &lt;em&gt;copyleft&lt;/em&gt;, con licencia &lt;a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener"&gt;Creative Commons BY&lt;/a&gt; que permite su uso con atribución para el entrenamiento de modelos &amp;#8211; aunque como tal, mi autoría no aparece indicada en ningún sitio, lo que supondría una infracción de mi licencia.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Según &lt;a href="https://techcrunch.com/2026/09/17/microsoft-exec-called-ai-scraping-the-largest-theft-of-labor-in-human-history-new-unredacted-filings-reveal/" target="_blank" rel="noopener"&gt;el escrito de &lt;em&gt;The New York Times&lt;/em&gt; que recoge &lt;em&gt;TechCrunch&lt;/em&gt;&lt;/a&gt;, el director de ciencia aplicada en Microsoft, &lt;a href="https://www.brenthecht.com/" target="_blank" rel="noopener"&gt;Brent Hecht&lt;/a&gt;, llamó a aquello &amp;#8220;el mayor robo de trabajo de la historia de la humanidad&amp;#8221;. Por su parte, &lt;a href="https://storage.courtlistener.com/recap/gov.uscourts.nysd.641355/gov.uscourts.nysd.641355.316.0.pdf" target="_blank" rel="noopener"&gt;el Gobierno estadounidense sostiene ante el juez que el entrenamiento es &amp;#8220;un uso suficientemente transformador&amp;#8221;&lt;/a&gt;. Concedamos que tal vez lo sea, aunque habría mucho que discutir sobre el tema. ¿Pero en qué momento se deduce de eso que quienes aportaron la materia prima esencial para el desarrollo de esos modelos deban conformarse únicamente con la satisfacción de ver lo bien que les va a quienes la utilizaron? En el caso de Anthropic, un tribunal consideró transformador el entrenamiento, pero &lt;a href="https://www.investing.com/news/stock-market-news/us-judge-approves-anthropics-15-billion-settlement-of-copyright-lawsuit-4801706" target="_blank" rel="noopener"&gt;acabó aprobando un acuerdo de 1,500 millones de dólares por la descarga de libros pirateados&lt;/a&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El Congreso brasileño &lt;a href="https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao" target="_blank" rel="noopener"&gt;acaba de aprobar un gravamen&lt;/a&gt; del &lt;a href="https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?syn-25a6b1a6=1" target="_blank" rel="noopener"&gt;5% sobre los ingresos locales de determinados servicios digitales&lt;/a&gt;, pendiente de la decisión del presidente Lula. Una empresa puede tener sus servidores y su sede donde le dé buenamente la gana, pero el país en el que hace negocio tiene una base sobre la que, lógicamente, puede (y debe) plantearse cobrarle por esa actividad.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Y si extendemos este tipo de cobros a la explotación de los materiales creados por los ciudadanos de un país, ¿cómo deberíamos plantearnos cobrarlo? Yo lo que plantearía sería una contribución extraordinaria a los grandes grupos que, una vez en vigor la ley, sigan explotando en ese mercado modelos entrenados, antes de una determinada fecha de corte, con material de internet sin remunerar. La cuota partiría de los ingresos locales atribuibles a esos modelos durante el primer año, ajustados según la proporción de material no remunerado que determine una auditoría. La auditoría debería estimar qué proporción del material de entrenamiento procede de los creadores de un país determinado y fue utilizada sin remuneración a sus creadores.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El dominio público y las licencias que permitan incondicionalmente ese entrenamiento gratuito quedarían fuera del cálculo. La regla sería la misma para OpenAI, Anthropic, Google, Amazon, Meta, Alibaba, Baidu, DeepSeek y todos aquellos que hayan utilizado esos materiales en el entrenamiento de sus modelos. En Europa, &lt;a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-53" target="_blank" rel="noopener"&gt;el reglamento de IA ya exige publicar un resumen del material de entrenamiento&lt;/a&gt;. Para hacer las cuentas correspondientes habría que poder examinar los registros que hay detrás.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;¿Y el dinero? Debería ir a un fondo independiente, con cuentas públicas, que pague a quienes puedan acreditar que se usó su trabajo, y dedique el resto a sostener los archivos, proyectos abiertos y comunidades que han hecho posible esa web. Para los entrenamientos futuros, habrá que negociar las licencias que correspondan. Y convendría que varios países se pusiesen de acuerdo, tanto para evitar cobrar dos veces por los mismos ingresos, como para resistir la presión comercial ejercida por los lobbies de estas &lt;em&gt;big tech&lt;/em&gt;. &lt;a href="https://www.canada.ca/en/department-finance/news/2025/06/canada-rescinds-digital-services-tax-to-advance-broader-trade-negotiations-with-the-united-states.html" target="_blank" rel="noopener"&gt;Canadá, por ejemplo, suspendió el cobro de su impuesto digital para &amp;#8220;facilitar&amp;#8221; la reanudación de las negociaciones con Washington&lt;/a&gt;, lo que evidencia el poder de esas compañías.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;A las empresas de inteligencia artificial se les da estupendamente bien explicar cuánto han invertido en &lt;em&gt;chips&lt;/em&gt;, en centros de datos y en electricidad. Estaría bien que, por una vez, en esa cuenta apareciese también el trabajo de los demás que han tenido a bien apropiarse sin preguntar. &lt;/p&gt;
-
-
-
-&lt;hr class="wp-block-separator has-alpha-channel-opacity"/&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;In English on Medium, &amp;#8220;&lt;a href="https://medium.com/enrique-dans/its-time-for-ai-companies-to-settle-their-30-year-bill-e23ec822cdfe?sk=72b5b5ba99893bb83dae795c5fb0ea92" target="_blank" rel="noopener"&gt;It’s time for AI companies to settle their 30-year bill&lt;/a&gt;&amp;#8221; &lt;/em&gt;&lt;/p&gt;
 
 
 
