@@ -3,7 +3,121 @@
 <title>News | CineD – Completo</title>
 <link href="https://www.cined.com/news/"/>
 <id>https://www.cined.com/news/</id>
-<updated>2026-12-25T11:44:20+00:00</updated>
+<updated>2026-12-25T15:35:34+00:00</updated>
+<entry>
+  <title>Free nablet Extension Brings Sony FX5 X-OCN Footage to Final Cut Pro</title>
+  <link href="https://www.cined.com/nablet-x-ocn-media-extension-final-cut-pro-sony-fx5/"/>
+  <id>https://www.cined.com/nablet-x-ocn-media-extension-final-cut-pro-sony-fx5/</id>
+  <published>2026-12-25T15:35:34+00:00</published>
+  <updated>2026-12-25T15:35:34+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-sony-fx5-burano-final-cut-pro-featured.jpg"/>
+  <media:content url="https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-sony-fx5-burano-final-cut-pro-featured.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-sony-fx5-burano-final-cut-pro-featured.jpg"/>
+  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-sony-fx5-burano-final-cut-pro-featured.jpg</webfeeds:featuredImage>
+  <summary>nablet has released version 1.3.1 of its free X-OCN Media Extension for macOS, which lets Final Cut Pro and other Mac apps play and edit Sony X-OCN and legacy Sony RAW files. The Sony FX5 is now supported, including the camera’s new X-OCN C1 and C2 flavors and 32-bit float audio,</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-sony-fx5-burano-final-cut-pro-featured.jpg#foto" alt=""&gt;&lt;/p&gt;
+&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;nablet has released version 1.3.1 of its free X-OCN Media Extension for macOS, which lets Final Cut Pro and other Mac apps play and edit Sony X-OCN and legacy Sony RAW files. The Sony FX5 is now supported, including the camera’s new X-OCN C1 and C2 flavors and 32-bit float audio, while the latest update corrects how the original exposure index is applied to a clip. Let’s take a closer look.&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;X-OCN is Sony’s 16-bit RAW format for its cinema cameras, and Final Cut Pro cannot open it without extra software. On the Mac, that gap is filled by a &lt;a href="https://nablet.com/media-extension-plugins/" target="_blank" rel="noopener"&gt;Media Extension from nablet&lt;/a&gt;, a German developer that works under license from Sony. The first version came out in September 2025, and &lt;a href="https://support.apple.com/guide/final-cut-pro/import-sony-x-ocn-files-ver1502065b0/mac" target="_blank" rel="noopener"&gt;Apple’s own Final Cut Pro user guide&lt;/a&gt; now points editors to it.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The topic became relevant for many more people this year, because the &lt;a href="https://www.cined.com/sony-fx5-announced-full-frame-5k-open-gate-internal-x-ocn-raw-three-base-isos-4k-240p/" target="_blank" rel="noopener"&gt;Sony FX5&lt;/a&gt; records X-OCN internally in a compact body. &lt;a href="https://www.cined.com/davinci-resolve-21-0-4-released-sony-fx5-x-ocn-support-affinity-legacy-files-and-improved-stability/" target="_blank" rel="noopener"&gt;DaVinci Resolve 21.0.4&lt;/a&gt; added support for the camera’s files in the summer, and nablet updated its separate plug-in for Avid Media Composer in August.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;FX5 support and an exposure index fix&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;According to nablet’s release notes, FX5 support arrived in version 1.3.0 and covers all three flavors the camera can record: X-OCN LT, C1, and C2. As we explained in our look at &lt;a href="https://www.cined.com/sony-fx5-x-ocn-recording-times-how-much-16-bit-raw-fits-on-a-960gb-card-in-lt-c1-and-c2/" target="_blank" rel="noopener"&gt;FX5 X-OCN recording times&lt;/a&gt;, Sony specifies C1 files as 25% smaller than LT, and C2 files as another 20% smaller than C1.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img fetchpriority="high" decoding="async" width="1920" height="1079" src="https://www.cined.com/content/uploads/2026/07/Sony-FX5-05.jpg" alt="Sony FX5 codec menu with X-OCN LT, C1 and C2" class="wp-image-432886" srcset="https://www.cined.com/content/uploads/2026/07/Sony-FX5-05.jpg 1920w, https://www.cined.com/content/uploads/2026/07/Sony-FX5-05-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/07/Sony-FX5-05-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/07/Sony-FX5-05-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/07/Sony-FX5-05-1536x863.jpg 1536w, https://www.cined.com/content/uploads/2026/07/Sony-FX5-05-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/07/Sony-FX5-05-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/07/Sony-FX5-05-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/07/Sony-FX5-05-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The FX5 codec menu with X-OCN LT, C1, and C2. Image credit: CineD&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Version 1.3.1 contains a single change: the extension now properly applies the original exposure index when it differs from the camera’s base ISO. This matters to anyone who shoots in Cine EI and rates the camera above or below its base ISO, for example, to protect highlights. If you have already imported such clips with an earlier version, it makes sense to check their exposure after the update.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Which Sony cameras are supported?&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Besides the FX5, nablet lists VENICE and BURANO as well as the older PMW-F65, F55, and F5, plus other models that record X-OCN or Sony RAW internally or to an external unit. The files must be in an MXF container. Support for the 1.9K and 5.3K imager modes from &lt;a href="https://www.cined.com/sony-burano-firmware-v3-00-update-released-5-8k-65-anamorphic-s35-3-8k-at-120fps-new-peaking-tools-and-more/" target="_blank" rel="noopener"&gt;BURANO firmware 3.0&lt;/a&gt; was added in version 1.2.0, and legacy Sony RAW has been included since version 1.1.0.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The extension works at the system level. Once it is installed, an X-OCN clip also opens in QuickTime Player with a double-click, and any other macOS application that supports Media Extensions can use it.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-media-import.jpg" alt="Final Cut Pro Media Import window with Sony X-OCN MXF files" class="wp-image-455195" srcset="https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-media-import.jpg 1920w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-media-import-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-media-import-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-media-import-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-media-import-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-media-import-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-media-import-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-media-import-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-media-import-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Sony X-OCN files in the Media Import window of Final Cut Pro. Image credit: nablet&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Adjusting X-OCN in Final Cut Pro&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;After import, X-OCN clips are cut like any other footage. The RAW controls sit behind the Edit RAW Properties button in the Info inspector, and they initially show the values from the camera metadata.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-inspector.jpg" alt="Final Cut Pro Info inspector with the nablet X-OCN Decoder and Processor active" class="wp-image-455199" srcset="https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-inspector.jpg 1920w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-inspector-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-inspector-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-inspector-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-inspector-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-inspector-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-inspector-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-inspector-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-final-cut-pro-inspector-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The inspector shows that the nablet X-OCN Decoder and Processor are active. Image credit: nablet&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Editors can choose between three output color spaces: Scene Linear / 2020, S-Log3 / S-Gamut3, and S-Log3 / S-Gamut3.Cine. nablet recommends the first one for footage that should match the monitoring environment, while the two S-Log3 options can be combined with a camera LUT in the inspector.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Color temperature can be set from 2,000 to 15,000 Kelvin, tint from -100 to +100, and exposure index from ISO 80 to ISO 32,000. An exposure offset of up to one stop in either direction allows finer correction. Sharpness is adjustable for X-OCN, but not for legacy RAW.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-raw-processor-settings.jpg" alt="RAW Processor Settings window of the nablet X-OCN Media Extension" class="wp-image-455203" srcset="https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-raw-processor-settings.jpg 1920w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-raw-processor-settings-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-raw-processor-settings-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-raw-processor-settings-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-raw-processor-settings-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-raw-processor-settings-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-raw-processor-settings-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-raw-processor-settings-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-raw-processor-settings-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The RAW Processor Settings window, including the In-Camera VFX controls. Image credit: nablet&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Two further controls are meant for virtual production and become available with clips from a &lt;a href="https://www.cined.com/sony-venice-2-version-3-0-firmware-update-new-frame-rates-and-more/" target="_blank" rel="noopener"&gt;VENICE 2 with firmware version 3&lt;/a&gt; or later. LED Wall Color Temperature and Light Blend help to correct color when a scene is lit by a mix of conventional fixtures and an LED wall. A revert menu brings back the last saved, original camera, or neutral values.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Apple advises switching off “Create optimized media” and “Create proxy media” when importing X-OCN, because transcoded files have to be discarded before the RAW settings can be changed.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;System requirements and current limitations&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The required software depends on the footage. The manual lists macOS 15.6 Sequoia with Final Cut Pro 11.1 for X-OCN XT, ST, and LT, and Final Cut Pro 11.2 for legacy RAW. X-OCN C1 and C2 and 32-bit float audio from the FX5 require macOS 26 Tahoe and &lt;a href="https://www.cined.com/apple-final-cut-camera-2-4-and-final-cut-pro-12-4-released-iphone-18-pro-aperture-control-clean-sdi-out-cinematic-refocus-in-post/" target="_blank" rel="noopener"&gt;Final Cut Pro 12.4&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;nablet’s documentation is not fully consistent here. Another section of the same manual asks for Final Cut Pro 13 or newer for C1, C2, and 32-bit float audio, while the product page gives macOS 26 and Final Cut Pro 12.4 as the general minimum. Apple’s &lt;a href="https://support.apple.com/en-us/106396" target="_blank" rel="noopener"&gt;Pro Video Formats&lt;/a&gt; package should also be installed and up to date.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Processing X-OCN takes a lot of computing power. nablet recommends an Apple silicon chip of the Pro series or better, although Intel Macs with a compatible AMD graphics card are supported too. Storage has to keep up as well: the company quotes up to 5,500 Mb/s (about 690 MB/s) for 8K X-OCN XT at 24p, and up to 7,000 Mb/s (875 MB/s) for 5.8K XT at 60p. FX5 files are much lighter, with Sony listing 721 Mb/s (about 90 MB/s) for LT in 5K open gate at 24p.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Price and availability&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The nablet X-OCN Media Extension 1.3.1 is available now as a free download from the &lt;a href="https://nablet.com/media-extension-plugins/" target="_blank" rel="noopener"&gt;nablet website&lt;/a&gt;. The company sends the download link by email, and no account is needed. After installation, the nablet X-OCN Decoder and Processor must both be switched on in the macOS System Settings under Login Items &amp;amp; Extensions, and Final Cut Pro has to be restarted.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Do you edit X-OCN footage in Final Cut Pro, or do you prefer another application for Sony RAW? And do you record X-OCN LT, C1, or C2 on your FX5? Let us know in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
   <title>Osmo Film Set MCP Lets AI Agents Control ARRI, RED and Sony Cameras</title>
   <link href="https://www.cined.com/osmo-film-set-mcp-ai-agents-control-arri-red-sony-cameras/"/>
@@ -2253,125 +2367,5 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;With more PL focal lengths on the way, Lomography could turn its Petzval look into a full cine set. Would you ride the swirl during a take, or would you rather keep that kind of look for specific scenes only? Don&amp;#8217;t hesitate to let us know in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>Frame.io Upload Links Introduced – Freelancers and Clients Send Files Without an Account</title>
-  <link href="https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account/"/>
-  <id>https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account/</id>
-  <published>2026-12-21T09:00:42+00:00</published>
-  <updated>2026-12-21T09:00:42+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-featured.jpg"/>
-  <media:content url="https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-featured.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-featured.jpg"/>
-  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-featured.jpg</webfeeds:featuredImage>
-  <summary>Frame.io has just added Upload Links, a way to collect footage, audio and documents from people who are not on your account. You create a link from a folder, send it out, and whatever the other side uploads lands right in that folder, with the folder structure intact. No login, n</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-featured.jpg#foto" alt=""&gt;&lt;/p&gt;
-&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;Frame.io has just added Upload Links, a way to collect footage, audio and documents from people who are not on your account. You create a link from a folder, send it out, and whatever the other side uploads lands right in that folder, with the folder structure intact. No login, no new account, only an email check. Here is how it works, which plans get it, and what is still unclear.&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Anyone who has run a production with outside crew knows the routine: the second-unit shooter sends a WeTransfer link, the composer uses Dropbox, the agency mails a Google Drive folder, and somebody on your team downloads everything and uploads it again into Frame.io. Upload Links cut out that step. Per Frame.io&amp;#8217;s &lt;a href="https://help.frame.io/en/articles/17719235-upload-links" target="_blank" rel="noreferrer noopener"&gt;help article&lt;/a&gt;, the feature is meant for &amp;#8220;freelancers, production teams, and vendors&amp;#8221;, and the files go straight into the project folder that you choose. Dropbox (File requests) and MASV (Portals) have offered this kind of inbound link for a while, so Frame.io is closing a gap here rather than inventing something new. For teams that already review and approve in Frame.io, though, it removes a whole round trip.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The feature arrives in the current Frame.io generation, which Adobe introduced as &lt;a href="https://www.cined.com/new-frame-io-version-4-introduced-with-multi-panel-customization-metadata-frameworks-and-more/" target="_blank" rel="noreferrer noopener"&gt;Frame.io V4&lt;/a&gt; and has since extended with &lt;a href="https://www.cined.com/frame-io-updates-premiere-pro-panel-ai-powered-search-and-enhanced-security-features/" target="_blank" rel="noreferrer noopener"&gt;AI-powered search and new security features&lt;/a&gt; and with &lt;a href="https://www.cined.com/adobe-reinvents-color-grading-in-premiere-expands-firefly-with-kling-3-0-and-debuts-frame-io-drive/" target="_blank" rel="noreferrer noopener"&gt;Frame.io Drive&lt;/a&gt; earlier this year.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/frame-io-v4-project-asset-grid.jpg" alt="A Frame.io project with folders, assets and collections" class="wp-image-453237" srcset="https://www.cined.com/content/uploads/2026/12/frame-io-v4-project-asset-grid.jpg 1920w, https://www.cined.com/content/uploads/2026/12/frame-io-v4-project-asset-grid-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/frame-io-v4-project-asset-grid-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/frame-io-v4-project-asset-grid-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/frame-io-v4-project-asset-grid-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/frame-io-v4-project-asset-grid-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/frame-io-v4-project-asset-grid-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/frame-io-v4-project-asset-grid-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/frame-io-v4-project-asset-grid-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Image credit: Frame.io&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;How you create an Upload Link&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Anyone with Edit permission or higher in a project can create one. You click the three dots next to a folder (or right-click it), choose &amp;#8220;Create Upload Link&amp;#8221;, set the options, click &amp;#8220;Done&amp;#8221; and copy the URL. Then you send it however you like: email, a messenger, a calendar invite. All existing links of a project show up in a new Upload Links section in the project navigation, right under Collections.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Each link has three settings:&lt;/p&gt;
-
-
-
-&lt;ul class="wp-block-list"&gt;
-&lt;li&gt;Destination folder: an existing folder, or one you create first.&lt;/li&gt;
-
-
-
-&lt;li&gt;Expiration: a date after which the link stops accepting uploads. You can change it later.&lt;/li&gt;
-
-
-
-&lt;li&gt;Password: to limit the link to people you gave it to directly. You can change this later, too.&lt;/li&gt;
-&lt;/ul&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;From the same list, you can edit the expiration or password of a link, or delete it. An expired link does not remove files that were already uploaded.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-create-upload-link-menu.jpg" alt="The Create Upload Link option in the Frame.io folder menu" class="wp-image-453246" srcset="https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-create-upload-link-menu.jpg 1920w, https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-create-upload-link-menu-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-create-upload-link-menu-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-create-upload-link-menu-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-create-upload-link-menu-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-create-upload-link-menu-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-create-upload-link-menu-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-create-upload-link-menu-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-create-upload-link-menu-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Image credit: Frame.io&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;What the person on the other side sees&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;This is the part that matters most if your clients or freelancers are not Frame.io users. The link opens a dedicated upload page. The uploader enters a name and an email address, and Frame.io sends a one-time passkey to that address. According to Frame.io, this check does not sign the person up for an account, and it does not put them on a list for follow-up emails.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;After that, they drag in files or whole folders, or click &amp;#8220;Upload&amp;#8221; to pick them, and the transfer starts when they click &amp;#8220;Done&amp;#8221;. Frame.io keeps the folder structure, so a camera card dump with its full folder tree arrives the way it left the card. The uploader gets a confirmation at the end and never sees the rest of your project or anyone else&amp;#8217;s files. On your side, project members get the same notifications as for any other upload, and the new files are ready for review, comments and shares.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Admins can switch it off&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;For companies that do not want inbound links at all, there is an account-wide switch. In Account Settings, under Links, the &amp;#8220;Allow Upload Links&amp;#8221; toggle disables and re-enables the feature for everyone on the account. Studios with strict content security rules will probably want to decide on this before the first producer sends a link to a vendor.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="602" src="https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-account-settings-toggle-edited.jpg" alt="The Allow Upload Links switch in the Frame.io account settings" class="wp-image-454606" srcset="https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-account-settings-toggle-edited.jpg 1920w, https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-account-settings-toggle-edited-300x94.jpg 300w, https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-account-settings-toggle-edited-900x282.jpg 900w, https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-account-settings-toggle-edited-768x241.jpg 768w, https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-account-settings-toggle-edited-1536x482.jpg 1536w, https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-account-settings-toggle-edited-734x230.jpg 734w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Image credit: Frame.io&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Which plans get Upload Links?&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Frame.io&amp;#8217;s help article does not say, so I checked the &lt;a href="https://frame.io/pricing" target="_blank" rel="noreferrer noopener"&gt;Frame.io pricing page&lt;/a&gt;. There, Upload Links have a check mark for Pro, Team and Enterprise, and a dash for the Free plan. A footnote adds that the feature is &amp;#8220;Not available during trial&amp;#8221;, so you cannot test it in a free trial of a paid plan.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The current list prices are $15 per member per month for Pro (up to five members, 2TB of storage plus 2TB per additional member) and $25 per member per month for Team (up to 15 members, 3TB plus 2TB per additional member), with a 13% discount for annual billing. Enterprise pricing is on request. Upload Links are part of the plan, with no separate charge listed.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;What we do not know yet&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The help article leaves a few practical questions open. It lists no maximum file size or total size per link, and it does not say whether there is an upload limit for one person or one link. It also does not say how uploads count against your storage. My guess is that they count like any other file in the project, because they land in a normal folder, but that is a guess, not something Frame.io states. I also did not find a mention of a desktop or mobile app route for uploaders; the help article only describes the browser upload page.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Frame.io&amp;#8217;s own What&amp;#8217;s New page did not list Upload Links yet when I checked. The help article is marked &amp;#8220;Updated this week&amp;#8221;, and its screenshots show a &amp;#8220;New&amp;#8221; badge next to the menu option. (Adobe, a per-link upload limit and a way to require a specific email domain would be my first two wishes for the next update.)&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Price and availability&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Upload Links are available now in Frame.io on the Pro ($15 per member per month), Team ($25 per member per month) and Enterprise (custom pricing) plans, but not on the Free plan or during a trial. All details are on the &lt;a href="https://help.frame.io/en/articles/17719235-upload-links" target="_blank" rel="noreferrer noopener"&gt;Frame.io help page for Upload Links&lt;/a&gt; and the &lt;a href="https://frame.io/pricing" target="_blank" rel="noreferrer noopener"&gt;Frame.io pricing page&lt;/a&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;How do you collect footage and files from freelancers and clients today: WeTransfer, Dropbox, MASV, or a shared drive? Would Upload Links make you move that step into Frame.io? Let me know in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
