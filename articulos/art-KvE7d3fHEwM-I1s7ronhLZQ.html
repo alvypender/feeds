@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude Opus 5.6 orquesta de cero a videojuego en 12 horas y previz 3D sin abrir Blender: dos pipelines completos con MCP — Frame &amp; Prompt</title>
+  <meta name="description" content="Claude Opus 5.6 ya no solo escribe código: coordina 25 agentes autónomos para construir un videojuego funcional en 12 horas con 87 modelos 3D y un coste de 5.112 dólares, y al mismo tiempo permite previsualizar escenas cinematográficas en 3D sin abrir Blender, con reconstrucciones de 1 a 2 dólares p">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Claude Opus 5.6 orquesta de cero a videojuego en 12 horas y previz 3D sin abrir Blender: dos pipelines completos con MCP">
+  <meta property="og:description" content="Claude Opus 5.6 ya no solo escribe código: coordina 25 agentes autónomos para construir un videojuego funcional en 12 horas con 87 modelos 3D y un coste de 5.112 dólares, y al mismo tiempo permite previsualizar escenas cinematográficas en 3D sin abrir Blender, con reconstrucciones de 1 a 2 dólares p">
+  <meta property="og:image" content="https://i.ytimg.com/vi/KvE7d3fHEwM/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-KvE7d3fHEwM-I1s7ronhLZQ.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude Opus 5.6 orquesta de cero a videojuego en 12 horas y previz 3D sin abrir Blender: dos pipelines completos con MCP">
+  <meta name="twitter:description" content="Claude Opus 5.6 ya no solo escribe código: coordina 25 agentes autónomos para construir un videojuego funcional en 12 horas con 87 modelos 3D y un coste de 5.112 dólares, y al mismo tiempo permite previsualizar escenas cinematográficas en 3D sin abrir Blender, con reconstrucciones de 1 a 2 dólares p">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/KvE7d3fHEwM/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-KvE7d3fHEwM-I1s7ronhLZQ.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Claude Opus 5.6 orquesta de cero a videojuego en 12 horas y previz 3D sin abrir Blender: dos pipelines completos con MCP</h1>
+        <div class="metadata">
+          <span>Por <strong>Higgsfield AI + CyberJungle</strong></span>
+          <time datetime='2026-12-25T17:05:59.464294-05:00'>2026-12-25</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/KvE7d3fHEwM" title="Claude Opus 5.6 orquesta de cero a videojuego en 12 horas y previz 3D sin abrir Blender: dos pipelines completos con MCP" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=KvE7d3fHEwM" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Claude Opus 5.6 ya no solo escribe código: coordina 25 agentes autónomos para construir un videojuego funcional en 12 horas con 87 modelos 3D y un coste de 5.112 dólares, y al mismo tiempo permite previsualizar escenas cinematográficas en 3D sin abrir Blender, con reconstrucciones de 1 a 2 dólares por blockout. Higgsfield AI y CyberJungle demuestran dos flujos complementarios que combinan MCP, generación 3D y render con IA. El veredicto: la orquestación multiagente ya es viable, pero el coste en tokens y GPU sigue siendo la barrera para el desarrollo independiente.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Higgsfield AI</strong>: <a href="https://www.youtube.com/watch?v=KvE7d3fHEwM" target="_blank" rel="noopener">I Gave Claude 12 Hours to Build a Game (Here&#x27;s What It Cost)</a> · <strong>CyberJungle</strong>: <a href="https://www.youtube.com/watch?v=I1s7ronhLZQ" target="_blank" rel="noopener">How To Make 3D Previz For AI Videos With Claude Opus 5.6 (Never Open Blender)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">De una idea vaga a &#x27;Tramontane&#x27;: el experimento de Higgsfield AI</h3>
+<p>El experimento de Higgsfield AI parte de una premisa sencilla pero ambiciosa: entregar a Claude Opus 5.6 un objetivo vago y dejar que, con acceso a herramientas externas vía MCP, construya un videojuego completo en menos de 12 horas. El resultado, bautizado como <strong>Tramontane</strong> —en referencia a un viento frío de montaña y a la línea de tranvía del pueblo—, es un prototipo jugable con <strong>87 modelos 3D</strong>, 10 compilaciones y un coste total de <strong>5.112 dólares</strong>. La primera lección es que la IA necesita dirección artística y narrativa: el primer intento, sin contexto, produjo un mapa de base militar genérico y aburrido. Al definir una historia concreta —un panadero congelado en un pueblo nevado— la estética se volvió inmersiva y tétrica, demostrando que el prompt inicial condiciona todo el proyecto.</p>
+<p>El flujo de trabajo se organizó en torno a <strong>25 agentes especializados</strong> y un agente juez que no construye nada, sino que prueba cada compilación frente a las imágenes de referencia y genera una lista de los 10 peores errores para guiar el siguiente ciclo. Cada agente recibió una carpeta exclusiva para evitar conflictos de edición, y hasta 8 máquinas GPU NVIDIA RTX PRO 6000 (96 GB VRAM) trabajaron en paralelo. El primer build jugable se logró en <strong>2 horas</strong>, muy por debajo de las 4 horas estimadas inicialmente, y el juego final incluyó 47 personajes, 35 casas y elementos de atrezo, todos generados con Tripo y Meshy a partir de imágenes 2D.</p>
+<p>La infraestructura se contrató a través de Higgsfield MCP, que integra generación de imágenes, conversión 3D, audio y alquiler de GPUs directamente en la interfaz de Claude. El desglose económico es revelador: <strong>436 dólares</strong> en GPUs (12 máquinas, 69 horas), <strong>686 dólares</strong> en créditos de Higgsfield (16.459 créditos), <strong>76 dólares</strong> en herramientas externas 3D y <strong>3.913 dólares</strong> en tokens de Claude Opus 5.6 (10.120 millones de tokens). La renta de cada máquina con GPU RTX PRO 6000 costó 98 créditos por hora, equivalentes a 1.033 dólares por minuto. Aunque el coste es elevado para un desarrollador independiente, el experimento demuestra que meses de trabajo humano pueden comprimirse en una jornada si se cuenta con presupuesto y una arquitectura de agentes bien diseñada.</p>
+<p>Entre los trucos prácticos que emergen del proyecto, destaca la necesidad de indicar explícitamente en los prompts de personajes que mantengan los brazos separados del cuerpo para evitar que se queden pegados en el rigging posterior. También se recomienda responder cinco preguntas clave antes de pedirle a la IA que construya un juego: ¿Dónde estoy? ¿Qué viene hacia mí? ¿Qué hago al respecto (armas)? ¿Quién soy? y ¿Dónde termina el juego? Además, la técnica de probar el movimiento como un video generado antes de construirlo en 3D ayuda a alinear las expectativas visuales y reducir iteraciones costosas.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Previsualización 3D sin abrir Blender: el pipeline de CyberJungle</h3>
+<p>El segundo flujo, documentado por CyberJungle, se centra en la previsualización 3D para videos generados por IA. Claude Opus 5.6 recibe un prompt detallado que incluye lugar, personas, bloques (representación geométrica de objetos y personajes), cámara (movimientos y trayectoria), pasos (timeline de acciones) y notas específicas, como una torre hueca o la acción del molinero. Con esa información, Claude escribe y ejecuta scripts de Python en Blender para generar un <strong>blockout</strong> automático, sin que el usuario abra nunca el software. Los personajes se representan con dos cajas —cuerpo y cabeza— con caras roja, verde y negra para indicar orientación; no se modelan brazos ni piernas. El blockout del molino se generó en <strong>17 minutos</strong>, y las iteraciones de cámara en esta etapa son gratuitas, ya que no consumen créditos de video.</p>
+<p>Una vez validado el blockout, Seedance 2.6 —conectado vía MCP— toma el video de bloques, las hojas de referencia generadas con Seedream 5.5 y un prompt con <strong>cast map</strong> para renderizar la escena final. El cast map traduce cada bloque a su elemento final: por ejemplo, &#x27;Bloque con cabeza naranja = EL MOLINERO, exactamente como en @Image1&#x27;. Antes del render definitivo, se recomienda una prueba barata en 720p con Seedance 2.6 Flash, que cuesta 1.5 créditos por segundo (un test de 15 segundos ronda los 23 créditos). Esta prueba permite detectar errores en el cast map; en la escena del molino, reveló que la palanca de freno se renderizaba como una lámpara, lo que se corrigió añadiendo la descripción &#x27;La palanca de freno es una barra de hierro desnuda con mango de madera, no una lámpara&#x27;.</p>
+<p>El coste de reconstrucción del blockout se limita al consumo de tokens de Claude, estimado entre <strong>1 y 2 dólares</strong> por escena según la API. Las cifras concretas: Car Wash 167k tokens, Aquarium 178k, Bicycle Race 195k y Bicycle Race - Physics 302k. Para físicas complejas, como caídas o colisiones, se pide a Claude que simule con detalle: &#x27;Simulate fall physics, bicycle and people and how they fall, that must be simulated much detailed and accurate&#x27;. En la carrera de bicicletas, el primer intento con riders de dos cajas produjo caídas poco realistas, &#x27;como ladrillos de Lego&#x27;; la simulación detallada tomó 27 minutos pero costó cero créditos de video, y el render final mostró una caída realista.</p>
+<p>Las escenas demostradas cubren un espectro amplio: el molino, la carrera de bicicletas, el lavado de autos (un set con túnel, cepillos y lámpara que la cámara recorre y rodea), la estación de bomberos (toma continua de 30 segundos sin cortes, con siete pasos de cámara siguiendo al bombero desde la campana hasta el camión) y el acuario nocturno (un set construido una vez con cuatro cámaras para disparar cuatro tomas desde el mismo entorno). Para escenas con múltiples ángulos, basta con construir el set una vez en 3D y colocar varias cámaras en el blockout. Las tomas continuas largas, como la de 30 segundos, se especifican paso a paso en el prompt, detallando cada movimiento de cámara y acción. El render final se realiza en 1080p con Seedance 2.6.</p>
+<p>La conclusión de CyberJungle es que este flujo permite planificar movimientos de cámara dinámicos, escenas de acción y tomas largas en 3D antes de renderizar, ahorrando créditos de video y evitando rerolls costosos. Las iteraciones de cámara en la etapa de bloques son gratuitas, y la prueba barata en 720p con Seedance 2.6 Flash actúa como red de seguridad. Para replicar el flujo, el canal ofrece un skill file gratuito con reglas de bloques y estructura de prompts, además de un documento con todos los mensajes y prompts usados en el video.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Dos pipelines, una misma filosofía: orquestación con MCP y agentes especializados</h3>
+<p>Ambos experimentos comparten una arquitectura común: Claude Opus 5.6 actúa como orquestador central y se conecta a herramientas externas mediante MCP. En Higgsfield, el protocolo integra generación de imágenes, conversión 3D, audio y alquiler de GPUs; en CyberJungle, conecta Seedance 2.6 para el render final. La diferencia está en el objetivo: el primero busca un videojuego completo con agentes concurrentes y carpetas exclusivas, mientras el segundo se enfoca en previsualización cinematográfica con blockouts automáticos y cast maps. En ambos casos, la clave es dividir el trabajo en roles específicos y establecer reglas estrictas, como el agente juez que no construye sino que audita, o la simulación de físicas que se ejecuta antes del render para evitar costes innecesarios.</p>
+<p>El coste es el principal factor disuasorio. Mientras que un blockout de previz cuesta entre 1 y 2 dólares en tokens de Claude, un videojuego completo puede superar los 5.000 dólares, con más de 10.000 millones de tokens consumidos en un solo día. Para desarrolladores independientes sin presupuesto, la recomendación es empezar con prototipos pequeños, usar las iteraciones gratuitas de cámara y las pruebas baratas en 720p, y reservar el render final para cuando el blockout esté validado. La renta de GPUs por horas (98 créditos por hora, 1.033 dólares por minuto) también invita a planificar cuidadosamente la concurrencia: nunca más de 8 máquinas simultáneas en el caso de Higgsfield.</p>
+<p>La promoción de Navidad de Higgsfield, con hasta un 70% de descuento en créditos y un plan de 20.000 créditos por mes, puede reducir el coste de entrada, pero no elimina la necesidad de presupuestar tokens de Claude. En el flujo de CyberJungle, el skill file y el documento de prompts son gratuitos y permiten replicar el pipeline sin coste adicional más allá del consumo de API. La conclusión general es que la orquestación multiagente con MCP ya es viable para prototipos y previz, pero el desarrollo de videojuegos completos sigue siendo una inversión considerable que solo se justifica en contextos profesionales o experimentales con financiación.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Cinco preguntas clave antes de pedir un juego a la IA: ¿Dónde estoy? ¿Qué viene hacia mí? ¿Qué hago al respecto (armas)? ¿Quién soy? ¿Dónde termina el juego?</li>
+<li>Para personajes 3D, indicar en el prompt que mantengan los brazos separados del cuerpo para evitar que se queden pegados en el rigging.</li>
+<li>En previz 3D, representar personajes con dos cajas (cuerpo y cabeza) con caras roja, verde y negra para indicar orientación; no modelar brazos ni piernas.</li>
+<li>El cast map traduce cada bloque a su elemento final: &#x27;Bloque con cabeza naranja = EL MOLINERO, exactamente como en @Image1&#x27;.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Claude Opus 5.6</strong> — Modelo de lenguaje avanzado usado como director de proyecto y generador de código y lógica para coordinar agentes autónomos.</li>
+<li><a href="https://higgsfield.ai/ab/ogbupi" target="_blank" rel="noopener"><strong>Higgsfield MCP</strong></a> — Protocolo de conexión para integrar generación de imágenes, conversión 3D, audio y renta de infraestructura de GPU directamente en Claude.</li>
+<li><strong>Tripo</strong> — Herramienta de conversión de imagen 2D a modelo 3D con alta fidelidad geométrica, utilizada para personajes y accesorios.</li>
+<li><strong>Meshy</strong> — Herramienta complementaria de generación y texturizado 3D utilizada para la creación de edificios y casas del entorno.</li>
+<li><strong>Unreal Engine 5.9</strong> — Motor gráfico principal donde se ejecuta, compila y renderiza el videojuego en tiempo real.</li>
+<li><strong>Blender</strong> — Software de gráficos 3D utilizado mediante scripts por los agentes para ajustar modelos, huesos y animaciones de movimiento.</li>
+<li><strong>Seedance 2.6</strong> — Toma el video de bloques, hojas de referencia y prompt con cast map para renderizar la escena final cinematográfica.</li>
+<li><strong>Seedance 2.6 Flash</strong> — Versión económica para pruebas rápidas en 720p antes del render final.</li>
+<li><strong>Seedream 5.5</strong> — Genera las hojas de referencia (reference sheets) de personajes y escenarios.</li>
+<li><strong>MCP (Model Context Protocol)</strong> — Conecta Seedance 2.6 con Claude para que todo el flujo ocurra en un solo chat.</li>
+<li><a href="https://drive.google.com/file/d/1-CE6EtApUIKJI2g0I0P8_0RJVkul7HYp/view?usp=sharing" target="_blank" rel="noopener"><strong>Skill file para Claude (previz 3D + Seedance 2.6 prompting)</strong></a> — Archivo gratuito con reglas de bloques y estructura de prompts para replicar el flujo.</li>
+<li><a href="https://docs.google.com/document/d/1-O9WEVygTRo0oIxhhI8m1FpyhuO6N2AQbxJMQqqInXc/edit?usp=sharing" target="_blank" rel="noopener"><strong>Documento de prompts del video</strong></a> — Google Doc gratuito con todos los mensajes y prompts usados en el video.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-KvE7d3fHEwM-I1s7ronhLZQ.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
