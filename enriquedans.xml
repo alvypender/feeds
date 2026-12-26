@@ -3,7 +3,51 @@
 <title>El Blog de Enrique Dans</title>
 <link href="https://www.enriquedans.com/"/>
 <id>https://www.enriquedans.com/</id>
-<updated>2026-12-25T11:52:20+00:00</updated>
+<updated>2026-12-26T10:35:02+00:00</updated>
+<entry>
+  <title>Google, dame un botón para apagar esto</title>
+  <link href="https://www.enriquedans.com/2026/12/google-dame-un-boton-para-apagar-esto.html"/>
+  <id>https://www.enriquedans.com/2026/12/google-dame-un-boton-para-apagar-esto.html#v1</id>
+  <published>2026-12-26T10:35:02+00:00</published>
+  <updated>2026-12-26T10:35:02+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://alvypender.github.io/feeds/posters/aud_google-dame-un-boton-para-apagar-e_896870.jpg"/>
+  <media:content url="https://alvypender.github.io/feeds/posters/aud_google-dame-un-boton-para-apagar-e_896870.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://alvypender.github.io/feeds/posters/aud_google-dame-un-boton-para-apagar-e_896870.jpg"/>
+  <webfeeds:featuredImage>https://alvypender.github.io/feeds/posters/aud_google-dame-un-boton-para-apagar-e_896870.jpg</webfeeds:featuredImage>
+  <summary>Una de mis asociaciones favoritas de toda la vida, la Electronic Frontier Foundation, ha publicado una extensión gratuita y de código abierto para que puedas instalarla en tu navegador favorito, y conseguir que las búsquedas en Google o Bing no te devuelvan resúmenes generados por inteligencia artificial. Lo normal sería que esa opción, la de …</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/aud_google-dame-un-boton-para-apagar-e_896870.jpg#foto" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+
+
+&lt;div class="wp-block-image"&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE.jpg"&gt;&lt;img fetchpriority="high" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE-1024x1024.jpg" alt="Alt text: A user flips an add-on switch. The AI summary flies off the screen, leaving the map and search links visible." class="wp-image-59446" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;/div&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;Una de mis &lt;a href="https://en.wikipedia.org/wiki/Electronic_Frontier_Foundation" target="_blank" rel="noopener"&gt;asociaciones&lt;/a&gt; favoritas de toda la vida, la &lt;a href="https://www.eff.org/" target="_blank" rel="noopener"&gt;Electronic Frontier Foundation&lt;/a&gt;, ha publicado una extensión gratuita y de código abierto para que puedas instalarla en tu navegador favorito, y conseguir que las búsquedas en Google o Bing no te devuelvan resúmenes generados por inteligencia artificial. Lo normal sería que esa opción, la de eliminar los resúmenes, fuese algo fácilmente configurable como una opción en los buscadores, pero aunque Bing la tiene (y como todas esas opciones, no es especialmente conocida), Google obliga a plantearse formas &amp;#8220;extrañas&amp;#8221; de utilizarlo, como el &lt;a href="https://udm14.org/" target="_blank" rel="noopener"&gt;hacerlo&lt;/a&gt; a &lt;a href="https://tenbluelinks.org/" target="_blank" rel="noopener"&gt;través&lt;/a&gt; de terceras partes. Eso de &amp;#8220;Google, dame un botón para apagar esto&amp;#8221; simplemente no funciona. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Mi primera reflexión es evidente: ¿de verdad hay tantos usuarios protestando por la aparición de los resúmenes de inteligencia artificial como para que una asociación se plantee ofrecer una extensión así? ¿Genera tantos odios la inteligencia artificial como para que una prestación que simplemente puedes ignorar te resulte tan molesta que quieras eliminarla de tu vista? ¿Qué están haciendo tan mal las compañías de inteligencia artificial como para generar un sentimiento así? La segunda es que resulta bastante triste y muy indicativo del desprecio con el que estas compañías tratan a sus usuarios que tenga que ser una tercera parte dedicada a defender los derechos de esos usuarios la que aparezca con un interruptor así. Ya sabes: para quitar la inteligencia artificial, instálate una extensión.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Básicamente, lo que la extensión hace es &lt;a href="https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/" target="_blank" rel="noopener"&gt;modificar la dirección de la consulta antes de enviarla al buscador&lt;/a&gt;. En el caso de Bing, como ya hemos comentado, utiliza un parámetro oficial poco conocido, &amp;amp;noAI=1, que añade a la petición de búsqueda. En el de Google, usa uno descubierto por los propios usuarios, &amp;amp;tbs=1. El resultado es una búsqueda sin resúmenes, aunque mantiene, en el caso de Google, el resto de &lt;a href="https://www.enriquedans.com/2019/08/google-y-la-progresiva-monopolizacion-del-trafico-en-la-web.html" target="_blank" rel="noopener"&gt;cosas que Google resuelve sin que tengamos que salir del buscador&lt;/a&gt;, como las conversiones de moneda, hora, cálculos, etc. y las búsquedas específicas que devuelven, por ejemplo, un mapa de Google Maps, una comparación de productos, etc. Muchas de ellas son indiscutiblemente prácticas: si quiero saber cuánto son veinticinco libras en euros, es muy cómodo que la cifra aparezca directamente. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Lo llamativo es que la propia &lt;a href="https://support.google.com/websearch/answer/14901683" target="_blank" rel="noopener"&gt;Google, en su página de ayuda&lt;/a&gt;, afirma que los resúmenes de inteligencia artificial son una parte inseparable del buscador, y que no se pueden desactivar ni eliminar de ninguna manera. Y es llamativo porque recientemente, &lt;a href="https://www.techtarget.com/news/google-lets-schools-turn-off-ai-in-search-but-leaves-an-oversight-gap/886682/" target="_blank" rel="noopener"&gt;Google se ha comprometido a ofrecer a las escuelas de los Estados Unidos precisamente un buscador sin esas funciones&lt;/a&gt;, debido a un acuerdo con la FTC que proviene de una petición de esas mismas asociaciones educativas. Según Google, era imposible, pero si  es la FTC quien lo demanda, so pena de considerarlo una infracción, lo imposible se vuelve un poco menos imposible.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Lo suyo, evidentemente, sería que el propio buscador ofreciese un ajuste y recordase tu elección a partir de ese momento. ¿Quieres esos resúmenes en todas tus búsquedas? Fantástico, aquí lo tienes. ¿Solo los quieres en algunas de ellas? Te pongo un interruptor para activarlo o desactivarlo. ¿No lo quieres? Me lo dices y te lo desactivo. Si las compañías están tan convencidas de que sus resúmenes mejoran la búsqueda, va a ser interesante ver qué pasa cuando dejan que sea el usuario quien decida si quiere verlos o no. Mientras tanto, &lt;a href="https://www.eff.org/pages/just-links" target="_blank" rel="noopener"&gt;la página para instalarte la extensión de la EFF es esta&lt;/a&gt;. La verdad es que no deja de ser una forma de progreso y de relación con los usuarios la mar de curiosa: que tengas que recurrir a terceras partes y a instalarte extensiones para que el buscador funcione realmente como tú quieres que funcione. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+</content>
+</entry>
 <entry>
   <title>Un aquelarre con permisos de administrador</title>
   <link href="https://www.enriquedans.com/2026/12/un-aquelarre-con-permisos-de-administrador.html"/>
@@ -21,7 +65,7 @@
 
 
 &lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE.jpg"&gt;&lt;img fetchpriority="high" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE-1024x1024.jpg" alt="Alt text: A coven of robot witches marks a repair ticket “RESOLVED” while the phone line remains unplugged." class="wp-image-59438" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE.jpg"&gt;&lt;img decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE-1024x1024.jpg" alt="Alt text: A coven of robot witches marks a repair ticket “RESOLVED” while the phone line remains unplugged." class="wp-image-59438" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Aquelarre-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
 &lt;/div&gt;
 
 
@@ -137,7 +181,7 @@
 
 
 &lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Google-traffic-DallE.jpg"&gt;&lt;img decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Google-traffic-DallE-1024x1024.jpg" alt="Alt text: A man follows Google’s AI instructions to remove a chocolate stain while the writer whose article supplied the answer watches from behind the screen." class="wp-image-59431" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Google-traffic-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Google-traffic-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Google-traffic-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Google-traffic-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Google-traffic-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Google-traffic-DallE.jpg"&gt;&lt;img loading="lazy" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Google-traffic-DallE-1024x1024.jpg" alt="Alt text: A man follows Google’s AI instructions to remove a chocolate stain while the writer whose article supplied the answer watches from behind the screen." class="wp-image-59431" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Google-traffic-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Google-traffic-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Google-traffic-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Google-traffic-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Google-traffic-DallE.jpg 1254w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
 &lt;/div&gt;
 
 
@@ -580,62 +624,6 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;&lt;em&gt;In English on Medium, &amp;#8220;&lt;a href="https://medium.com/enrique-dans/dont-wait-in-line-just-rent-your-ai-from-big-tech-ade02b66f92b?sk=63ff5a46e45ddf0122b8b1d62032d874" data-type="link" data-id="https://medium.com/enrique-dans/dont-wait-in-line-just-rent-your-ai-from-big-tech-ade02b66f92b?sk=63ff5a46e45ddf0122b8b1d62032d874" target="_blank" rel="noopener"&gt;Don’t wait in line, just rent your AI from Big Tech&lt;/a&gt;&amp;#8221; &lt;/em&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-</content>
-</entry>
-<entry>
-  <title>Su ciberataque es importante para nosotros</title>
-  <link href="https://www.enriquedans.com/2026/12/su-ciberataque-es-importante-para-nosotros.html"/>
-  <id>https://www.enriquedans.com/2026/12/su-ciberataque-es-importante-para-nosotros.html#v1</id>
-  <published>2026-12-16T07:36:47+00:00</published>
-  <updated>2026-12-16T07:36:47+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://alvypender.github.io/feeds/posters/aud_su-ciberataque-es-importante-para_243447.jpg"/>
-  <media:content url="https://alvypender.github.io/feeds/posters/aud_su-ciberataque-es-importante-para_243447.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://alvypender.github.io/feeds/posters/aud_su-ciberataque-es-importante-para_243447.jpg"/>
-  <webfeeds:featuredImage>https://alvypender.github.io/feeds/posters/aud_su-ciberataque-es-importante-para_243447.jpg</webfeeds:featuredImage>
-  <summary>Redsys calcula que los datos de medio millón de tarjetas pudieron quedar expuestos durante el pasado Cyber Monday, lo que podría obligar a cambiar las tarjetas afectadas. En el Reino Unido, la plataforma de inversión AJ Bell reconoce que alguien accedió a datos de sus clientes, tan solo unos días después de que le ocurriera …</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/aud_su-ciberataque-es-importante-para_243447.jpg#foto" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Cyberattacks-DallE.jpg"&gt;&lt;img loading="lazy" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Cyberattacks-DallE-1024x1024.jpg" alt="Alt text: Robots churn out cyberattacks while a lone operator is swamped with calls. A caller hears, “Your cyberattack is important to us.”" class="wp-image-59380" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Cyberattacks-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Cyberattacks-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Cyberattacks-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Cyberattacks-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Cyberattacks-DallE.jpg 1254w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html" target="_blank" rel="noopener"&gt;Redsys calcula que los datos de medio millón de tarjetas pudieron quedar expuestos&lt;/a&gt; durante &lt;a href="https://www.reuters.com/legal/litigation/spains-redsys-says-cyberattack-affected-500000-bank-cards-2026-12-15/" target="_blank" rel="noopener"&gt;el pasado Cyber Monday&lt;/a&gt;, lo que podría obligar a &lt;a href="https://www.xataka.com/seguridad/ciberataque-a-redsys-espana-como-saber-tu-tarjeta-esta-afectada-como-proteger-tu-cuenta-que-hacer-para-reclamar" target="_blank" rel="noopener"&gt;cambiar las tarjetas afectadas&lt;/a&gt;. En el Reino Unido, la plataforma de inversión &lt;a href="https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown" target="_blank" rel="noopener"&gt;AJ Bell reconoce&lt;/a&gt; que &lt;a href="https://www.ft.com/content/36fb060d-0837-4387-87a8-8ddd108de413" target="_blank" rel="noopener"&gt;alguien accedió a datos de sus clientes&lt;/a&gt;, tan solo unos días después de que le ocurriera algo parecido &lt;a href="https://www.bbc.com/news/articles/c6vg2zw3z7wqo" target="_blank" rel="noopener"&gt;a su competidor Hargreaves Lansdown&lt;/a&gt;. Y &lt;a href="https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m" target="_blank" rel="noopener"&gt;Nestlé investiga un posible incidente&lt;/a&gt; tras conocerse que un grupo de delincuentes dice tener archivos internos y pide ochenta millones de dólares por no publicarlos. ¿Qué más casos quieres? ¿Aerolíneas? &lt;a href="https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565" target="_blank" rel="noopener"&gt;Ryanair, Jet2 y Wizz Air también han sufrido intrusiones&lt;/a&gt;. Uno empieza a leer las noticias de la mañana y acaba preguntándose a quién diablos le habrá tocado hoy y si le afectará personalmente o no. ¿Todavía no te han &lt;em&gt;hackeado&lt;/em&gt;? Pues tranquilo, si no es hoy, será mañana. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;¿&lt;a href="https://www.ft.com/content/29b48eba-6d9b-4665-bdaa-8bc01fe40808" target="_blank" rel="noopener"&gt;Está la inteligencia artificial detrás de todos esos casos&lt;/a&gt;? Con lo que sabemos públicamente, sería aventurado afirmarlo. En otros sí sabemos algo más. &lt;a href="https://therecord.media/european-commission-confirms-cyberattack-using-ai" target="_blank" rel="noopener"&gt;La Comisión Europea confirmó que en octubre fue objeto de una campaña en la que se utilizó una herramienta de inteligencia artificial disponible públicamente&lt;/a&gt;. Y lo que a mí me parece verdaderamente preocupante es precisamente eso, que para multiplicar el número de ataques ya baste con herramientas al alcance de cualquiera y que, al otro lado, siga haciendo falta encontrar a alguien que pueda atenderte. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Palo Alto Networks estima que sus clientes se enfrentaron, de media, a un 50% más de ataques en los últimos dos meses. Y en un &lt;a href="https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/" target="_blank" rel="noopener"&gt;sondeo de Reuters a dieciséis empresas de tecnología, seguros y respuesta a incidentes&lt;/a&gt;, la mayoría comunicó fuertes aumentos de las intrusiones en octubre. El director de una de ellas contó que en un solo día tuvieron que rechazar a tantas empresas que pedían ayuda como en toda la primera mitad del año. Es como llamar a los bomberos porque tienes un incendio y que te digan simplemente que pruebes a llamar a otro parque. Ya sabes: &amp;#8220;todos nuestros técnicos están ocupados en este momento&amp;#8230;&amp;#8221;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Hasta hace unos meses, los delincuentes usaban estos modelos básicamente para redactar correos de engaño razonablemente convincentes, o para ahorrarse tiempo de investigación. Ahora, con agentes capaces de hacerse cargo de buena parte del trabajo, &lt;a href="https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_02~8cca80a3c3.en.html" target="_blank" rel="noopener"&gt;las barreras de entrada y el coste de intentarlo contra una empresa más caen&lt;/a&gt;, y con eso cae también la necesidad de escoger cuidadosamente a quién atacar. ¿Que la empresa es pequeña y nadie ha oído hablar de ella? A ese precio, también sale a cuenta probar. Los malos también han descubierto la productividad: antes no les salía a cuenta &lt;em&gt;hackearte&lt;/em&gt;. Ahora, sí: hasta los &lt;em&gt;hackers&lt;/em&gt; han conseguido escalar. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://www.enriquedans.com/2026/11/encontrar-fallos-no-es-arreglar-internet.html" target="_blank" rel="noopener"&gt;Hace pocas semanas ya escribía aquí&lt;/a&gt; sobre el trabajo que supone siquiera mantener al día una página sencilla como esta. Ahora imagina que tienes que averiguar qué sistemas de tu empresa están expuestos, probar una actualización y desplegarla sin interrumpir los pagos de miles de comercios. La inteligencia artificial también te puede ayudar en esa tarea, pero &lt;a href="https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_02~8cca80a3c3.en.html" target="_blank" rel="noopener"&gt;el Banco Central Europeo advierte de que, al menos a corto plazo, la ventaja va a estar del lado de los que atacan&lt;/a&gt;. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Francamente, me cuesta entender que una empresa pueda presumir de tener sus servicios disponibles las veinticuatro horas del día, pero siga organizando su mantenimiento como si internet cerrase los viernes por la tarde. Los &lt;em&gt;hackers&lt;/em&gt; no hacen puente, y lo de &amp;#8220;el parche, si eso, el lunes&amp;#8221; ya no funciona. Los que se dedican a buscarte las cosquillas ya han hecho sus cuentas. Estaría bien que alguien en el consejo de administración hiciera las suyas. &lt;/p&gt;
-
-
-
-&lt;hr class="wp-block-separator has-alpha-channel-opacity"/&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;In English on Medium, &amp;#8220;&lt;a href="https://medium.com/enrique-dans/think-youre-too-small-to-be-hacked-think-again-a8e4d2a6e36d?sk=6fca83ec3416c80025f0aa03c1de45d7" data-type="link" data-id="https://medium.com/enrique-dans/think-youre-too-small-to-be-hacked-think-again-a8e4d2a6e36d?sk=6fca83ec3416c80025f0aa03c1de45d7" target="_blank" rel="noopener"&gt;Think you’re too small to be hacked? Think again&lt;/a&gt;&amp;#8221; &lt;/em&gt;&lt;/p&gt;
 
 
 
