@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cómo construir un videojuego 3D completo en 12 horas con Claude Opus 5.6 y Higgsfield MCP: 25 agentes, GPUs alquiladas y 5.112 dólares de presupuesto — Frame &amp; Prompt</title>
+  <meta name="description" content="Un creador sin experiencia en programación logró desarrollar &#x27;Tramontane&#x27;, un shooter en primera persona funcional, en solo 12 horas gracias a la orquestación de 25 agentes de Claude Opus 5.6 y la generación automatizada de assets 3D con Higgsfield MCP. El experimento consumió 10.120 millones de tok">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Cómo construir un videojuego 3D completo en 12 horas con Claude Opus 5.6 y Higgsfield MCP: 25 agentes, GPUs alquiladas y 5.112 dólares de presupuesto">
+  <meta property="og:description" content="Un creador sin experiencia en programación logró desarrollar &#x27;Tramontane&#x27;, un shooter en primera persona funcional, en solo 12 horas gracias a la orquestación de 25 agentes de Claude Opus 5.6 y la generación automatizada de assets 3D con Higgsfield MCP. El experimento consumió 10.120 millones de tok">
+  <meta property="og:image" content="https://i.ytimg.com/vi/ZxOz0cq-Lz4/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-ZxOz0cq-Lz4.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cómo construir un videojuego 3D completo en 12 horas con Claude Opus 5.6 y Higgsfield MCP: 25 agentes, GPUs alquiladas y 5.112 dólares de presupuesto">
+  <meta name="twitter:description" content="Un creador sin experiencia en programación logró desarrollar &#x27;Tramontane&#x27;, un shooter en primera persona funcional, en solo 12 horas gracias a la orquestación de 25 agentes de Claude Opus 5.6 y la generación automatizada de assets 3D con Higgsfield MCP. El experimento consumió 10.120 millones de tok">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/ZxOz0cq-Lz4/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-ZxOz0cq-Lz4.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Cómo construir un videojuego 3D completo en 12 horas con Claude Opus 5.6 y Higgsfield MCP: 25 agentes, GPUs alquiladas y 5.112 dólares de presupuesto</h1>
+        <div class="metadata">
+          <span>Por <strong>Higgsfield AI</strong></span>
+          <time datetime='2026-12-26T17:07:00.806983-05:00'>2026-12-26</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/ZxOz0cq-Lz4" title="Cómo construir un videojuego 3D completo en 12 horas con Claude Opus 5.6 y Higgsfield MCP: 25 agentes, GPUs alquiladas y 5.112 dólares de presupuesto" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=ZxOz0cq-Lz4" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Un creador sin experiencia en programación logró desarrollar &#x27;Tramontane&#x27;, un shooter en primera persona funcional, en solo 12 horas gracias a la orquestación de 25 agentes de Claude Opus 5.6 y la generación automatizada de assets 3D con Higgsfield MCP. El experimento consumió 10.120 millones de tokens y costó 5.112 dólares, de los cuales casi 4.000 se destinaron al modelo de lenguaje, demostrando que la IA puede comprimir meses de prototipado en una jornada, aunque con un costo computacional considerable.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Higgsfield AI</strong>: <a href="https://www.youtube.com/watch?v=ZxOz0cq-Lz4" target="_blank" rel="noopener">I Used 10 Billion Tokens to Build One Game With Claude Opus 5.6</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La arquitectura: 25 agentes, 12 máquinas y un solo brief</h3>
+<p>El punto de partida fue una pregunta: ¿puede alguien sin formación en desarrollo de videojuegos construir un título jugable en menos de un día? Para responderla, el creador desplegó <strong>25 agentes de Claude Opus 5.6</strong> operando en paralelo sobre <strong>12 máquinas virtuales con GPUs NVIDIA RTX 6000 de 96 GB de VRAM</strong>, alquiladas a través de la infraestructura de Higgsfield. La orquestación no fue improvisada: antes de escribir una línea de código, definió un <em>brief</em> estructurado respondiendo cinco preguntas clave: dónde estás (ubicación y época), qué amenaza viene, qué acciones o armas tienes, quién eres como personaje y dónde termina la misión. Este documento se convirtió en la especificación que guió a todos los agentes, desde la generación de assets hasta la lógica de juego.</p>
+<p>La integración con Higgsfield MCP resultó fundamental para automatizar la creación de contenido. El conector se añadió desde <em>Claude.ai/customize/connectors</em> con el enlace oficial <em>mcp.higgsfield.ai/mcp</em>, lo que permitió a Claude invocar directamente herramientas de generación de imágenes y modelos 3D sin salir del entorno de desarrollo. Así, los agentes podían solicitar un edificio, un personaje o un arma y recibir el asset listo para integrarlo en el motor del juego, todo dentro del mismo flujo de trabajo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Del concepto al modelo 3D: el pipeline de assets</h3>
+<p>El proceso creativo comenzó con <strong>Nano Banana 3</strong>, el modelo de generación de imágenes que produjo los conceptos visuales de escenarios, edificios y personajes. Esas imágenes 2D sirvieron como entrada para <strong>Tripo H3.1</strong> y <strong>Meshy</strong>, herramientas de conversión a malla 3D que generaron un total de <strong>87 modelos</strong>: 47 personajes, 35 casas y una variedad de armas y elementos de entorno. Para mantener el orden, el creador organizó los archivos descargados en carpetas estructuradas en el escritorio, con subcarpetas específicas para personajes, casas y objetos, lo que facilitó que los agentes localizaran y utilizaran cada asset sin ambigüedades.</p>
+<p>La calidad de los modelos no fue el único objetivo; la velocidad era crítica. Al automatizar la generación y descarga, el equipo de agentes pudo poblar el mundo del juego en cuestión de horas, algo impensable en un flujo tradicional donde un artista 3D tardaría días o semanas en producir una cantidad similar de assets. El resultado fue un mapa grande y completamente funcional, con variedad visual suficiente para un prototipo avanzado.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El costo real: 5.112 dólares y 10.120 millones de tokens</h3>
+<p>El experimento no fue barato. El desglose de costos revela que el <strong>77% del presupuesto (3.913 dólares) se destinó a tokens de Claude Opus 5.6</strong>, con un consumo total de <strong>10.120 millones de tokens</strong> en una sola jornada. El alquiler de las GPUs representó 436 dólares por 69 horas acumuladas entre las 12 máquinas, mientras que la generación de imágenes, modelos 3D y audio a través de Higgsfield costó 686 dólares (16.459 créditos). A esto se sumaron 76 dólares en herramientas externas de salas 3D. En total, <strong>5.112 dólares</strong> para un prototipo funcional en 12 horas.</p>
+<p>El costo por hora de GPU fue de <strong>98 créditos (aproximadamente 1,63 dólares por minuto)</strong>, un precio que refleja el poder de las RTX 6000. Aunque la promoción navideña de Higgsfield ofrecía hasta un 70% de descuento y un plan con 20.000 créditos mensuales, el gasto en tokens de lenguaje dominó la factura. Para quienes consideren replicar el experimento, es crucial monitorear el consumo de tokens, ya que la orquestación de múltiples agentes puede disparar los costos rápidamente.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Lecciones para replicar el flujo de trabajo</h3>
+<p>El primer consejo es <strong>invertir tiempo en el brief</strong>. Un documento claro con las cinco preguntas básicas evita que los agentes divaguen y reduce el desperdicio de tokens. El segundo es <strong>aprovechar los conectores MCP</strong> para integrar herramientas de generación de assets directamente en el entorno de Claude; esto elimina la fricción de cambiar entre aplicaciones y acelera la iteración. El tercero es <strong>organizar los archivos desde el principio</strong> en una estructura de carpetas lógica, para que los agentes puedan referenciar rutas sin errores. Por último, <strong>escalar horizontalmente</strong>: usar varias máquinas y agentes en paralelo multiplica la velocidad, pero también los costos, por lo que conviene empezar con un número reducido y aumentar según la necesidad.</p>
+<p>El experimento también deja una conclusión sobre el futuro del desarrollo de videojuegos: la barrera de entrada técnica se reduce drásticamente cuando se combinan modelos de lenguaje avanzados con herramientas de generación 3D. Aunque el costo de 5.112 dólares puede ser prohibitivo para un individuo, para un estudio o un equipo de prototipado rápido representa una fracción de lo que costaría un desarrollo tradicional. La clave está en diseñar arquitecturas de agentes eficientes y en medir constantemente el retorno de cada token invertido.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Brief de juego en 5 preguntas: ubicación/época, amenaza, acciones/armas, identidad del personaje y condición de fin de misión.</li>
+<li>Conexión MCP: Claude.ai/customize/connectors → añadir conector personalizado → nombre &#x27;Higgsfield&#x27; → URL mcp.higgsfield.ai/mcp.</li>
+<li>Costo de GPU RTX 6000: 98 créditos/hora (~1,63 USD/minuto).</li>
+<li>Consumo del experimento: 10.120 millones de tokens de Claude Opus 5.6; 87 modelos 3D generados; 12 máquinas y 25 agentes en paralelo.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://claude.ai" target="_blank" rel="noopener"><strong>Claude Opus 5.6</strong></a> — Modelo de lenguaje para programación, orquestación de agentes y definición del brief.</li>
+<li><a href="https://higgsfield.ai/ab/ixadev" target="_blank" rel="noopener"><strong>Higgsfield MCP</strong></a> — Conector que integra generación de imágenes y gestión de hardware/modelos en Claude.</li>
+<li><strong>Tripo H3.1</strong> — Conversión de imágenes 2D a modelos 3D de alta calidad para personajes y objetos.</li>
+<li><strong>Meshy</strong> — Generación de modelos 3D para edificaciones y casas.</li>
+<li><strong>Nano Banana 3</strong> — Generación de imágenes conceptuales para escenarios, texturas y elementos visuales.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-ZxOz0cq-Lz4.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

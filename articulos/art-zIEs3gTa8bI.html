@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recrear Harry Potter en 24 horas: el workflow híbrido que combina rodaje real con drones, escaneo LiDAR, Blender asistido por Claude y video generativo con Seedance y Kling — Frame &amp; Prompt</title>
+  <meta name="description" content="Un equipo de seis personas liderado por Rourke Heath logró recrear la icónica escena del coche volador y el puente de Harry Potter en solo 24 horas y con un presupuesto mínimo, demostrando que la producción cinematográfica de alto nivel ya no requiere meses de rodaje ni millones de dólares. La clave">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Recrear Harry Potter en 24 horas: el workflow híbrido que combina rodaje real con drones, escaneo LiDAR, Blender asistido por Claude y video generativo con Seedance y Kling">
+  <meta property="og:description" content="Un equipo de seis personas liderado por Rourke Heath logró recrear la icónica escena del coche volador y el puente de Harry Potter en solo 24 horas y con un presupuesto mínimo, demostrando que la producción cinematográfica de alto nivel ya no requiere meses de rodaje ni millones de dólares. La clave">
+  <meta property="og:image" content="https://i.ytimg.com/vi/zIEs3gTa8bI/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-zIEs3gTa8bI.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Recrear Harry Potter en 24 horas: el workflow híbrido que combina rodaje real con drones, escaneo LiDAR, Blender asistido por Claude y video generativo con Seedance y Kling">
+  <meta name="twitter:description" content="Un equipo de seis personas liderado por Rourke Heath logró recrear la icónica escena del coche volador y el puente de Harry Potter en solo 24 horas y con un presupuesto mínimo, demostrando que la producción cinematográfica de alto nivel ya no requiere meses de rodaje ni millones de dólares. La clave">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/zIEs3gTa8bI/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-zIEs3gTa8bI.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Recrear Harry Potter en 24 horas: el workflow híbrido que combina rodaje real con drones, escaneo LiDAR, Blender asistido por Claude y video generativo con Seedance y Kling</h1>
+        <div class="metadata">
+          <span>Por <strong>Rourke Heath</strong></span>
+          <time datetime='2026-12-26T17:06:50.806983-05:00'>2026-12-26</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/zIEs3gTa8bI" title="Recrear Harry Potter en 24 horas: el workflow híbrido que combina rodaje real con drones, escaneo LiDAR, Blender asistido por Claude y video generativo con Seedance y Kling" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=zIEs3gTa8bI" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Un equipo de seis personas liderado por Rourke Heath logró recrear la icónica escena del coche volador y el puente de Harry Potter en solo 24 horas y con un presupuesto mínimo, demostrando que la producción cinematográfica de alto nivel ya no requiere meses de rodaje ni millones de dólares. La clave fue un flujo de trabajo híbrido que fusionó tomas reales con drones DJI, escaneo LiDAR, modelado 3D en Blender asistido por Claude y herramientas de video generativo como Seedance y Kling, transformando maquetas y bloques grises en planos fotorrealistas. El veredicto: la IA generativa, combinada con captura de datos del mundo real, permite emular escenas de gran presupuesto en un día, siempre que se mantenga una estricta consistencia visual mediante hojas de referencia y prompts estructurados.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Rourke Heath</strong>: <a href="https://www.youtube.com/watch?v=zIEs3gTa8bI" target="_blank" rel="noopener">I Recreated Harry Potter in 24 Hours</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El desafío: 24 horas para emular una superproducción</h3>
+<p>La escena del coche volador y el puente de Harry Potter es un icono del cine de gran presupuesto, con meses de trabajo de VFX y un coste de millones de dólares. Rourke Heath y su equipo de seis personas se propusieron recrearla en tan solo 24 horas, con un presupuesto reducido y un rodaje real en Escocia. El reto no era solo técnico, sino logístico: coordinar viajes, permisos, meteorología adversa y un flujo de trabajo que combinara captura de imagen real con generación por inteligencia artificial. La apuesta era demostrar que un equipo pequeño puede competir con grandes estudios si utiliza las herramientas adecuadas.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Captura del mundo real: drones, LiDAR y mapas públicos</h3>
+<p>El primer paso fue obtener datos del entorno real. El equipo viajó a Escocia para filmar con drones <strong>DJI Avata 2</strong> (489 dólares) y <strong>DJI Mini 5 Pro</strong> (759 dólares), capturando tomas aéreas del viaducto y sus alrededores. Para reconstruir la geometría con precisión, realizaron escaneos <strong>LiDAR</strong> desde los drones, que combinaron con mapas públicos del gobierno para generar mallas 3D detalladas. La licencia oficial para volar drones en la zona costó <strong>£1,500</strong> (aproximadamente £1,800 con tasas), un gasto significativo pero muy inferior al de una producción tradicional. Mientras un grupo del equipo se encargaba de las tomas con drones FPV y tradicionales, otro trabajaba en paralelo en la previsualización y el diseño de assets 3D, optimizando el tiempo al máximo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Modelado 3D y asistencia de IA: Blender y Claude</h3>
+<p>Con los datos LiDAR y los mapas, el equipo construyó en <strong>Blender</strong> modelos 3D del viaducto, el tren y el entorno. Para acelerar el proceso, utilizaron <strong>Claude</strong> como asistente en la generación de scripts y la estructuración de assets, lo que permitió automatizar tareas repetitivas y mantener la coherencia del proyecto. Además, emplearon <strong>Meshy</strong> para convertir rápidamente imágenes 2D en modelos 3D texturizados, agilizando la creación de objetos como el coche volador. Esta combinación de modelado manual y asistencia por IA redujo drásticamente los tiempos de producción, permitiendo que el equipo se centrara en la creatividad y la narrativa.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Video generativo: Seedance, Kling y la magia de los prompts estructurados</h3>
+<p>La fase final consistió en transformar las tomas rudimentarias y los bloques 3D grises en planos fotorrealistas mediante herramientas de video generativo. <strong>Seedance</strong> se utilizó para la generación de video a partir de prompts y para la transferencia de movimiento o sustitución de objetos, mientras que <strong>Kling</strong> aportó capacidad cinemática con control de movimiento y sincronización de audio. Para mantener la consistencia entre tomas, el equipo generó previamente hojas de referencia detalladas (character sheets y car sheets) y las empleó como guía visual. Los prompts estructurados combinaron referencias de video e imagen, por ejemplo: <em>&#x27;Replace the car in @Video1 with the exact car in @Image1. Pale blue body, cream roof.&#x27;</em> Esta técnica permitió que la IA respetara el color y la forma del vehículo original, logrando un resultado convincente incluso en planos complejos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Trucos de rodaje y edición final: simular caídas sin riesgo</h3>
+<p>Para las escenas de caída o movimientos complejos, el equipo ideó un truco ingenioso: grabar al actor en el suelo gesticulando sobre un trípode o soporte que simulara la perspectiva, y luego dejar que la IA reemplazara el fondo y la iluminación. Así se evitó cualquier riesgo físico y se ahorró tiempo en la coordinación de especialistas. La edición final se realizó en <strong>Adobe Premiere Pro</strong>, donde se compusieron las capas de video generativo con las tomas reales y se diseñó el sonido. El resultado fue una secuencia de calidad cinematográfica que, según el equipo, habría requerido meses de trabajo y un presupuesto de millones de dólares en un estudio tradicional.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Balance y aprendizajes: el futuro de la producción híbrida</h3>
+<p>El experimento de Rourke Heath demuestra que la producción cinematográfica está entrando en una nueva era: la combinación de captura de datos del mundo real (drones, LiDAR) con inteligencia artificial generativa permite a equipos pequeños lograr resultados sorprendentes en tiempos récord. El principal cuello de botella fue la meteorología adversa en Escocia, superada gracias a una estricta previsualización y división de tareas. La conclusión es clara: la IA no sustituye al rodaje, pero lo potencia. Para quienes quieran seguir esta estela, los cinco tips clave son: generar hojas de referencia para consistencia, usar prompts estructurados con referencias visuales, emplear LiDAR y mapas públicos para geometrías precisas, dividir el equipo en tareas paralelas y simular planos de riesgo con actores en el suelo. Con estas prácticas, el cine de bajo presupuesto puede aspirar a cotas antes reservadas a las grandes productoras.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Prompt estructurado para sustitución de objetos: &#x27;Replace the car in @Video1 with the exact car in @Image1. Pale blue body, cream roof.&#x27;</li>
+<li>Coste de licencia para drones en Escocia: £1,500 (≈£1,800 con tasas).</li>
+<li>Equipo mínimo para producción híbrida en 24h: 6 personas, con división en captura y previsualización.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Seedance</strong> — Generación de video a partir de prompts y transferencia de movimiento/sustitución de objetos.</li>
+<li><strong>Claude</strong> — Asistencia en generación de scripts y estructuración de assets 3D en Blender.</li>
+<li><strong>Blender</strong> — Reconstrucción 3D y modelado de escenarios basados en escaneos LiDAR y mapas reales.</li>
+<li><strong>Kling</strong> — Generación de video cinemático con control de movimiento y sincronización de audio.</li>
+<li><strong>Meshy</strong> — Conversión rápida de imágenes 2D en modelos 3D texturizados.</li>
+<li><strong>Adobe Premiere Pro</strong> — Edición final, composición multipista y diseño de sonido.</li>
+<li><a href="https://join.genhq.io" target="_blank" rel="noopener"><strong>GenHQ</strong></a> — Plataforma de formación y comunidad para aprendizaje de cine con IA.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-zIEs3gTa8bI.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
