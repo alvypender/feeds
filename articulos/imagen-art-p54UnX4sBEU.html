@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenArt AI: guía práctica para elegir el modelo correcto por toma y crear anuncios completos con Director Mode — Frame &amp; Prompt</title>
+  <meta name="description" content="Elegir el modelo adecuado para cada toma es la diferencia entre un resultado profesional y un desperdicio de créditos. GPT Image 2.6 brilla en prompts complejos, Nano Banana 3 gana en velocidad y realismo para selfies, HappyWan domina el video cinematográfico y MAGI-2 es la opción económica para ani">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="OpenArt AI: guía práctica para elegir el modelo correcto por toma y crear anuncios completos con Director Mode">
+  <meta property="og:description" content="Elegir el modelo adecuado para cada toma es la diferencia entre un resultado profesional y un desperdicio de créditos. GPT Image 2.6 brilla en prompts complejos, Nano Banana 3 gana en velocidad y realismo para selfies, HappyWan domina el video cinematográfico y MAGI-2 es la opción económica para ani">
+  <meta property="og:image" content="https://i.ytimg.com/vi/p54UnX4sBEU/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-p54UnX4sBEU.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OpenArt AI: guía práctica para elegir el modelo correcto por toma y crear anuncios completos con Director Mode">
+  <meta name="twitter:description" content="Elegir el modelo adecuado para cada toma es la diferencia entre un resultado profesional y un desperdicio de créditos. GPT Image 2.6 brilla en prompts complejos, Nano Banana 3 gana en velocidad y realismo para selfies, HappyWan domina el video cinematográfico y MAGI-2 es la opción económica para ani">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/p54UnX4sBEU/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-p54UnX4sBEU.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">OpenArt AI: guía práctica para elegir el modelo correcto por toma y crear anuncios completos con Director Mode</h1>
+        <div class="metadata">
+          <span>Por <strong>Youri van Hofwegen</strong></span>
+          <time datetime='2026-12-27T17:11:37.457174-05:00'>2026-12-27</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/p54UnX4sBEU" title="OpenArt AI: guía práctica para elegir el modelo correcto por toma y crear anuncios completos con Director Mode" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=p54UnX4sBEU" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Elegir el modelo adecuado para cada toma es la diferencia entre un resultado profesional y un desperdicio de créditos. GPT Image 2.6 brilla en prompts complejos, Nano Banana 3 gana en velocidad y realismo para selfies, HappyWan domina el video cinematográfico y MAGI-2 es la opción económica para animaciones simples. Con herramientas como AI Script Writer, Consistent Character Maker y Director Mode, OpenArt AI permite completar un anuncio de principio a fin sin salir de la plataforma.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Youri van Hofwegen</strong>: <a href="https://www.youtube.com/watch?v=p54UnX4sBEU" target="_blank" rel="noopener">How to Use OpenArt AI Better than 99% of People</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El dilema de los créditos: por qué la selección del modelo lo es todo</h3>
+<p>OpenArt AI se presenta como una plataforma todo-en-uno que integra múltiples modelos de generación de imágenes, video y audio, pero su verdadero valor no está en la cantidad de opciones, sino en saber cuál usar en cada momento. El creador Youri van Hofwegen lo deja claro desde el inicio: <strong>elegir el modelo correcto para cada toma evita desperdiciar créditos y mejora la calidad del resultado</strong>. La plataforma cobra por generación, y las diferencias de costo entre modelos son notables: GPT Image 2.6 cuesta 72 créditos por imagen, mientras que Nano Banana 3 cuesta 67. En video, la brecha entre un modelo cinematográfico y uno económico puede ser aún mayor.</p>
+<p>La lógica es sencilla: no tiene sentido gastar créditos en un modelo de alta fidelidad para una animación simple, ni usar el modelo más rápido para un póster que requiere detalle extremo. El tutorial demuestra que esta decisión, aparentemente menor, condiciona todo el flujo de trabajo posterior. Para imágenes, la plataforma permite configurar relación de aspecto (16:9, 9:16, 1:1), resolución (hasta 8K) y formato de salida (PNG o SVG), lo que añade otra capa de decisión según el uso final: redes sociales, impresión o web.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Imágenes: GPT Image 2.6 frente a Nano Banana 3, dos enfoques opuestos</h3>
+<p>La comparación práctica entre GPT Image 2.6 y Nano Banana 3 revela que no hay un modelo superior en todos los casos. <strong>GPT Image 2.6</strong> se inclina por la calidad y la fidelidad en prompts complejos: el autor lo elige para generar un póster de película con composición detallada, iluminación dramática y tipografía integrada. Su costo es de 72 créditos por generación, y la plataforma permite ajustar la resolución hasta 8K, lo que lo hace adecuado para piezas que requieren un acabado profesional.</p>
+<p>En cambio, <strong>Nano Banana 3</strong> (67 créditos) prioriza la velocidad y el realismo en detalles cotidianos. El tutorial lo utiliza para una selfie realista y para stickers con consistencia de personaje, donde la rapidez y la capacidad de mantener rasgos faciales son más importantes que la complejidad artística. La conclusión es que Nano Banana 3 es más rápido, pero GPT Image 2.6 ofrece mejor calidad para ciertos prompts complejos. La recomendación práctica es escribir prompts muy descriptivos, incluyendo iluminación, textura de piel, cabello, tela y expresión, para aprovechar al máximo cualquiera de los dos modelos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Video: HappyWan para cine, MAGI-2 para economía</h3>
+<p>En video, la diferencia entre modelos es aún más marcada. El tutorial compara <strong>HappyWan</strong> y <strong>MAGI-2</strong> con el mismo prompt: un corredor en azoteas al atardecer. MAGI-2 generó artefactos menores y un resultado más simple, mientras que HappyWan produjo un video más cinematográfico y detallado. La conclusión es directa: <strong>HappyWan es la opción para tomas realistas y cinematográficas</strong>, mientras que MAGI-2 sirve para animaciones simples y económicas, donde el presupuesto de créditos es la prioridad.</p>
+<p>La plataforma permite especificar relación de aspecto (16:9), resolución (1080p) y duración (15 o 30 segundos). Una de las funciones más útiles es <strong>Frame to Video</strong>, que permite usar dos imágenes (antes y después) para que la IA genere una transición fluida entre ellas. El autor lo demuestra con un invernadero en invierno y otro en primavera: la IA interpola los cambios de estación de forma coherente, dando control sobre el inicio y el fin de la toma. Esta técnica es especialmente valiosa para anuncios que necesitan mostrar transformaciones o evoluciones temporales.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Preproducción: guiones, personajes consistentes y planificación de tomas</h3>
+<p>OpenArt AI no se limita a la generación; incluye herramientas de preproducción que facilitan flujos de trabajo profesionales. <strong>AI Script Writer</strong> genera guiones listos para filmar, ya sea para videos, anuncios o series, lo que ahorra tiempo en la fase creativa. <strong>Consistent Character Maker</strong> mantiene el rostro y el vestuario de un personaje consistente en todas las tomas, un problema clásico en la generación de imágenes y video. <strong>Scene-to-Shots Planner</strong> desglosa una escena en tomas individuales con prompts específicos para renderizar, y <strong>Style Matcher</strong> copia el estilo visual de una imagen de referencia para aplicarlo a todas las generaciones.</p>
+<p>Estas herramientas convierten a OpenArt en un entorno de producción completo, no solo un generador de imágenes. El autor las presenta como el paso previo indispensable para cualquier proyecto que requiera coherencia visual y narrativa. Por ejemplo, al planificar un anuncio, se puede escribir el guion, definir el personaje, desglosar las escenas y mantener un estilo uniforme antes de gastar créditos en renderizados. Este enfoque reduce el desperdicio y mejora la calidad final.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Música y audio: Lyria 3-Clip para bandas sonoras a medida</h3>
+<p>La generación de música es una de las funciones menos conocidas pero más útiles de OpenArt AI. El modelo <strong>Lyria 3-Clip</strong> permite crear bandas sonoras instrumentales con control de estilo, BPM, intensidad y tonalidad. El tutorial muestra un ejemplo: una partitura instrumental triste y tierna para una anciana bailando con el recuerdo de su esposo. El prompt utilizado fue: <em>&#x27;soft, sad, tender instrumental score for an old woman dancing alone with the memory of her late husband&#x27;</em>, con estilo &#x27;Cinematic&#x27; e instrumental activado. El resultado costó 25 créditos y se ajustó a las expectativas.</p>
+<p>Esta función es especialmente útil para anuncios y cortometrajes que necesitan música original sin depender de bibliotecas externas. La integración con el resto de la plataforma permite generar la música en el mismo entorno donde se crean las imágenes y los videos, lo que simplifica el flujo de trabajo y evita exportar e importar archivos entre programas.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Director Mode: de la foto del producto al anuncio completo</h3>
+<p>La demostración más ambiciosa del tutorial es la creación de un comercial de 25 segundos para unos auriculares llamados &#x27;EMBER Earbuds&#x27; usando <strong>Director Mode</strong>. El proceso comienza con la carga de una foto del producto y el logo como referencias. La herramienta genera automáticamente un storyboard de 8 tomas, que luego se renderiza con GPT Image 2 y Seedance 2.5. El video final muestra tomas variadas del producto y el logo, con una narrativa visual coherente.</p>
+<p>Director Mode ofrece un control granular sobre el storyboard, permitiendo ajustar cada toma antes de renderizar. El autor destaca que esta función es ideal para anuncios de productos, donde la consistencia del logo y la presencia del artículo son críticas. Al integrar referencias visuales, el modo asegura que el producto aparezca de forma reconocible en todas las tomas, algo que sería difícil de lograr con generaciones independientes. El resultado es un anuncio completo sin salir de la plataforma, desde la idea hasta el render final.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Precios, créditos y cómo aprovechar las ofertas</h3>
+<p>OpenArt AI ofrece varios planes de suscripción con facturación anual: <strong>Starter a $13/mes, Plus a $27/mes, Pro a $36/mes y Wonder a $151/mes</strong>. Además, existen planes de negocio para equipos con un espacio de trabajo y créditos compartidos. Los costos por generación son transparentes: GPT Image 2.6 cuesta 72 créditos, Nano Banana 3 cuesta 67 créditos y la música con Lyria 3-Clip cuesta 25 créditos. Estos valores permiten calcular el presupuesto de un proyecto antes de empezar.</p>
+<p>El tutorial menciona una oferta navideña válida hasta el 31 de diciembre: hasta un 37% de descuento en planes anuales, un 30% de descuento en Seedance 2.6 y generaciones gratuitas de video e imagen. También hay un código promocional, <strong>YURI10</strong>, que ofrece un 10% de descuento en un mes de suscripción. Aunque estas promociones son temporales, reflejan la estrategia de la plataforma para atraer usuarios y fomentar la experimentación con distintos modelos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Conclusión: un flujo de trabajo profesional sin salir de la plataforma</h3>
+<p>La principal lección del tutorial es que OpenArt AI puede cubrir todo el ciclo de producción de un anuncio o video: desde la escritura del guion y la definición de personajes hasta la generación de imágenes, video, música y el montaje final con Director Mode. La clave está en <strong>elegir el modelo correcto para cada toma</strong> y aprovechar las herramientas de preproducción para mantener la coherencia. El autor concluye que este enfoque no solo evita desperdiciar créditos, sino que mejora la calidad del resultado y facilita flujos de trabajo profesionales.</p>
+<p>Para quienes se inician, la recomendación es empezar con proyectos pequeños, experimentar con los modelos económicos como MAGI-2 y Nano Banana 3, y reservar los modelos premium como GPT Image 2.6 y HappyWan para las tomas clave. Con práctica, la selección de modelos se vuelve intuitiva y permite producir contenido de alta calidad de forma eficiente.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>GPT Image 2.6 = 72 créditos; Nano Banana 3 = 67 créditos; música Lyria 3-Clip = 25 créditos.</li>
+<li>HappyWan para video cinematográfico; MAGI-2 para animaciones simples y económicas.</li>
+<li>Director Mode: storyboard de 8 tomas para un comercial de 25 segundos con referencias de producto y logo.</li>
+<li>Resoluciones de imagen: hasta 8K; formatos: PNG y SVG. Video: 1080p, 15s o 30s.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://tolt.link/openartguide" target="_blank" rel="noopener"><strong>OpenArt AI</strong></a> — Plataforma todo-en-uno para generación de imágenes, video, audio y preproducción.</li>
+<li><strong>GPT Image 2.6</strong> — Modelo de imagen para prompts complejos y alta calidad (72 créditos).</li>
+<li><strong>Nano Banana 3</strong> — Modelo de imagen rápido para selfies realistas y stickers (67 créditos).</li>
+<li><strong>HappyWan</strong> — Modelo de texto a video cinematográfico y realista.</li>
+<li><strong>MAGI-2</strong> — Modelo de texto a video económico para animaciones simples.</li>
+<li><strong>Seedance 2.5</strong> — Modelo de video usado en Director Mode para renderizar storyboards.</li>
+<li><strong>Lyria 3-Clip</strong> — Modelo de generación de música instrumental con control de estilo y mood (25 créditos).</li>
+<li><strong>AI Script Writer</strong> — Herramienta para generar guiones listos para filmar.</li>
+<li><strong>Consistent Character Maker</strong> — Herramienta para mantener rostro y vestuario consistentes en todas las tomas.</li>
+<li><strong>Scene-to-Shots Planner</strong> — Herramienta que desglosa escenas en tomas con prompts individuales.</li>
+<li><strong>Style Matcher</strong> — Herramienta que copia el estilo visual de una imagen de referencia.</li>
+<li><strong>Director Mode</strong> — Modo de control granular para generar videos con storyboard y referencias de producto.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-p54UnX4sBEU.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
