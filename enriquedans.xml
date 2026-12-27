@@ -3,7 +3,115 @@
 <title>El Blog de Enrique Dans</title>
 <link href="https://www.enriquedans.com/"/>
 <id>https://www.enriquedans.com/</id>
-<updated>2026-12-26T10:35:02+00:00</updated>
+<updated>2026-12-27T09:11:31+00:00</updated>
+<entry>
+  <title>La inteligencia artificial empresarial necesita aprender a esperar</title>
+  <link href="https://www.enriquedans.com/2026/12/la-inteligencia-artificial-empresarial-necesita-aprender-a-esperar.html"/>
+  <id>https://www.enriquedans.com/2026/12/la-inteligencia-artificial-empresarial-necesita-aprender-a-esperar.html#v1</id>
+  <published>2026-12-27T09:11:31+00:00</published>
+  <updated>2026-12-27T09:11:31+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://alvypender.github.io/feeds/posters/aud_la-inteligencia-artificial-empresa_855657.jpg"/>
+  <media:content url="https://alvypender.github.io/feeds/posters/aud_la-inteligencia-artificial-empresa_855657.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://alvypender.github.io/feeds/posters/aud_la-inteligencia-artificial-empresa_855657.jpg"/>
+  <webfeeds:featuredImage>https://alvypender.github.io/feeds/posters/aud_la-inteligencia-artificial-empresa_855657.jpg</webfeeds:featuredImage>
+  <summary>La verdadera prueba para un agente de inteligencia artificial es cómo se comporta cuando se retoma una tarea y el negocio ha seguido avanzando Imagina esta situación: un viernes por la tarde, un agente de inteligencia artificial solicita a un transportista la recogida de un palé de componentes industriales con destino a Lyon; el transportista …</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/aud_la-inteligencia-artificial-empresa_855657.jpg#foto" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+
+
+&lt;div class="wp-block-image"&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Time-drift-DallE.jpg"&gt;&lt;img fetchpriority="high" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Time-drift-DallE-1024x1024.jpg" alt="Alt text: A warehouse robot holds a new tag marked &amp;quot;Lille&amp;quot; beside a pallet still labeled &amp;quot;Lyon,&amp;quot; while an empty truck waits at the loading dock. " class="wp-image-59451" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Time-drift-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Time-drift-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Time-drift-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Time-drift-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Time-drift-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;/div&gt;
+
+
+&lt;h3 class="wp-block-heading"&gt;La verdadera prueba para un agente de inteligencia artificial es cómo se comporta cuando se retoma una tarea y el negocio ha seguido avanzando &lt;/h3&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Imagina esta situación: un viernes por la tarde, un agente de inteligencia artificial solicita a un transportista la recogida de un palé de componentes industriales con destino a Lyon; el transportista responde que confirmará la recogida el lunes. Sin embargo, durante el fin de semana, el cliente solicita que la mercancía se envíe a Lille en su lugar, y alguien procede a actualizar el pedido. Luego, el lunes por la mañana, el transportista confirma el envío a Lyon.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;En mi opinión, esta es una prueba de la inteligencia artificial aplicada a la empresa mucho más sólida que la que ofrecen la mayoría de las demostraciones. En una demostración, el transportista habría respondido de inmediato, lo cual, en la mayoría de los casos, resulta poco realista. A esto lo llamamos un caso de &amp;#8220;desfase temporal y de estado&amp;#8221; (&lt;em&gt;time and state drift&lt;/em&gt;).&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;¿Qué crees que sucederá a continuación? Si tienes experiencia en logística, probablemente te preguntarás cuándo se modificó el pedido, si todavía es posible realizar cambios en la reserva y cuánto tiempo queda antes de que parta el camión. Una confirmación perfectamente válida puede acabar provocando el envío de la mercancía al destino equivocado. &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+
+
+
+&lt;h3 class="wp-block-heading"&gt;Esperar es parte del trabajo&lt;/h3&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Aprender a esperar es importante; en preescolar, enseñamos a los niños a reconocerlo como una realidad de la vida para que no se frustren (&amp;#8220;manitas de esperar&amp;#8221;). En el entorno corporativo, una cantidad sorprendentemente elevada de operaciones implica iniciar un proceso y, posteriormente, quedar a la espera de terceros. Es probable que puedas identificar muchos ejemplos de esto en tu día a día dentro de una empresa: proveedores que deben confirmar fechas, clientes que tienen que aceptar nuevas condiciones, compañeros que regresan de sus vacaciones&amp;#8230; por muy rápido que funcione tu &lt;em&gt;software&lt;/em&gt;, tu colega no va a volver antes del martes.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Son realidades de la vida corporativa a las que los desarrolladores llevan enfrentándose desde hace mucho tiempo. En 1987, dos autores publicaron &lt;em&gt;&amp;#8220;&lt;a href="https://www.cs.princeton.edu/techreports/1987/070.pdf" target="_blank" rel="noopener"&gt;Sagas&lt;/a&gt;&amp;#8220;&lt;/em&gt;, un artículo que proponía descomponer transacciones largas en bases de datos en pasos más pequeños, incluyendo acciones compensatorias para revertir los pasos ya ejecutados en caso de que el proceso fallara en algún punto. Los motores de flujo de trabajo (workflow engines) modernos pueden, por ejemplo, guardar el progreso de una tarea y reanudarla cuando llega una respuesta esperada o vence un temporizador. Asimismo, un sistema de inteligencia artificial podría tener que evaluar si el plan original sigue siendo válido y si debe continuar una vez que el trabajo se retoma.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;¿Cómo abordaría esto? Diseñaría el flujo de trabajo para que entre en estado de «reposo» tras enviar una solicitud de reserva. El sistema conservaría el número de pedido, la versión del pedido en la que se basó la solicitud y la referencia que el transportista necesita para identificarlo correctamente. Cuando el transportista responde, se modifica un pedido o llega una fecha límite previamente establecida, el sistema puede &amp;#8220;despertar&amp;#8221; el flujo de trabajo y reactivarlo. El modelo interviene siempre que sea necesario interpretar algo o tomar una decisión.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+
+
+
+&lt;h3 class="wp-block-heading"&gt;Dime por qué no me gustan los lunes&lt;/h3&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;El lunes, cuando el transportista confirma la reserva original, el flujo de trabajo debe comparar la solicitud realizada el viernes con el pedido actual. Ambos registros son precisos: el pedido indica dónde quiere el cliente que esté el palé en ese momento, mientras que la reserva señala qué cambios son necesarios.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;¿Se ha cargado ya el camión? Si no es así, el agente puede solicitar al transportista que modifique la reserva. Si el palé ya ha sido recogido, es posible que la empresa deba detener el envío; esto implica contactar con el camión para interceptarlo, organizar un transbordo o, tal vez, llamar al cliente para ofrecerle una nueva estimación de entrega. Un mismo correo electrónico puede dar lugar a acciones distintas, dependiendo de la ubicación del palé en el momento en que se recibe el mensaje.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Es precisamente aquí donde un modelo de lenguaje demuestra su valor: el transportista responde indicando: &amp;#8220;todavía podemos llegar a Lille si nos hacéis llegar la documentación antes del mediodía&amp;#8221;. El modelo debe leer este mensaje, interpretarlo y responder. El flujo de trabajo debe verificar el pedido y el envío, realizar un seguimiento del plazo límite del mediodía para la documentación y mantener el caso abierto hasta que el transportista confirme el cambio. El martes, otra persona puede retomar el asunto y ver exactamente qué queda pendiente y qué es necesario hacer. ¿Puede tu agente hacer esto? &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+
+
+
+&lt;h3 class="wp-block-heading"&gt;Los retrasos pueden enseñarnos un montón&lt;/h3&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Además, el flujo de trabajo puede llevar un registro de cuándo se modificó un pedido, cuándo respondió el transportista, cuánto tiempo quedaba antes de la recogida, qué acciones tomó el equipo y si el palé llegó cuando el cliente lo necesitaba. Si incorporamos mecanismos de retroalimentación, tras unos pocos miles de envíos, un modelo entrenado con ese historial podría ayudar a determinar si merece la pena insistir ante un transportista, cuándo conviene preparar una alternativa y qué resulta más sensato hacer si se decide esperar una hora más. Un agente debería ser capaz de aprender a desempeñar su función; la empresa, por su parte, debe definir qué facultades tiene dicho agente para actuar.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;El tiempo que tarda un agente en responder no revela gran cosa sobre si la decisión tomada fue acertada o no. Lo que yo analizaría es la incidencia de entregas con retraso, los costes derivados de nuevas reservas y la frecuencia con la que un compañero ha tenido que intervenir después de que ya no quedara ninguna opción económica disponible.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;La próxima vez que alguien me ofrezca una demostración de un agente automatizado para empresas, pediré que comiencen un viernes. Luego, dejaré un envío pendiente, realizaré un cambio en el pedido durante el fin de semana y veré dónde termina finalmente mi palé. Si tienes la oportunidad, haz la prueba. &lt;/p&gt;
+
+
+
+&lt;hr class="wp-block-separator has-alpha-channel-opacity"/&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;(This article was &lt;a href="https://www.fastcompany.com/91657886/enterprise-ai-needs-to-learn-how-to-wait" target="_blank" rel="noopener"&gt;previously published in Fast Company&lt;/a&gt;)&lt;br /&gt;&lt;/em&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+</content>
+</entry>
 <entry>
   <title>Google, dame un botón para apagar esto</title>
   <link href="https://www.enriquedans.com/2026/12/google-dame-un-boton-para-apagar-esto.html"/>
@@ -21,7 +129,7 @@
 
 
 &lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE.jpg"&gt;&lt;img fetchpriority="high" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE-1024x1024.jpg" alt="Alt text: A user flips an add-on switch. The AI summary flies off the screen, leaving the map and search links visible." class="wp-image-59446" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE.jpg"&gt;&lt;img decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE-1024x1024.jpg" alt="Alt text: A user flips an add-on switch. The AI summary flies off the screen, leaving the map and search links visible." class="wp-image-59446" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/AI-switch-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
 &lt;/div&gt;
 
 
@@ -133,7 +241,7 @@
 
 
 &lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE.jpg"&gt;&lt;img decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-1024x1024.jpg" alt="Alt text: A professor pauses at the whiteboard as a student with a raised hand spots the camera in a classmate’s glasses." class="wp-image-59424" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE.jpg 1254w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
+&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE.jpg"&gt;&lt;img loading="lazy" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-1024x1024.jpg" alt="Alt text: A professor pauses at the whiteboard as a student with a raised hand spots the camera in a classmate’s glasses." class="wp-image-59424" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Pervert-glasses-in-class-DallE.jpg 1254w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
 &lt;/div&gt;
 
 
@@ -562,76 +670,6 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;&lt;em&gt;In English on Medium, &amp;#8220;&lt;a href="https://medium.com/enrique-dans/dont-worry-if-the-data-doesn-t-add-up-we-can-make-it-fit-later-on-98799bd8b87e?sk=f2b4398c08ba893c488a32954fa05315" data-type="link" data-id="https://medium.com/enrique-dans/dont-worry-if-the-data-doesn-t-add-up-we-can-make-it-fit-later-on-98799bd8b87e?sk=f2b4398c08ba893c488a32954fa05315" target="_blank" rel="noopener"&gt;Don’t worry if the data doesn’t add up: we can make it fit later on&lt;/a&gt;&amp;#8221; &lt;/em&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-</content>
-</entry>
-<entry>
-  <title>Para descargar un modelo, identifíquese</title>
-  <link href="https://www.enriquedans.com/2026/12/para-descargar-un-modelo-identifiquese.html"/>
-  <id>https://www.enriquedans.com/2026/12/para-descargar-un-modelo-identifiquese.html#v1</id>
-  <published>2026-12-17T09:14:14+00:00</published>
-  <updated>2026-12-17T09:14:14+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://alvypender.github.io/feeds/posters/aud_para-descargar-un-modelo-identifiq_222360.jpg"/>
-  <media:content url="https://alvypender.github.io/feeds/posters/aud_para-descargar-un-modelo-identifiq_222360.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://alvypender.github.io/feeds/posters/aud_para-descargar-un-modelo-identifiq_222360.jpg"/>
-  <webfeeds:featuredImage>https://alvypender.github.io/feeds/posters/aud_para-descargar-un-modelo-identifiq_222360.jpg</webfeeds:featuredImage>
-  <summary>La Open Intelligence Foundation ha publicado una carta abierta al Congreso de los Estados Unidos en la que una serie de investigadores, ingenieros y organizaciones piden al Congreso que proteja la inteligencia artificial de código abierto y de pesos abiertos y que rechace la TRACE Act en su redacción actual. ¿Qué son esos “pesos abiertos” …</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://alvypender.github.io/feeds/posters/aud_para-descargar-un-modelo-identifiq_222360.jpg#foto" style="max-width: 100%; height: auto; border-radius: 6px;" /&gt;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="alignleft size-large is-resized"&gt;&lt;a href="https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE.jpg"&gt;&lt;img loading="lazy" decoding="async" width="1024" height="1024" src="https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE-1024x1024.jpg" alt="Alt text: People queue to show ID before downloading an AI model, while a customer taps a credit card to rent one." class="wp-image-59388" style="width:450px;height:auto" srcset="https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE-1024x1024.jpg 1024w, https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE-300x300.jpg 300w, https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE-150x150.jpg 150w, https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE-768x768.jpg 768w, https://www.enriquedans.com/wp-content/uploads/2026/12/Download-AI-DallE.jpg 1254w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /&gt;&lt;/a&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-
-&lt;p class="wp-block-paragraph"&gt;La &lt;a href="https://openintelligence.foundation/" target="_blank" rel="noopener"&gt;Open Intelligence Foundation&lt;/a&gt; ha publicado una &lt;a href="https://openintelligence.foundation/protect-open-models/" target="_blank" rel="noopener"&gt;carta abierta&lt;/a&gt; al Congreso de los Estados Unidos en la que una serie de investigadores, ingenieros y organizaciones piden al Congreso que proteja la inteligencia artificial de código abierto y de pesos abiertos y que rechace la &lt;a href="https://www.elith.ai/en/knowledge/us-ai-regulation-open-source-trace-act-model-registration" target="_blank" rel="noopener"&gt;TRACE Act&lt;/a&gt; en su redacción actual. ¿Qué son esos &amp;#8220;pesos abiertos&amp;#8221; de los que tanto se está hablando? Básicamente, los pesos son los valores numéricos que un modelo aprende durante su entrenamiento: si se publican, cualquiera con un equipo suficientemente potente puede ejecutar el modelo directamente por su cuenta. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Lo que la &lt;a href="https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/xhtml/BILLS-119hr11301ih.html" target="_blank" rel="noopener"&gt;TRACE Act&lt;/a&gt; pretende, bajo la excusa de dificultar el uso de esos modelos abiertos para cometer ciberataques u otros delitos, es que quien quiera estudiar o utilizar esos modelos, muchos de ellos extranjeros, tenga que dejar constancia de su identidad indicando nombre, país y afiliación, así como verificando su correo electrónico y su teléfono. Las plataformas de descarga como Hugging Face o GitHub tendrían a partir de ahí la obligación de conservar esos datos junto con fecha, hora, modelo descargado y dirección IP. Incluidos en la medida están determinados modelos vinculados a compañías extranjeras considerados de riesgo, y también sus derivados, como las versiones que puedan haber sido adaptadas por laboratorios estadounidenses. &lt;a href="https://runtimewire.com/article/open-intelligence-foundation-trace-act-petition" target="_blank" rel="noopener"&gt;La determinación de qué modelos quedaría en manos del Departamento de Comercio&lt;/a&gt;. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Publicar los pesos de un modelo es una forma de abrirlo: &lt;a href="https://opensource.org/ai/open-source-ai-definition" target="_blank" rel="noopener"&gt;para que podamos hablar de código abierto, la Open Source Initiative exige además código e información de los datos de entrenamiento&lt;/a&gt;. Ser capaz de ejecutar un modelo por nuestra cuenta cambia mucho las cosas, porque hace que dejemos de depender de quien lo publicó originalmente, y posibilita niveles de control y de adaptación mucho más elevados. Para muchos, los modelos de código abierto y pesos abiertos son la clave del futuro de la inteligencia artificial, porque pueden llevarnos a que, en lugar de ser simplemente clientes de una gran compañía, podamos tomar decisiones sobre los modelos que utilizamos de forma mucho más autónoma: un futuro en el que podemos controlar las herramientas que utilizamos, en lugar de simplemente alquilarlas. &lt;a href="https://arstechnica.com/ai/2025/01/china-is-catching-up-with-americas-best-reasoning-ai-models/" target="_blank" rel="noopener"&gt;Cuando DeepSeek publicó R1&lt;/a&gt; en &lt;a href="https://www.enriquedans.com/2025/01/deepseek-y-la-supremacia-del-codigo-abierto.html" target="_blank" rel="noopener"&gt;enero de 2025&lt;/a&gt;, por ejemplo, cualquiera tuvo inmediatamente la posibilidad de descargarse el modelo, probarlo o adaptarlo sin depender para nada de la compañía china que lo lanzó. En muchos sentidos, este tipo de modelos ponen un límite al poder que pueden llegar a tener las compañías que controlan el acceso a la inteligencia artificial.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Los promotores de la TRACE Act, el demócrata &lt;a href="https://en.wikipedia.org/wiki/Josh_Gottheimer" target="_blank" rel="noopener"&gt;Josh Gottheimer&lt;/a&gt; y el republicano &lt;a href="https://en.wikipedia.org/wiki/John_Moolenaar" target="_blank" rel="noopener"&gt;John Moolenaar&lt;/a&gt;, pretenden &lt;a href="https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools" target="_blank" rel="noopener"&gt;invocar la seguridad nacional y el posible uso de este tipo de herramientas en ciberataques&lt;/a&gt;, pero en la práctica, lo que hacen es intentar preservar la ventaja de las grandes compañías de inteligencia artificial norteamericanas, introduciendo fricción para dificultar que los usuarios puedan probar otras opciones. El efecto previsible sería que la ventaja de las grandes compañías norteamericanas se consolidase. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El &lt;a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf" target="_blank" rel="noopener"&gt;borrador de la SAFE AI Act&lt;/a&gt; aborda la seguridad &lt;a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface" target="_blank" rel="noopener"&gt;desde un planteamiento diferente&lt;/a&gt;, con evaluaciones obligatorias para los grandes desarrolladores, y prevé también que si el regulador detecta un problema de seguridad, pueda frenarse la publicación de los pesos hasta que se acepte un plan para corregirlo o se determine que el problema es ajeno a la publicación. Con la TRACE Act, la pregunta que forzosamente tenemos que hacernos dada la mentalidad norteamericana es qué demuestra acerca de tus intenciones el hecho de que te hayas descargado un archivo. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;En la carta abierta publicada por la Open Intelligence Foundation se recuerda un interesante precedente histórico: cuando, en 1965,  el Tribunal Supremo estadounidense invalidó &lt;a href="https://www.law.cornell.edu/supremecourt/text/381/301" target="_blank" rel="noopener"&gt;un trámite que obligaba a solicitar expresamente la identidad del solicitante que pretendía acceder a determinadas publicaciones políticas extranjeras&lt;/a&gt;. Bajo aquel trámite, obviamente disuasorio, el destinatario tenía que pedir por escrito que le entregaran material que las autoridades habían clasificado como propaganda política comunista. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Ahora está por ver cómo van a tratar los tribunales lo que son los pesos de un modelo, pero el problema de la competencia se entiende ya de por sí muy bien sin tener que esperar a que se pronuncien: si para estudiar o plantearme el uso de un modelo por mi cuenta tengo que identificarme y dejar un registro de lo que me descargo, y la opción más sencilla es la de pagar a una gran compañía norteamericana para que ejecute su modelo por mí y no me plantee nada más, ¿qué es exactamente lo que el Congreso pretende proteger? ¿Era eso lo que pretendían OpenAI y Anthropic cuando hablaban de &amp;#8220;esto es muy peligroso&amp;#8221;? ¿Prevenir un futuro en el que la inteligencia artificial de código abierto y pesos abiertos pone en peligro su supremacía? Estamos ante un ejemplo de libro de lo que se denomina &amp;#8220;&lt;a href="https://en.wikipedia.org/wiki/Regulatory_capture" target="_blank" rel="noopener"&gt;captura regulatoria&lt;/a&gt;&amp;#8220;, definida literalmente como &lt;/p&gt;
-
-
-
-&lt;blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"&gt;
-&lt;p class="wp-block-paragraph"&gt;un tipo de corrupción política que ocurre cuando una agencia regulatoria, creada para defender el interés general, actúa en favor de ciertos intereses políticos o grupos de interés del sector sobre el cual está encargada de regular. Su extensión puede variar desde el tráfico de influencias y el uso de información privilegiada hasta la prevaricación.&lt;/p&gt;
-&lt;/blockquote&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Porque si no lo es, han conseguido que se le parezca. Y mucho. &lt;/p&gt;
-
-
-
-&lt;hr class="wp-block-separator has-alpha-channel-opacity"/&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;In English on Medium, &amp;#8220;&lt;a href="https://medium.com/enrique-dans/dont-wait-in-line-just-rent-your-ai-from-big-tech-ade02b66f92b?sk=63ff5a46e45ddf0122b8b1d62032d874" data-type="link" data-id="https://medium.com/enrique-dans/dont-wait-in-line-just-rent-your-ai-from-big-tech-ade02b66f92b?sk=63ff5a46e45ddf0122b8b1d62032d874" target="_blank" rel="noopener"&gt;Don’t wait in line, just rent your AI from Big Tech&lt;/a&gt;&amp;#8221; &lt;/em&gt;&lt;/p&gt;
 
 
 

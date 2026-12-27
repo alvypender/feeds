@@ -3,7 +3,125 @@
 <title>News | CineD – Completo</title>
 <link href="https://www.cined.com/news/"/>
 <id>https://www.cined.com/news/</id>
-<updated>2026-12-26T15:34:40+00:00</updated>
+<updated>2026-12-27T11:52:29+00:00</updated>
+<entry>
+  <title>Nikon Patent Describes One Camera Recording Several LED Wall Scenes at Once</title>
+  <link href="https://www.cined.com/nikon-patent-multi-track-recording-led-wall-virtual-production/"/>
+  <id>https://www.cined.com/nikon-patent-multi-track-recording-led-wall-virtual-production/</id>
+  <published>2026-12-27T11:52:29+00:00</published>
+  <updated>2026-12-27T11:52:29+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/nikon-red-multi-track-virtual-production-patent-featured.jpg"/>
+  <media:content url="https://www.cined.com/content/uploads/2026/12/nikon-red-multi-track-virtual-production-patent-featured.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/nikon-red-multi-track-virtual-production-patent-featured.jpg"/>
+  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/nikon-red-multi-track-virtual-production-patent-featured.jpg</webfeeds:featuredImage>
+  <summary>Nikon has been granted a US patent for a cinema camera that records several LED wall scenes in a single take, for example day, night, and green screen, and saves each one as its own track. The camera in the drawings looks a lot like a RED, and at least three of the six inventors </summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/nikon-red-multi-track-virtual-production-patent-featured.jpg#foto" alt=""&gt;&lt;/p&gt;
+&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;Nikon has been granted a US patent for a cinema camera that records several LED wall scenes in a single take, for example day, night, and green screen, and saves each one as its own track. The camera in the drawings looks a lot like a RED, and at least three of the six inventors have RED on their résumé. RED already sells cameras that do this with two tracks, so I read the patent to see what Nikon adds.&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The Nikon virtual production patent does not announce a product. &lt;a href="https://patents.google.com/patent/US12841324B2/en" target="_blank" rel="noopener"&gt;US 12,841,324 B2&lt;/a&gt; is titled &amp;#8220;Digital video virtual production systems and methods&amp;#8221; and belongs to Nikon Corporation. It has nothing to do with &lt;a href="https://www.cined.com/nikon-patent-four-layer-stacked-sensor-150fps-focus-regions/" target="_blank" rel="noopener"&gt;the four-layer stacked sensor patent&lt;/a&gt; I wrote about a few days ago. The new patent is about film sets, and it mentions REDCODE RAW and R3D by name.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img fetchpriority="high" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig1-day-night-green-screen-led-volume.jpg" class="wp-image-455303" alt="The same LED volume showing a day scene, a night scene, and a green screen (FIGS. 1A to 1C)." srcset="https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig1-day-night-green-screen-led-volume.jpg 1920w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig1-day-night-green-screen-led-volume-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig1-day-night-green-screen-led-volume-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig1-day-night-green-screen-led-volume-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig1-day-night-green-screen-led-volume-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig1-day-night-green-screen-led-volume-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig1-day-night-green-screen-led-volume-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig1-day-night-green-screen-led-volume-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig1-day-night-green-screen-led-volume-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The same LED volume showing a day scene, a night scene, and a green screen (FIGS. 1A to 1C). Image credit: Nikon / USPTO, US 12,841,324 B2&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;One take, several backgrounds&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The idea builds on a trick that LED volumes already use. The wall switches between different images so fast that each one is only up for a fraction of a frame. In the patent&amp;#8217;s main example, the wall shows a day landscape, then a night landscape, then a green screen, and starts over. The camera runs in sync with the wall, so every third frame belongs to the same scene.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The camera then sorts these frames into separate tracks and writes each track as its own file. You would leave the set with a day version, a night version, and a green screen version of the same performance. All tracks can also go out live over separate SDI ports, so the director could watch the day scene while the VFX team looks at the green screen.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The text lists other combinations too. One is a final background plus green screen, which gives you material for a key as a backup. Another is the same scene with on-screen text in two languages, and four or more tracks are mentioned as well.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;The math: 72fps for three 24fps tracks&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The sensor has to run at least as fast as all the tracks combined. Two tracks at 30fps need 60fps, and three tracks at 24fps need 72fps. Each scene gets its own time slot of 1/72 of a second, and exposure time can be set individually per track. Set lights can switch along with the wall, so the day scene gets day lighting and the night scene gets night lighting.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig3a-72fps-exposure-led-timing.jpg" class="wp-image-455307" alt="Exposure, LED wall, and lighting timing for three tracks within one 1/24-second frame (FIG. 3A)." srcset="https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig3a-72fps-exposure-led-timing.jpg 1920w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig3a-72fps-exposure-led-timing-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig3a-72fps-exposure-led-timing-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig3a-72fps-exposure-led-timing-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig3a-72fps-exposure-led-timing-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig3a-72fps-exposure-led-timing-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig3a-72fps-exposure-led-timing-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig3a-72fps-exposure-led-timing-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig3a-72fps-exposure-led-timing-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Exposure, LED wall, and lighting timing for three tracks within one 1/24-second frame (FIG. 3A). Image credit: Nikon / USPTO, US 12,841,324 B2&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;I like one detail in particular. The scene that people on set should see stays on the wall much longer than the others, and the patent mentions anything from 2 to 100 times longer or more. The other scenes flash by too quickly to be noticed, but still long enough for the camera to expose them. According to the patent, the crew can also choose which background stays visible.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The patent does not spell out the downside. If each scene only gets 1/72 of a second, the exposure can&amp;#8217;t be longer than that. At 24fps, this works out to a shutter angle of 120 degrees at most, so a classic 180-degree shutter is not possible with three tracks (with two tracks, you just about get there). The tracks are also captured one after the other. By my reading, a fast-moving actor will be in a slightly different position in the green screen frame than in the day frame, so the green screen track is not automatically a perfect matte for the other one.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;The inventors and the drawings point to RED&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Nikon &lt;a href="https://www.cined.com/nikon-announces-the-completion-of-red-aquisition/" target="_blank" rel="noopener"&gt;completed its acquisition of RED&lt;/a&gt; in April 2024, and the first provisional application behind this patent was filed on April 13 of that year. The inventors are Jeff Goodman, Loren Simons, Graeme Nattress, Matt Biederman, Kenta Honjo, and Uday Mathur. Goodman is &lt;a href="https://megapixelvr.com/news/ghostframe-pro-certification-red/" target="_blank" rel="noopener"&gt;RED&amp;#8217;s Vice President of Product Management&lt;/a&gt;, Nattress is a long-time RED camera architect and co-inventor of its compressed RAW patent, and Mathur has been quoted as RED&amp;#8217;s CTO.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/nikon-patent-fig4c-camera-vs-red-v-raptor-xl-x.jpg" class="wp-image-455311" alt="The camera drawn in the patent (FIG. 4C) next to the RED V-RAPTOR XL [X]." srcset="https://www.cined.com/content/uploads/2026/12/nikon-patent-fig4c-camera-vs-red-v-raptor-xl-x.jpg 1920w, https://www.cined.com/content/uploads/2026/12/nikon-patent-fig4c-camera-vs-red-v-raptor-xl-x-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/nikon-patent-fig4c-camera-vs-red-v-raptor-xl-x-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/nikon-patent-fig4c-camera-vs-red-v-raptor-xl-x-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/nikon-patent-fig4c-camera-vs-red-v-raptor-xl-x-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/nikon-patent-fig4c-camera-vs-red-v-raptor-xl-x-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/nikon-patent-fig4c-camera-vs-red-v-raptor-xl-x-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/nikon-patent-fig4c-camera-vs-red-v-raptor-xl-x-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/nikon-patent-fig4c-camera-vs-red-v-raptor-xl-x-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The camera drawn in the patent (FIG. 4C) next to the RED V-RAPTOR XL [X]. Image credit: Nikon / USPTO, RED&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The patent never names a camera model, but the camera in FIG. 4C looks like a V-RAPTOR XL [X]. The two antennas, the rows of mounting points, the vents, and the dial at the bottom are in the same places.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;RED already does this with two tracks&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;When &lt;a href="https://www.cined.com/red-v-raptor-x-and-compact-evf-announced-8k120p-with-vista-vision-global-shutter-sensor/" target="_blank" rel="noopener"&gt;RED announced the V-RAPTOR [X]&lt;/a&gt; in January 2024, one of its new features was called Phantom Track. &lt;a href="https://docs.red.com/955-0225/955-0225_V2.0+Rev-A+RED+PS,+V-RAPTOR+%5BX%5D+8K+VV+Operation+Guide/Content/4_Menus/b_ProjSet/Recording_Mode.htm" target="_blank" rel="noopener"&gt;RED&amp;#8217;s manual&lt;/a&gt; describes it as a mode for LED volumes that records two different R3D sequences, one per wall image, with each one viewable over its own SDI output. In September, the V-RAPTOR [X] and XL [X] became the first cameras certified for GhostFrame Pro, Megapixel&amp;#8217;s system for showing several images on an LED wall within one frame.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="2560" height="722" src="https://www.cined.com/content/uploads/2024/01/RED-V-RAPTOR-X-Phantom-Track-scaled.jpeg" class="wp-image-324131" alt="Phantom Track on the RED V-RAPTOR [X] records the final image and the green screen as two clips." srcset="https://www.cined.com/content/uploads/2024/01/RED-V-RAPTOR-X-Phantom-Track-scaled.jpeg 2560w, https://www.cined.com/content/uploads/2024/01/RED-V-RAPTOR-X-Phantom-Track-300x85.jpeg 300w, https://www.cined.com/content/uploads/2024/01/RED-V-RAPTOR-X-Phantom-Track-900x254.jpeg 900w, https://www.cined.com/content/uploads/2024/01/RED-V-RAPTOR-X-Phantom-Track-768x217.jpeg 768w, https://www.cined.com/content/uploads/2024/01/RED-V-RAPTOR-X-Phantom-Track-1536x433.jpeg 1536w, https://www.cined.com/content/uploads/2024/01/RED-V-RAPTOR-X-Phantom-Track-2048x578.jpeg 2048w, https://www.cined.com/content/uploads/2024/01/RED-V-RAPTOR-X-Phantom-Track-815x230.jpeg 815w" sizes="auto, (max-width: 2560px) 100vw, 2560px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Phantom Track on the RED V-RAPTOR [X] records the final image and the green screen as two clips. Image credit: RED&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The main claim of the patent covers a camera that does this with &amp;#8220;at least two&amp;#8221; virtual production setups. I&amp;#8217;m not a patent lawyer, but to me that sounds a lot like Phantom Track, extended to three, four, or more tracks. The alternating wall itself is not new either: the patent lists articles on GhostFrame and on Brompton Technology&amp;#8217;s frame remapping, both from 2021, among its references. The claims cover the camera&amp;#8217;s part of the job: it sorts the frames and records separate files.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;RAW over fiber, straight from the camera&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The second part of the patent deals with getting all this data off the camera. It describes a detachable module that sends compressed RAW over fiber in real time, using the SMPTE fiber connections that many studios and stadiums already have installed. The examples range from 4K to 16K footage at 10 or 25Gbps and more. The &lt;a href="https://www.cined.com/stream-in-8k-120-fps-red-connect-module-pack-for-v-raptor-and-v-raptor-xl/" target="_blank" rel="noopener"&gt;RED Connect Module&lt;/a&gt; already streams R3D files over a fiber cable, and the patent lists RED&amp;#8217;s own manual for that module among its references.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig4d-camera-fiber-streaming-module.jpg" class="wp-image-455315" alt="The camera with the detachable fiber streaming module at the back (FIG. 4D)." srcset="https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig4d-camera-fiber-streaming-module.jpg 1920w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig4d-camera-fiber-streaming-module-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig4d-camera-fiber-streaming-module-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig4d-camera-fiber-streaming-module-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig4d-camera-fiber-streaming-module-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig4d-camera-fiber-streaming-module-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig4d-camera-fiber-streaming-module-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig4d-camera-fiber-streaming-module-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/nikon-virtual-production-patent-fig4d-camera-fiber-streaming-module-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The camera with the detachable fiber streaming module at the back (FIG. 4D). Image credit: Nikon / USPTO, US 12,841,324 B2&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;What Nikon could do with this patent&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;My feeling is that Nikon mainly wants to protect what RED already sells for LED volumes. For almost two decades, RED&amp;#8217;s compressed RAW patent decided which manufacturers could offer internal RAW. As I reported in August, &lt;a href="https://www.cined.com/reds-compressed-raw-patent-invalidated-in-japan-nikon-loses-defending-the-patent-it-once-fought/" target="_blank" rel="noopener"&gt;the Japanese version of that patent was invalidated&lt;/a&gt;, and Nikon lost the case. I don&amp;#8217;t know if Nikon plans to use the new patent against other camera makers.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;What I would like to see is a third track. The V-RAPTOR [X] already records 8K at up to 120fps, so on paper the sensor speed for three 24fps tracks is there. If RED ever wants to turn this into a firmware update, I wouldn&amp;#8217;t complain (hint, hint). If LED walls are new territory for you, our MZed course &lt;a href="https://www.mzed.com/courses/virtual-production-for-beginners?tap_a=17272-420962&amp;amp;tap_s=10607075-b39769&amp;amp;utm_source=cined&amp;amp;utm_medium=article&amp;amp;utm_campaign=nikon-patent-multi-track-recording-led-wall-virtual-production" target="_blank" rel="noopener"&gt;Virtual Production for Beginners&lt;/a&gt; is a good place to start.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Have you worked with Phantom Track or GhostFrame on an LED stage? And would a third or fourth track change how you shoot? Let me know what you think in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
   <title>GoPro Gets Nasdaq Warning Ahead of January 4 Starman Optical Merger Vote</title>
   <link href="https://www.cined.com/gopro-nasdaq-warning-starman-optical-merger-vote/"/>
@@ -2185,147 +2303,5 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;How do you plan signal flow and gear lists for multicam shoots? Would having equipment checks, cable lengths, and camera previews available before arriving on set make a difference to your workflow?&lt;/strong&gt; &lt;strong&gt;Let&lt;/strong&gt; &lt;strong&gt;us know in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>Nikon Patent Shows Four-Layer Stacked Sensor With 150fps Focus Regions</title>
-  <link href="https://www.cined.com/nikon-patent-four-layer-stacked-sensor-150fps-focus-regions/"/>
-  <id>https://www.cined.com/nikon-patent-four-layer-stacked-sensor-150fps-focus-regions/</id>
-  <published>2026-12-21T14:04:00+00:00</published>
-  <updated>2026-12-21T14:04:00+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-featured.jpg"/>
-  <media:content url="https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-featured.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-featured.jpg"/>
-  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-featured.jpg</webfeeds:featuredImage>
-  <summary>Nikon has been granted a US patent for an image sensor built from four stacked layers that does part of the camera’s thinking on the chip itself. While the live view runs at 30fps, small focus regions are read out at 150fps, and the sensor can set exposure time and gain for each </summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-featured.jpg#foto" alt=""&gt;&lt;/p&gt;
-&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;Nikon has been granted a US patent for an image sensor built from four stacked layers that does part of the camera&amp;#8217;s thinking on the chip itself. While the live view runs at 30fps, small focus regions are read out at 150fps, and the sensor can set exposure time and gain for each pixel. I went through the patent text to see what it really describes, and what it does not.&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Let me be clear from the start: this is a patent, not a product announcement. The granted patent is &lt;a href="https://patents.google.com/patent/US12826413B2/en" target="_blank" rel="noopener"&gt;US 12,826,413 B2&lt;/a&gt;, titled &amp;#8220;Imaging element and imaging device with multiple substrates&amp;#8221;, with Nikon Corporation as the assignee and Haruka Ota as the inventor. A continuation application, &lt;a href="https://patents.google.com/patent/US20260408178A1/en" target="_blank" rel="noopener"&gt;US 2026/0408178 A1&lt;/a&gt;, was published a few days later with the same description. The research behind it goes back to a Japanese application filed on May 24, 2021, so this is not exactly fresh lab work. Patents tell us what engineers have been working on, not which camera will carry the idea, and nothing in the text names a camera model.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig2-four-substrate-cross-section.jpg" alt="Cross-section of the back-illuminated four-substrate sensor (FIG. 2)" class="wp-image-454653" srcset="https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig2-four-substrate-cross-section.jpg 1920w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig2-four-substrate-cross-section-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig2-four-substrate-cross-section-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig2-four-substrate-cross-section-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig2-four-substrate-cross-section-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig2-four-substrate-cross-section-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig2-four-substrate-cross-section-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig2-four-substrate-cross-section-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig2-four-substrate-cross-section-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Cross-section of the back-illuminated four-substrate sensor (FIG. 2). Image credit: Nikon / USPTO, US 12,826,413 B2&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Four layers, four jobs&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The sensor in the main example is back-illuminated, with four semiconductor substrates laminated on top of each other in the direction the light travels. According to the patent, the jobs are split like this:&lt;/p&gt;
-
-
-
-&lt;ul class="wp-block-list"&gt;
-&lt;li&gt;First substrate: the pixel array, with photodiodes and a reading unit for each pixel.&lt;/li&gt;
-
-
-
-&lt;li&gt;Second substrate: the A/D converters plus an &amp;#8220;in-sensor control unit&amp;#8221; that tells the pixels when and how to read out.&lt;/li&gt;
-
-
-
-&lt;li&gt;Third substrate: memory and a calculation unit that works on the digitized signals.&lt;/li&gt;
-
-
-
-&lt;li&gt;Fourth substrate: the input and output units that talk to the camera&amp;#8217;s image processing engine.&lt;/li&gt;
-&lt;/ul&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig3-four-substrate-block-diagram.jpg" alt="Block diagram of the four substrates: pixels, A/D and control, memory and calculation, input/output (FIG. 3)" class="wp-image-454657" srcset="https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig3-four-substrate-block-diagram.jpg 1920w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig3-four-substrate-block-diagram-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig3-four-substrate-block-diagram-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig3-four-substrate-block-diagram-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig3-four-substrate-block-diagram-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig3-four-substrate-block-diagram-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig3-four-substrate-block-diagram-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig3-four-substrate-block-diagram-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig3-four-substrate-block-diagram-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Block diagram of the four substrates: pixels, A/D and control, memory and calculation, input/output (FIG. 3). Image credit: Nikon / USPTO, US 12,826,413 B2&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Nikon already uses stacked sensors in the Z9 and Z8, where the stack is mainly about readout speed. What stands out here is the dedicated calculation layer. The sensor does not only deliver raw data faster, it evaluates part of the image by itself and then adjusts its own settings. One detail for the patent nerds: the main claim of the granted patent is written around three laminated substrates (pixels, conversion and control, calculation). The four-layer stack is the embodiment described in the text.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;150fps inside a 30fps live view&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The central idea is a partial readout. The camera sets focus regions in the frame (the patent calls them T1 and T2), and while the full live view image is read at 30fps, the pixels in those regions are read at 150fps, five times as often. Per the patent, the charge accumulation time can be controlled for each pixel, which is what makes different frame rates within one sensor possible. While one pixel accumulates charge once, others do it several times.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig8-150fps-focus-region-read-timing.jpg" alt="Focus region T1 is read five times per live view frame (FIG. 8)" class="wp-image-454661" srcset="https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig8-150fps-focus-region-read-timing.jpg 1920w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig8-150fps-focus-region-read-timing-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig8-150fps-focus-region-read-timing-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig8-150fps-focus-region-read-timing-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig8-150fps-focus-region-read-timing-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig8-150fps-focus-region-read-timing-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig8-150fps-focus-region-read-timing-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig8-150fps-focus-region-read-timing-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig8-150fps-focus-region-read-timing-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Focus region T1 is read five times per live view frame (FIG. 8). Image credit: Nikon / USPTO, US 12,826,413 B2&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The amplification gain can also be set per pixel. The text gives two simple cases: the same gain and accumulation time for the whole frame, or different values for the focus regions than for the rest of the image. So yes, &amp;#8220;exposure control for each pixel&amp;#8221; is confirmed in the patent, in the form of per-pixel accumulation time and per-pixel gain.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;There is an obvious catch with this approach, and the patent addresses it. A region read five times faster gets one fifth of the exposure time per frame, so it would be darker than the rest of the live view. Nikon&amp;#8217;s answer is &amp;#8220;complementary processing&amp;#8221;: the calculation layer adds up the five partial frames for each pixel, adjusts the gain if needed, and drops the result back into the focus region of the live view frame. To make this work, the on-chip memory holds at least one full frame plus several partial frames (the example says 20).&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Exposure prediction on the chip&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The first job of these fast readouts is metering. The calculation unit averages the signal of the focus region five times per live view frame and tracks how the brightness changes. If the light drops (or rises) during a frame, the sensor extrapolates where the brightness will be at the next frame and changes the gain or exposure time for all pixels before that frame is captured. The same prediction is used when the shutter is pressed, to reduce the effect of the brightness change on the recorded image.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig6-fig7-exposure-prediction-af-check.jpg" alt="Brightness prediction from the fast partial readouts (FIG. 6) and the A/B focus signals used for the AF validity check (FIG. 7)" class="wp-image-454665" srcset="https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig6-fig7-exposure-prediction-af-check.jpg 1920w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig6-fig7-exposure-prediction-af-check-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig6-fig7-exposure-prediction-af-check-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig6-fig7-exposure-prediction-af-check-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig6-fig7-exposure-prediction-af-check-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig6-fig7-exposure-prediction-af-check-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig6-fig7-exposure-prediction-af-check-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig6-fig7-exposure-prediction-af-check-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-fig6-fig7-exposure-prediction-af-check-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Brightness prediction from the fast partial readouts (FIG. 6) and the A/B focus signals used for the AF validity check (FIG. 7). Image credit: Nikon / USPTO, US 12,826,413 B2&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The benefit Nikon lists is a feedback loop that stays inside the sensor. Less data has to leave the chip, and the patent says this reduces processing time and power consumption compared to sending everything to an external processor first. In a variant, the brightness data is passed to the camera&amp;#8217;s exposure control instead, and the exposure calculation can then run five times faster than with live view data alone.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;A sanity check for autofocus&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The second job is autofocus, more precisely deciding whether an AF measurement can be trusted. The sensor uses pixels with photoelectric converters for focus detection that receive a pair of light beams (A and B). From the fast readouts of focus region T2, the calculation layer checks the two signals in several ways described in the patent:&lt;/p&gt;
-
-
-
-&lt;ul class="wp-block-list"&gt;
-&lt;li&gt;the difference between the average values of the A and B signals,&lt;/li&gt;
-
-
-
-&lt;li&gt;whether the signal peak is below a threshold,&lt;/li&gt;
-
-
-
-&lt;li&gt;whether the peak position lies outside a set range from the center of the frame,&lt;/li&gt;
-
-
-
-&lt;li&gt;whether the signal variation is too small, which the patent equates with insufficient contrast.&lt;/li&gt;
-&lt;/ul&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;If a check fails, the camera does not drive the focusing lens at all. As the AF validity check runs five times per live view frame, the patent says it can be done five times faster than with focus pixel data sent at live view timing. A second variant sends the focus data itself to the camera&amp;#8217;s focus detection unit, again five times per live view frame, which according to Nikon improves the ability to follow a subject that changes distance. For anyone who has watched AF hunt in low light or low contrast, the idea of the camera simply not moving the lens when the data is bad makes a lot of sense.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;What this means for filmmakers&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Honestly, it is too early to say. The patent is written around live view, the release button and still image capture, and it does not mention video recording modes, codecs or rolling shutter. The listed applications are broad: cameras, smartphones, tablets, built-in PC cameras and in-vehicle cameras. The text also describes alternatives with a front-illuminated layout or a photoelectric conversion film instead of photodiodes, which is typical patent language to cover as much ground as possible.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Still, the direction is interesting. If you shoot with a &lt;a href="https://www.cined.com/nikon-zr-firmware-2-00-now-available-log3g10-in-h-265-selectable-high-iso-nr-and-3d-lut-over-hdmi/" target="_blank" rel="noopener"&gt;Nikon ZR&lt;/a&gt; or &lt;a href="https://www.cined.com/nikon-z70-announced-41mp-aps-c-sensor-internal-8k-60p-12-bit-raw-and-7-5-stop-ibis/" target="_blank" rel="noopener"&gt;the new Z70&lt;/a&gt;, much of what makes AF and auto exposure feel fast happens in the processor after the sensor. This patent moves part of that work into the sensor stack and runs it at five times the live view rate. Whether and when such a chip appears in a Nikon camera is anyone&amp;#8217;s guess, and I will not make one here.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Would you trust a sensor that decides on its own whether your focus data is good enough? Let me know what you think in the comments below!&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
