@@ -3,7 +3,131 @@
 <title>News | CineD – Completo</title>
 <link href="https://www.cined.com/news/"/>
 <id>https://www.cined.com/news/</id>
-<updated>2026-12-27T14:32:00+00:00</updated>
+<updated>2026-12-28T11:49:59+00:00</updated>
+<entry>
+  <title>Delight iPhone App Recreates 35mm Film Looks – For Photos Only</title>
+  <link href="https://www.cined.com/delight-iphone-app-recreates-35mm-film-looks-for-photos-only/"/>
+  <id>https://www.cined.com/delight-iphone-app-recreates-35mm-film-looks-for-photos-only/</id>
+  <published>2026-12-28T11:49:59+00:00</published>
+  <updated>2026-12-28T11:49:59+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/delight-film-camera-iphone-app-featured.jpg"/>
+  <media:content url="https://www.cined.com/content/uploads/2026/12/delight-film-camera-iphone-app-featured.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/delight-film-camera-iphone-app-featured.jpg"/>
+  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/delight-film-camera-iphone-app-featured.jpg</webfeeds:featuredImage>
+  <summary>If you like the look of 35mm film but would rather not wait for the lab, here is something nice to try on your phone. The Delight iPhone app from G rayCat Labs captures RAW photos and develops them with profiles based on Kodak Gold 200, Portra 400, T-Max 400, and the ARRI ALEXA M</summary>
+  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/delight-film-camera-iphone-app-featured.jpg#foto" alt=""&gt;&lt;/p&gt;
+&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;If you like the look of 35mm film but would rather not wait for the lab, here is something nice to try on your phone. The Delight iPhone app from &lt;a href="https://graycatlabs.id/delight" target="_blank" rel="noreferrer noopener"&gt;G&lt;/a&gt;&lt;a href="https://graycatlabs.id/delight"&gt;rayCat Labs&lt;/a&gt; captures RAW photos and develops them with profiles based on Kodak Gold 200, Portra 400, T-Max 400, and the ARRI ALEXA Mini LF. It is free for now, but it takes photos only. There is no video recording, although the developer is experimenting with a DaVinci Resolve plug-in. So, let’s take a closer look!&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;It looks like film-inspired iPhone apps are having a moment. We recently wrote about &lt;a href="https://www.cined.com/aaronfilm-iphone-app-simulates-film-physics-down-to-the-silver-halide-crystal/" target="_blank" rel="noreferrer noopener"&gt;AaronFilm&lt;/a&gt; and, before that, about &lt;a href="https://www.cined.com/steve-yedlin-and-rian-johnson-release-chromagraph-camera-film-color-pipeline-for-iphone-stills-grain-halation-and-a-raw-gallery/" target="_blank" rel="noreferrer noopener"&gt;Chromagraph Camera by Steve Yedlin and Rian Johnson&lt;/a&gt;. &lt;a href="https://graycatlabs.id/delight/" target="_blank" rel="noreferrer noopener"&gt;Delight&lt;/a&gt; follows a similar idea: start from RAW, bypass the final processing of Apple’s Camera app, and let a film model decide on color, contrast, and grain. The app first reached the App Store in November, and version 1.2 added an automatic “lab scan” mode.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;First things first: photos only, no video&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The website, the App Store page, the support page, and the privacy policy describe taking, developing, and exporting photos, and none of them mention video recording. For me, as someone who shoots documentaries, this is a pity, because the mentioned profiles naturally make you think about moving images.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The developer told us that Delight runs a full physical simulation of film for every photo. “I can’t run that simulation in real time while recording video on an iPhone, so I started experimenting in post,” the developer says. That experiment is a plug-in for DaVinci Resolve. It runs the full simulation on each video frame, and then uses the result to build a custom LUT for that specific frame.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;“It’s still an experiment, but it’s a direction I may take Delight in,” the developer explains, and adds: “I don’t have a timeline for in-app video recording yet.” &lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;If video is what you need, the &lt;a href="https://www.cined.com/digilog-camera-iphone-app-brings-kodak-500t-film-inspired-look-open-gate-prores-recording-free-download/" target="_blank" rel="noreferrer noopener"&gt;DIGILOG Camera app&lt;/a&gt; offers a film-inspired look with open-gate recording.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Four profiles, one RAW file&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Gold 200 is the profile that Delight opens with: warm highlights and a little grain. Portra 400 is the softer portrait option, and T-Max 400 is for black and white. The fourth one, ALEXA, is not a film stock at all. The developers filmed color charts with an ARRI ALEXA Mini LF (&lt;a href="https://www.cined.com/arri-alexa-classic-mini-lf-lab-test-rolling-shutter-dynamic-range-and-latitude/" target="_blank" rel="noreferrer noopener"&gt;here is our Lab Test&lt;/a&gt;) and built the profile from that footage. They describe it as having deep shadows and a soft transition into bright light.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img fetchpriority="high" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/delight-iphone-app-gold-200-portra-400-t-max-400-alexa.jpg" alt="The same portrait developed in Delight with four profiles" class="wp-image-454776" srcset="https://www.cined.com/content/uploads/2026/12/delight-iphone-app-gold-200-portra-400-t-max-400-alexa.jpg 1920w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-gold-200-portra-400-t-max-400-alexa-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-gold-200-portra-400-t-max-400-alexa-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-gold-200-portra-400-t-max-400-alexa-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-gold-200-portra-400-t-max-400-alexa-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-gold-200-portra-400-t-max-400-alexa-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-gold-200-portra-400-t-max-400-alexa-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-gold-200-portra-400-t-max-400-alexa-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-gold-200-portra-400-t-max-400-alexa-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;The same portrait with the Gold 200, Portra 400, T-Max 400, and ALEXA profiles (left to right). Image credit: GrayCat Labs&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The viewfinder previews the chosen profile while you compose. You are not locked in, though. As long as the app has the original RAW, you can develop the same photo again with another profile, which is something I could never do with a real roll of film…&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;How is it made?&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;According to GrayCat Labs, this is a model of the whole film process and not a filter. The company says its version of Gold 200 has 13 layers, nine of which respond to light. Halation and grain are said to come out of that model “naturally.” The team also photographed friends next to color charts in Bali, to compare skin tones on film and on the iPhone. The video below explains the process, and it is a nice watch.&lt;/p&gt;
+
+
+&lt;!-- wp:embed/video --&gt;
+&lt;figure class="wp-block-embed aligncenter is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;div class="wp-block-embed__wrapper"&gt;
+&lt;iframe title="We Built a 35mm Film Lab Inside an iPhone | Delight" width="500" height="281" src="https://www.youtube-nocookie.com/embed/V6SEDhCEmMI?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;
+&lt;/div&gt;&lt;/figure&gt;
+&lt;!-- /wp:embed/video --&gt;
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/delight-iphone-app-film-scanning-arri-alexa-mini-lf-calibration.jpg" alt="Film scanning setup, a color chart on film, and an ARRI ALEXA Mini LF in front of color charts" class="wp-image-454780" srcset="https://www.cined.com/content/uploads/2026/12/delight-iphone-app-film-scanning-arri-alexa-mini-lf-calibration.jpg 1920w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-film-scanning-arri-alexa-mini-lf-calibration-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-film-scanning-arri-alexa-mini-lf-calibration-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-film-scanning-arri-alexa-mini-lf-calibration-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-film-scanning-arri-alexa-mini-lf-calibration-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-film-scanning-arri-alexa-mini-lf-calibration-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-film-scanning-arri-alexa-mini-lf-calibration-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-film-scanning-arri-alexa-mini-lf-calibration-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-film-scanning-arri-alexa-mini-lf-calibration-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Camera scanning, a color chart on film, and the ARRI ALEXA Mini LF used for the ALEXA profile. Image credit: GrayCat Labs&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Manual or AUTO?&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;A negative can look very different depending on who scans it, and Delight takes this into account. Manual mode is based on the team’s own camera scans, made with a VALOI easy35 v2, plus a touch of contrast and saturation. The new AUTO mode follows a Noritsu LS-600 scanner from a lab in Bali. It reads each negative and sets brightness and color for that frame, also in the viewfinder.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/delight-iphone-app-manual-auto-scan-comparison.jpg" alt="Scooter rider on a street in Delight with Manual and AUTO scan modes" class="wp-image-454784" srcset="https://www.cined.com/content/uploads/2026/12/delight-iphone-app-manual-auto-scan-comparison.jpg 1920w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-manual-auto-scan-comparison-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-manual-auto-scan-comparison-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-manual-auto-scan-comparison-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-manual-auto-scan-comparison-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-manual-auto-scan-comparison-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-manual-auto-scan-comparison-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-manual-auto-scan-comparison-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-manual-auto-scan-comparison-1600x900.jpg 1600w" sizes="(max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Manual scan (left) and AUTO scan (right). Image credit: GrayCat Labs&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;AUTO is on by default, but it is still in beta, and the release notes say openly that it “can make mistakes.” Version 1.2 also brought a 2:3 format, digital 1.5x (35mm) and 2x (50mm) lens options, a faster shutter response, quicker export, and a new way to sort and delete photos. The current version 1.3 adds perspective correction of up to 30 degrees.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Color correction and depth of field&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;After the shot, you get 16 controls, including exposure, contrast point, gamma, highlights, shadows, temperature, tint, grain, and vignette. There are also LUTs with names like Cinematica, Paper Print, Riviera, and Peach Hour. Depth of field can be added later too. &lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/delight-iphone-app-depth-of-field-after-shot.jpg" alt="Cat under a chair, original photo and version with simulated f/2.8 depth of field" class="wp-image-454788" srcset="https://www.cined.com/content/uploads/2026/12/delight-iphone-app-depth-of-field-after-shot.jpg 1920w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-depth-of-field-after-shot-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-depth-of-field-after-shot-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-depth-of-field-after-shot-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-depth-of-field-after-shot-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-depth-of-field-after-shot-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-depth-of-field-after-shot-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-depth-of-field-after-shot-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/delight-iphone-app-depth-of-field-after-shot-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Original (left) and with depth of field set to f/2.8 after the shot (right). Image credit: GrayCat Labs&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;A feature I find useful is SERIES, which keeps exposure and white balance consistent across a set of photos. In my opinion, this makes sense for location scouting or for stills that need to match each other.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;What are the limits?&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;You cannot import RAW files or existing pictures to the app. This is a deliberate decision by the company. Resolution was another limit until recently. You could capture at up to 48MP on supported iPhones, but full-size exports only reached about 24MP. According to the release notes, version 1.3 now exports the full 48MP.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Price and availability&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Delight is available now on the &lt;a href="https://apps.apple.com/app/id6827443569" target="_blank" rel="noreferrer noopener"&gt;App Store&lt;/a&gt;. It needs an iPhone with iOS 17 or later, and you don’t need a Pro model. All four profiles can be used without an account. The company says the app is “free for now,” so this may change. Photos are processed on the phone and are not uploaded to a server. An Android version is not available.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;What do you think about film simulation apps like Delight? Is a photo-only app interesting for you, or would you wait until you can shoot video with these profiles? Please share your thoughts with us in the comment section below!&lt;/strong&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
   <title>Vegas Pro 2027.0.2 Released – Faster GPU Exports and Smoother MP4 Playback</title>
   <link href="https://www.cined.com/vegas-pro-2027-0-2-released-faster-gpu-exports-smoother-mp4-playback/"/>
@@ -2115,117 +2239,5 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Are you relieved that Tamron stays independent, or would you have liked to see what Sony could do with the company? And which Tamron lens is still missing for your mount? Let me know what you think in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>SplitRig 1.1.13 Released – Better Bluetooth Mic Sound for the Free iPhone Dual Camera App</title>
-  <link href="https://www.cined.com/splitrig-1-1-13-released-better-bluetooth-mic-sound-for-the-free-iphone-dual-camera-app/"/>
-  <id>https://www.cined.com/splitrig-1-1-13-released-better-bluetooth-mic-sound-for-the-free-iphone-dual-camera-app/</id>
-  <published>2026-12-22T10:47:09+00:00</published>
-  <updated>2026-12-22T10:47:09+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://www.cined.com/content/uploads/2026/12/splitrig-dual-camera-app-layouts-featured.jpg"/>
-  <media:content url="https://www.cined.com/content/uploads/2026/12/splitrig-dual-camera-app-layouts-featured.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://www.cined.com/content/uploads/2026/12/splitrig-dual-camera-app-layouts-featured.jpg"/>
-  <webfeeds:featuredImage>https://www.cined.com/content/uploads/2026/12/splitrig-dual-camera-app-layouts-featured.jpg</webfeeds:featuredImage>
-  <summary>SplitRig, the free app that records the front and rear iPhone cameras into one video, has just been updated to version 1.1.13. It is a small release: the sound with Bluetooth microphones gets better, the front camera now stays upright in landscape when mirroring is off, and the a</summary>
-  <content type="html">&lt;p&gt;&lt;img src="https://www.cined.com/content/uploads/2026/12/splitrig-dual-camera-app-layouts-featured.jpg#foto" alt=""&gt;&lt;/p&gt;
-&lt;p class="has-drop-cap wp-block-paragraph"&gt;&lt;strong&gt;SplitRig, the free app that records the front and rear iPhone cameras into one video, has just been updated to version 1.1.13. It is a small release: the sound with Bluetooth microphones gets better, the front camera now stays upright in landscape when mirroring is off, and the app runs more smoothly. Here is what changed, and what the app offers if you have not tried it yet.&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Version 1.1.13 comes about two weeks after &lt;a href="https://splitrig.com/changelog" target="_blank" rel="noreferrer noopener"&gt;version 1.1.12&lt;/a&gt;, which was a much larger update with pause-and-resume recording, gimbal and Bluetooth remote support, iPad support and support for Apple&amp;#8217;s foldable iPhone Duo. Like every SplitRig version before it, the new one is free on the &lt;a href="https://apps.apple.com/app/splitrig-dual-camera-recorder/id6759218152" target="_blank" rel="noreferrer noopener"&gt;App Store&lt;/a&gt;, with no subscription, no in-app purchases, no ads and no account. The app needs iOS 26 and runs on iPhone 11 and later, on iPads that can record with two cameras at the same time, and on the iPhone Duo.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;What is new in SplitRig 1.1.13&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The headline change is audio. According to the &lt;a href="https://splitrig.com/changelog" target="_blank" rel="noreferrer noopener"&gt;SplitRig changelog&lt;/a&gt;, the update brings &amp;#8220;better sound with Bluetooth microphones.&amp;#8221; The developer does not say what changed technically, so there are no figures on sample rate, latency, or the Bluetooth profile in use. Up to now, SplitRig&amp;#8217;s own spec sheet listed USB-C and Lightning microphones (including wireless kits through their receiver) at 48 kHz, with hot-swapping during a recording. Microphones paired directly over Bluetooth were not part of that list, so this is the first time the developer names them in a release. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The second change is a fix for a feature that arrived in version 1.1.12. That update added a choice for the front camera: show it like a mirror, or as other people see you. With Mirror switched off, the front camera image did not always stay upright when you held the phone sideways. In 1.1.13, it does. This matters most for landscape recordings, for example, a horizontal Split Screen interview or a YouTube video in 16:9.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/splitrig-split-screen-face-mode-stills.jpg" alt="SplitRig Split Screen and Face Mode stills from real recordings" class="wp-image-454453" srcset="https://www.cined.com/content/uploads/2026/12/splitrig-split-screen-face-mode-stills.jpg 1920w, https://www.cined.com/content/uploads/2026/12/splitrig-split-screen-face-mode-stills-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/splitrig-split-screen-face-mode-stills-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/splitrig-split-screen-face-mode-stills-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/splitrig-split-screen-face-mode-stills-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/splitrig-split-screen-face-mode-stills-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/splitrig-split-screen-face-mode-stills-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/splitrig-split-screen-face-mode-stills-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/splitrig-split-screen-face-mode-stills-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;SplitRig Split Screen (left) and Face Mode (right), stills from real recordings. Image credit: SplitRig&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;A short recap of version 1.1.12&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Because 1.1.13 builds on the previous release, a look back at it helps. Version 1.1.12 added these functions:&lt;/p&gt;
-
-
-
-&lt;ul class="wp-block-list"&gt;
-&lt;li&gt;Pause and resume: tap Pause during a recording, then Record again, and every part lands in one video file.&lt;/li&gt;
-
-
-
-&lt;li&gt;Gimbal and Bluetooth remote control: set Volume Up to Record, and a gimbal or remote can start and stop a recording.&lt;/li&gt;
-
-
-
-&lt;li&gt;Steps widget: a live step counter on iPhone, burned into the video.&lt;/li&gt;
-
-
-
-&lt;li&gt;A recording-time estimate for the current settings, with a one-tap switch from 4K to 1080p after long 4K takes.&lt;/li&gt;
-
-
-
-&lt;li&gt;Support for iPad models that record with two cameras at once, and for the iPhone Duo.&lt;/li&gt;
-
-
-
-&lt;li&gt;Safer saving of takes and performance improvements.&lt;/li&gt;
-&lt;/ul&gt;
-
-
-
-&lt;figure class="wp-block-image size-large"&gt;&lt;img loading="lazy" decoding="async" width="900" height="506" src="https://www.cined.com/content/uploads/2026/12/SplitRig-900x506.jpeg" alt="" class="wp-image-454477" srcset="https://www.cined.com/content/uploads/2026/12/SplitRig-900x506.jpeg 900w, https://www.cined.com/content/uploads/2026/12/SplitRig-768x432.jpeg 768w, https://www.cined.com/content/uploads/2026/12/SplitRig-300x169.jpeg 300w, https://www.cined.com/content/uploads/2026/12/SplitRig-1536x864.jpeg 1536w, https://www.cined.com/content/uploads/2026/12/SplitRig-340x190.jpeg 340w, https://www.cined.com/content/uploads/2026/12/SplitRig-460x259.jpeg 460w, https://www.cined.com/content/uploads/2026/12/SplitRig-409x230.jpeg 409w, https://www.cined.com/content/uploads/2026/12/SplitRig-1600x900.jpeg 1600w, https://www.cined.com/content/uploads/2026/12/SplitRig.jpeg 1920w" sizes="auto, (max-width: 900px) 100vw, 900px" /&gt;&lt;figcaption class="wp-element-caption"&gt;Credit: SplitRig&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;What SplitRig does&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;SplitRig records both iPhone cameras at the same time into one ready-to-post HEVC file, so there is nothing to sync in the edit. There are four layouts. Picture in Picture puts the front camera over the scene, as a rectangle or a circle. Split Screen places the two images side by side or stacked, with a ratio from 30 to 70%. Single Camera records the rear camera only. Face Mode cuts you out of the front camera image on the Neural Engine, with no green screen, and puts you over the live scene or over a photo from your library.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;On supported iPhones, the rear camera records up to 4K at 30 fps and 40 Mbps. The Action Cam mode uses the 0.5x ultra-wide camera at 1080p and 60 fps with the strongest stabilization level of the app. SplitRig sets no recording time limit at any resolution, and it writes files in two-second fragments, so an interrupted take is recovered up to its last couple of seconds.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-image size-full"&gt;&lt;img loading="lazy" decoding="async" width="1920" height="1080" src="https://www.cined.com/content/uploads/2026/12/splitrig-picture-in-picture-cycling-widgets.jpg" alt="SplitRig Picture in Picture with live GPS and fitness widgets on a cycling ride" class="wp-image-454457" srcset="https://www.cined.com/content/uploads/2026/12/splitrig-picture-in-picture-cycling-widgets.jpg 1920w, https://www.cined.com/content/uploads/2026/12/splitrig-picture-in-picture-cycling-widgets-300x169.jpg 300w, https://www.cined.com/content/uploads/2026/12/splitrig-picture-in-picture-cycling-widgets-900x506.jpg 900w, https://www.cined.com/content/uploads/2026/12/splitrig-picture-in-picture-cycling-widgets-768x432.jpg 768w, https://www.cined.com/content/uploads/2026/12/splitrig-picture-in-picture-cycling-widgets-1536x864.jpg 1536w, https://www.cined.com/content/uploads/2026/12/splitrig-picture-in-picture-cycling-widgets-340x190.jpg 340w, https://www.cined.com/content/uploads/2026/12/splitrig-picture-in-picture-cycling-widgets-460x259.jpg 460w, https://www.cined.com/content/uploads/2026/12/splitrig-picture-in-picture-cycling-widgets-409x230.jpg 409w, https://www.cined.com/content/uploads/2026/12/splitrig-picture-in-picture-cycling-widgets-1600x900.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /&gt;&lt;figcaption class="wp-element-caption"&gt;SplitRig Picture in Picture with live GPS and fitness widgets on a cycling ride. Image credit: SplitRig&lt;/figcaption&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Live overlays are burned into the recording: GPS speed, distance, pace, altitude, steps, a distance goal, a stopwatch and a 16-segment sound level meter. A teleprompter scrolls over the preview but never appears in the saved video. For hands-free control, the app works with an Apple Watch companion, the AirPods stem press on iOS 26 (AirPods Pro 2, AirPods 4 and AirPods Pro 3), the Camera Control button and the volume buttons. The SplitRig logo in the video can be switched off for free.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Who is SplitRig for?&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Apple added Dual Capture to its own Camera app with the iPhone 17 generation, and several App Store reviews say they use SplitRig to get the same kind of recording on older iPhones. The app&amp;#8217;s focus is clearly social video: vlogs, reaction clips, sports and driving videos with live speed overlays. For filmmakers, it fits behind-the-scenes clips, quick two-camera interviews in Split Screen or a host-plus-scene shot on location.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;There are limits, though. SplitRig records HEVC, the developer lists no log profile or ProRes option, and 4K applies to the rear camera only. &lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;The app is built by a small independent team in Tokyo, launched in March 2026, and can be downloaded &lt;a href="https://apps.apple.com/us/app/splitrig-dual-camera-recorder/id6759218152" target="_blank" rel="noreferrer noopener"&gt;here&lt;/a&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;SplitRig 1.1.13 is available now as a free download from the App Store. Do you record with both iPhone cameras at the same time? Which app do you use for it? Don&amp;#8217;t hesitate to let us know in the comments below!&lt;/strong&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
