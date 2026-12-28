@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GPT-6.3 Astra en acción: de un juego 3D jugable a previsualizaciones cinematográficas sin gastar créditos de video — Frame &amp; Prompt</title>
+  <meta name="description" content="GPT-6.3 Astra demuestra que la IA generativa ya no solo crea texto o imágenes: con Midjourney V9 y Codex, Thaeyne construyó un juego 3D jugable en un día por unos 50 dólares mensuales; Dan Kieft, combinando GPT Astra 6.3 con C++, genera previsualizaciones 3D editables que ahorran créditos de video y">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="GPT-6.3 Astra en acción: de un juego 3D jugable a previsualizaciones cinematográficas sin gastar créditos de video">
+  <meta property="og:description" content="GPT-6.3 Astra demuestra que la IA generativa ya no solo crea texto o imágenes: con Midjourney V9 y Codex, Thaeyne construyó un juego 3D jugable en un día por unos 50 dólares mensuales; Dan Kieft, combinando GPT Astra 6.3 con C++, genera previsualizaciones 3D editables que ahorran créditos de video y">
+  <meta property="og:image" content="https://i.ytimg.com/vi/V0XHTVmgXIo/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-V0XHTVmgXIo-322cV7lz64s.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GPT-6.3 Astra en acción: de un juego 3D jugable a previsualizaciones cinematográficas sin gastar créditos de video">
+  <meta name="twitter:description" content="GPT-6.3 Astra demuestra que la IA generativa ya no solo crea texto o imágenes: con Midjourney V9 y Codex, Thaeyne construyó un juego 3D jugable en un día por unos 50 dólares mensuales; Dan Kieft, combinando GPT Astra 6.3 con C++, genera previsualizaciones 3D editables que ahorran créditos de video y">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/V0XHTVmgXIo/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-V0XHTVmgXIo-322cV7lz64s.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">GPT-6.3 Astra en acción: de un juego 3D jugable a previsualizaciones cinematográficas sin gastar créditos de video</h1>
+        <div class="metadata">
+          <span>Por <strong>Thaeyne + Dan Kieft</strong></span>
+          <time datetime='2026-12-28T17:07:56.818939-05:00'>2026-12-28</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/V0XHTVmgXIo" title="GPT-6.3 Astra en acción: de un juego 3D jugable a previsualizaciones cinematográficas sin gastar créditos de video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=V0XHTVmgXIo" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">GPT-6.3 Astra demuestra que la IA generativa ya no solo crea texto o imágenes: con Midjourney V9 y Codex, Thaeyne construyó un juego 3D jugable en un día por unos 50 dólares mensuales; Dan Kieft, combinando GPT Astra 6.3 con C++, genera previsualizaciones 3D editables que ahorran créditos de video y sirven de referencia para modelos como Seedance 2.6. El veredicto: ambas técnicas son viables, pero la previs simple (estilo blocky) supera a la realista como guía para video IA, y Seedance 2.6 ofrece el mejor resultado aunque sea el más caro.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Thaeyne</strong>: <a href="https://www.youtube.com/watch?v=V0XHTVmgXIo" target="_blank" rel="noopener">GPT-6.3 Astra Turned My 5 Midjourney V9 Images Into a 3D Game</a> · <strong>Dan Kieft</strong>: <a href="https://www.youtube.com/watch?v=322cV7lz64s" target="_blank" rel="noopener">GPT Astra 6.3 + C++ is The Best Way To Make AI Videos</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">De cinco imágenes a un juego 3D: el experimento de Thaeyne</h3>
+<p>La creadora Thaeyne se propuso un reto poco convencional: transformar cinco imágenes generadas con Midjourney V9 en un juego de puzles 3D completamente jugable en el navegador. Para ello utilizó GPT-6.3 Astra dentro de Codex, el entorno de desarrollo asistido por IA de ChatGPT. El proceso comenzó con la generación de las imágenes de referencia, para las que empleó tres códigos de estilo distintos (<strong>--sref 5805, 6053 y 6088</strong>) con el fin de explorar variaciones estéticas que iban del Art Nouveau a los acentos dorados y la paleta turquesa. Estas imágenes sirvieron como guía visual para que la IA construyera el juego.</p>
+<p>El siguiente paso fue definir la historia y la lógica de los puzles en un archivo separado llamado <strong>&#x27;level-brief.md&#x27;</strong>. La instrucción clave fue pedir a Codex que construyera un juego 3D jugable en el navegador y que guardara en ese archivo la historia, las reglas de los puzles, las consecuencias y el final, de modo que la IA no revelara las soluciones al jugador. Thaeyne subió las imágenes y el brief a Codex, conectó su cuenta de GitHub para crear un entorno en la nube y solicitó que el juego se abriera en un navegador para probarlo. El primer intento falló con un error de archivo faltante (&#x27;python: can&#x27;t open file ... No such file or directory&#x27;), que se resolvió al pedir a Codex que abriera el juego y guardara el código en GitHub.</p>
+<p>El juego resultante incluyó mecánicas sorprendentes: alinear símbolos de hojas en un invernadero para liberar una pera, resolver un puzle de canal con ruedas que suman +2 y +3 para alcanzar el nivel 7, y replicar una secuencia de campanas basada en la floración de flores. La creadora pasó más de cuatro minutos llevando una pera brillante por el jardín, lo que demuestra que la IA puede generar puzles no triviales. El juego final incorporó acciones como &#x27;turning lenses&#x27;, &#x27;walking through the iris&#x27; y la recolección de un &#x27;glass petal&#x27; para un futuro hogar. Thaeyne sugiere para futuros prompts incluir instrucciones para que la IA dé pistas sobre dónde usar los objetos encontrados después de resolver un puzle, mejorando así la integración narrativa.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Costos, tiempos y lecciones del desarrollo de juegos con IA</h3>
+<p>El proyecto de Thaeyne se completó en un solo día, con un tiempo total de construcción de los cuatro builds de <strong>1 hora, 26 minutos y 30 segundos</strong>. Los tiempos individuales fueron: primer build 20:58, gráficos 26:37, guía 14:47 y escaleras 24:08. Abrir el juego en el navegador tomó 5 minutos y 1 segundo, y se estima que la preparación y el playtesting requirieron unos 30 minutos adicionales. Durante el proceso se experimentaron dos esperas debido a las ventanas de uso de cinco horas de ChatGPT Plus y a la asignación semanal de Midjourney, de la que quedaba un 22% al reinicio.</p>
+<p>En cuanto a los costos, Thaeyne utilizó el plan <strong>Midjourney Standard de 30 dólares al mes</strong>, que incluye 15 horas de generación en modo Fast. Cada 15 minutos de generación rápida cuestan aproximadamente 0,50 dólares, mientras que el modo Relax no tiene costo extra. El tiempo Fast adicional se factura a razón de 1 dólar por cada 15 minutos, o 4 dólares por hora. Para el desarrollo del juego empleó <strong>ChatGPT Plus (20 dólares al mes)</strong>, aunque en su caso dispuso de un mes gratis. El costo total estimado del proyecto fue de 50 dólares mensuales antes de impuestos, asumiendo que el uso se mantuviera dentro de los límites incluidos. No se compraron créditos extra; se agotó el 22% de la asignación semanal de Midjourney. La creadora recomienda usar el modo Relax para evitar costos adicionales y considerar herramientas como avatares de HeyGen y voces de ElevenLabs para narración y música original en proyectos de game dev con IA.</p>
+<p>La conclusión de Thaeyne es que el flujo de trabajo con Midjourney V9 y Codex permite prototipar juegos 3D jugables en un día, con costos moderados y resultados creativos, aunque requiere iteración y gestión de los límites de uso. Para futuros proyectos, sugiere incluir en el prompt inicial instrucciones para que la IA dé pistas después de resolver puzles, lo que mejora la integración narrativa. Además, el PDF disponible en Patreon incluye 72 resultados de Midjourney, los códigos de estilo, los prompts originales para los cuatro builds y el brief del nivel, junto con un prompt revisado para la próxima vez.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Previsualización 3D con C++: el método de Dan Kieft para ahorrar créditos de video</h3>
+<p>Dan Kieft propone un flujo de trabajo diferente pero igualmente disruptivo: combinar GPT Astra 6.3 (o Claude Opus 5.6) con C++ para generar previsualizaciones 3D de escenas de video sin gastar créditos de video. El proceso comienza instalando el <strong>MCP de Higgsfield</strong> en Codex, lo que permite generar assets, storyboard e ideas directamente desde ChatGPT. A continuación, se genera un storyboard de 12 planos para una escena de 30 segundos, describiendo qué ocurre en cada plano. Para elegir el modelo de imagen más adecuado, Kieft recomienda enviar el mismo contexto a ChatGPT Image, Midjourney, Seedance y Nano Banana, comparar los resultados y combinar los assets que más gusten. En su caso, mezcló elementos de Muse, Seedance y ChatGPT.</p>
+<p>El siguiente paso es generar la previs en C++ con un prompt específico: &#x27;Usa este storyboard para crear un video previs en C++. Asegúrate de incluir los 12 planos, añade efectos de sonido y sigue la historia que describí previamente&#x27;. Si un plano no convence, se puede pedir al modelo que lo regenere individualmente (por ejemplo, &#x27;el plano 10 no me gusta, cámbialo&#x27;) antes de exportar. La previs se edita luego en un editor web propio, <strong>Cutroom Previs Studio</strong>, donde se ajustan parámetros como la cámara (orbitar, cambiar lente, zoom in/out, tilt, añadir shake, pan izquierda/derecha y resetear), la iluminación, los colores y los rasgos faciales. La vista de director ofrece 5 ángulos alternativos por plano, lo que permite comparar reproduciendo cada opción. También se puede ajustar el blur de movimiento, la posición del sol y las sombras, y eliminar elementos problemáticos como un pañuelo rojo que causaba inconsistencias.</p>
+<p>Kieft destaca que este método es más rápido, barato y fácil que usar Blender o Three.js para previsualización. La previs generada en C++ solo consume créditos de generación de imágenes y uso de ChatGPT; no se gastan créditos de video hasta la fase final. Además, el editor permite exportar la secuencia completa en la resolución deseada y sin audio guía si no se necesita. Para el prompting de video, el autor recomienda usar Claude Opus 5.6 con la skill de prompting de Seedance 2.5 (aplicable a 2.6), adjuntando referencias de assets y el video previs, y describiendo la acción. Si el movimiento parece lento, se puede pedir a ChatGPT que regenere la previs más rápida y volver a exportar. También es posible generar el video final completamente en C++ con Claude Opus 5.6, aunque el proceso tarda bastante más.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La paradoja del realismo: por qué la previs simple funciona mejor como referencia</h3>
+<p>Uno de los hallazgos más contraintuitivos de Kieft es que, al comparar distintos niveles de realismo en la previs (desde un 100% realista hasta un estilo blocky o cartoon), la versión más simple funciona mejor como referencia para los modelos de video. La razón es que los modelos de video tienden a añadir textura sobre una previs realista sin lograr fotorrealismo, lo que produce resultados inconsistentes. En cambio, una previs esquemática deja claro al modelo que se trata de una guía y no de una imagen final, por lo que la interpreta como referencia y no intenta &#x27;ponerle salsa&#x27; a texturas ya realistas. Por eso, Kieft recomienda mantener la previs lo más simple posible, con colores distintivos en los sujetos (por ejemplo, hombre rojo, criatura azul) para poder referenciarlos en el prompt de video (&#x27;el hombre rojo cae de la moto&#x27;).</p>
+<p>El autor también detectó que la velocidad de la previs afecta al resultado: si el vehículo parece ir a 10 mph, el video final puede resultar lento; al regenerar la previs más rápida, obtuvo un mejor resultado. Otro ajuste útil fue eliminar el pañuelo rojo, que causaba problemas en la generación. Kieft concluye que no hacen falta muchas iteraciones para acertar si se edita la cámara y los ángulos en el editor antes de exportar. La previs se convierte así en una herramienta de dirección de fotografía virtual que permite experimentar sin gastar créditos de video.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Comparativa de modelos de video: Seedance 2.6 gana en calidad pero es el más caro</h3>
+<p>Kieft comparó la misma previs como referencia en cuatro modelos de video: <strong>Seedance 2.6, Muse Video 2, Happy One y Magi 2</strong>. Su conclusión es que Seedance 2.6 ofrece el mejor resultado, pero también es el más costoso. Los otros modelos quedaron por detrás en calidad, aunque pueden ser útiles según el presupuesto. El autor no proporciona cifras exactas de precios, pero señala que el flujo de previs con C++ permite ahorrar créditos de video al no gastarlos hasta la fase final, lo que compensa parcialmente el mayor costo de Seedance 2.6.</p>
+<p>Además de la comparativa de modelos, Kieft probó generar el video completo directamente en C++ con Claude Opus 5.6. El resultado es un video 100% código, pero el tiempo de generación es considerablemente mayor. Esta opción puede interesar a quienes buscan un control total y no les importa esperar. En general, el flujo de trabajo con previs en C++ y edición en el editor web permite iterar rápidamente en la fase de preproducción, y luego elegir el modelo de video que mejor se adapte al presupuesto y a la calidad deseada.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Dos enfoques, una misma revolución: GPT-6.3 Astra como motor creativo</h3>
+<p>Tanto Thaeyne como Dan Kieft utilizan GPT-6.3 Astra como motor central de sus flujos de trabajo, pero con propósitos distintos. Thaeyne lo emplea dentro de Codex para construir un juego 3D jugable a partir de imágenes de Midjourney V9, con un enfasis en la organización de la lógica en un archivo separado y en la iteración de builds. Kieft, en cambio, lo combina con C++ para generar previsualizaciones 3D editables que sirven como referencia para modelos de video, con un enfoque en la edición de cámara y la comparación de modelos. Ambos coinciden en que la IA generativa permite prototipar y previsualizar de forma rápida y económica, y en que la clave está en saber qué nivel de detalle pedir en cada fase.</p>
+<p>Las diferencias en herramientas también son notables: Thaeyne usa Codex y GitHub para el desarrollo del juego, mientras que Kieft utiliza un editor web propio (Cutroom Previs Studio) y el MCP de Higgsfield para generar assets. En cuanto a resultados, Thaeyne logró un juego jugable en un día con un costo estimado de 50 dólares mensuales, mientras que Kieft consiguió previs 3D editables sin gastar créditos de video, lo que se traduce en un ahorro significativo en la producción de video con IA. Ambos flujos de trabajo demuestran que GPT-6.3 Astra no es solo un generador de texto, sino una plataforma versátil para crear experiencias interactivas y previsualizaciones cinematográficas.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Para juegos 3D con IA: separa la lógica del juego en un archivo &#x27;level-brief.md&#x27; para evitar que la IA revele soluciones.</li>
+<li>Para previs 3D: usa C++ con GPT Astra 6.3 y edita la cámara en un editor web; mantén la previs simple (blocky) para que el modelo de video la interprete como referencia.</li>
+<li>Costos de Midjourney: plan Standard $30/mes incluye 15h Fast; 15 min extra cuestan ~$0.50; modo Relax sin costo extra.</li>
+<li>Seedance 2.6 da el mejor resultado de video pero es el más caro; considera Muse Video 2, Happy One o Magi 2 según presupuesto.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://www.midjourney.com" target="_blank" rel="noopener"><strong>Midjourney V9</strong></a> — Generación de imágenes de referencia artísticas para el juego, con control de estilo mediante --sref.</li>
+<li><a href="https://chatgpt.com/codex" target="_blank" rel="noopener"><strong>Codex (ChatGPT)</strong></a> — Entorno de desarrollo asistido por IA para construir el juego 3D en el navegador a partir de prompts e imágenes.</li>
+<li><a href="https://github.com" target="_blank" rel="noopener"><strong>GitHub</strong></a> — Alojamiento del código del proyecto y conexión con Codex para entornos en la nube.</li>
+<li><a href="https://app.heygen.com/invite/ce7411c8" target="_blank" rel="noopener"><strong>HeyGen</strong></a> — Generación de avatar AI para narración en el video.</li>
+<li><a href="https://try.elevenlabs.io/roop8ie4d4d2" target="_blank" rel="noopener"><strong>ElevenLabs</strong></a> — Síntesis de voz y música original para el video.</li>
+<li><a href="https://dankieft.com/higgsfield" target="_blank" rel="noopener"><strong>Higgsfield MCP</strong></a> — MCP que conecta ChatGPT/Codex con Higgsfield para generar assets, storyboard y probar modelos de video.</li>
+<li><a href="https://cutroom-previs-studio.dankieft-2634.chatgpt.site" target="_blank" rel="noopener"><strong>Cutroom Previs Studio</strong></a> — Editor web para modificar cámara, lente, ángulos, colores, iluminación y exportar la secuencia previs.</li>
+<li><a href="https://gpt-astra-cpp-ai-videos.vercel.app/" target="_blank" rel="noopener"><strong>Herramienta de descarga del editor</strong></a> — Página para descargar el editor de previs creado por el autor.</li>
+<li><strong>Seedance 2.6 / 2.5</strong> — Modelos de video IA usados para convertir la previs en video final; el autor los considera los de mejor resultado.</li>
+<li><strong>Muse Video 2</strong> — Modelo de video comparado en el experimento.</li>
+<li><strong>Happy One</strong> — Modelo de video comparado en el experimento.</li>
+<li><strong>Magi 2</strong> — Modelo de video comparado en el experimento.</li>
+<li><strong>Midjourney</strong> — Modelo de imagen usado para generar variantes del storyboard.</li>
+<li><strong>Nano Banana</strong> — Modelo de imagen usado para generar variantes del storyboard.</li>
+<li><strong>ChatGPT Image</strong> — Modelo de imagen usado para generar variantes del storyboard.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-V0XHTVmgXIo-322cV7lz64s.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
