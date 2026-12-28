@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GPT Astra 6.3 y C++: el método para previsualizar escenas en 3D y ahorrar créditos antes de generar video con IA — Frame &amp; Prompt</title>
+  <meta name="description" content="Generar video con IA puede ser caro y frustrante si el resultado no coincide con lo imaginado. Dan Kieft propone un flujo que usa GPT Astra 6.3 (o Claude Opus 5.6) para escribir código C++ que produce una previsualización 3D editable, sin gastar créditos de video. La previs se ajusta en un editor we">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="GPT Astra 6.3 y C++: el método para previsualizar escenas en 3D y ahorrar créditos antes de generar video con IA">
+  <meta property="og:description" content="Generar video con IA puede ser caro y frustrante si el resultado no coincide con lo imaginado. Dan Kieft propone un flujo que usa GPT Astra 6.3 (o Claude Opus 5.6) para escribir código C++ que produce una previsualización 3D editable, sin gastar créditos de video. La previs se ajusta en un editor we">
+  <meta property="og:image" content="https://i.ytimg.com/vi/322cV7lz64s/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-322cV7lz64s.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GPT Astra 6.3 y C++: el método para previsualizar escenas en 3D y ahorrar créditos antes de generar video con IA">
+  <meta name="twitter:description" content="Generar video con IA puede ser caro y frustrante si el resultado no coincide con lo imaginado. Dan Kieft propone un flujo que usa GPT Astra 6.3 (o Claude Opus 5.6) para escribir código C++ que produce una previsualización 3D editable, sin gastar créditos de video. La previs se ajusta en un editor we">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/322cV7lz64s/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-322cV7lz64s.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">GPT Astra 6.3 y C++: el método para previsualizar escenas en 3D y ahorrar créditos antes de generar video con IA</h1>
+        <div class="metadata">
+          <span>Por <strong>Dan Kieft</strong></span>
+          <time datetime='2026-12-28T17:06:07.828180-05:00'>2026-12-28</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/322cV7lz64s" title="GPT Astra 6.3 y C++: el método para previsualizar escenas en 3D y ahorrar créditos antes de generar video con IA" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=322cV7lz64s" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Generar video con IA puede ser caro y frustrante si el resultado no coincide con lo imaginado. Dan Kieft propone un flujo que usa GPT Astra 6.3 (o Claude Opus 5.6) para escribir código C++ que produce una previsualización 3D editable, sin gastar créditos de video. La previs se ajusta en un editor web (cámara, lente, ángulos, iluminación) y se exporta como referencia para modelos como Seedance 2.6, Muse Video 2, Happy One y Magi 2. La conclusión: las previs más simples (estilo blocky) funcionan mejor que las realistas, y Seedance 2.6 da el mejor resultado aunque es el más caro.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Dan Kieft</strong>: <a href="https://www.youtube.com/watch?v=322cV7lz64s" target="_blank" rel="noopener">GPT Astra 6.3 + C++ is The Best Way To Make AI Videos</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El problema: creditos de video y resultados impredecibles</h3>
+<p>La generación de video con IA consume créditos valiosos y, a menudo, el resultado no se acerca a la visión del creador. Iterar a ciegas sobre el prompt final es caro y lento. La propuesta de Dan Kieft es invertir el orden: primero construir una <strong>previsualización 3D</strong> (previs) de la escena, editarla hasta que la cámara y la acción estén claras, y solo entonces usarla como referencia para el modelo de video. Así, los créditos de video se reservan para la fase final, cuando la estructura narrativa ya está resuelta.</p>
+<p>El flujo se apoya en <strong>GPT Astra 6.3</strong> (o <strong>Claude Opus 5.6</strong>) para generar el código C++ que dibuja la escena, y en un editor web propio para refinar la puesta en escena. La previs resultante es un video sencillo, pero con la información esencial: ángulos, movimiento de cámara, duración de planos y colores distintivos para los sujetos. Con esa referencia, los modelos de video entienden mejor la intención y cometen menos errores.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Del storyboard al código: generación de la previs con GPT Astra 6.3</h3>
+<p>El primer paso es crear un <strong>storyboard</strong> detallado. Kieft genera uno de 12 planos para una escena de 30 segundos, describiendo qué ocurre en cada plano. Para elegir el estilo visual, envía el mismo contexto a varios modelos de imagen —<strong>ChatGPT Image</strong>, <strong>Midjourney</strong>, <strong>Seedance</strong> y <strong>Nano Banana</strong>— y compara resultados; luego combina los assets que más le gustan de Muse, Seedance y ChatGPT. Esta exploración también consume créditos de imagen, pero no de video.</p>
+<p>Con el storyboard listo, el prompt para generar la previs en C++ es directo: «Usa este storyboard para crear un video previs en C++. Asegúrate de incluir los 12 planos, añade efectos de sonido y sigue la historia que describí previamente». GPT Astra 6.3 devuelve código C++ que, al ejecutarse, produce un video con la secuencia de planos. Si un plano no convence, se puede pedir al modelo que lo regenere individualmente (por ejemplo, «el plano 10 no me gusta, cámbialo») antes de exportar. El autor también instala el <strong>MCP de Higgsfield</strong> en Codex para generar assets, storyboard e ideas desde ChatGPT, lo que agiliza la preparación.</p>
+<p>La previs se genera sin gastar créditos de video: solo se consumen créditos de imagen y uso de ChatGPT. Kieft afirma que este método con C++ es más rápido, barato y fácil que usar Blender o Three.js para el mismo tipo de previsualización.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Edición en el editor web: cámara, lente y ángulos alternativos</h3>
+<p>La previs generada se abre en un <strong>editor web</strong> creado por el autor (Cutroom Previs Studio). Allí se ajustan parámetros de cámara por plano: orbitar, cambiar el lente, hacer zoom in/out, tilt, añadir shake, pan izquierda/derecha y resetear. También se puede activar la <strong>vista de director</strong>, que ofrece 5 ángulos alternativos por plano; el usuario reproduce cada opción y elige la que mejor funciona. Esta edición es clave para refinar la puesta en escena sin volver a generar código.</p>
+<p>El editor permite además modificar la iluminación (posición del sol, sombras), el color de los personajes y rasgos faciales como la inclinación de la mandíbula. Un slider de realismo va de 100% realista a blocky/cartoon. Kieft descubrió que la versión más simple —bare bones, estilo blocky— funciona mejor como referencia: los modelos de video tienden a añadir textura sobre una previs realista sin lograr fotorrealismo, mientras que una previs esquemática les deja claro que deben interpretar la estructura, no copiar el aspecto.</p>
+<p>Para mantener el control de la acción, el autor usa colores distintivos en los sujetos (por ejemplo, hombre rojo, criatura azul) y luego los referencia en el prompt de video («el hombre rojo cae de la moto»). También detectó que un pañuelo rojo causaba problemas en la generación y lo eliminó de la previs para mantener consistencia. Si el movimiento parece lento, pide a ChatGPT que regenere la previs más rápida y vuelve a exportar. La exportación se hace en la resolución deseada y sin audio guía si no se necesita.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Comparativa de modelos de video: Seedance 2.6 gana, pero cuesta</h3>
+<p>Con la previs editada, Kieft la usa como referencia en cuatro modelos de video: <strong>Seedance 2.6</strong>, <strong>Muse Video 2</strong>, <strong>Happy One</strong> y <strong>Magi 2</strong>. El veredicto es que Seedance 2.6 ofrece el mejor resultado, aunque es el más caro de los comparados. Los otros modelos producen resultados aceptables pero menos fieles a la intención de la previs. Esta comparación refuerza la idea de que una buena referencia estructurada mejora la calidad final independientemente del modelo, pero el techo de calidad y el coste varían.</p>
+<p>Para el prompting de video, el autor usa <strong>Claude Opus 5.6</strong> con la skill de prompting de Seedance 2.5 (aplicable a 2.6), adjuntando referencias de assets y el video previs, y describiendo la acción. También probó generar el video final completamente en C++ con Claude Opus 5.6: el resultado es 100% código, pero tarda bastante más en generarse. La conclusión es que no hacen falta muchas iteraciones para acertar si se edita la cámara y los ángulos en el editor antes de exportar.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y flujo completo</h3>
+<p>El flujo integra varias herramientas: <strong>GPT Astra 6.3</strong> y <strong>Claude Opus 5.6</strong> para generar storyboards, prompts y código C++; el <strong>MCP de Higgsfield</strong> para conectar ChatGPT/Codex con Higgsfield y generar assets; el <strong>editor de previs</strong> (Cutroom Previs Studio) para ajustar cámara, lente, ángulos, colores e iluminación; y los modelos de video <strong>Seedance 2.6/2.5</strong>, <strong>Muse Video 2</strong>, <strong>Happy One</strong> y <strong>Magi 2</strong> para la fase final. Los modelos de imagen <strong>ChatGPT Image</strong>, <strong>Midjourney</strong> y <strong>Nano Banana</strong> se usan para explorar variantes del storyboard.</p>
+<p>El autor ofrece una página para descargar el editor de previs y otra con el flujo completo. La promesa es ahorrar créditos de video y obtener un control más preciso sobre la escena antes de comprometer recursos en la generación final.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Prompt para previs en C++: «Usa este storyboard para crear un video previs en C++. Asegúrate de incluir los 12 planos, añade efectos de sonido y sigue la historia que describí previamente».</li>
+<li>Regla de realismo: usar previs estilo blocky/cartoon, no realista, para que el modelo de video interprete la estructura sin añadir textura.</li>
+<li>Colores distintivos en sujetos (hombre rojo, criatura azul) para referenciarlos en el prompt de video.</li>
+<li>Seedance 2.6: mejor resultado, pero el más caro; usar Claude Opus 5.6 con skill de prompting de Seedance 2.5 para el prompt final.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>GPT Astra 6.3</strong> — Modelo de lenguaje para generar storyboards, prompts y código C++ de previsualización 3D.</li>
+<li><strong>Claude Opus 5.6</strong> — Alternativa para generar previs en C++ y prompts de video; preferido para prompting y video completo en C++.</li>
+<li><a href="https://dankieft.com/higgsfield" target="_blank" rel="noopener"><strong>Higgsfield MCP</strong></a> — MCP que conecta ChatGPT/Codex con Higgsfield para generar assets, storyboard y probar modelos de video.</li>
+<li><a href="https://cutroom-previs-studio.dankieft-2634.chatgpt.site" target="_blank" rel="noopener"><strong>Cutroom Previs Studio</strong></a> — Editor web para modificar cámara, lente, ángulos, colores, iluminación y exportar la secuencia previs.</li>
+<li><a href="https://gpt-astra-cpp-ai-videos.vercel.app/" target="_blank" rel="noopener"><strong>Página de descarga del editor</strong></a> — Página para descargar el editor de previs creado por el autor.</li>
+<li><strong>Seedance 2.6 / 2.5</strong> — Modelos de video IA para convertir la previs en video final; mejor resultado pero más caros.</li>
+<li><strong>Muse Video 2</strong> — Modelo de video comparado en el experimento.</li>
+<li><strong>Happy One</strong> — Modelo de video comparado en el experimento.</li>
+<li><strong>Magi 2</strong> — Modelo de video comparado en el experimento.</li>
+<li><strong>Midjourney</strong> — Modelo de imagen para generar variantes del storyboard.</li>
+<li><strong>Nano Banana</strong> — Modelo de imagen para generar variantes del storyboard.</li>
+<li><strong>ChatGPT Image</strong> — Modelo de imagen para generar variantes del storyboard.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-322cV7lz64s.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

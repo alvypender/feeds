@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La fórmula de tres elementos para prompts cinematográficos en Magnific One y cómo animarlos con Kling o Seedance — Frame &amp; Prompt</title>
+  <meta name="description" content="Jerrod Lew, de Magnific, ha destilado el arte de generar imágenes fotorrealistas con IA en una plantilla de tres pasos: escena, posición de cámara y objeto de observación. Su método evita descripciones de iluminación y adjetivos vacíos, y logra encuadres consistentes que luego se animan con modelos ">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="La fórmula de tres elementos para prompts cinematográficos en Magnific One y cómo animarlos con Kling o Seedance">
+  <meta property="og:description" content="Jerrod Lew, de Magnific, ha destilado el arte de generar imágenes fotorrealistas con IA en una plantilla de tres pasos: escena, posición de cámara y objeto de observación. Su método evita descripciones de iluminación y adjetivos vacíos, y logra encuadres consistentes que luego se animan con modelos ">
+  <meta property="og:image" content="https://i.ytimg.com/vi/14B2N7bAL78/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-14B2N7bAL78.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="La fórmula de tres elementos para prompts cinematográficos en Magnific One y cómo animarlos con Kling o Seedance">
+  <meta name="twitter:description" content="Jerrod Lew, de Magnific, ha destilado el arte de generar imágenes fotorrealistas con IA en una plantilla de tres pasos: escena, posición de cámara y objeto de observación. Su método evita descripciones de iluminación y adjetivos vacíos, y logra encuadres consistentes que luego se animan con modelos ">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/14B2N7bAL78/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-14B2N7bAL78.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">La fórmula de tres elementos para prompts cinematográficos en Magnific One y cómo animarlos con Kling o Seedance</h1>
+        <div class="metadata">
+          <span>Por <strong>Magnific</strong></span>
+          <time datetime='2026-12-28T17:05:57.828180-05:00'>2026-12-28</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/14B2N7bAL78" title="La fórmula de tres elementos para prompts cinematográficos en Magnific One y cómo animarlos con Kling o Seedance" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=14B2N7bAL78" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Jerrod Lew, de Magnific, ha destilado el arte de generar imágenes fotorrealistas con IA en una plantilla de tres pasos: escena, posición de cámara y objeto de observación. Su método evita descripciones de iluminación y adjetivos vacíos, y logra encuadres consistentes que luego se animan con modelos de video como MiniMax, Kling o Seedance manteniendo la cámara estática y añadiendo solo movimientos sutiles. El veredicto: la clave está en la simplicidad estructurada y en elegir el modelo de video según la fidelidad deseada.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Magnific</strong>: <a href="https://www.youtube.com/watch?v=14B2N7bAL78" target="_blank" rel="noopener">How to Frame Cinematic AI Shots (Step by Step)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El problema de los prompts sobrecargados y la solución de tres elementos</h3>
+<p>La generación de imágenes con IA suele caer en la tentación de acumular adjetivos y términos técnicos como <em>cinematic lighting</em> o <em>hyperrealistic</em>, pero lejos de mejorar el resultado, saturan al modelo y diluyen la composición. Jerrod Lew, en su tutorial para Magnific One, propone una estructura radicalmente simple: <strong>escena, posición de cámara y objeto de observación</strong>. La escena define el sujeto y la acción; la posición de cámara establece la altura y el ángulo; y el objeto de observación es un elemento en primer plano a través del cual se mira la escena, como si la cámara espiara desde detrás de un objeto.</p>
+<p>Esta plantilla obliga a pensar como un director de fotografía: en lugar de describir la luz, se describe el punto de vista. Lew insiste en que Magnific One ya está optimizado para generar resultados fotográficos y cinematográficos por sí solo, por lo que añadir términos de iluminación o párrafos largos solo introduce ruido. La fórmula se reduce a una frase concisa que integra los tres elementos sin florituras.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Ejemplos prácticos y variaciones del objeto de observación</h3>
+<p>Para ilustrar la fórmula, Lew propone tres ejemplos concretos. El primero: <em>un músico callejero tocando el acordeón, con la cámara a nivel de calle, visto a través de los radios metálicos de la rueda de una bicicleta</em>. El segundo: <em>vacas sentadas en un campo con neblina, vistas a través de un viejo neumático de tractor tirado en la hierba</em>. El tercero: <em>un excursionista cruzando un puente en el bosque, con la cámara posicionada para ser vista a través de un nudo cubierto de musgo en un enorme tronco de roble</em>. En todos, el objeto de primer plano actúa como un marco natural que añade profundidad y un punto de vista único.</p>
+<p>Lew sugiere cinco categorías de objetos de observación para estimular la creatividad: <strong>hole</strong> (agujero, ventana redonda), <strong>gap</strong> (hueco entre sábanas colgadas o rascacielos), <strong>tear</strong> (desgarro en una cerca de alambre, tela o papel roto), <strong>distortion</strong> (a través de vidrio o pecera) y <strong>repetition</strong> (fila de vallas o persianas venecianas). Un consejo crítico: el elemento de primer plano debe ser explícitamente transparente, translúcido o <em>see-through</em> para que la escena posterior sea visible; de lo contrario, el modelo podría bloquear la vista.</p>
+<p>La altura de la cámara también es un parámetro creativo. Lew recomienda experimentar con niveles como <strong>water level</strong> (nivel del agua), <strong>street level</strong> (nivel de calle), <strong>board level</strong> (nivel de tabla) o vistas cenitales (<em>top-down view</em>). Además, sugiere usar relaciones de aspecto variadas: además de 16:9 y 9:16, el formato <strong>4:3</strong> aporta un encuadre vertical ligeramente más alto que permite un empaquetado visual más denso y una sensación clásica, con mayor detalle ambiental envolvente.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Del fotograma estático al video: consistencia y movimiento sutil</h3>
+<p>Una vez generada la imagen con Magnific One, el siguiente paso es animarla con modelos de video como MiniMax, Kling o Seedance. Lew recomienda partir de un primer fotograma estático (<strong>Frame 1</strong>) y mantener la cámara completamente estática, añadiendo solo una pequeña acción sutil en la escena. Esta técnica preserva la composición original y evita que el modelo de video reorganice los elementos o rompa la consistencia del encuadre.</p>
+<p>Los prompts de video deben ser igualmente concisos y centrados en el movimiento mínimo. Por ejemplo: <em>“The camera remains completely static and still. The man stops walking and looks”</em> o <em>“The camera remains completely static in this shot, with very slight camera shake. Wind blows softly through the trees, moving out the branches”</em>. La clave es no pedir movimientos de cámara complejos que puedan desvirtuar la imagen de partida; en su lugar, se confía en la acción interna y en ligeras variaciones ambientales para dar vida a la toma.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Elección del modelo de video según velocidad y fidelidad</h3>
+<p>Lew compara tres modelos de video y establece una guía práctica: <strong>MiniMax H3 Max</strong> es ideal para generaciones muy rápidas con buena calidad, mientras que <strong>Kling 4.0</strong> y <strong>Seedance 2.5</strong> se reservan para cuando se busca la máxima fidelidad fotográfica que iguale el activo inicial de Magnific One. Esta distinción permite optimizar el flujo de trabajo según la fase del proyecto: para pruebas rápidas o borradores, MiniMax; para tomas finales que requieran un acabado cinematográfico, Kling o Seedance.</p>
+<p>El tutorial concluye que evitar descripciones complejas de iluminación o adjetivos vacíos en el prompt de imagen permite que Magnific One interprete de manera más limpia la composición espacial y la posición de la cámara. Al trasladar esa claridad al video, con cámara estática y acciones sutiles, se logra un resultado coherente y profesional sin necesidad de retoques posteriores.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Plantilla de prompt para Magnific One: [Escena: sujeto y acción] + [Posición de cámara: altura y ángulo] + [Objeto de observación: elemento en primer plano transparente o translúcido].</li>
+<li>Evita términos de iluminación como &#x27;cinematic lighting&#x27; o adjetivos vacíos; el modelo ya genera resultados cinematográficos por defecto.</li>
+<li>Para video: usa un primer fotograma estático, mantén la cámara completamente quieta y pide solo una acción sutil o movimiento ambiental leve.</li>
+<li>Elige MiniMax H3 Max para velocidad, y Kling 4.0 o Seedance 2.5 para máxima fidelidad fotográfica.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Magnific One</strong> — Modelo de generación de imágenes avanzado para crear tomas cinematográficas detalladas basadas en estructuras de prompts específicas.</li>
+<li><strong>MiniMax H3 Max</strong> — Modelo de video para animaciones rápidas a partir de fotogramas estáticos con buena calidad.</li>
+<li><strong>Kling 4.0</strong> — Modelo de video avanzado para igualar la alta calidad fotográfica de las imágenes base.</li>
+<li><strong>Seedance 2.5</strong> — Modelo de video para animar fotogramas iniciales con alta fidelidad.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-14B2N7bAL78.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
