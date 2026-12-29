@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude como director de animación: crea un cortometraje completo con Higgsfield MCP y logra personajes consistentes con Seedance 2.6 — Frame &amp; Prompt</title>
+  <meta name="description" content="Dos flujos agénticos demuestran que la animación IA ya no exige docenas de prompts sueltos: Claude puede planificar, generar y editar un cortometraje entero desde un chat si se conecta a Higgsfield mediante MCP, mientras que Seedance 2.6 resuelve la consistencia de personajes con hojas de referencia">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Claude como director de animación: crea un cortometraje completo con Higgsfield MCP y logra personajes consistentes con Seedance 2.6">
+  <meta property="og:description" content="Dos flujos agénticos demuestran que la animación IA ya no exige docenas de prompts sueltos: Claude puede planificar, generar y editar un cortometraje entero desde un chat si se conecta a Higgsfield mediante MCP, mientras que Seedance 2.6 resuelve la consistencia de personajes con hojas de referencia">
+  <meta property="og:image" content="https://i.ytimg.com/vi/gAdMoQnENs4/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-gAdMoQnENs4-OoQWWwhIcU4.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude como director de animación: crea un cortometraje completo con Higgsfield MCP y logra personajes consistentes con Seedance 2.6">
+  <meta name="twitter:description" content="Dos flujos agénticos demuestran que la animación IA ya no exige docenas de prompts sueltos: Claude puede planificar, generar y editar un cortometraje entero desde un chat si se conecta a Higgsfield mediante MCP, mientras que Seedance 2.6 resuelve la consistencia de personajes con hojas de referencia">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/gAdMoQnENs4/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-gAdMoQnENs4-OoQWWwhIcU4.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Claude como director de animación: crea un cortometraje completo con Higgsfield MCP y logra personajes consistentes con Seedance 2.6</h1>
+        <div class="metadata">
+          <span>Por <strong>Higgsfield Animation + CyberJungle</strong></span>
+          <time datetime='2026-12-29T17:02:58.137670-05:00'>2026-12-29</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/gAdMoQnENs4" title="Claude como director de animación: crea un cortometraje completo con Higgsfield MCP y logra personajes consistentes con Seedance 2.6" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=gAdMoQnENs4" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Dos flujos agénticos demuestran que la animación IA ya no exige docenas de prompts sueltos: Claude puede planificar, generar y editar un cortometraje entero desde un chat si se conecta a Higgsfield mediante MCP, mientras que Seedance 2.6 resuelve la consistencia de personajes con hojas de referencia, voz y microgestos. El primer método produce &#x27;Make a Wish&#x27; en cuatro cortes iterativos usando Soul 2.0 y Kling 4.5; el segundo cuantifica el costo real: 192 créditos por clip frente a 30 de MAGI-2, que es hasta seis veces más barato pero exige 1 TB y ocho GPUs.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Higgsfield Animation</strong>: <a href="https://www.youtube.com/watch?v=gAdMoQnENs4" target="_blank" rel="noopener">How To Make An AI Animated Film From Scratch Using Claude</a> · <strong>CyberJungle</strong>: <a href="https://www.youtube.com/watch?v=OoQWWwhIcU4" target="_blank" rel="noopener">How to Make Consistent AI Characters with Seedance 2.6 + Claude (Free Skill)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El agente que dirige: Claude conectado a Higgsfield MCP</h3>
+<p>La producción tradicional de animación con IA obliga a saltar entre generadores de imágenes, modelos de video, editores y hojas de cálculo de prompts. El primer flujo rompe esa cadena: <strong>Claude Opus 5.6</strong> se conecta a <strong>Higgsfield</strong> mediante <strong>MCP</strong> (Model Context Protocol) y asume el papel de director de producción. La conexión se establece en <em>hixel.ai/mcp</em>, abriendo la pestaña de Claude y pulsando <em>Add Higgsfield to Claude</em>; el formulario se rellena solo y basta iniciar sesión para que el agente acceda a las herramientas de generación.</p>
+<p>A partir de una única solicitud, Claude convierte la historia en un guion escena por escena, manteniendo la tensión y encadenando cada evento con el siguiente. El guion se revisa antes de generar y se convierte en la columna vertebral de todo el cortometraje, titulado <strong>&#x27;Make a Wish&#x27;</strong>. El agente no solo escribe: también planifica los cortes, redacta los prompts de cada toma, coordina la generación y aplica las notas de dirección. El resultado es una toma continua con edición, color y sonido integrados, frente a los clips aislados de 30 a 45 segundos que produce el flujo convencional.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Diseño de personajes y escenarios con Soul 2.0: criterios de selección</h3>
+<p>El primer paso creativo es construir a <strong>Vera</strong>, la protagonista, con <strong>Soul 2.0</strong>. El estilo se define con precisión: formas pintadas suaves, pinceladas visibles y textura de papel; sombras frías contra un vestido mostaza cálido y un cárdigan gris; sombras en tono turquesa incluso en la piel para lograr un ligero tinte verdoso en el lado oscuro. Se generan varias opciones con rostros y proporciones distintas, y se muestran hojas de personaje completas sobre fondo claro y plano, con el rostro bien visible.</p>
+<p>La selección sigue criterios de legibilidad: ojos y boca claros para que las expresiones se lean, evitando ojos casi cerrados o miradas hacia abajo; colores oscuros que distraigan del rostro; contraste demasiado suave que apague la expresión. La opción elegida combina contraste suave con expresión clara, silueta suave y un aspecto reflexivo pero no cerrado. Para <strong>Tim</strong>, el segundo personaje, se busca cabello suave y ondulado, polo verde y pantalones grises; se descartan ángulos de cámara pronunciados que impidan juzgar proporciones, posturas encorvadas y rostros pálidos. La opción final tiene sonrisa amistosa y cabello que enmarca el rostro sin cubrir los ojos.</p>
+<p>La <strong>máquina alienígena</strong> exige un equilibrio delicado: mismo estilo pictórico, pero con formas de organismos microscópicos, caparazón metálico mate y rugoso con marcas de desgaste, patas con articulaciones visibles y un anillo de luces con algo afilado debajo. Se descartan formas demasiado ordinarias (un cono recto), demasiado orgánicas (cuerpo plegado como concha) o demasiado perfectas; la elegida mantiene una silueta clara de las patas y una extrañeza mecánica creíble. El <strong>trabajador ferroviario</strong> se diseña como un anciano cansado y molesto pero dispuesto a ayudar, con gorra gastada, chaleco amarillo de seguridad, camisa turquesa, peto oscuro, botas y una pinza de teléfono antiguo en el chaleco; se evitan bigotes que oculten la boca, posturas erguidas y expresiones ya preocupadas, y se opta por gafas que dejen ver los ojos y un rostro alargado y angular.</p>
+<p>Los escenarios siguen la misma lógica. El <strong>lugar del picnic</strong> necesita un roble grande y viejo, hierba abierta debajo y campos a lo lejos; el árbol debe sentirse como un hombro con espacio para dos personajes. Se descartan follajes demasiado oscuros que conviertan el árbol en silueta y composiciones donde el maíz tenga más protagonismo que el roble; la opción elegida tiene copa blanca, tronco grueso, luz cálida en el horizonte y espacio claro para la pareja. El <strong>sitio de impacto</strong> requiere un cráter con profundidad y marca clara, tierra rota que guíe hacia el agujero y luz desde el interior sin revelar qué hay abajo; se evitan luces demasiado alegres, paredes que se fundan en la oscuridad y árboles desnudos que distraigan. La versión final presenta un cielo más pesado, una grieta que corre por la colina y paredes del cráter claramente visibles.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Montage Desk: edición iterativa con notas de dirección</h3>
+<p>La pieza que convierte a Claude en director es <strong>Montage Desk</strong>, un playbook que se sube al chat y que el agente sigue cada vez que se le pide. Se abre como un editor con línea de tiempo que permite pausar en el momento exacto, dejar una nota y enviarla de vuelta. El archivo está enlazado en la descripción del video. Con esa herramienta, el autor revisó cuatro cortes sucesivos y fue corrigiendo la película sin salir de la conversación.</p>
+<p>El <strong>primer corte</strong> no se conservó: la luz no coincidía con el atardecer azul verdoso solicitado —parecía una tarde soleada— y la sensación de peligro era insuficiente. La máquina daba demasiado tiempo, Tim parecía ayudar a la máquina al sostener el anillo, Vera se acercaba a la máquina y ofrecía la mano, y al llegar al trabajador no se mostraba agotada. En el <strong>segundo corte</strong> se aplicó una nota de luz repetida en todas las escenas exteriores y se corrigió la actuación. La luz quedó aprobada y la captura de Tim mejoró en fuerza y expresión de miedo, pero su mano aún alcanzaba el anillo. El escape de Vera con la manta del picnic no convenció y se pidió una forma más inteligente de escapar. La búsqueda de llaves funcionó, pero la máquina seguía junto al árbol, dando sensación de tiempo; se pidió que se acercara más. También se dio una ruta de cámara: rostro de Vera, sus manos, la máquina a través de la ventana trasera, todo en un plano y en primeros planos, y que al encontrar las llaves el coche arrancara de inmediato.</p>
+<p>El <strong>tercer corte</strong> mostró avances y resistencias. La nota de las manos de Tim no se cumplió —su mano seguía alcanzando el anillo—, por lo que se pidió una nueva toma con ambos brazos extendidos a los lados. El escape de Vera mejoró: la hierba junto al cráter se quemó y el humo cubrió la colina, haciendo que la máquina pasara por encima sin verla; el autor no lo pidió explícitamente, pero la solución explicaba muy bien la situación. La ruta de cámara se cumplió y se conservó, y la tensión en el cuerpo de Vera tras la caída se corrigió. Sin embargo, la persecución por la tubería no funcionó; se propuso un arco de túnel para que el coche quepa y la máquina no pueda seguirlo fácilmente. Se pidió un momento para que Vera mire su mano y se dé cuenta de lo ocurrido, y que llegue más agotada. Para la escena del trabajador se propuso empezar en interior con él haciendo algo ordinario con la lámpara, que Vera irrumpa por la puerta y que él vaya a ayudarla a levantarse.</p>
+<p>El <strong>cuarto corte</strong> consolidó la película. Se conservaron las llaves y el arco del túnel, que ayudó a Vera a escapar; la expresión de Vera tarda un momento en reaccionar, lo cual se mantuvo. La escena interior del trabajador funcionó mejor: Vera irrumpe, apenas se sostiene y él se acerca. La taza que cae de la mesa y la luz verde que entra por las tablas fueron añadidas por Claude, sugiriendo la proximidad de la máquina sin mostrarla. La nota de las manos de Tim se cumplió: en el primer corte sostenía el anillo, en los dos siguientes la máquina le sujetaba las muñecas pero la mano aún alcanzaba, y en la versión final sus brazos quedan a los lados, sin poder alcanzar el anillo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Trucos de consistencia en el flujo agéntico: hojas numeradas y luz repetida</h3>
+<p>Para que Kling 4.5 reciba instrucciones inequívocas, Claude coloca los diseños necesarios en una <strong>hoja numerada</strong> y se refiere a esos números en el prompt: Vera es el número 2, la máquina es el número 4. Kling recibe la imagen para el aspecto y el prompt para la acción. La hoja se envía como primer fotograma y se ve un instante antes de que Vera empiece a correr; Claude recorta esos fotogramas iniciales al montar la película, un truco que evita que el espectador vea la hoja de referencia.</p>
+<p>La consistencia de color se resuelve con una descripción única de la luz —tonos apagados del diseño, azul verdoso frío al atardecer, luz cálida de velas y lámparas en interiores— que se repite palabra por palabra en cada escena exterior. Claude puede trabajar la iluminación de cada escena a partir de esa regla. Para ahorrar generación, el agente conserva los clips aprobados y solo genera nuevas tomas para las escenas que se cambian, luego las inserta en la película completa. Antes de construir el siguiente corte, se le pide que verifique las tomas: por ejemplo, comprobar que las manos de Tim no alcancen el anillo en todos los cortes. El resultado es un cortometraje producido desde un solo chat, con el director dando notas y el agente encargándose de la planificación, generación y revisión iterativa.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Seedance 2.6: cuatro referencias para personajes consistentes</h3>
+<p>El segundo flujo aborda el problema desde la otra punta: cómo lograr que un personaje se vea igual en cada plano. La prueba inicial es contundente: tres ejecuciones del mismo prompt sin referencias produjeron tres novias y tres novios diferentes. Con referencias —hoja de personaje, hoja de objeto, ubicación y voz— la consistencia se mantiene. La <strong>hoja de personaje</strong> se construye con tres vistas: frontal sin cabeza (para evitar mezclar caras pequeñas), espalda con cabello y un retrato grande de la cara. No se describe al personaje con palabras —color de ojos, pelo— porque la imagen ya lo hace. Para corregir errores se escribe una sola frase que indique el cambio, por ejemplo: &#x27;El pin ha desaparecido de la espalda y el resto queda igual&#x27;.</p>
+<p>Un detalle crítico: hay que adjuntar al menos dos imágenes de referencia y especificar qué es cada una; si solo se adjunta una, puede tomarse como primer fotograma en lugar de referencia. Para cambiar el vestuario sin perder identidad, se edita la hoja existente con una línea —nueva ropa, nuevo entorno— manteniendo detalles clave como el flequillo, la cara y el pin. La <strong>hoja de objeto</strong> incluye frente, un lateral y un detalle contable, como cuatro latas en el coche o un nudo en la cinta de las flores, para detectar errores contando ese detalle en cada clip. En la prueba del coche en la colina se contaron cuatro latas al inicio y cuatro al final.</p>
+<p>Para las <strong>ubicaciones</strong> se usan dos o tres imágenes vacías, sin personas, y una línea en el prompt que describa elementos fijos: escalones de piedra, puerta de madera, torre de la iglesia. Se elige un detalle comprobable, como la hiedra junto a la puerta. En la prueba de un plano que desciende desde la torre hasta la cara de Mira en la lluvia, se mantuvieron la misma torre, puerta e hiedra. La <strong>voz</strong> se genera primero como archivo de audio y se sube a Seedance junto con las imágenes, indicando en el prompt para qué sirve; se usa la misma voz para todas las líneas, incluso cuando ríe o llora, y en la prueba se mantuvo consistente en ambos casos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Diálogos, microgestos y la prueba de estrés de 20 segundos</h3>
+<p>Para escenas con dos personajes, cada uno tiene su propia hoja y el prompt indica quién está a la izquierda y a la derecha. Cada línea de diálogo se coloca en la línea de tiempo entre llaves con el segundo de inicio y el nombre del hablante. Se pueden dar a Claude todas las líneas generadas para que las divida en clips de audio por personaje, y luego subir cada archivo como referencia separada indicando a qué cara pertenece cada voz. En la prueba de seis líneas con dos voces, cada línea provino del personaje correcto sin mezclas.</p>
+<p>El realismo de la actuación se mejora con un <strong>bloque de microgestos</strong> añadido al prompt: &#x27;Su pulgar frota el pin. Ella exhala. La sonrisa llega lentamente y se aparta el pelo detrás de la oreja&#x27;. Esto añade nerviosismo y naturalidad sin cambiar la hoja. En cambio, no se recomienda añadir un video de referencia del personaje —10 segundos frente a pared gris— a menos que sea necesario: en la comparación entre hoja normal y hoja más video no se observó diferencia significativa en ceja y risa que justifique el gasto extra de créditos.</p>
+<p>La <strong>prueba de estrés</strong> de 20 segundos con cambios progresivos —vista lateral, lluvia, multitud, nueva chaqueta— mostró que la consistencia facial se mantiene en vista lateral, lluvia, pelo mojado y salida de multitud, pero falla en el segundo 4, cuando aparece una segunda Mira junto a la cámara. La conclusión práctica es contar los personajes en cada plano para detectar duplicaciones.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Costos reales: Seedance 2.6 frente a HappyWan, MAGI-2.5 y MAGI-2 open source</h3>
+<p>La comparativa de modelos con un clip de 12 segundos y tres hojas muestra que <strong>Seedance 2.6</strong>, <strong>HappyWan</strong>, <strong>MAGI-2.5</strong> y <strong>MAGI-2</strong> mantienen cara, pin, cuello de encaje y tres velas; la diferencia está en el precio. Seedance 2.6 cuesta <strong>192 créditos</strong> por clip de 12 segundos en Higgsfield; HappyWan, 48; MAGI-2.5 y MAGI-2 hosted, 30, más de seis veces más barato que Seedance. El costo total del anuncio de introducción rondó los <strong>2.600 créditos</strong> por 17 hojas y unos 160 segundos de video con todas las tomas y retakes.</p>
+<p>La opción open source es aún más radical en coste y en exigencia. <strong>MAGI-2</strong> ofrece pesos gratuitos para uso no comercial; el uso comercial requiere licencia escrita de Sand AI. Ejecutarlo localmente elimina el costo por clip y deja solo la electricidad, aproximadamente <strong>0,5 kWh por 12 segundos</strong>, pero exige un hardware extremo: cerca de <strong>1 TB de pesos</strong> y <strong>8 GPUs con 240 GB de memoria cada una</strong>. En la prueba local, la carga del modelo tardó unos 4 minutos y el render de 12 segundos en 720p tomó <strong>223 segundos</strong>; el clip resultante mantuvo la consistencia. Para quien no disponga de esa máquina, el alquiler por 10 minutos es la vía práctica. La conclusión es clara: Seedance 2.6 y los flujos agénticos con Claude simplifican la producción y la edición, mientras que MAGI-2 y MAGI-2.5 reducen el costo por clip a cambio de infraestructura o de una licencia comercial.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Costo por clip de 12 segundos en Higgsfield: Seedance 2.6 = 192 créditos; HappyWan = 48; MAGI-2.5 y MAGI-2 hosted = 30.</li>
+<li>MAGI-2 open source: pesos gratuitos solo para uso no comercial; uso comercial requiere licencia escrita de Sand AI. Hardware: ~1 TB y 8 GPUs de 240 GB; render local de 12 s en 720p = 223 s; consumo ~0,5 kWh.</li>
+<li>Regla de referencias en Seedance: adjuntar al menos dos imágenes y especificar qué es cada una; una sola imagen puede interpretarse como primer fotograma.</li>
+<li>Detalle contable: incluir un elemento fácil de contar (cuatro latas, un nudo) en la hoja de objeto y contarlo en cada clip para detectar errores.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Claude</strong> — Agente principal que escribe el guion, planifica cortes, genera prompts y aplica notas de dirección.</li>
+<li><a href="https://higgsfield.ai/ab/sptwzu" target="_blank" rel="noopener"><strong>Higgsfield</strong></a> — Plataforma de generación de video e imágenes conectada a Claude mediante MCP; incluye Soul 2.0 y Kling 4.5.</li>
+<li><a href="https://higgsfield.ai/ab/oxusje" target="_blank" rel="noopener"><strong>Higgsfield MCP</strong></a> — Conector que permite a Claude acceder a las herramientas de Higgsfield desde el chat.</li>
+<li><a href="https://higgsfield.ai/ab/sptwzu" target="_blank" rel="noopener"><strong>Montage Desk</strong></a> — Skill/playbook que se sube a Claude y abre una interfaz de edición con línea de tiempo para dejar notas de dirección.</li>
+<li><a href="https://higgsfield.ai/ab/mcptqf" target="_blank" rel="noopener"><strong>Anime Studio</strong></a> — Herramienta de Higgsfield para creación de anime, mencionada como recurso adicional.</li>
+<li><strong>Seedance 2.6</strong> — Modelo de generación de video para clips con consistencia de personajes usando referencias de imagen y audio.</li>
+<li><strong>Seedream 5.5</strong> — Generador de imágenes para crear hojas de personaje, objetos y ubicaciones.</li>
+<li><strong>MAGI-2</strong> — Modelo open source de generación de video con consistencia de personajes; requiere hardware extremo (1 TB, 8 GPUs de 240 GB).</li>
+<li><strong>MAGI-2.5</strong> — Versión hosted de MAGI-2 para generación de video con consistencia, más económica que Seedance 2.6.</li>
+<li><strong>HappyWan</strong> — Modelo de generación de video alternativo para comparación de costos y consistencia.</li>
+<li><a href="https://drive.google.com/file/d/1r2-buudBZYHooAGiT50l4-q4RfGsSfOB/view?usp=sharing" target="_blank" rel="noopener"><strong>Skill file para Claude</strong></a> — Archivo gratuito con instrucciones para consistent characters y prompting de Seedance 2.6.</li>
+<li><a href="https://docs.google.com/document/d/1LsjAlipH3wWmM443J5-IjwgplrG35dG6NVgGKlHxKi0/edit?usp=sharing" target="_blank" rel="noopener"><strong>Documento con todos los prompts</strong></a> — Google Doc gratuito con todos los prompts utilizados en el video.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-gAdMoQnENs4-OoQWWwhIcU4.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
