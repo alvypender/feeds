@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Magnific Spaces: el flujo de trabajo completo para convertir un logo en un comercial de 15 segundos con IA — Frame &amp; Prompt</title>
+  <meta name="description" content="Magnific Academy demuestra que es posible transformar un logo y una breve descripción de marca en un comercial de 15 segundos con sonido, usando una cadena de nodos de texto, asistentes de IA y generadores de imagen y video. El método se apoya en tres artefactos clave —brand sheet, storyboard y guio">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Magnific Spaces: el flujo de trabajo completo para convertir un logo en un comercial de 15 segundos con IA">
+  <meta property="og:description" content="Magnific Academy demuestra que es posible transformar un logo y una breve descripción de marca en un comercial de 15 segundos con sonido, usando una cadena de nodos de texto, asistentes de IA y generadores de imagen y video. El método se apoya en tres artefactos clave —brand sheet, storyboard y guio">
+  <meta property="og:image" content="https://i.ytimg.com/vi/cOXxyymeWZc/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-cOXxyymeWZc.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Magnific Spaces: el flujo de trabajo completo para convertir un logo en un comercial de 15 segundos con IA">
+  <meta name="twitter:description" content="Magnific Academy demuestra que es posible transformar un logo y una breve descripción de marca en un comercial de 15 segundos con sonido, usando una cadena de nodos de texto, asistentes de IA y generadores de imagen y video. El método se apoya en tres artefactos clave —brand sheet, storyboard y guio">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/cOXxyymeWZc/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-cOXxyymeWZc.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Magnific Spaces: el flujo de trabajo completo para convertir un logo en un comercial de 15 segundos con IA</h1>
+        <div class="metadata">
+          <span>Por <strong>Magnific</strong></span>
+          <time datetime='2026-12-30T17:05:11.624914-05:00'>2026-12-30</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/cOXxyymeWZc" title="Magnific Spaces: el flujo de trabajo completo para convertir un logo en un comercial de 15 segundos con IA" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=cOXxyymeWZc" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Magnific Academy demuestra que es posible transformar un logo y una breve descripción de marca en un comercial de 15 segundos con sonido, usando una cadena de nodos de texto, asistentes de IA y generadores de imagen y video. El método se apoya en tres artefactos clave —brand sheet, storyboard y guion de voz en off— y en instrucciones detalladas que garantizan consistencia visual y dirección cinematográfica. El resultado: un clip en 1080p, formato 16:9, con estética de película analógica de 35mm, listo para campaña, siempre que se itere y refine el prompt hasta dar con la toma exacta.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Magnific</strong>: <a href="https://www.youtube.com/watch?v=cOXxyymeWZc" target="_blank" rel="noopener">Turn your logo into a high-end commercial | Magnific Academy</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Del logo al brand sheet: la base de toda la identidad visual</h3>
+<p>El punto de partida es un nodo de texto que reúne la información esencial de la marca en tres secciones: <strong>nombre de la marca</strong>, <strong>audiencia</strong> (una frase que combine tipo de cliente y rango de edad) y <strong>descripción</strong> (producto y filosofía). Ese texto se conecta junto al logo a un nodo <em>Assistant</em> con instrucciones precisas para generar un prompt de <strong>brand guideline board</strong>. La orden es actuar como una agencia premium: layout limpio y estructurado, sistema de logo, paleta de colores, tipografía, estilo visual, componentes UI y aplicaciones simples.</p>
+<p>Las reglas para el brand sheet son estrictas: preservar proporciones y colores del logo, adaptar la densidad visual según la complejidad de la marca, mantener una estética editorial moderna con jerarquía fuerte y espaciado equilibrado, alta resolución, diseño plano y tipografía limpia. Se deben evitar layouts sobrecargados o mockups complejos. Con esas directrices, el nodo se conecta a <strong>GPT Image 2</strong> para generar el brand sheet en formato <strong>3:2</strong>, resolución <strong>4K</strong> y alta calidad. Este tablero se convierte en la referencia visual que acompañará todo el proceso posterior.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Personaje y storyboard: dirección cinematográfica en 15 segundos</h3>
+<p>Para el personaje principal, el tutorial integra imágenes de una chica y su bicicleta en un paisaje desértico usando <strong>Nano Banana</strong> o un modelo similar. Esa referencia visual se suma al brand sheet para mantener coherencia. A continuación se crea un nodo <em>Assistant</em> que actúa como director de cine planificando un comercial de <strong>15 segundos</strong> basado en el brand sheet y las referencias de personaje. El storyboard resultante debe ser un layout fotorrealista con múltiples paneles, cada uno con información de plano, movimiento de cámara, duración, descripción de escena y señales de sonido.</p>
+<p>La progresión cinematográfica sigue una regla clara: comenzar con planos amplios y tranquilos, aumentar la intensidad con composiciones más cerradas y ángulos agresivos, alcanzar un clímax dramático y terminar con un final limpio centrado en la marca. La continuidad visual es obligatoria en todos los paneles: estilo de personaje, iluminación, entorno, branding y paleta de colores deben permanecer consistentes. Además, se definen reglas de ritmo de edición, variación de planos y restricciones de tiempo para que la duración total sea exactamente de 15 segundos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Guion, voz en off y generación del video final con Seedance 2.5</h3>
+<p>El siguiente paso es crear un nodo de texto con el guion de voz en off, o bien usar un assistant para desarrollarlo. Después se añade otro nodo <em>Assistant</em> para el video, con la instrucción de actuar como director de cine siguiendo exactamente el storyboard sin reinterpretarlo. Solo se permiten detalles secundarios como mecánica corporal, movimiento sutil, dirección de luz y reacciones ambientales, siempre manteniendo la continuidad visual. Las reglas de ritmo y acción son estrictas: evitar movimiento repetitivo y enfocarse solo en los momentos decisivos de cada escena.</p>
+<p>El estilo visual se inspira en película analógica de <strong>35mm</strong>, con iluminación natural, profundidad de campo superficial y texturas realistas. El assistant debe generar una estructura completa: descripciones plano por plano, efectos de sonido, dirección musical y una voz en off corta que coincida con la progresión emocional del comercial. Finalmente, ese assistant se conecta a un nodo de generación de video con el storyboard, la referencia de personaje y el brand sheet como referencias de imagen. Se selecciona <strong>Seedance 2.5</strong>, formato <strong>16:9</strong>, duración <strong>15 segundos</strong>, resolución <strong>1080p</strong> y se habilita el sonido.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Iteración y refinamiento: la clave para el resultado exacto</h3>
+<p>El tutorial insiste en que si la primera generación no convence, se deben probar diferentes generaciones y refinar el prompt hasta lograr el resultado exacto. La combinación de referencias visuales en cada etapa —brand sheet, personaje y storyboard— es lo que asegura la consistencia de marca y estilo a lo largo del proceso. El uso de asistentes con instrucciones detalladas permite mantener el control creativo y la dirección cinematográfica incluso en la generación automática. Con Seedance 2.5 y el sonido habilitado, el clip final de 15 segundos en 1080p queda listo para una campaña.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Duración exacta del comercial: 15 segundos; formato 16:9; resolución 1080p.</li>
+<li>Brand sheet: formato 3:2, resolución 4K, generado con GPT Image 2.</li>
+<li>Estilo visual del video: película analógica de 35mm, iluminación natural, profundidad de campo superficial.</li>
+<li>Modelo de video: Seedance 2.5 con sonido habilitado.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Magnific Spaces</strong> — Plataforma de flujo de trabajo basada en nodos para generar contenido visual y video con IA.</li>
+<li><strong>GPT Image 2</strong> — Modelo de generación de imágenes para crear el brand guideline board en 4K.</li>
+<li><strong>Nano Banana</strong> — Modelo de generación de imágenes para integrar personaje y bicicleta en un paisaje desértico.</li>
+<li><strong>Seedance 2.5</strong> — Modelo de generación de video para crear el comercial final de 15 segundos con sonido.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-cOXxyymeWZc.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
