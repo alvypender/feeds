@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guía definitiva para videos AI ultrarrealistas: los modelos, prompts y técnicas de dirección que realmente funcionan en 2027 — Frame &amp; Prompt</title>
+  <meta name="description" content="La clave del realismo en video AI no está en el modelo más caro, sino en dirigir como un cineasta: controlar actuación, cámara y audio con prompts estructurados y referencias propias. Seedream 5.5 domina la generación de imágenes realistas, mientras que Seedance 2.6 ofrece la mejor calidad cinematog">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Guía definitiva para videos AI ultrarrealistas: los modelos, prompts y técnicas de dirección que realmente funcionan en 2027">
+  <meta property="og:description" content="La clave del realismo en video AI no está en el modelo más caro, sino en dirigir como un cineasta: controlar actuación, cámara y audio con prompts estructurados y referencias propias. Seedream 5.5 domina la generación de imágenes realistas, mientras que Seedance 2.6 ofrece la mejor calidad cinematog">
+  <meta property="og:image" content="https://i.ytimg.com/vi/wa8Tr15eehU/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-wa8Tr15eehU.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Guía definitiva para videos AI ultrarrealistas: los modelos, prompts y técnicas de dirección que realmente funcionan en 2027">
+  <meta name="twitter:description" content="La clave del realismo en video AI no está en el modelo más caro, sino en dirigir como un cineasta: controlar actuación, cámara y audio con prompts estructurados y referencias propias. Seedream 5.5 domina la generación de imágenes realistas, mientras que Seedance 2.6 ofrece la mejor calidad cinematog">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/wa8Tr15eehU/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-wa8Tr15eehU.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Guía definitiva para videos AI ultrarrealistas: los modelos, prompts y técnicas de dirección que realmente funcionan en 2027</h1>
+        <div class="metadata">
+          <span>Por <strong>Dan Kieft</strong></span>
+          <time datetime='2026-12-30T17:06:19.708922-05:00'>2026-12-30</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/wa8Tr15eehU" title="Guía definitiva para videos AI ultrarrealistas: los modelos, prompts y técnicas de dirección que realmente funcionan en 2027" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=wa8Tr15eehU" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">La clave del realismo en video AI no está en el modelo más caro, sino en dirigir como un cineasta: controlar actuación, cámara y audio con prompts estructurados y referencias propias. Seedream 5.5 domina la generación de imágenes realistas, mientras que Seedance 2.6 ofrece la mejor calidad cinematográfica a un precio prohibitivo; Kling 4.5 y Muse Video 2 son las opciones económicas para probar. El audio con voces propias y los character sheets consistentes marcan la diferencia entre un video artificial y uno convincente.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Dan Kieft</strong>: <a href="https://www.youtube.com/watch?v=wa8Tr15eehU" target="_blank" rel="noopener">How To Create Ultra Realistic AI Videos in 2027 (Full Course)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Los tres pilares del realismo: actuación, cámara y audio</h3>
+<p>Dan Kieft, creador de contenido especializado en herramientas de IA, sostiene que la mayoría de los videos generados por inteligencia artificial fallan porque los usuarios se concentran en el modelo y no en la dirección. Su curso completo, titulado <em>How To Create Ultra Realistic AI Videos in 2027</em>, desglosa el proceso en tres pilares fundamentales: <strong>actuación</strong>, <strong>cámara</strong> y <strong>audio</strong>. Cada uno requiere instrucciones específicas en el prompt y, sobre todo, una mentalidad de director de cine más que de operador de software.</p>
+<p>El primer pilar, la actuación, exige incluir en el prompt detalles que rompan la perfección artificial: pausas, tics nerviosos, lenguaje corporal y movimientos oculares naturales. Kieft advierte que los personajes generados por IA tienden a actuar de forma demasiado sincronizada y perfecta, lo que delata su origen sintético. Para contrarrestarlo, recomienda describir acciones cotidianas como mirar hacia otro lado, titubear al hablar o ajustarse la ropa. El segundo pilar, la cámara, se aborda con términos técnicos que simulan el movimiento humano: <em>POV scene</em>, <em>handheld motion</em>, <em>rack focus</em>, <em>pull out</em>, <em>handheld tracking shot</em> y <em>high angle orbit shot</em>. Añadir variaciones como <em>handheld camera movement</em>, <em>zooming in and out</em> y <em>focus hunting</em> (la cámara buscando enfoque) incrementa notablemente la sensación de realismo. El tercer pilar, el audio, es según Kieft el factor más subestimado y el mayor obstáculo para el realismo. Los diálogos generados por IA suenan genéricos y las voces pierden consistencia entre generaciones; la solución es escribir los diálogos manualmente y utilizar referencias de voz propias.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Comparativa de modelos de imagen: Seedream 5.5 se lleva la corona</h3>
+<p>Kieft realizó pruebas sistemáticas con el mismo prompt en distintos modelos de generación de imágenes para evaluar su realismo. En la categoría de paisajes, <strong>Nano Banana 3</strong> resultó «absolutamente impresionante», mientras que <strong>Seedream 5.5</strong> y <strong>Muse Image 2.0</strong> también ofrecieron buenos resultados; <strong>Sol 2.0</strong> fue decente y otros modelos quedaron demasiado «AI-ish», es decir, con esa textura plástica y artificial que delata la generación automática.</p>
+<p>La prueba más reveladora fue el retrato de una persona real usando una foto del propio autor como referencia. Aquí <strong>Seedream 5.5</strong> se destacó de forma clara: «absolutamente increíble», según Kieft, que añade que acierta «9 de cada 10 veces». Sol 2.0 quedó en un segundo plano decente. En la generación de <em>character sheets</em> (hojas de personaje para mantener consistencia), Seedream 5.5 volvió a ser el más natural; Nano Banana 3 fue decente, Muse Image 2.0 produjo fondos tipo green screen y Sol 2.0 tuvo dificultades evidentes. La conclusión práctica es que, para imágenes realistas de personajes y escenas, Seedream 5.5 es la opción más fiable, aunque Nano Banana 3 brilla en paisajes.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Modelos de video: calidad cinematográfica frente a presupuesto</h3>
+<p>Para evaluar los modelos de video, Kieft diseñó una escena dramática ambientada en Hong Kong y la generó con los mismos prompts y assets en cuatro modelos: <strong>Happy One 4K</strong>, <strong>Seedance 2.6</strong>, <strong>Muse Video 2</strong> y <strong>Kling 4.5</strong>. Los resultados fueron dispares. Happy One 4K lució bien a primera vista, pero la imagen estaba sobreagudizada y aparecieron errores de audio y coherencia en detalles como un cigarrillo y las manos de los personajes. Seedance 2.6, en cambio, «la clava»: ofreció una iluminación y un realismo sobresalientes, aunque su costo es «extremadamente caro» y el audio resultó irregular (<em>hit or miss</em>). Muse Video 2 fue un desastre en esta prueba concreta, pero Kieft recuerda que ocasionalmente sorprende y que su precio es muy bajo, por lo que vale la pena probarlo. Kling 4.5 sorprendió gratamente: buena actuación, sonido aceptable y un precio «súper barato».</p>
+<p>La recomendación de Kieft según presupuesto es clara: para bajo presupuesto, usar <strong>Kling 4.5</strong> o probar <strong>Happy One 4K</strong>; para alto presupuesto, emplear <strong>Muse Video 2</strong> para inspiración y luego <strong>Seedance 2.6/2.5</strong> para las escenas cinematográficas finales. Seedance 2.6 es el mejor modelo para escenas cinematográficas según el autor, pero su costo es muy alto; Seedance 2.5 ofrece un modo <em>draft</em> económico para pruebas. La estrategia de producción que propone es generar primero una versión de prueba en un modelo económico (Kling 4.5 preview o Muse) para evaluar la escena, revisar y ajustar el prompt basándose en lo que se ve, y solo entonces invertir en el modelo caro para la versión final. Es importante no mostrar el video a Claude para mantener el control creativo, sino confiar en la propia observación.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Character sheets y location sheets: consistencia visual paso a paso</h3>
+<p>Uno de los mayores desafíos en la producción de video AI es mantener la coherencia de los personajes y las localizaciones entre tomas. Kieft enseña a crear <em>character sheets</em> utilizando un <strong>skill de Claude</strong> llamado <em>character sheet prompter</em>. El proceso es el siguiente: se sube una foto de referencia del personaje a Claude, se describe la vestimenta y se invoca el skill para que genere un prompt detallado; luego ese prompt se introduce en <strong>Higgsfield</strong> con el modelo <strong>Seedream 5.5</strong> para obtener la hoja de personaje. Este método produce resultados consistentes y realistas, y Kieft recomienda generar múltiples variaciones (son baratas) hasta dar con la deseada.</p>
+<p>Para las <em>location sheets</em>, la inspiración proviene de bases de datos cinematográficas como <strong>ShotDeck</strong> o <strong>Pinterest</strong>. Se toma una imagen de referencia, se pasa a Claude para que genere un prompt que replique su estilo, y se generan varias versiones en Seedream 5.5 hasta obtener la localización deseada. Estas hojas de localización permiten mantener la coherencia visual a lo largo de toda la producción. Además, Kieft recomienda incluir en el prompt instrucciones explícitas de consistencia para que el modelo mantenga la coherencia entre tomas, y utilizar <strong>Whisper Flow</strong>, una herramienta de dictado por voz, para escribir prompts y revisiones rápidamente.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Estructura de prompts para Seedance y Muse: directores, no operadores</h3>
+<p>La forma de escribir el prompt varía radicalmente según el modelo. Para <strong>Seedance</strong>, Kieft propone una estructura de director que puede ocupar hasta seis páginas. El esquema recomendado es: 1) <strong>Goal</strong> (qué se genera), 2) <strong>Referencias explicadas</strong>, 3) <strong>Continuidad entre tomas</strong>, 4) <strong>Descripción detallada de cada toma</strong> (cámara, acción), 5) <strong>Estilo visual, cámara, actuación, audio y consistencia</strong>. Este nivel de detalle es necesario porque Seedance responde mejor a instrucciones explícitas y estructuradas. Para <strong>Muse Video 2</strong>, en cambio, los prompts deben ser más simples: el modelo entiende mejor las acciones sin tanta instrucción explícita. La primera generación siempre es de prueba y se debe refinar el prompt basándose en la observación, sin importar el video a Claude para mantener el control creativo.</p>
+<p>Kieft también comparte un skill de Claude llamado <em>general prompt structure</em>, que ayuda a estructurar prompts detallados para modelos de video como Seedance siguiendo el formato de director. Este skill está disponible en su sitio web <em>ultra-realistic-ai-videos.vercel.app</em>. La filosofía subyacente es que el usuario debe actuar como director de cine: decidir la actuación, el movimiento de cámara y el diseño sonoro, y luego traducir esas decisiones a instrucciones precisas. Los modelos son herramientas, pero la visión creativa y el control narrativo son humanos.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Audio realista: referencias de voz propias y diálogos escritos a mano</h3>
+<p>El audio es, según Kieft, el factor más subestimado y el mayor obstáculo para el realismo en video AI. En sus pruebas, la generación de video sin referencia de audio produjo voces artificiales e inconsistentes entre generaciones. La solución consiste en utilizar <strong>referencias de audio propias</strong> (<em>voice references</em>) para mejorar la calidad y consistencia de las voces. Estas referencias pueden generarse con herramientas como <strong>Seed Audio 1.5</strong> o <strong>ElevenLabs</strong> dentro de Higgsfield. Kieft recomienda además escribir los diálogos manualmente en lugar de dejar que la IA los genere, para evitar que suenen genéricos o fuera de lugar.</p>
+<p>La combinación de diálogos escritos por el director y referencias de voz personalizadas eleva notablemente la calidad percibida del video. En la práctica, esto significa que el usuario debe dedicar tiempo a diseñar el guion y a crear muestras de voz que reflejen la intención emocional de cada personaje. El resultado es un audio más natural y coherente, que complementa la actuación y la cámara para lograr un conjunto convincente.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Flujo de trabajo completo y herramientas recomendadas</h3>
+<p>El flujo de trabajo que propone Kieft integra todos los elementos anteriores en un proceso iterativo. Primero, se definen los personajes y localizaciones mediante <em>character sheets</em> y <em>location sheets</em> generados con Seedream 5.5 y los skills de Claude. Segundo, se escribe el guion y se diseñan los prompts detallados para cada toma, utilizando la estructura de director para Seedance o prompts simples para Muse. Tercero, se generan versiones de prueba en modelos económicos como Kling 4.5 o Muse Video 2 para evaluar la escena. Cuarto, se revisa y ajusta el prompt basándose en lo observado, sin delegar el juicio creativo en la IA. Quinto, se invierte en el modelo caro (Seedance 2.6/2.5) para la versión final. Sexto, se añade audio con referencias de voz propias y diálogos escritos manualmente.</p>
+<p>Las herramientas mencionadas a lo largo del curso incluyen <strong>Higgsfield</strong> como plataforma todo-en-uno para generar imágenes y videos con múltiples modelos (Seedream, Kling, Seedance, Muse, etc.) y herramientas de audio; los skills de Claude <em>character sheet prompter</em> y <em>general prompt structure</em>; <strong>Whisper Flow</strong> para dictado por voz; <strong>ShotDeck</strong> y <strong>Pinterest</strong> para inspiración visual; y los modelos <strong>Seedream 5.5</strong>, <strong>Seedance 2.6/2.5</strong>, <strong>Kling 4.5</strong>, <strong>Muse Video 2</strong>, <strong>Happy One 4K</strong>, <strong>Seed Audio 1.5</strong> y <strong>ElevenLabs</strong>. Kieft también menciona <strong>Nano Banana 3</strong>, <strong>Sol 2.0</strong> y <strong>Muse Image 2.0</strong> en la comparativa de imágenes. La conclusión final es que el realismo no depende únicamente del modelo, sino de la capacidad del usuario para dirigir la actuación, la cámara y el audio con precisión, y de elegir la herramienta adecuada según el presupuesto y la escena.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Estructura de prompt para Seedance: 1) Goal, 2) Referencias explicadas, 3) Continuidad entre tomas, 4) Descripción detallada de cada toma (cámara, acción), 5) Estilo visual, cámara, actuación, audio y consistencia.</li>
+<li>Para bajo presupuesto: Kling 4.5 o Happy One 4K; para alto presupuesto: Muse Video 2 para inspiración y Seedance 2.6/2.5 para la versión final.</li>
+<li>El audio realista exige referencias de voz propias (Seed Audio 1.5 o ElevenLabs) y diálogos escritos manualmente; nunca dejes que la IA genere los diálogos.</li>
+<li>Seedream 5.5 acierta 9 de cada 10 veces en retratos realistas; Nano Banana 3 destaca en paisajes.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://dankieft.com/higgsfield" target="_blank" rel="noopener"><strong>Higgsfield</strong></a> — Plataforma todo-en-uno para generar imágenes y videos con múltiples modelos de IA y herramientas de audio.</li>
+<li><a href="https://ultra-realistic-ai-videos.vercel.app/" target="_blank" rel="noopener"><strong>Skill &#x27;character sheet prompter&#x27;</strong></a> — Skill de Claude que genera prompts para crear hojas de personaje consistentes a partir de una imagen de referencia.</li>
+<li><a href="https://ultra-realistic-ai-videos.vercel.app/" target="_blank" rel="noopener"><strong>Skill &#x27;general prompt structure&#x27;</strong></a> — Skill de Claude que estructura prompts detallados para modelos de video como Seedance, siguiendo un formato de director.</li>
+<li><strong>Whisper Flow</strong> — Herramienta de dictado por voz para escribir prompts y revisiones rápidamente.</li>
+<li><strong>ShotDeck</strong> — Base de datos de planos cinematográficos para inspirarse y crear location sheets.</li>
+<li><strong>Seedream 5.5</strong> — Modelo de generación de imágenes recomendado para realismo en personajes y escenas.</li>
+<li><strong>Seedance 2.6 / 2.5</strong> — Modelos de video de alta calidad para escenas cinematográficas, con modo draft en 2.5.</li>
+<li><strong>Kling 4.5</strong> — Modelo de video económico con buen rendimiento en actuación y audio.</li>
+<li><strong>Muse Video 2</strong> — Modelo de video económico para pruebas rápidas e inspiración.</li>
+<li><strong>Happy One 4K</strong> — Modelo de video con buena actuación pero tendencia a sobreagudizar la imagen.</li>
+<li><strong>Seed Audio 1.5</strong> — Herramienta de generación de audio para crear referencias de voz personalizadas.</li>
+<li><strong>ElevenLabs</strong> — Plataforma de síntesis de voz para generar referencias de audio realistas.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-wa8Tr15eehU.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
