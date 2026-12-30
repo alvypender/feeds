@@ -3,7 +3,97 @@
 <title>Rest of World (Completo)</title>
 <link href="https://restofworld.org/"/>
 <id>https://restofworld.org/</id>
-<updated>2026-12-28T11:00:06+00:00</updated>
+<updated>2026-12-30T11:00:00+00:00</updated>
+<entry>
+  <title>When glaciers collapse, minutes matter. Can AI improve disaster warnings?</title>
+  <link href="https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/"/>
+  <id>https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/</id>
+  <published>2026-12-30T11:00:00+00:00</published>
+  <updated>2026-12-30T11:00:00+00:00</updated>
+  <link rel="enclosure" type="image/jpeg" href="https://restofworld.org/wp-content/uploads/2026/12/GettyImages-1188124996-CROP.jpg"/>
+  <media:content url="https://restofworld.org/wp-content/uploads/2026/12/GettyImages-1188124996-CROP.jpg" medium="image" type="image/jpeg"/>
+  <media:thumbnail url="https://restofworld.org/wp-content/uploads/2026/12/GettyImages-1188124996-CROP.jpg"/>
+  <webfeeds:featuredImage>https://restofworld.org/wp-content/uploads/2026/12/GettyImages-1188124996-CROP.jpg</webfeeds:featuredImage>
+  <summary>Advanced sensors and AI forecasting, combined with traditional knowledge, can help communities anticipate catastrophic disasters like the one in Nepal this year.</summary>
+  <content type="html">&lt;figure style="margin: 0 0 1.5em 0; text-align: center;"&gt;&lt;img src="https://restofworld.org/wp-content/uploads/2026/12/GettyImages-1188124996-CROP.jpg#foto" alt="When glaciers collapse, minutes matter. Can AI improve disaster warnings?" style="max-width: 100%; height: auto; border-radius: 6px;"/&gt;&lt;/figure&gt;
+&lt;p style="color: #64748b; font-size: 0.9em; font-weight: 500; margin-bottom: 1em;"&gt;By Siddharth Gumber&lt;/p&gt;
+&lt;p style="font-size: 1.15em; font-weight: 500; color: #334155; line-height: 1.5; margin-bottom: 1.5em;"&gt;&lt;em&gt;Advanced sensors and AI forecasting, combined with traditional knowledge, can help communities anticipate catastrophic disasters like the one in Nepal this year.&lt;/em&gt;&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;The United Nations climate talks in Turkey collapsed last month after governments were unable to agree on steep emission cuts, and on providing poorer nations with sufficient finance to help adapt to a warming planet. The failure of the COP31 talks came just months after deadly floods in Nepal and Tibet killed nearly 1,500 people, with more than 5,000 reported missing, and economic losses estimated at nearly $3 billion. Could the disaster have been averted if we better understood how much water is held in the mountains, and were able to more accurately measure changes in snowfall and glacier retreat? Can technology help address the knowledge gap?&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Forecasting has traditionally relied on complex weather models running tedious calculations on supercomputers. That may be manageable over a low-lying flat region, but the mountains are very different. The Himalayas are home to more than &lt;a href="https://doi.org/10.1038/s41586-019-1240-1"&gt;90,000 glaciers&lt;/a&gt;, which are the source of 10 of Asia’s largest rivers that together provide freshwater to more than 1 billion people.&lt;/p&gt;
+
+
+&lt;figure class='pullquote--right-rail pullquote'&gt;&lt;blockquote&gt;&lt;p&gt;Researchers are applying machine learning techniques to automate glacier mapping from satellite imagery.&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;But the mountain glaciers that have existed for tens of thousands of years are shrinking. There is unequivocal evidence that temperatures in the region are rising faster than the global average. Himalayan glaciers are set to &lt;a href="https://www.aljazeera.com/news/2023/6/20/himalayan-glaciers-may-lose-75-percent-of-ice-by-2100-report"&gt;lose 75% of ice&lt;/a&gt; this century, which could cause more dangerous flooding, followed by water shortages for hundreds of millions. Yet we are working with huge uncertainties about how much precipitation reaches these regions and how much ice is left.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Unlike the European Alps and North America’s Rocky Mountains, the region lacks a long historical record of field measurements that reveal whether glaciers are growing or shrinking. Across the combined 566,000 square kilometers (218,533.82 square miles) of the Himalayan headwaters of the Brahmaputra, Indus, and Ganges river basins, there is only &lt;a href="https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2021.689823/full"&gt;one station&lt;/a&gt; reporting daily precipitation above 4,000 meters. Mountain precipitation is highly variable from place to place, and measuring it is extremely challenging.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Conventional instruments fall short in two ways. First, the most widely used ones, such as pluviometers and snow pillows, can only measure a limited amount of snow and many need a steady power supply to operate. Second, they are point-scale instruments; for example, a pluviometer, roughly the size of a dinner plate and placed in a valley, can have biases up to 200% over areas of around 10 square kilometers, mainly because the wind blows snow past the gauge.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Our team at the British Antarctic Survey proposed that lakes be used as &lt;a href="https://doi.org/10.1175/JHM-D-20-0206.1"&gt;pressure-sensing surfaces&lt;/a&gt; to yield more accurate observations of snowfall than conventional gauges. A standard water-pressure sensor submerged on the lakebed can record a change in pressure when snow falls, which can be related to precipitation accumulation averaged over the whole lake surface.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;By pairing these new observations with the U.K. Met Office’s sophisticated weather model, one that simulates the atmosphere from the basic laws of physics, we obtain snowfall maps in &lt;a href="https://doi.org/10.1175/MWR-D-25-0194.1"&gt;unprecedented detail&lt;/a&gt;, showing the total snow that fell over a winter season in the European Alps, west-central Himalayas, and the central Rockies. Crucially, these detailed maps show where snow accumulates most, and where the risk of collapse needs to be assessed. &lt;a href="https://rmets.onlinelibrary.wiley.com/doi/10.1002/qj.3803"&gt;Older models&lt;/a&gt;, long considered the gold standard, not only miss crucial hot spots but also underestimate snowfall amounts significantly.&lt;/p&gt;
+
+
+
+&lt;h2 id='what-ai-can-do' class="wp-block-heading"&gt;&lt;strong&gt;What AI can do&lt;/strong&gt; &lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;All this data can also help give people useful warnings, so that locals can prepare better for extreme events, and tourists can be advised not to travel. Over the Himalayas, it would mean knowing when and where the snow will fall, and how much.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;These new large-area snowfall measurements have wider uses. A real-time pressure signal from a lake could reveal unusual changes in drainage, flagging regions at risk. A sudden increase in the signal could indicate an avalanche. Combined with &lt;a href="https://doi.org/10.5194/essd-18-199-2026"&gt;aerial&lt;/a&gt; and &lt;a href="https://doi.org/10.5194/nhess-26-2579-2026"&gt;surface&lt;/a&gt; sensors, this information could feed into a smart early warning system for timely evacuation of the region’s most vulnerable.&lt;/p&gt;
+
+
+&lt;figure class='pullquote--right-rail pullquote'&gt;&lt;blockquote&gt;&lt;p&gt;Last year saw the largest dissemination of AI weather forecasts to about 38 million farmers in India.&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;It is only a matter of time before such systems can be paired with AI. Last year saw the &lt;a href="https://news.berkeley.edu/2025/09/16/ai-revolutionizes-weather-prediction-to-help-farmers-in-india/"&gt;largest dissemination&lt;/a&gt; of AI weather forecasts to about 38 million farmers in India, up to four weeks in advance, on when the monsoon would arrive. Farmers used these predictions to decide whether to sow, change crops, or wait. This was possible with Google’s NeuralGCM combined with a European AI weather-forecasting model.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Other researchers are &lt;a href="https://www.climatechange.ai/papers/neurips2020/57"&gt;applying machine learning techniques&lt;/a&gt; to automate glacier mapping from satellite imagery.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;But the Nepal disaster is also a reminder of the limits of technology. Scientists have said the chances of predicting this type of cascading disaster &lt;a href="https://kathmandupost.com/national/2026/09/02/nepal-sent-its-disaster-alert-38-minutes-after-the-glacier-collapse-it-wasn-t-enough"&gt;were minimal&lt;/a&gt;. Text alerts reached people downstream 38 minutes after the glacier fell. A community-based &lt;a href="https://lib.icimod.org/records/jrwe8-m6b53"&gt;flood warning system&lt;/a&gt; in parts of Nepal’s Koshi basin exists, but is limited in its ability to provide alerts during a cascading disaster, such as this one. There is also a deeper risk: AI-based models learn from past events, and on a warming planet the past is a less reliable guide to what comes next.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Even so, the barrier to access these systems is falling. Forecasts that once required reliance on supercomputers and trundling through bureaucracy are now within reach of poorer countries through open models, cheaper compute, and smartphones people already own, widening the reach of warnings and alerts to remote communities.&lt;/p&gt;
+
+
+
+&lt;h2 id='working-with-tradition' class="wp-block-heading"&gt;&lt;strong&gt;Working with tradition&lt;/strong&gt;&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;South Asian societies have withstood water extremes for millennia, and the best of our modern science should work with that knowledge. That means understanding the water cycle, and keeping communities involved. Better forecasts make this easier, but machine learning &lt;a href="https://theconversation.com/nepal-floods-how-measuring-snow-in-the-himalayas-could-help-avoid-future-disasters-291583"&gt;should complement&lt;/a&gt;, rather than supplant, existing workflows.&lt;/p&gt;
+
+
+&lt;figure class='pullquote--right-rail pullquote'&gt;&lt;blockquote&gt;&lt;p&gt;AI-based models learn from past events, and on a warming planet the past is a less reliable guide to what comes next.&lt;/p&gt;&lt;/blockquote&gt;&lt;/figure&gt;
+
+
+&lt;p class="wp-block-paragraph"&gt;What is needed is a highly coordinated monitoring network that brings together state and non-state organizations, researchers, local authorities, and mountain communities. Communities should be central to this effort. Local people can help install and maintain monitoring equipment, collect observations, and contribute knowledge of their own environment.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Not all was lost at COP31. The Nepali government said that the U.N. Fund for Responding to Loss and Damage had provisionally set aside $21.6 million following the disaster in August. If the funds are released, Nepal would be the &lt;a href="https://www.rfi.fr/en/environment/20261122-nepal-first-climate-loss-and-damage-payout-falls-far-short-of-needs"&gt;first country&lt;/a&gt; to receive such assistance. It is a fraction of what Nepal — and other poorer countries — needs. But it is a start, and it could help build the monitoring systems and observational infrastructure needed for better forecasting.&lt;/p&gt;</content>
+</entry>
 <entry>
   <title>China’s AI data center boom is drawing in non-tech companies — and debt</title>
   <link href="https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/"/>
@@ -1286,81 +1376,5 @@
 
 
 &lt;p class="wp-block-paragraph"&gt;“It gives me a chance to express myself without really feeling judged.”&lt;/p&gt;</content>
-</entry>
-<entry>
-  <title>The catch in IBM’s offer to relocate its U.S.-based immigrant workers</title>
-  <link href="https://restofworld.org/2026/ibm-consulting-ends-us-visa-green-card-sponsorship/"/>
-  <id>https://restofworld.org/2026/ibm-consulting-ends-us-visa-green-card-sponsorship/</id>
-  <published>2026-11-23T11:00:00+00:00</published>
-  <updated>2026-11-23T11:00:00+00:00</updated>
-  <link rel="enclosure" type="image/jpeg" href="https://alvypender.github.io/feeds/posters/aud_ibm-consulting-ends-us-visa-green_923225.jpg"/>
-  <media:content url="https://alvypender.github.io/feeds/posters/aud_ibm-consulting-ends-us-visa-green_923225.jpg" medium="image" type="image/jpeg"/>
-  <media:thumbnail url="https://alvypender.github.io/feeds/posters/aud_ibm-consulting-ends-us-visa-green_923225.jpg"/>
-  <webfeeds:featuredImage>https://alvypender.github.io/feeds/posters/aud_ibm-consulting-ends-us-visa-green_923225.jpg</webfeeds:featuredImage>
-  <summary>Ending U.S. visa sponsorship and shifting roles abroad helps the company retain talent, but leaves employees paying a steep financial and personal price.</summary>
-  <content type="html">&lt;figure style="margin: 0 0 1.5em 0; text-align: center;"&gt;&lt;img src="https://alvypender.github.io/feeds/posters/aud_ibm-consulting-ends-us-visa-green_923225.jpg#foto" alt="The catch in IBM’s offer to relocate its U.S.-based immigrant workers" style="max-width: 100%; height: auto; border-radius: 6px;"/&gt;&lt;/figure&gt;
-&lt;p style="color: #64748b; font-size: 0.9em; font-weight: 500; margin-bottom: 1em;"&gt;By Ananya Bhattacharya&lt;/p&gt;
-&lt;p style="font-size: 1.15em; font-weight: 500; color: #334155; line-height: 1.5; margin-bottom: 1.5em;"&gt;&lt;em&gt;Ending U.S. visa sponsorship and shifting roles abroad helps the company retain talent, but leaves employees paying a steep financial and personal price.&lt;/em&gt;&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;For some IBM employees, keeping their jobs could mean moving to another country — and taking a steep pay cut in the process.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Earlier this month, IBM said it would no longer support the U.S. immigration status of workers in its consulting division, offering them the option to take a role with the company in another country or exit, according to a &lt;a href="https://www.bloomberg.com/news/articles/2026-11-10/ibm-to-end-immigration-sponsorship-for-roles-in-biggest-unit"&gt;&lt;em&gt;Bloomberg&lt;/em&gt; report&lt;/a&gt; citing a company document.&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;“IBM Consulting participates in U.S. high-skilled visa programs to address skill shortages,” an IBM spokesperson told &lt;em&gt;Rest of World&lt;/em&gt;. “That participation has been declining for a number of years, and as skill availability and client need have evolved, we have opted to discontinue visa and green card sponsorship for the majority of such roles in IBM Consulting.”&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;IBM Consulting employs more than 150,000 people globally. The company does not disclose the geographical split for its workforce, making it hard to ascertain the exact number of workers impacted by this decision. On November 19, the company’s career portal listed 1,278 open roles for the consulting division outside the U.S., including 1,125 in India, 23 in Singapore, and 18 in the U.K. In the U.S., it listed 89 roles.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;For employees, relocation does not automatically ensure continued engagement, effective collaboration, or equal access to professional opportunities, Zakaria Laaraj, founder of consultancy Global New Ventures, told &lt;em&gt;Rest of World&lt;/em&gt;. It may affect their access to decision-makers, established networks, and career opportunities. “The credibility of such an offer depends on employee tenure, available positions, immigration requirements, and compensation,” Laaraj said.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Discussions on Blind, an anonymous employee forum used by 14 million professionals, suggest relocating may not be realistic for many.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Moving to India, for instance, could mean an approximately 80% pay cut, one IBM employee wrote on Blind.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;“Employees get three weeks to decide,” Blind’s CEO Sunguk Moon told &lt;em&gt;Rest of World&lt;/em&gt;. “The alternative is three months of severance and a last day of December 31. And the news came in a surprise one-on-one ‘career sync’ with a manager.”&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;For any relocation option to be viable, companies must go beyond just assigning a new job to their employee, George Carrillo, CEO of career development and staffing company HireMe, told &lt;em&gt;Rest of World&lt;/em&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;“Moving a position can mean uprooting a family. It affects a spouse’s employment, children’s schooling, healthcare, and years of planning. HR should provide clear options, deadlines, and coordinated support. Leaders must own the follow-through,” Carrillo said.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Most U.S. tech giants are navigating the challenges arising from changing visa norms under Donald Trump’s leadership.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;“IBM has an advantage because it already operates international offices with the infrastructure and staff to absorb those workers,” Lacey Kaelani, CEO of job search engine Metaintro, told &lt;em&gt;Rest of World&lt;/em&gt;. “Rather than abandoning the talent, companies like IBM can move the work to where the talent is.”&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Earlier this year, Amazon allowed stranded H-1B workers to work from India amid consular delays but only temporarily. Microsoft defended its international talent hiring strategy in an October blog post pushing back against the U.S. administration’s allegations that it replaces American workers with foreign visa holders. The statement followed its suspension from the Department of Labor’s PERM green card program alongside Adobe and six other IT outsourcing firms, including TCS and Infosys.&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;“Companies are looking for solutions, but they’re also making business decisions,” Cassandra Fultz, co-founder of Doherty Fultz Immigration, told &lt;em&gt;Rest of World&lt;/em&gt;. “Sponsoring an employee indefinitely, particularly when the outcome is uncertain, can be expensive and disruptive. Moving that employee to an existing operation abroad may be an option with more stability for the business. That doesn’t mean every employee will be offered the opportunity for placement abroad. Each country has its own eligibility requirements and work authorization rules. Companies will inevitably prioritize the people and positions they consider most valuable or difficult to replace.”&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Even employees are reevaluating the lure of the American Dream as the &lt;a href="https://restofworld.org/2026/us-tech-immigration-bottleneck-h1b-talent-drain/"&gt;uncertainty tax&lt;/a&gt; of constant visa changes weighs heavily on them. The wait for green cards for Indian nationals — who typically receive three-quarters of the H-1B visas and comprise the majority of the green card queue — can take several decades, according to the &lt;a href="https://nfap.com/wp-content/uploads/2026/08/Employment-Based-Immigration-Backlogs.NFAP-Policy-Brief.August-2026.pdf"&gt;National Foundation for American Policy&lt;/a&gt;. Even with Democrats winning control of both the House and the Senate, immigration issues will stay with the White House and executive agencies.&amp;nbsp;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;“Mid-career professionals in the queue for green cards are most impacted,” Abhijit Bhaduri, former general manager for global learning and development at Microsoft and author of the upcoming book &lt;em&gt;AIdentity: How to Become Irreplaceable in the New World of Work&lt;/em&gt;, told &lt;em&gt;Rest of World&lt;/em&gt;. “They built a life in a country that still lists them as temporary. A visa is a document. But the vanishing green card queue feels like a broken promise. They followed every rule for years, and the finish line moved. You can relocate a job overnight. Rebuilding and redesigning a new identity takes years. That is the invisible price that gets missed.”&lt;/p&gt;</content>
 </entry>
 </feed>
