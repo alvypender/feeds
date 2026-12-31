@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Midjourney V9: &#x27;made of&#x27; vs &#x27;arranged as&#x27; — qué frase funciona mejor para crear objetos compuestos (pruebas con 384 imágenes) — Frame &amp; Prompt</title>
+  <meta name="description" content="Después de generar 384 imágenes con semilla fija y estilo por defecto, el experimento de Thaeyne revela que no hay una fórmula mágica: &#x27;made of&#x27; sigue siendo superior cuando el material reemplaza formas similares (hojas por plumas), mientras que &#x27;arranged as&#x27; gana en estructuras que requieren conteo">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Midjourney V9: &#x27;made of&#x27; vs &#x27;arranged as&#x27; — qué frase funciona mejor para crear objetos compuestos (pruebas con 384 imágenes)">
+  <meta property="og:description" content="Después de generar 384 imágenes con semilla fija y estilo por defecto, el experimento de Thaeyne revela que no hay una fórmula mágica: &#x27;made of&#x27; sigue siendo superior cuando el material reemplaza formas similares (hojas por plumas), mientras que &#x27;arranged as&#x27; gana en estructuras que requieren conteo">
+  <meta property="og:image" content="https://i.ytimg.com/vi/qziokUw5VEg/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/imagen-art-qziokUw5VEg.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Midjourney V9: &#x27;made of&#x27; vs &#x27;arranged as&#x27; — qué frase funciona mejor para crear objetos compuestos (pruebas con 384 imágenes)">
+  <meta name="twitter:description" content="Después de generar 384 imágenes con semilla fija y estilo por defecto, el experimento de Thaeyne revela que no hay una fórmula mágica: &#x27;made of&#x27; sigue siendo superior cuando el material reemplaza formas similares (hojas por plumas), mientras que &#x27;arranged as&#x27; gana en estructuras que requieren conteo">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/qziokUw5VEg/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/imagen-art-qziokUw5VEg.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · ID</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt-imagen.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Midjourney V9: &#x27;made of&#x27; vs &#x27;arranged as&#x27; — qué frase funciona mejor para crear objetos compuestos (pruebas con 384 imágenes)</h1>
+        <div class="metadata">
+          <span>Por <strong>Thaeyne</strong></span>
+          <time datetime='2026-12-31T17:03:33.711089-05:00'>2026-12-31</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/qziokUw5VEg" title="Midjourney V9: &#x27;made of&#x27; vs &#x27;arranged as&#x27; — qué frase funciona mejor para crear objetos compuestos (pruebas con 384 imágenes)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=qziokUw5VEg" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Después de generar 384 imágenes con semilla fija y estilo por defecto, el experimento de Thaeyne revela que no hay una fórmula mágica: &#x27;made of&#x27; sigue siendo superior cuando el material reemplaza formas similares (hojas por plumas), mientras que &#x27;arranged as&#x27; gana en estructuras que requieren conteo o legibilidad (cubos de azúcar, números con fuegos artificiales). Para rasgos faciales formados por alas de mariposa, ninguna frase funciona de manera fiable; la solución está en describir explícitamente lo que falta o cambiar el orden de las palabras.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Thaeyne</strong>: <a href="https://www.youtube.com/watch?v=qziokUw5VEg" target="_blank" rel="noopener">Midjourney V9 Prompts Tested: “Made of” vs “Arranged as”</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El experimento: 15 variaciones, seis pares de sujetos y una semilla fija</h3>
+<p>Para comparar el impacto de la redacción en Midjourney V9, Thaeyne diseñó un experimento controlado con <strong>15 variaciones de prompts</strong> aplicadas a <strong>seis pares de sujetos</strong> (mujer con mariposas, búho con hojas de otoño, dragón con flores, castillo de cubos de azúcar, catedral de medusas y el número 2027 con fuegos artificiales). Cada prompt se ejecutó cuatro veces, generando un total de <strong>384 imágenes</strong> (más pruebas adicionales). Para aislar el efecto de la frase, se mantuvo la <strong>semilla 777</strong> en la mayoría de las pruebas y el estilo por defecto; en la verificación con un segundo punto de partida se usó la semilla 1729. La metodología consistió en comparar las cuatro imágenes de cada prompt y analizar diferencias sutiles en composición, textura y legibilidad.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Cuando &#x27;made of&#x27; funciona: materiales que reemplazan formas similares</h3>
+<p>El caso del búho y las hojas de otoño es el ejemplo más claro. Con <strong>&#x27;covered in leaves&#x27;</strong>, Midjourney mantiene las plumas normales del ave y añade hojas superpuestas; en cambio, <strong>&#x27;made of autumn leaves&#x27;</strong> y <strong>&#x27;arranged as an owl&#x27;</strong> producen hojas que actúan como plumas, con una textura y distribución más orgánicas. La variante <strong>&#x27;arranged in the shape of&#x27;</strong> no mejora la claridad y resulta indistinguible de &#x27;arranged as&#x27;. La conclusión es que <strong>&#x27;made of&#x27;</strong> sigue siendo la opción preferida cuando el material tiene una forma similar al elemento que reemplaza, como hojas por plumas o flores por escamas.</p>
+<p>En el dragón hecho de flores, el verbo marca la diferencia estilística: <strong>&#x27;made of flowers&#x27;</strong> deja ver un dragón verde subyacente, <strong>&#x27;covered in flowers&#x27;</strong> produce un efecto de dibujo, mientras que <strong>&#x27;constructed from flowers&#x27;</strong> y <strong>&#x27;sculpted from flowers&#x27;</strong> generan esculturas 3D con sombras y volumen. Cambiar el verbo altera drásticamente el estilo, por lo que conviene probar <strong>&#x27;constructed from&#x27;</strong>, <strong>&#x27;sculpted from&#x27;</strong> o <strong>&#x27;assembled from&#x27;</strong> cuando se busca un acabado escultórico en lugar de una simple superposición.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Cuando &#x27;arranged as&#x27; gana: conteo, estructura y legibilidad</h3>
+<p>Para objetos que requieren una estructura clara o conteo, <strong>&#x27;arranged as&#x27;</strong> ofrece mejores resultados. En el castillo de cubos de azúcar, <strong>&#x27;made of&#x27;</strong> y <strong>&#x27;composed of&#x27;</strong> producen diferencias menores, pero <strong>&#x27;arranged as&#x27;</strong> permite contar cubos individuales en las torres, mientras que &#x27;made of&#x27; genera ventanas diminutas. Con la semilla 1729, &#x27;arranged as&#x27; dio un castillo más fácil de construir. En el caso del número 2027 con fuegos artificiales, <strong>&#x27;fireworks arranged as the number 2027&#x27;</strong> produce un fuego artificial que forma el cero; &#x27;made of&#x27; y &#x27;composed of&#x27; dan resultados similares pero con diseños diferentes. La variante <strong>&#x27;in the shape of&#x27;</strong> no mejora la legibilidad. Para una escena completa, <strong>&#x27;fireworks forming the number 2027&#x27;</strong> conserva el paisaje acuático, mientras que <strong>&#x27;the number 2027 formed by fireworks&#x27;</strong> agranda el número pero pierde el fondo.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El orden de las palabras y los límites de la composición</h3>
+<p>La posición de los elementos en la frase puede determinar si el sujeto principal desaparece. En la catedral de medusas, <strong>&#x27;cathedral made of jellyfish&#x27;</strong> y <strong>&#x27;composed of&#x27;</strong> no logran que los tentáculos formen columnas; sin embargo, invertir el orden con <strong>&#x27;cathedral formed by jellyfish&#x27;</strong> recupera la arquitectura en las cuatro imágenes. La regla práctica es poner primero el elemento que se quiere preservar: si se busca una catedral reconocible, se escribe primero &#x27;cathedral&#x27;; si se busca que las medusas dominen, se escribe primero &#x27;jellyfish&#x27;. Esta inversión también ayuda cuando un elemento desaparece en la generación.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Retratos con mariposas y efectos de disolución: dónde fallan las frases hechas</h3>
+<p>El caso de la mujer con mariposas muestra los límites de estas formulaciones. <strong>&#x27;Woman with butterflies&#x27;</strong> da una mujer con mariposas superpuestas; <strong>&#x27;butterflies arranged as a woman&#x27;</strong> permite ver el fondo a través del cuello y alas que forman parte del rostro, pero ninguna logra que las alas formen rasgos faciales de forma fiable. Para forzar que las alas formen rasgos, Thaeyne sugiere una descripción más específica: <strong>&#x27;a woman in profile, the edge of a butterfly wing tracing the bridge of her nose&#x27;</strong>. En cuanto a los efectos de disolución, ni <strong>&#x27;emerging from&#x27;</strong> ni <strong>&#x27;dissolving into&#x27;</strong> funcionan de forma convincente; la recomendación es describir explícitamente lo que falta, por ejemplo: <strong>&#x27;half her cheek has disappeared, and there are loose butterflies where her face used to be&#x27;</strong>.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Recomendaciones prácticas para prompts de objetos compuestos</h3>
+<p>A partir de las pruebas, se pueden extraer varias pautas para mejorar la fiabilidad en Midjourney V9. Usar <strong>&#x27;made of&#x27;</strong> cuando el material tiene forma similar al elemento a reemplazar (hojas de otoño como plumas de búho). Usar <strong>&#x27;arranged as&#x27;</strong> para objetos que requieren conteo o estructura clara (castillos de cubos de azúcar, números de fuegos artificiales). Para cambiar el estilo de una imagen (de dibujo a escultura), probar verbos como <strong>&#x27;constructed from&#x27;</strong>, <strong>&#x27;sculpted from&#x27;</strong> o <strong>&#x27;assembled from&#x27;</strong> en lugar de &#x27;covered in&#x27;. Si un elemento desaparece, ponerlo primero en la frase. Para efectos de disolución, describir explícitamente lo que falta. Para números legibles con fuegos artificiales, usar <strong>&#x27;arranged as&#x27;</strong> o <strong>&#x27;composed of&#x27;</strong> y evitar añadir &#x27;in the shape of&#x27; si no mejora la legibilidad. Mantener la semilla fija (por ejemplo, 777) para comparar variaciones de prompt de forma controlada, y probar múltiples imágenes por prompt (Midjourney genera 4) para evaluar cambios sutiles. En retratos con mariposas, probar <strong>&#x27;a woman in profile, the edge of a butterfly wing tracing the bridge of her nose&#x27;</strong> para forzar que las alas formen rasgos.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Usa &#x27;made of&#x27; cuando el material reemplaza una forma similar (hojas por plumas).</li>
+<li>Usa &#x27;arranged as&#x27; para estructuras que requieren conteo o legibilidad (cubos, números).</li>
+<li>Para cambiar el estilo a escultura, prueba &#x27;constructed from&#x27;, &#x27;sculpted from&#x27; o &#x27;assembled from&#x27;.</li>
+<li>Si un elemento desaparece, ponlo primero en la frase (ej. &#x27;cathedral formed by jellyfish&#x27;).</li>
+<li>Para disolución, describe explícitamente lo que falta en lugar de usar &#x27;dissolving into&#x27;.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Midjourney V9</strong> — Generador de imágenes a partir de prompts textuales; se prueba la influencia de la redacción en la composición.</li>
+<li><a href="https://patreon.com/ThaeyneAI" target="_blank" rel="noopener"><strong>Patreon (ThaeyneAI)</strong></a> — Repositorio con el conjunto completo de 384 imágenes, prompts y ajustes utilizados en el experimento.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/imagen-art-qziokUw5VEg.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
