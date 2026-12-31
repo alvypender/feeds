@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude Opus 5.6 y C++ crean previz 3D gratis para ahorrar créditos en videos IA: comparativa de MAGI-2.5, Seedance 2.6, HappyWan y Muse Video 2 — Frame &amp; Prompt</title>
+  <meta name="description" content="Generar un previz en bloques grises con Claude Opus 5.6 y C++ permite planificar tomas complejas sin gastar créditos en modelos de video. El flujo, que no requiere Blender, produce un video de referencia que MAGI-2.5 sigue segundo a segundo con alta fidelidad. En pruebas con escenas como un barco vi">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Claude Opus 5.6 y C++ crean previz 3D gratis para ahorrar créditos en videos IA: comparativa de MAGI-2.5, Seedance 2.6, HappyWan y Muse Video 2">
+  <meta property="og:description" content="Generar un previz en bloques grises con Claude Opus 5.6 y C++ permite planificar tomas complejas sin gastar créditos en modelos de video. El flujo, que no requiere Blender, produce un video de referencia que MAGI-2.5 sigue segundo a segundo con alta fidelidad. En pruebas con escenas como un barco vi">
+  <meta property="og:image" content="https://i.ytimg.com/vi/elpsjQFJY84/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-elpsjQFJY84.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude Opus 5.6 y C++ crean previz 3D gratis para ahorrar créditos en videos IA: comparativa de MAGI-2.5, Seedance 2.6, HappyWan y Muse Video 2">
+  <meta name="twitter:description" content="Generar un previz en bloques grises con Claude Opus 5.6 y C++ permite planificar tomas complejas sin gastar créditos en modelos de video. El flujo, que no requiere Blender, produce un video de referencia que MAGI-2.5 sigue segundo a segundo con alta fidelidad. En pruebas con escenas como un barco vi">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/elpsjQFJY84/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-elpsjQFJY84.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Claude Opus 5.6 y C++ crean previz 3D gratis para ahorrar créditos en videos IA: comparativa de MAGI-2.5, Seedance 2.6, HappyWan y Muse Video 2</h1>
+        <div class="metadata">
+          <span>Por <strong>CyberJungle</strong></span>
+          <time datetime='2026-12-31T17:02:33.504424-05:00'>2026-12-31</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/elpsjQFJY84" title="Claude Opus 5.6 y C++ crean previz 3D gratis para ahorrar créditos en videos IA: comparativa de MAGI-2.5, Seedance 2.6, HappyWan y Muse Video 2" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=elpsjQFJY84" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Generar un previz en bloques grises con Claude Opus 5.6 y C++ permite planificar tomas complejas sin gastar créditos en modelos de video. El flujo, que no requiere Blender, produce un video de referencia que MAGI-2.5 sigue segundo a segundo con alta fidelidad. En pruebas con escenas como un barco vikingo o una pelea en teleférico, MAGI-2.5 ofreció la mejor relación calidad-precio, superando a Seedance 2.6 (más caro y con cortes no deseados), HappyWan (cercano pero con fallos) y Muse Video 2 (el más barato pero limitado a 720p).</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>CyberJungle</strong>: <a href="https://www.youtube.com/watch?v=elpsjQFJY84" target="_blank" rel="noopener">How to Stop Wasting Credits on AI Videos (Plan Them with Claude + C++)</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Previz en bloques: el renderizador C++ que evita gastar créditos</h3>
+<p>La planificación de tomas para video con IA suele consumir créditos en cada intento, lo que encarece la experimentación. La propuesta de CyberJungle consiste en generar un previz en bloques grises mediante un archivo C++ que Claude Opus 5.6 escribe a partir de una descripción textual. El proceso es sorprendentemente simple: se envía un único mensaje a Claude con tres apartados —el set (objetos y posiciones en metros), los pasos (qué ocurre en cada segundo) y la cámara (movimiento y trayectoria)— y el modelo devuelve un código C++ que renderiza la escena sin librerías externas. Cada píxel se calcula determinando qué caja ve y asignándole un color; después, FFmpeg une los fotogramas en un video. No se necesita Blender ni ningún programa 3D, y el renderizado tarda apenas unos minutos en un procesador normal.</p>
+<p>Para representar personas, el sistema utiliza dos cajas: una roja para el frente, una verde para los lados y una negra para la espalda. Esta convención permite que el modelo de video entienda hacia dónde mira el personaje. El previz resultante no consume créditos de video; solo se paga al generar la toma final con el modelo elegido. Además, el autor recomienda revisar el previz y pedir a Claude ajustes en el archivo C++ (por ejemplo, añadir inclinación a un avión o hacer que la cámara baje desde el cielo) antes de gastar créditos. Cada ronda de ajuste en bloques cuesta cero créditos. La regla es usar previz cuando se quiera ahorrar, ver el movimiento antes de pagar o cuando el movimiento de cámara sea difícil de ejecutar; un plano simple puede saltarse el previz.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">MAGI-2.5: el modelo que sigue los bloques al pie de la letra</h3>
+<p>El previz en bloques se utiliza como referencia para MAGI-2.5, junto con hojas de personajes (generadas con Seedream 5.5 o Nano Banana 3) y un prompt que incluye un &#x27;cast map&#x27;: una línea por cada bloque para especificar el color real y el material (por ejemplo, &#x27;la caja cian es un tambor de cuero marrón&#x27;). En el primer experimento, un pescador en hielo, el previz de 91 líneas en C++ fue seguido por MAGI-2.5 segundo a segundo: la cámara baja, rodea al pescador y sube. Sin embargo, la caña de pescar quedó azul como el bloque y el pez gigante era una sombra plana sobre el hielo. La solución fue añadir dos líneas al prompt nombrando el color real (madera oscura) y que el pez nada bajo el hielo. Al repetir con los mismos bloques y solo dos líneas cambiadas, el resultado fue correcto.</p>
+<p>En el segundo experimento, un barco vikingo en una sola toma, el previz planteó un movimiento de cámara imposible: entre los remeros y subiendo al mástil. MAGI-2.5 siguió la cámara en toda la toma, el tambor quedó de cuero marrón y el segundo barco apareció en el segundo 13. El error fue que los remeros miraban a la cámara cuando deberían dar la espalda; se corrigió cambiando una línea del prompt sin tocar los bloques. En el tercer experimento, una bruja en un mar congelado con dos gigantes de piedra, MAGI-2.5 acertó en los segundos 3 (se levanta), 9 (vuela entre las piernas) y 11 (escala al segundo gigante). Un fallo menor en el segundo 13 dejó a la bruja a la altura de la cara del gigante en lugar de sobre su cabeza, pero el autor lo consideró insignificante.</p>
+<p>El cuarto experimento, una cabina de fotos de terror, demostró el control del timing: la mujer alta aparece en el segundo 8 y no antes; los cuatro flashes caen en los fotogramas exactos (8, 11, 14 y 17); con el último flash la mujer desaparece. La cámara solo hace un push lento. En el quinto experimento, una pelea en un teleférico entre Yuki (con bastón de madera) y Doro (con cadena de hierro), con hojas de Nano Banana 3, cada golpe ocurrió en un segundo entero (3: cadena, 6: bastón a la rodilla, 9: la cabina salta en la torre). MAGI-2.5 mantuvo el orden y los segundos, y los personajes fueron consistentes de principio a fin. El sexto experimento, un coche de carreras en la playa, partió de un previz aburrido con un avión rojo estático. El autor pidió a Claude dos cambios: que el avión rojo se inclinara y bajara el ala, y que el avión azul rodara de lado y la cámara bajara desde el cielo hasta la rueda delantera. Claude modificó el mismo archivo C++ sin costo en créditos, y solo después se pagó por el video final.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Comparativa de modelos: MAGI-2.5 gana en calidad-precio, Seedance 2.6 decepciona</h3>
+<p>Para evaluar los modelos, el autor utilizó los mismos bloques del barco vikingo con cuatro opciones: MAGI-2.5, Seedance 2.6, HappyWan y Muse Video 2. MAGI-2.5 se mantuvo más cerca de los bloques: la cámara baja recta por el mástil y el tamborilero está al pie del mástil. Seedance 2.6, en cambio, llegó al mástil un segundo tarde; en el segundo 7 el tamborilero está en un banco remando, el color del tambor cambia de azul oscuro a gris, y en la última toma el tamborilero aparece en la proa con un tambor rojo. Además, Seedance hizo dos cortes en una toma que no debería tenerlos. HappyWan siguió la cámara segundo a segundo, incluso la vista superior de la cubierta, y mostró dos barcos más al final. Muse Video 2 nunca dio la vista superior de la cubierta y en el segundo 5 miró al tamborilero de frente.</p>
+<p>En cuanto a precios, Seedance 2.6 cuesta más de seis veces lo que MAGI-2.5 por la misma toma. HappyWan cuesta aproximadamente 1.5 veces el precio de MAGI-2.5. Muse Video 2 es el más barato de los cuatro, con menos de la mitad del precio de MAGI-2.5, pero solo ofrece 720p. La conclusión del autor es que MAGI-2.5 ofrece la mejor calidad por el precio; Seedance 2.6 es más caro pero no mejor; HappyWan es una alternativa cercana; y Muse Video 2 es el más económico pero con limitaciones (solo 720p y fallos de cámara).</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Consejos prácticos para exprimir el previz en bloques</h3>
+<p>El flujo de trabajo con previz en bloques permite planificar movimientos de cámara imposibles (entre remeros, subir al mástil) y controlar el timing exacto de eventos (como los flashes en segundos 8, 11, 14 y 17). Para corregir errores, basta con añadir o modificar una línea en el prompt: si un objeto mantiene el color del bloque (por ejemplo, una caña de pescar azul), se nombra el color real; si una sombra queda plana, se indica que el objeto debe tener volumen o estar bajo el hielo; si un personaje mira en la dirección equivocada, se cambia una línea para que dé la espalda. Estas correcciones no requieren modificar los bloques ni gastar créditos adicionales en el previz. La recomendación final es revisar siempre el previz antes de generar el video final y ajustar el archivo C++ con Claude tantas veces como sea necesario, ya que cada iteración en bloques es gratuita.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Para generar el previz, envía a Claude Opus 5.6 un mensaje con set (objetos y posiciones en metros), pasos (qué ocurre cada segundo) y cámara (movimiento y trayectoria).</li>
+<li>Representa personas con dos cajas: roja (frente), verde (lados) y negra (espalda) para indicar orientación.</li>
+<li>Incluye un &#x27;cast map&#x27; en el prompt de MAGI-2.5: una línea por bloque con color real y material.</li>
+<li>Corrige errores con una línea en el prompt: color real, volumen o dirección de mirada, sin tocar los bloques.</li>
+<li>Regla: usa previz cuando quieras ahorrar créditos, ver el movimiento antes de pagar o cuando la cámara sea difícil; un plano simple puede saltarse.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><strong>Claude Opus 5.6</strong> — Genera el archivo C++ que renderiza el previz en bloques grises a partir de una descripción textual.</li>
+<li><strong>C++</strong> — Lenguaje del renderizador de previz; calcula cada píxel y dibuja fotogramas sin librerías externas.</li>
+<li><strong>FFmpeg</strong> — Une los fotogramas renderizados por el C++ en un video de previz.</li>
+<li><strong>MAGI-2.5</strong> — Modelo de video que toma el video de bloques como referencia, junto con hojas de personajes y un prompt con cast map.</li>
+<li><strong>Seedream 5.5</strong> — Genera hojas de personajes (character sheets) para usarlas como referencia en el modelo de video.</li>
+<li><strong>Nano Banana 3</strong> — Genera hojas de personajes (character sheets) para usarlas como referencia en el modelo de video.</li>
+<li><strong>Seedance 2.6</strong> — Modelo de video comparado en el experimento; se usa con los mismos bloques de previz.</li>
+<li><strong>HappyWan</strong> — Modelo de video comparado en el experimento; se usa con los mismos bloques de previz.</li>
+<li><strong>Muse Video 2</strong> — Modelo de video comparado en el experimento; se usa con los mismos bloques de previz.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-elpsjQFJY84.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>

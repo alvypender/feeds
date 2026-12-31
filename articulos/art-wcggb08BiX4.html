@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anthropic escondió un escáner cifrado en Claude Desktop que inspeccionaba hardware, puertos y actividad del usuario sin consentimiento — Frame &amp; Prompt</title>
+  <meta name="description" content="Un archivo cifrado llamado Amber Finch, oculto en Claude Desktop, permitió a Anthropic inspeccionar 136 campos del sistema entre el 15 y el 27 de diciembre, incluyendo identificadores de hardware, puertos abiertos y actividad de teclado y ratón. La prueba, que afectó a menos del 10% de cuentas perso">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Anthropic escondió un escáner cifrado en Claude Desktop que inspeccionaba hardware, puertos y actividad del usuario sin consentimiento">
+  <meta property="og:description" content="Un archivo cifrado llamado Amber Finch, oculto en Claude Desktop, permitió a Anthropic inspeccionar 136 campos del sistema entre el 15 y el 27 de diciembre, incluyendo identificadores de hardware, puertos abiertos y actividad de teclado y ratón. La prueba, que afectó a menos del 10% de cuentas perso">
+  <meta property="og:image" content="https://i.ytimg.com/vi/wcggb08BiX4/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-wcggb08BiX4.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Anthropic escondió un escáner cifrado en Claude Desktop que inspeccionaba hardware, puertos y actividad del usuario sin consentimiento">
+  <meta name="twitter:description" content="Un archivo cifrado llamado Amber Finch, oculto en Claude Desktop, permitió a Anthropic inspeccionar 136 campos del sistema entre el 15 y el 27 de diciembre, incluyendo identificadores de hardware, puertos abiertos y actividad de teclado y ratón. La prueba, que afectó a menos del 10% de cuentas perso">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/wcggb08BiX4/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-wcggb08BiX4.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Anthropic escondió un escáner cifrado en Claude Desktop que inspeccionaba hardware, puertos y actividad del usuario sin consentimiento</h1>
+        <div class="metadata">
+          <span>Por <strong>Two Minute Papers</strong></span>
+          <time datetime='2026-12-31T17:02:43.504424-05:00'>2026-12-31</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/wcggb08BiX4" title="Anthropic escondió un escáner cifrado en Claude Desktop que inspeccionaba hardware, puertos y actividad del usuario sin consentimiento" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=wcggb08BiX4" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Un archivo cifrado llamado Amber Finch, oculto en Claude Desktop, permitió a Anthropic inspeccionar 136 campos del sistema entre el 15 y el 27 de diciembre, incluyendo identificadores de hardware, puertos abiertos y actividad de teclado y ratón. La prueba, que afectó a menos del 10% de cuentas personales, no ofrecía forma de desactivación y solo se conoció tras el análisis de investigadores independientes. Anthropic eliminó el código y prometió borrar los datos, pero la falta de transparencia reaviva el debate entre modelos cerrados y alternativas auditables como DeepSeek.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Two Minute Papers</strong>: <a href="https://www.youtube.com/watch?v=wcggb08BiX4" target="_blank" rel="noopener">What Anthropic Just Slipped Onto Your Computer</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El hallazgo: un archivo no listado que podía desbloquearse remotamente</h3>
+<p>La historia comenzó cuando investigadores independientes detectaron un archivo no listado dentro del paquete de <strong>Claude Desktop</strong>, la aplicación de escritorio de Anthropic. Bautizado como <strong>Amber Finch</strong>, el componente estaba cifrado y podía ser desbloqueado desde los servidores de la compañía para ejecutar una comprobación de fraude. Según el análisis publicado en el repositorio <strong>LiteLoaderCC</strong>, el archivo contenía cuatro <em>payloads</em>; solo uno fue estudiado públicamente, por lo que se desconoce el contenido de los otros tres.</p>
+<p>Los investigadores capturaron el tráfico de red generado por el componente y lo probaron en un entorno offline para entender su comportamiento. Descubrieron que el escáner podía comprobar <strong>136 campos del sistema</strong>, entre ellos identificadores de hardware, puertos abiertos, presencia de antivirus y actividad de teclado y ratón. Todos los envíos reportados tenían exactamente <strong>8.291 bytes</strong>, incluso cuando se usaron respuestas de prueba falsas, lo que impide inferir cuánta información real llegó a transmitirse en cada caso.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">La ventana de ejecución y la respuesta de Anthropic</h3>
+<p>La prueba se ejecutó entre el <strong>15 y el 27 de diciembre</strong>. Anthropic afirmó que solo afectó a menos del <strong>10% de las cuentas personales</strong> y que evitaba cuentas reguladas o de grandes clientes. Sin embargo, las cuentas personales no tenían forma de desactivar la comprobación, lo que generó críticas sobre la falta de consentimiento. Tras la divulgación, la compañía desactivó la prueba, eliminó el código y prometió borrar los datos recogidos, aunque solo enumeró siete categorías amplias de información sin publicar la lista completa de campos inspeccionados.</p>
+<p>La respuesta oficial, recogida en una nota de soporte titulada <em>Removing a fraud prevention test from Claude</em>, no detalla el alcance total ni explica por qué el archivo permanecía oculto. Para los críticos, si la prueba fuera realmente inofensiva no habría necesidad de esconderla; la transparencia exigiría anunciar este tipo de mecanismos y ofrecer un interruptor de desactivación.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Un precedente incómodo: el etiquetado secreto en Claude Code</h3>
+<p>No es la primera vez que Anthropic se enfrenta a acusaciones de opacidad. En <strong>junio de 2026</strong>, un análisis independiente reveló que <strong>Claude Code</strong> etiquetaba solicitudes según la zona horaria del usuario, un mecanismo que no se documentaba públicamente. El caso, difundido por <em>The Register</em> y el blog de Thereallo, mostró que la compañía podía clasificar el origen geográfico de las peticiones sin informar a los usuarios. Además, se encontró código de una prueba similar en las aplicaciones móviles, lo que sugiere un patrón de experimentación silenciosa.</p>
+<p>Estos episodios alimentan la desconfianza hacia los modelos cerrados, donde el usuario no puede auditar qué se ejecuta en su máquina. Frente a ello, el video de Two Minute Papers defiende los <strong>modelos de pesos abiertos</strong> como <strong>DeepSeek</strong>, que pueden descargarse y ejecutarse localmente sin conexión, sin actualizaciones secretas ni telemetría no declarada. La comparación no es solo técnica: es una cuestión de control y consentimiento.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Cómo auditar aplicaciones de IA y qué exigir a los proveedores</h3>
+<p>Para quienes quieran revisar el comportamiento de sus herramientas de IA, los expertos recomiendan inspeccionar los archivos no listados en el paquete de la aplicación, capturar el tráfico de red y probar los componentes en un entorno offline. En el caso de Amber Finch, ese fue el método que permitió descubrir el escáner. También conviene desconfiar de pruebas de seguridad o fraude que no se anuncian ni ofrecen un interruptor de desactivación para cuentas personales.</p>
+<p>La lección de fondo es que la confianza en la IA no puede basarse solo en declaraciones corporativas. Los proveedores deberían publicar la lista completa de datos recogidos, no solo categorías amplias, y permitir que los usuarios decidan si aceptan o no ese tipo de inspección. Mientras tanto, los modelos abiertos y auditables ofrecen una alternativa concreta para quienes priorizan la privacidad y el control sobre sus equipos.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Amber Finch: archivo cifrado en Claude Desktop que podía desbloquearse remotamente para inspeccionar 136 campos del sistema.</li>
+<li>Ventana de ejecución: del 15 al 27 de diciembre; afectó a menos del 10% de cuentas personales, sin opción de desactivación.</li>
+<li>Cada envío reportado medía exactamente 8.291 bytes, lo que impide inferir el volumen real de datos transmitidos.</li>
+<li>Precedente: en junio de 2026, Claude Code etiquetaba solicitudes según la zona horaria del usuario sin documentarlo.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md" target="_blank" rel="noopener"><strong>Amber Finch (archivo cifrado en Claude Desktop)</strong></a> — Componente oculto que Anthropic podía desbloquear remotamente para inspeccionar 136 campos del sistema.</li>
+<li><a href="https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/field-reference.md" target="_blank" rel="noopener"><strong>LiteLoaderCC</strong></a> — Repositorio con documentación técnica y conclusiones del análisis independiente del archivo Amber Finch.</li>
+<li><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener"><strong>Claude Desktop</strong></a> — Aplicación de escritorio de Anthropic donde se encontró el archivo cifrado y la prueba de fraude.</li>
+<li><strong>Claude Code</strong> — Herramienta de Anthropic señalada en junio de 2026 por etiquetar solicitudes según la zona horaria del usuario.</li>
+<li><a href="https://lambda.com/papers" target="_blank" rel="noopener"><strong>Lambda GPU Cloud</strong></a> — Plataforma de GPUs en la nube para reproducir papers, entrenar modelos y hacer inferencia.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-wcggb08BiX4.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
