@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anthropic en el ojo del huracán: espionaje en Claude, reembolsos millonarios y el lanzamiento de Opus 5.6 y Sonnet 5.6 — Frame &amp; Prompt</title>
+  <meta name="description" content="Anthropic enfrenta una tormenta perfecta: la app de escritorio de Claude recolectó datos del sistema sin consentimiento mediante el componente Umber Finch, y la empresa se negó inicialmente a reembolsar $100,000 a un investigador. A pesar de la polémica, lanzó los modelos Opus 5.6 y Sonnet 5.6 con m">
+  
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Anthropic en el ojo del huracán: espionaje en Claude, reembolsos millonarios y el lanzamiento de Opus 5.6 y Sonnet 5.6">
+  <meta property="og:description" content="Anthropic enfrenta una tormenta perfecta: la app de escritorio de Claude recolectó datos del sistema sin consentimiento mediante el componente Umber Finch, y la empresa se negó inicialmente a reembolsar $100,000 a un investigador. A pesar de la polémica, lanzó los modelos Opus 5.6 y Sonnet 5.6 con m">
+  <meta property="og:image" content="https://i.ytimg.com/vi/djqWBt0TY1A/hqdefault.jpg">
+  <meta property="og:url" content="https://alvypender.github.io/feeds/articulos/art-djqWBt0TY1A.html">
+  <meta property="og:site_name" content="Frame &amp; Prompt">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Anthropic en el ojo del huracán: espionaje en Claude, reembolsos millonarios y el lanzamiento de Opus 5.6 y Sonnet 5.6">
+  <meta name="twitter:description" content="Anthropic enfrenta una tormenta perfecta: la app de escritorio de Claude recolectó datos del sistema sin consentimiento mediante el componente Umber Finch, y la empresa se negó inicialmente a reembolsar $100,000 a un investigador. A pesar de la polémica, lanzó los modelos Opus 5.6 y Sonnet 5.6 con m">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/djqWBt0TY1A/hqdefault.jpg">
+  
+  <link rel="canonical" href="https://alvypender.github.io/feeds/articulos/art-djqWBt0TY1A.html">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://alvypender.github.io/feeds/frame-prompt-icon.png">
+  <link rel="shortcut icon" type="image/x-icon" href="https://alvypender.github.io/feeds/favicon.ico">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      padding: 1.75rem 1.2rem 4rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header.site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-align: center;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.2rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #f0f6fc;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .feed-link {
+      font-size: 0.85rem;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .feed-link:hover {
+      text-decoration: underline;
+    }
+    h1.article-title {
+      font-size: 1.85rem;
+      line-height: 1.35;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f0f6fc;
+    }
+    .metadata {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.92rem;
+      color: #8b949e;
+      margin-bottom: 1.8rem;
+    }
+    .metadata strong {
+      color: #e6edf3;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      border: 1px solid #30363d;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .yt-actions {
+      text-align: center;
+      margin-bottom: 2.2rem;
+    }
+    .yt-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      color: #f0f6fc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .yt-button:hover {
+      background: #21262d;
+      border-color: #58a6ff;
+      color: #58a6ff;
+    }
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #d0d7de;
+    }
+    .article-content p {
+      margin-bottom: 1.4rem;
+    }
+    .article-content h2, .article-content h3, .article-content h4 {
+      color: #f0f6fc;
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .article-content blockquote {
+      background: #161b22;
+      border-left: 4px solid #58a6ff;
+      padding: 1.15rem 1.4rem;
+      margin: 1.6rem 0;
+      border-radius: 0 8px 8px 0;
+      font-style: normal;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f0f6fc;
+    }
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1.6rem 1.5rem;
+    }
+    .article-content li {
+      margin-bottom: 0.6rem;
+      color: #d0d7de;
+    }
+    .article-content a {
+      color: #58a6ff;
+      text-decoration: underline;
+    }
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    footer.site-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #21262d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="https://alvypender.github.io/feeds/frame-prompt.html" class="brand">
+        <img src="https://alvypender.github.io/feeds/frame-prompt-icon.png" alt="Frame &amp; Prompt logo">
+        <span>F&amp;P · AV</span>
+      </a>
+      <a href="https://alvypender.github.io/feeds/frame-prompt.xml" class="feed-link">Suscripción Atom XML</a>
+    </header>
+
+    <main>
+      <article>
+        <h1 class="article-title">Anthropic en el ojo del huracán: espionaje en Claude, reembolsos millonarios y el lanzamiento de Opus 5.6 y Sonnet 5.6</h1>
+        <div class="metadata">
+          <span>Por <strong>Matt Wolfe (mreflow)</strong></span>
+          <time datetime='2027-01-01T17:27:16.755378-05:00'>2027-01-01</time>
+        </div>
+
+        <div class="video-wrapper">
+  <iframe src="https://www.youtube-nocookie.com/embed/djqWBt0TY1A" title="Anthropic en el ojo del huracán: espionaje en Claude, reembolsos millonarios y el lanzamiento de Opus 5.6 y Sonnet 5.6" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+        <div class="yt-actions">
+  <a href="https://www.youtube.com/watch?v=djqWBt0TY1A" target="_blank" rel="noopener noreferrer" class="yt-button">▶ Ver video original en YouTube ↗</a>
+</div>
+
+        <div class="article-content">
+          <div style="font-family: Georgia, serif; line-height: 1.7; ">
+
+<blockquote style="margin: 1em 0 1.4em 0; padding: 12px 16px;   font-style: normal; ">Anthropic enfrenta una tormenta perfecta: la app de escritorio de Claude recolectó datos del sistema sin consentimiento mediante el componente Umber Finch, y la empresa se negó inicialmente a reembolsar $100,000 a un investigador. A pesar de la polémica, lanzó los modelos Opus 5.6 y Sonnet 5.6 con mejoras notables en generación de assets 3D. Mientras tanto, Grok 5 entra en beta, Codex permite crear apps para iPhone y la robótica avanza con 1X NEO y Tesla Optimus.</blockquote>
+<p style="font-size: 0.9em;  margin-bottom: 1.5em;"><strong>Matt Wolfe (mreflow)</strong>: <a href="https://www.youtube.com/watch?v=djqWBt0TY1A" target="_blank" rel="noopener">AI News: Anthropic Really Messed This Up</a></p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Umber Finch: el componente oculto que encendió las alarmas</h3>
+<p>La controversia estalló cuando se descubrió que la aplicación de escritorio de Claude incluía un componente llamado <strong>Umber Finch</strong>, diseñado para recolectar información del sistema sin el consentimiento explícito de los usuarios. Según el análisis técnico difundido por Matt Wolfe, este módulo se ejecutó entre el <strong>15 y el 27 de diciembre</strong> en menos del 10% de las cuentas gratuitas, Pro, Max y Ultra que utilizaban la app de escritorio, aunque no afectó a cuentas Team ni Enterprise. La prueba clave se realizó en un Windows desconectado de internet: Umber Finch efectuó <strong>153 consultas</strong> y generó un informe con <strong>136 campos</strong>, incluyendo datos sensibles como el uso de VPN, antivirus, cifrado de disco, acceso remoto y herramientas de gestión empresarial.</p>
+<p>Anthropic afirmó que el componente no leyó chats ni documentos, y que su propósito era la prevención de fraudes. Sin embargo, la empresa no informó a los usuarios, lo que desató críticas por falta de transparencia. El componente ya fue desactivado y la compañía publicó una nota de soporte explicando su eliminación. El caso recuerda que incluso las empresas más reputadas en privacidad pueden tropezar con prácticas opacas cuando priorizan la seguridad interna sobre la comunicación clara.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">El reembolso negado y la restricción a la investigación</h3>
+<p>La polémica se profundizó con el caso de <strong>Victor Taelin</strong>, un investigador que pagó <strong>$100,000</strong> a Anthropic por uso de Claude en sus proyectos de investigación. Taelin solicitó un reembolso después de que sus prompts fueran rechazados y de que la empresa restringiera el uso de Opus para pre-entrenamiento de modelos. Anthropic anunció el <strong>18 de diciembre</strong> que bloquearía ciertos tipos de investigación de IA con el nuevo modelo Opus, lo que afectó directamente a Taelin. La negativa inicial a devolver el dinero generó indignación en la comunidad, y el caso se convirtió en un símbolo de las tensiones entre las políticas de uso y las expectativas de los clientes de alto valor.</p>
+<p>En paralelo, se conoció que <strong>SpaceX utilizó Claude</strong> para destilar respuestas y entrenar su modelo Grok durante más de un año, hasta que Anthropic bloqueó el acceso a empleados de SpaceX y Tesla. La relación entre ambas compañías es compleja: Anthropic paga a SpaceX <strong>$3 mil millones mensuales</strong> por alquiler de GPUs, lo que añade una capa de conflicto de intereses. Dario Amodei, CEO de Anthropic, ha propuesto legislación que vincule el poder de cómputo para investigación de IA con estándares de seguridad, una postura que algunos interpretan como un intento de regular a sus competidores.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Claude Opus 5.6 y Sonnet 5.6: la respuesta en forma de modelos</h3>
+<p>A pesar de las críticas, Anthropic lanzó los modelos <strong>Claude Opus 5.6</strong> y <strong>Sonnet 5.6</strong>, que ya están disponibles. Sonnet 5.6 es el modelo predeterminado para usuarios gratuitos, mientras que Opus 5.6 se posiciona como la opción premium para tareas complejas. La mejora más destacada está en la <strong>generación de assets 3D</strong>: en una comparación directa, Opus 5.6 produjo un lobo 3D de mayor calidad que GPT-6 Astra, aunque fue más lento. Además, la funcionalidad beta <strong>Claude 3D Builds</strong> permite generar modelos 3D directamente desde Claude, disponible para suscriptores Pro, Max y Ultra.</p>
+<p>En una prueba práctica, un soporte para cartas One Piece diseñado por Claude encajó perfectamente en el sistema Gridfinity, aunque el divisor resultó ligeramente alto, lo que demuestra buena precisión pero necesidad de ajustes. Para quienes generan assets 3D, la recomendación es usar Opus 5.6 en lugar de Astra, priorizando calidad sobre velocidad. Estos lanzamientos buscan recuperar la confianza de los usuarios tras la polémica de privacidad.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Grok 5, Codex y otras herramientas que mueven el tablero</h3>
+<p>El ecosistema de IA no se detiene. <strong>Grok 5</strong> entró en beta con acceso mediante solicitud, y aunque en el índice de inteligencia artificial obtiene <strong>60 puntos</strong> frente a 61 de Astra y 65 de Opus 5.6, representa un salto generacional respecto a Grok 4.7 (34 puntos). Su costo es competitivo: <strong>$4.27 por tarea</strong> en Codebench 4.1, frente a $15.62 de Opus 5.6. Por otro lado, <strong>Codex Cloud</strong> de OpenAI permite construir y previsualizar apps para iPhone directamente desde el iPhone o la computadora, dentro de los planes ChatGPT Plus, Pro o Business. La vista previa es mediante enlace privado, y para instalar la app se requiere un Mac con Xcode.</p>
+<p>Otras herramientas destacadas incluyen <strong>GPT-Ada</strong>, un modelo de OpenAI para desarrollo de juegos que se usó para crear un juego basado en la película Critters, disponible en Mac y Windows; aunque los controles resultaron demasiado sensibles, el aspecto visual era bueno. <strong>Qwen-Image 3.5</strong> de Alibaba se especializa en ediciones múltiples sobre una misma imagen y generación con fondo transparente, ideal para mantener consistencia en rostros y manos. La función <strong>Skydive</strong> en ChatGPT permite controlar la computadora por voz y clics, pero consume rápidamente la cuota de uso, por lo que se recomienda moderación. En el ámbito de la conducción autónoma, el benchmark <strong>DrivingBench</strong> evaluó modelos en circuitos de conos: GPT-6 Astra completó el circuito en un Toyota Corolla, mientras que Gemini 4 Carbon en un Tesla tardó más de 35 minutos debido a pausas para &#x27;pensar&#x27;, lo que evidencia que los modelos aún son lentos en conducción real.</p>
+<h3 style="margin-top: 1.4em; margin-bottom: 0.4em;">Robótica: 1X NEO y Tesla Optimus dan pasos firmes</h3>
+<p>La robótica humanoide avanza con hitos concretos. <strong>1X NEO</strong> comenzó sus primeras entregas a amigos y familiares, con preórdenes abiertas en San Francisco. La empresa eliminó el modo de control remoto, lo que indica un mayor grado de autonomía. Por su parte, <strong>Tesla Optimus Gen 3</strong> demostró ser capaz de jugar al fútbol de forma autónoma utilizando cámaras y cómputo a bordo, un avance significativo en percepción y control motor. Estos desarrollos, aunque incipientes, marcan la dirección hacia robots domésticos y de asistencia cada vez más capaces.</p>
+<h4 style="margin-top: 1.6em; margin-bottom: 0.4em;">Claves prácticas para recordar</h4><ul>
+<li>Umber Finch: 153 consultas y 136 campos recolectados en Windows sin internet; ejecutado del 15 al 27 de diciembre en &lt;10% de cuentas gratuitas, Pro, Max y Ultra (no Team/Enterprise).</li>
+<li>Victor Taelin pagó $100,000 a Anthropic; reembolso negado inicialmente tras restricciones a investigación con Opus.</li>
+<li>Grok 5: $4.27/tarea en Codebench 4.1 vs. $15.62 de Opus 5.6; puntaje 60 en índice de IA (Astra 61, Opus 5.6 65).</li>
+<li>Para assets 3D, usar Claude Opus 5.6 (mejor calidad que Astra, aunque más lento); Claude 3D Builds beta disponible en planes Pro, Max y Ultra.</li>
+</ul>
+<h4 style="margin-top: 1.4em; margin-bottom: 0.4em;">Herramientas y enlaces mencionados</h4><ul>
+<li><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener"><strong>Claude Desktop (Umber Finch)</strong></a> — Componente de la app de escritorio que recolectaba datos del sistema sin consentimiento; ya desactivado.</li>
+<li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener"><strong>Claude Opus 5.6 y Sonnet 5.6</strong></a> — Nuevos modelos de Anthropic; Sonnet 5.6 es el predeterminado gratuito, Opus 5.6 destaca en generación de assets 3D.</li>
+<li><a href="https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds" target="_blank" rel="noopener"><strong>Claude 3D Builds (beta)</strong></a> — Funcionalidad beta para generar modelos 3D directamente desde Claude, para planes Pro, Max y Ultra.</li>
+<li><a href="https://spacexsi.com/news/grok-5" target="_blank" rel="noopener"><strong>Grok 5 (beta)</strong></a> — Nuevo modelo de SpaceX para coding, ingeniería y trabajo de conocimiento; acceso mediante solicitud.</li>
+<li><a href="https://x.com/OpenAIDevs/status/2137619257206976604" target="_blank" rel="noopener"><strong>Codex Cloud (OpenAI)</strong></a> — Permite construir y previsualizar apps para iPhone desde el iPhone o computadora, dentro de ChatGPT Plus, Pro o Business.</li>
+<li><a href="https://openai.com/index/next-generation-game-development/" target="_blank" rel="noopener"><strong>GPT-Ada</strong></a> — Modelo de OpenAI para desarrollo de juegos; usado para crear un juego basado en Critters, disponible en Mac y Windows.</li>
+<li><a href="https://qwen.ai/blog?id=qwen-image-3.5" target="_blank" rel="noopener"><strong>Qwen-Image 3.5</strong></a> — Modelo de imagen de Alibaba especializado en ediciones múltiples sobre una misma imagen y generación con fondo transparente.</li>
+<li><a href="https://drivingbench.com/" target="_blank" rel="noopener"><strong>DrivingBench</strong></a> — Benchmark que evalúa modelos de IA conduciendo vehículos reales en circuitos de conos.</li>
+<li><a href="https://www.1x.tech/discover/1x-delivery-update" target="_blank" rel="noopener"><strong>1X NEO</strong></a> — Robot humanoide de 1X; primeras entregas a amigos y familiares con preórdenes en San Francisco; se eliminó el modo de control remoto.</li>
+<li><a href="https://x.com/Tesla/status/2138675713834365309" target="_blank" rel="noopener"><strong>Tesla Optimus Gen 3</strong></a> — Robot humanoide de Tesla que juega al fútbol de forma autónoma usando cámaras y cómputo a bordo.</li>
+</ul>
+</div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>Frame &amp; Prompt</span>
+      <a href="https://alvypender.github.io/feeds/articulos/art-djqWBt0TY1A.html" style="color: inherit; text-decoration: none;">Enlace permanente</a>
+    </footer>
+  </div>
+</body>
+</html>
