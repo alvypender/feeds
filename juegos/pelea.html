@@ -430,19 +430,47 @@ const note=(...a)=>{if(NET.role=='host'&&S.mode!='demo'&&NET.ev.length<80)NET.ev
 function showNet(h,p,o={}){$('sel').hidden=$('msg').hidden=$('menu').hidden=true;$('net').hidden=false;$('nh').textContent=h;$('np').textContent=p;$('code').hidden=$('wa').hidden=!o.code;$('code').textContent=o.code||'';$('ask').hidden=!o.ask;if(S.mode!='demo'){demo();ui()}}
 const inviteURL=()=>location.protocol.startsWith('http')?location.href.split('#')[0]+'#'+NET.code:'';
 function lobby(){quit();showNet('Pelea con un amigo','Cada uno en su celular y con internet. Uno crea la sala y el otro entra.',{ask:true})}
-function quit(){const p=NET.peer;Object.assign(NET,{role:null,conn:null,peer:null,ev:[],pick:{},snap:null,lost:false});NET.rpad.x=NET.rpad.y=0;S.ladder=[];try{p?.destroy()}catch(e){}$('ok').disabled=false;$('ok').textContent='¡Este!'}
+function quit(){const p=NET.peer,q=NET.mq;if(q)setTimeout(()=>q.forEach(m=>m.end()),300);Object.assign(NET,{role:null,conn:null,peer:null,mq:null,shown:false,gid:null,code:'',ev:[],pick:{},snap:null,lost:false});NET.rpad.x=NET.rpad.y=0;S.ladder=[];try{p?.destroy()}catch(e){}$('ok').disabled=false;$('ok').textContent='¡Este!'}
 function home(){quit();S.pa=false;for(const i of['net','sel','msg'])$(i).hidden=true;$('menu').hidden=false;demo();ui()}
 function dropped(t='El otro celular se desconectó'){if(!NET.role)return;quit();S.pa=false;showNet(t,'Revisen el internet y vuelvan a intentarlo. Si uno sale a otra aplicación, la pelea se corta.',{ask:true})}
-const ERR={'peer-unavailable':'Esa sala no existe','network':'No hay conexión','server-error':'No hay conexión','socket-error':'No hay conexión','browser-incompatible':'Este navegador no puede pelear en línea'};
-function peer(id){const o=window.PEER_OPTS||{},p=id?new Peer(id,o):new Peer(o);NET.peer=p;p.on('error',e=>{if(NET.peer!==p)return;if(e.type=='unavailable-id')return create();if(NET.conn?.open)return;dropped(ERR[e.type]||'No se pudo conectar')});return p}
-function create(){quit();NET.role='host';NET.code=[1,2,3,4].map(()=>ABC[R()*ABC.length|0]).join('');showNet('Creando la sala…','');
-  const code=NET.code,p=peer(PRE+code);p.on('open',()=>{showNet('Tu sala está lista',inviteURL()?'Mándale la invitación y espera aquí a que entre.':'Dile que abra el juego, toque Con un amigo y escriba este código.',{code});const u=inviteURL();$('wa').href='https://wa.me/?text='+encodeURIComponent(`¡Te reto en La pelotera! Código ${code}${u?' '+u:''}`)});
-  p.on('connection',c=>{if(NET.conn){c.on('open',()=>c.close());return}wire(c)})}
-function join(code){code=code.toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,4);if(code.length<4){$('np').textContent='El código tiene 4 letras o números.';return}
-  quit();NET.role='guest';NET.code=code;showNet('Entrando a la sala '+code+'…','');const p=peer();p.on('open',()=>wire(p.connect(PRE+code,{reliable:true})));
-  setTimeout(()=>{if(NET.peer===p&&!NET.conn?.open)dropped('No se pudo entrar')},15000)}
-function wire(c){NET.conn=c;c.on('open',()=>{if(NET.conn!==c)return;NET.seen=performance.now();$("net").hidden=true;select()});
+/* Dos vías a la vez: directa (PeerJS) y, si la red no la deja, por un servidor intermedio (MQTT por WebSocket) */
+const RELAYS=()=>window.RELAY_URLS||['wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt'];
+function mqtt(url,topic,onmsg,onopen){ // cliente mínimo MQTT 3.1.1, QoS 0
+  const E=new TextEncoder,D=new TextDecoder,str=t=>{const b=E.encode(t);return[b.length>>8,b.length&255,...b]};let buf=new Uint8Array(0),ws,tick,dead=false;const M={ok:false,url};
+  const pack=(h,body)=>{let n=body.length;const l=[];do{let x=n%128;n=n/128|0;if(n)x|=128;l.push(x)}while(n);const o=new Uint8Array(1+l.length+body.length);o[0]=h;o.set(l,1);o.set(body,1+l.length);if(ws?.readyState==1)ws.send(o)};
+  const open=()=>{if(dead)return;try{ws=new WebSocket(url,'mqtt')}catch(e){return}const w=ws;buf=new Uint8Array(0);w.binaryType='arraybuffer';
+    w.onopen=()=>pack(16,[...str('MQTT'),4,2,0,60,...str('lp'+R().toString(36).slice(2,12))]);
+    w.onmessage=e=>{const q=new Uint8Array(buf.length+e.data.byteLength);q.set(buf);q.set(new Uint8Array(e.data),buf.length);buf=q;
+      for(;;){let i=1,n=0,m=1,x;do{if(i>=buf.length)return;x=buf[i++];n+=(x&127)*m;m*=128}while(x&128);if(buf.length<i+n)return;const h=buf[0]>>4,p=buf.slice(i,i+n);buf=buf.slice(i+n);
+        if(h==2&&p[1]==0)pack(130,[0,1,...str(topic),0]);else if(h==9){M.ok=true;onopen?.(M)}else if(h==3){const l=p[0]*256+p[1];try{onmsg(JSON.parse(D.decode(p.slice(2+l))),M)}catch(err){}}}};
+    w.onclose=()=>{M.ok=false;if(!dead&&w===ws)setTimeout(()=>{if(!dead&&(!ws||ws.readyState>1))open()},1500)}};
+  tick=setInterval(()=>pack(192,[]),25000);open();
+  M.pub=(t,o)=>pack(48,[...str(t),...E.encode(JSON.stringify(o))]);M.wake=()=>{if(!dead&&(!ws||ws.readyState>1))open()};M.end=()=>{dead=true;clearInterval(tick);try{ws?.close()}catch(e){}};return M}
+const TOP='lapelotera/saturno/';
+function relayConn(m,to){const H={};return{relay:true,open:true,m,to,send(o){m.pub(to,o)},on(k,f){H[k]=f;if(k=='open')setTimeout(f)},fire(k,d){H[k]?.(d)},close(){this.open=false}}}
+function claim(c){NET.conn=c;NET.seen=performance.now();$('net').hidden=true;select()}
+function wire(c){c.on('open',()=>{if(NET.conn?.open||!NET.role){c.close();return}claim(c)});
   c.on('data',d=>{if(NET.conn===c&&d&&typeof d=='object'){NET.seen=performance.now();heard(d)}});c.on('close',()=>{if(NET.conn===c)dropped()});c.on('error',()=>{if(NET.conn===c)dropped()})}
+function peer(id){const o=window.PEER_OPTS||{};let p;try{p=id?new Peer(id,o):new Peer(o)}catch(e){return null}NET.peer=p;
+  p.on('error',e=>{if(NET.peer===p&&e.type=='unavailable-id'&&!NET.shown)create()});p.on('disconnected',()=>{if(NET.peer===p&&NET.role=='host'&&!NET.conn)setTimeout(()=>{try{if(!p.destroyed&&p.disconnected)p.reconnect()}catch(e){}},1500)});return p}
+function room(){if(NET.shown||NET.role!='host')return;NET.shown=true;const code=NET.code,u=inviteURL();
+  showNet('Tu sala está lista',u?'Mándale la invitación y vuelve aquí a esperarlo. No cierres el juego.':'Dile que abra el juego, toque Con un amigo y escriba este código.',{code});
+  $('wa').href='https://wa.me/?text='+encodeURIComponent(`¡Te reto en La pelotera! Código ${code}${u?' '+u:''}`)}
+function create(){quit();NET.role='host';NET.code=[1,2,3,4].map(()=>ABC[R()*ABC.length|0]).join('');showNet('Creando la sala…','');const code=NET.code;
+  const p=peer(PRE+code);p?.on('open',room);p?.on('connection',wire);
+  NET.mq=RELAYS().map(u=>mqtt(u,TOP+code+'/h',(d,m)=>{if(NET.role!='host'||NET.code!=code||!d||typeof d.g!='string')return;const c=NET.conn;
+    if(d.k=='hola'){if(c?.relay){if(c.g==d.g)c.m.pub(c.to,{k:'va'});return}const n=relayConn(m,TOP+code+'/'+d.g);n.g=d.g;const old=c;NET.conn=null;wire(n);m.pub(n.to,{k:'va'});if(old)try{old.close()}catch(e){}}
+    else if(c?.relay&&c.g==d.g&&c.m===m)c.fire('data',d)},room));
+  wait(20000,()=>!NET.shown,'No hay conexión')}
+function wait(ms,bad,t){const c=NET.code,r=NET.role;setTimeout(()=>{if(NET.code===c&&NET.role===r&&bad())dropped(t)},ms)}
+function join(code){code=code.toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,4);if(code.length<4){$('np').textContent='El código tiene 4 letras o números.';return}
+  quit();NET.role='guest';NET.code=code;showNet('Entrando a la sala '+code+'…','');const g=R().toString(36).slice(2,12),me=()=>NET.role=='guest'&&NET.code==code&&NET.gid==g;NET.gid=g;
+  const p=peer();p?.on('open',()=>{if(me()&&!NET.conn)wire(p.connect(PRE+code,{reliable:true}))});
+  NET.mq=RELAYS().map(u=>mqtt(u,TOP+code+'/'+g,(d,m)=>{if(!me()||!d)return;if(d.k=='va'){if(!NET.conn){const n=relayConn(m,TOP+code+'/h'),s=n.send.bind(n);n.send=o=>s({...o,g});wire(n)}}else if(NET.conn?.relay&&NET.conn.m===m)NET.conn.fire('data',d)}));
+  let n=0;const t=setInterval(()=>{if(!me()||NET.conn?.open)return clearInterval(t);n++;if(n==6&&NET.peer){const q=NET.peer;NET.peer=null;try{q.destroy()}catch(e){}$('np').textContent='Buscando otra ruta… El otro celular debe tener el juego abierto en la sala.'}
+    if(n>=6)for(const m of NET.mq)if(m.ok)m.pub(TOP+code+'/h',{k:'hola',g})},1000);
+  wait(45000,()=>!NET.conn?.open,'No se pudo entrar a la sala')}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){NET.mq?.forEach(m=>m.wake());const p=NET.peer;try{if(p&&!p.destroyed&&p.disconnected)p.reconnect()}catch(e){}if(NET.conn)NET.seen=performance.now()}});
 function accept(){NET.pick[mine()]=S.me;send({k:'pick',id:S.me});$('ok').disabled=true;$('ok').textContent='Esperando al otro…';if(S.mode=='end')msg('Listo para la revancha','Esperando a que el otro acepte.','Cambiar peleador',select,'Salir',home);go()}
 function go(){const a=NET.pick[0],b=NET.pick[1];if(NET.role!='host'||!a||!b)return;NET.pick={};NET.n=(NET.n||0)+1;send({k:'go',a,b,st:NET.n%3});begin(a,b,NET.n%3);startRound()}
 function begin(a,b,st){$('sel').hidden=$('msg').hidden=$('net').hidden=true;$('ok').disabled=false;$('ok').textContent='¡Este!';S.pa=false;S.mode='intro';duel(a,b,1,st);pops=[];bits=[];big=null}
@@ -455,7 +483,7 @@ function heard(d){const g=NET.role=='guest';
   else if(g&&d.k=='s'&&F.length)apply(d);
   else if(g&&d.k=='end')finish(!d.w)}
 const r1=v=>Math.round(v*10)/10,r2=v=>Math.round(v*100)/100;
-function snapshot(dt){NET.acc+=dt;if(NET.acc<1/32)return;NET.acc=0;
+function snapshot(dt){NET.acc+=dt;if(NET.acc<(NET.conn.relay?1/16:1/32))return;NET.acc=0;
   send({k:'s',m:S.mode,t:r1(S.time),sh:r2(shake),dk:r2(S.dark||0),ex:r1(excite),f:F.map(f=>[r1(f.x),r1(f.y),f.dir,r1(f.hp),r1(f.lag),r1(f.en),f.st,f.item||0,f.rot==null?null:r2(f.rot),r2(f.tilt||0),r2(f.inv),f.sup?1:0,f.flash>0?1:0,f.wins,[r1(f.p.h),r2(f.p.l),...f.p.F.map(r1),...f.p.B.map(r1),...f.p.f.map(r1),...f.p.b.map(r1)]]),
     q:shots.filter(s=>!(s.late>0)).map(s=>[s.kind,r1(s.x),r1(s.y),s.r,r2(s.rot),r2(s.t),Math.round(s.vx),s.fire?1:0,s.big?1:0]),e:NET.ev.splice(0)})}
 function apply(d){const old=S.mode;S.mode=d.m;S.time=d.t;shake=Math.max(shake,d.sh);S.dark=d.dk;excite=d.ex;let w=false;
@@ -468,9 +496,9 @@ function finish(w){S.mode='end';ui();const o=F[1-mine()].k.n;msg(w?'¡Ganaste la
 let lx=0,ly=0;
 function netFrame(dt){if(!NET.conn?.open)return;
   if(NET.role=='guest'){readKeys();const x=r1(PAD.x),y=r1(PAD.y);NET.acc+=dt;if(x!=lx||y!=ly||NET.acc>1){lx=x;ly=y;NET.acc=0;send({k:'pad',x,y})}
-    if(['intro','fight','ko'].includes(S.mode)&&NET.snap){const t=1-Math.exp(-30*dt);for(const f of F){f.x=lerp(f.x,f.nx,t);f.y=lerp(f.y,f.ny,t);mix(f.p,f.np,1-Math.exp(-40*dt));if(f.rot!=null)f.rot+=dt*20}for(const s of shots)s.x+=s.vx*dt}}
+    if(['intro','fight','ko'].includes(S.mode)&&NET.snap){const t=1-Math.exp(-(NET.conn.relay?16:30)*dt);for(const f of F){f.x=lerp(f.x,f.nx,t);f.y=lerp(f.y,f.ny,t);mix(f.p,f.np,1-Math.exp(-40*dt));if(f.rot!=null)f.rot+=dt*20}for(const s of shots)s.x+=s.vx*dt}}
   else if(['intro','fight','ko'].includes(S.mode))snapshot(dt);else if((NET.acc+=dt)>1){NET.acc=0;send({k:'hi'})}
-  const q=performance.now()-NET.seen;if(q>12000)dropped();else if(q>1800&&!(big?.w))big={t:'Esperando al otro…',l:.5,d:.5,f:'#fff',w:1}}
+  const q=performance.now()-NET.seen;if(q>25000)dropped();else if(q>1800&&!(big?.w))big={t:'Esperando al otro…',l:.5,d:.5,f:'#fff',w:1}}
 
 /* ---------- PANTALLA ---------- */
 let vw,vh,sh,Z,dpr,fy;
