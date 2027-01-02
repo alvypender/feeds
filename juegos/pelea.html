@@ -434,12 +434,12 @@ function quit(){const p=NET.peer,q=NET.mq;if(q)setTimeout(()=>q.forEach(m=>m.end
 function home(){quit();S.pa=false;for(const i of['net','sel','msg'])$(i).hidden=true;$('menu').hidden=false;demo();ui()}
 function dropped(t='El otro celular se desconectó'){if(!NET.role)return;quit();S.pa=false;showNet(t,'Revisen el internet y vuelvan a intentarlo. Si uno sale a otra aplicación, la pelea se corta.',{ask:true})}
 /* Dos vías a la vez: directa (PeerJS) y, si la red no la deja, por un servidor intermedio (MQTT por WebSocket) */
-const RELAYS=()=>window.RELAY_URLS||['wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt'];
+const RELAYS=()=>window.RELAY_URLS||['wss://mqtt.eclipseprojects.io/mqtt','wss://public:public@public.cloud.shiftr.io/','wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt'];
 function mqtt(url,topic,onmsg,onopen){ // cliente mínimo MQTT 3.1.1, QoS 0
-  const E=new TextEncoder,D=new TextDecoder,str=t=>{const b=E.encode(t);return[b.length>>8,b.length&255,...b]};let buf=new Uint8Array(0),ws,tick,dead=false;const M={ok:false,url};
+  const E=new TextEncoder,D=new TextDecoder,str=t=>{const b=E.encode(t);return[b.length>>8,b.length&255,...b]};const cred=url.match(/\/\/(\w+):(\w+)@/);if(cred)url=url.replace(/\w+:\w+@/,'');let buf=new Uint8Array(0),ws,tick,dead=false;const M={ok:false,url};
   const pack=(h,body)=>{let n=body.length;const l=[];do{let x=n%128;n=n/128|0;if(n)x|=128;l.push(x)}while(n);const o=new Uint8Array(1+l.length+body.length);o[0]=h;o.set(l,1);o.set(body,1+l.length);if(ws?.readyState==1)ws.send(o)};
   const open=()=>{if(dead)return;try{ws=new WebSocket(url,'mqtt')}catch(e){return}const w=ws;buf=new Uint8Array(0);w.binaryType='arraybuffer';
-    w.onopen=()=>pack(16,[...str('MQTT'),4,2,0,60,...str('lp'+R().toString(36).slice(2,12))]);
+    w.onopen=()=>pack(16,[...str('MQTT'),4,cred?194:2,0,60,...str('lp'+R().toString(36).slice(2,12)),...(cred?[...str(cred[1]),...str(cred[2])]:[])]);
     w.onmessage=e=>{const q=new Uint8Array(buf.length+e.data.byteLength);q.set(buf);q.set(new Uint8Array(e.data),buf.length);buf=q;
       for(;;){let i=1,n=0,m=1,x;do{if(i>=buf.length)return;x=buf[i++];n+=(x&127)*m;m*=128}while(x&128);if(buf.length<i+n)return;const h=buf[0]>>4,p=buf.slice(i,i+n);buf=buf.slice(i+n);
         if(h==2&&p[1]==0)pack(130,[0,1,...str(topic),0]);else if(h==9){M.ok=true;onopen?.(M)}else if(h==3){const l=p[0]*256+p[1];try{onmsg(JSON.parse(D.decode(p.slice(2+l))),M)}catch(err){}}}};
@@ -468,6 +468,7 @@ function join(code){code=code.toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,4);
   const p=peer();p?.on('open',()=>{if(me()&&!NET.conn)wire(p.connect(PRE+code,{reliable:true}))});
   NET.mq=RELAYS().map(u=>mqtt(u,TOP+code+'/'+g,(d,m)=>{if(!me()||!d)return;if(d.k=='va'){if(!NET.conn){const n=relayConn(m,TOP+code+'/h'),s=n.send.bind(n);n.send=o=>s({...o,g});wire(n)}}else if(NET.conn?.relay&&NET.conn.m===m)NET.conn.fire('data',d)}));
   let n=0;const t=setInterval(()=>{if(!me()||NET.conn?.open)return clearInterval(t);n++;if(n==6&&NET.peer){const q=NET.peer;NET.peer=null;try{q.destroy()}catch(e){}$('np').textContent='Buscando otra ruta… El otro celular debe tener el juego abierto en la sala.'}
+    if(n==12&&!NET.mq.some(m=>m.ok))$('np').textContent='Esta red no deja conectar. Prueba con otro wifi o con datos.';
     if(n>=6)for(const m of NET.mq)if(m.ok)m.pub(TOP+code+'/h',{k:'hola',g})},1000);
   wait(45000,()=>!NET.conn?.open,'No se pudo entrar a la sala')}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){NET.mq?.forEach(m=>m.wake());const p=NET.peer;try{if(p&&!p.destroyed&&p.disconnected)p.reconnect()}catch(e){}if(NET.conn)NET.seen=performance.now()}});
