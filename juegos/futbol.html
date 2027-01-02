@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>Saturno no es balón</title>
-<meta name="claude:search" content="Juego de fútbol para celular en el que el personaje es el balón. Saturno, un peluche con anillo y patas, corre por la cancha mientras dos equipos lo persiguen para atraparlo y meterlo al arco. Se mueve con un joystick, rueda para esquivar barridas y se zafa tocando rápido la pantalla. Arcade de esquivar y escapar, con dibujo de caricatura y cancha verde.">
+<title>Bola no es balón</title>
+<meta name="claude:search" content="Juego de fútbol para celular en el que el personaje es el balón. Bola, un peluche con anillo y patas, corre por la cancha mientras dos equipos lo persiguen para atraparlo y meterlo al arco. Se mueve con un joystick, rueda para esquivar barridas y se zafa tocando rápido la pantalla. Arcade de esquivar y escapar, con dibujo de caricatura y cancha verde.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@700;900&display=swap">
 <style>
 :root{color-scheme:light;--ink:#1d2433;--cream:#fff4de;--sun:#ffc930;--coral:#f2513d;--azul:#2f6fe4;--grass:#3da046}
@@ -46,7 +46,7 @@ h1{position:fixed;top:max(5vh,22px);left:16px;right:16px;margin:0;font:400 clamp
 </div>
 <button id="dash" hidden><span>¡Rodar!</span></button>
 <div id="held" hidden><p>¡Toca rápido!</p><div id="bar"><div id="fill"></div></div></div>
-<section id="menu" class="ov"><h1>Saturno no es balón</h1>
+<section id="menu" class="ov"><h1>Bola no es balón</h1>
  <div id="how"><span><b>Corre</b> arrastrando el dedo por la cancha.</span><span><b>Rueda</b> para esquivar las barridas.</span><span><b>Záfate</b> tocando rápido si te agarran, antes de que te metan al arco.</span></div>
  <button id="go">Jugar</button></section>
 <section id="msg" class="ov" hidden><h2 id="mt"></h2><p id="mp"></p><button id="m1"></button><button id="m2" class="b"></button></section>
@@ -61,7 +61,7 @@ const INK='#1d2433',W=760,H=1240,MX=260,MY=210,GW=200,HELD_R=44;
 const CFG={
   tiempo:45,          // segundos por partido
   golesMax:3,
-  velSaturno:238,
+  velBola:238,
   velJugador:n=>158+n*9,      // n = número de partido
   velCargando:n=>Math.min(215,152+n*10),
   jugadores:n=>Math.min(6,2+n), // por equipo, sin arquero
@@ -175,7 +175,7 @@ function squad(){P=[];const n=CFG.jugadores(S.lvl);for(let t=0;t<2;t++){
     P.push({t,gk,hx,hy,x:hx,y:hy,vx:0,vy:0,dx:0,dy:1,st:'run',tm:0,cd:1+R()*2,num:gk?1:[7,10,9,4,5,6][i-1],skin:SKIN[R()*4|0],hair:HAIR[R()*5|0],run:R()*6,v:.92+R()*.16,near:999})}}}
 function kickoff(){for(const p of P){p.x=p.hx;p.y=p.hy;p.vx=p.vy=0;p.st='run';p.cel=false;p.cd=.8+R()*2}
   Object.assign(me,{x:W/2,y:H/2,vx:0,vy:0,rot:0,dash:0,cd:0,inv:1.6,z:0,back:false});own=null;shot=null;S.esc=0;S.mode='play';fx.whistle();ui()}
-function match(l,pts){S.lvl=l;S.base=S.pts=pts;S.goals=0;S.time=CFG.tiempo;items=[];me.shield=0;rT=6;squad();kickoff();pop('¡Corre, Saturno!',W/2,H/2-130,44,'#ffc930');$('menu').hidden=$('msg').hidden=true;joy.id=null}
+function match(l,pts){S.lvl=l;S.base=S.pts=pts;S.goals=0;S.time=CFG.tiempo;items=[];me.shield=0;rT=6;squad();kickoff();pop('¡Corre, Bola!',W/2,H/2-130,44,'#ffc930');$('menu').hidden=$('msg').hidden=true;joy.id=null}
 function ui(){const m=S.mode,on=m!='menu'&&m!='end';$('hud').hidden=!on;$('dash').hidden=!(m=='play'||m=='shot'||m=='fly'||m=='goal');$('held').hidden=m!='held';$('lv').textContent='Partido '+S.lvl;[...$('gol').children].forEach((b,i)=>b.className=i<S.goals?'x':'')}
 function msg(t,p,a,fa,b,fb){$('mt').textContent=t;$('mp').textContent=p;$('m1').textContent=a;$('m1').onclick=()=>{audio();fa()};$('m2').hidden=!b;$('m2').textContent=b||'';$('m2').onclick=()=>{audio();fb()};$('msg').hidden=false}
 function record(){const n=Math.round(S.pts),r=n>best;if(r){best=n;try{localStorage.setItem('saturno-record',n)}catch(e){}}return r?`¡Récord nuevo: ${n} puntos!`:`${n} puntos. Tu récord es ${best}.`}
@@ -205,11 +205,11 @@ function steer(p,tx,ty,v,dt){const dx=tx-p.x,dy=ty-p.y,d=Math.hypot(dx,dy);const
 function step(dt){
   const free=S.mode=='play';
   if(free||S.mode=='held'){S.time-=dt;if(free)S.pts+=10*dt;if(S.time<=0)return win()}
-  // Saturno
+  // Bola
   me.cd=Math.max(0,me.cd-dt);me.inv=Math.max(0,me.inv-dt);me.sq=(me.sq||0)*Math.exp(-14*dt);
   if(free){const[x,y]=dir();
     if(me.dash>0){me.dash-=dt;me.vx=me.ddx*570;me.vy=me.ddy*570;me.rot+=dt*TAU/.34;if(me.dash<=0){me.rot=0;me.vx*=.4;me.vy*=.4}if(R()<.6)dust(me.x,me.y+8,1)}
-    else{const k=1-Math.exp(-9*dt);me.vx=lerp(me.vx,x*CFG.velSaturno,k);me.vy=lerp(me.vy,y*CFG.velSaturno,k)}
+    else{const k=1-Math.exp(-9*dt);me.vx=lerp(me.vx,x*CFG.velBola,k);me.vy=lerp(me.vy,y*CFG.velBola,k)}
     me.x=clamp(me.x+me.vx*dt,26,W-26);me.y=clamp(me.y+me.vy*dt,24,H-8);
     const v=Math.hypot(me.vx,me.vy);me.mv=v>25;me.run+=v*dt*.07;if(Math.abs(me.vx)>25)me.flip=me.vx<0;if(v>25)me.back=me.vy<-Math.abs(me.vx)*.9;
     for(const i of items)if(dist(i,me)<48){i.dead=1;if(i.k=='star'){S.pts+=25;pop('+25',i.x,i.y-30,28,'#ffc930');fx.star()}else{me.shield=1;pop('¡Anillo protector!',i.x,i.y-60,34,'#ffc930');fx.free()}}
